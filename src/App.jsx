@@ -580,7 +580,7 @@ export default function App() {
           levelProgress={levelProgress}
           uiLang={uiLang}
           onUpdatePreferences={handleUpdatePreferences}
-          onSwitchProfile={handleSwitchProfile}
+          onSwitchProfile={handleSelectExistingProfile}
           onUpdateProfile={handleUpdateProfile}
           onAddProfile={handleAddProfile}
           onImportState={handleImportState}
