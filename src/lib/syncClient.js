@@ -72,7 +72,8 @@ export async function registerAccount({
   }
 
   const id = crypto.randomUUID();
-  const pinHash = pin.trim() ? await hashSecret(pin, cleanHandle) : null;
+  const secretHash = await hashSecret(secret, cleanHandle);
+  const pinHash = pin.trim() ? await hashSecret(pin, cleanHandle) : secretHash;
   const passwordHash = password.trim() ? await hashSecret(password, cleanHandle) : null;
 
   const body = [
@@ -110,6 +111,13 @@ export async function loginAccount({ handle, pin = '', password = '' }) {
   const cleanHandle = normalizeHandle(handle);
   if (!cleanHandle) throw new Error('Введи @username');
 
+  const rawSecret = String(password || pin || '').trim();
+  if (!rawSecret) {
+    const err = new Error('Введи PIN-код или пароль');
+    err.code = 'SECRET_REQUIRED';
+    throw err;
+  }
+
   const profile = await findProfileByHandle(cleanHandle);
   if (!profile) {
     const err = new Error('Аккаунт не найден');
@@ -118,14 +126,17 @@ export async function loginAccount({ handle, pin = '', password = '' }) {
   }
 
   const expectedHash = profile.password_hash || profile.pin_hash;
-  if (expectedHash) {
-    const rawSecret = password.trim() || pin.trim();
-    const actualHash = await hashSecret(rawSecret, cleanHandle);
-    if (actualHash !== expectedHash) {
-      const err = new Error('Неверный PIN-код или пароль');
-      err.code = 'INVALID_SECRET';
-      throw err;
-    }
+  if (!expectedHash) {
+    const err = new Error('У этого аккаунта не задан PIN/пароль. Обратись к администратору или задай его в базе.');
+    err.code = 'NO_SECRET_SET';
+    throw err;
+  }
+
+  const actualHash = await hashSecret(rawSecret, cleanHandle);
+  if (actualHash !== expectedHash) {
+    const err = new Error('Неверный PIN-код или пароль');
+    err.code = 'INVALID_SECRET';
+    throw err;
   }
 
   return profile;
