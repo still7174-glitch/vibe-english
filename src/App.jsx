@@ -13,7 +13,15 @@ import KnowMorePage from './components/KnowMorePage';
 import TranslatorPage from './components/TranslatorPage';
 import SettingsPage from './components/SettingsPage';
 import AuthGateModal from './components/AuthGateModal';
-import { DEFAULT_GROUP_CODE, fetchRemoteProfile, isCloudConfigured, normalizeHandle, upsertRemoteProfile } from './lib/syncClient';
+import {
+  DEFAULT_GROUP_CODE,
+  fetchRemoteProfileById,
+  isCloudConfigured,
+  loginAccount,
+  normalizeHandle,
+  registerAccount,
+  saveRemotePayload,
+} from './lib/syncClient';
 import { DuelPage } from './components/DuelPage';
 import {
   DEFAULT_PODCASTS,
@@ -25,8 +33,34 @@ import {
   SHADOWING_CLIPS_BY_LEVEL,
 } from './data/mockData';
 
-const STORAGE_KEY = 'vibe-english-state-v3';
 
+const STORAGE_KEY = 'vibe-english-state-v3';
+const SESSION_KEY = 'vibe_session_v1';
+
+function readSavedSession() {
+  try {
+    const raw = localStorage.getItem(SESSION_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (!parsed?.id || !parsed?.handle) return null;
+    return { id: String(parsed.id), handle: String(parsed.handle) };
+  } catch {
+    return null;
+  }
+}
+
+function writeSavedSession(session) {
+  try {
+    if (!session?.id || !session?.handle) {
+      localStorage.removeItem(SESSION_KEY);
+      return;
+    }
+    localStorage.setItem(
+      SESSION_KEY,
+      JSON.stringify({ id: String(session.id), handle: String(session.handle) })
+    );
+  } catch {}
+}
 function normalizeState(parsed) {
   if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return null;
   const profiles =
