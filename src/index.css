@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #faf6fb;
+  --bg-surface: #ffffff;
+  --bg-card: #fdf8fb;
+  --bg-accent: #fce7f3;
+  --bg-accent-strong: #fbcfe8;
+  --border-hairline: #fce7f3;
+  --border-strong: #f9a8d4;
+  --text-main: #0f172a;
+  --text-body: #334155;
+  --text-muted: #64748b;
+  --text-accent: #be185d;
+  --hero-gradient: linear-gradient(90deg, #fdf2f8 0%, #ffffff 55%, #f5f3ff 100%);
+  --card-gradient: linear-gradient(135deg, #fdf2f8 0%, #ffffff 55%, #f5f3ff 100%);
+}
+
+:root[data-theme='dark'] {
+  --bg-page: #121017;
+  --bg-surface: #1b1824;
+  --bg-card: #242030;
+  --bg-accent: #31263d;
+  --bg-accent-strong: #463254;
+  --border-hairline: #2f2840;
+  --border-strong: #56426d;
+  --text-main: #f4f1fa;
+  --text-body: #d3cbe2;
+  --text-muted: #9c92b0;
+  --text-accent: #f9a8d4;
+  --hero-gradient: linear-gradient(90deg, #241b2e 0%, #1b1824 55%, #201c30 100%);
+  --card-gradient: linear-gradient(135deg, #281f33 0%, #1f1b2b 60%, #241f35 100%);
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.ve-surface {
+  background-color: var(--bg-surface);
+  border-color: var(--border-hairline);
+  color: var(--text-main);
+}
+
+.ve-card {
+  background-color: var(--bg-card);
+  border-color: var(--border-hairline);
+  color: var(--text-body);
+}
+
+.ve-hero {
+  background-image: var(--hero-gradient);
+  border-color: var(--border-hairline);
+  color: var(--text-main);
+}
+
+.ve-srs-card {
+  background-image: var(--card-gradient);
+  border-color: var(--border-strong);
+  color: var(--text-main);
+}
+
+.ve-pill {
+  background-color: var(--bg-card);
+  border-color: var(--border-hairline);
+  color: var(--text-body);
+}
+
+.ve-pill-active {
+  background-color: var(--bg-accent);
+  border-color: var(--border-strong);
+  color: var(--text-accent);
+}
+
+.ve-btn-primary {
+  background-color: var(--bg-accent-strong);
+  border-color: var(--border-strong);
+  color: var(--text-main);
+}
+
+.ve-btn-primary:hover {
+  filter: brightness(0.96);
+}
+
+.ve-btn-ghost {
+  background-color: var(--bg-surface);
+  border-color: var(--border-hairline);
+  color: var(--text-body);
+}
+
+.ve-btn-ghost:hover {
+  background-color: var(--bg-card);
+}
+
+.ve-input {
+  background-color: var(--bg-card);
+  border-color: var(--border-strong);
+  color: var(--text-main);
+}
+
+.ve-input::placeholder {
+  color: var(--text-muted);
+}
+
+.ve-muted {
+  color: var(--text-muted);
+}
+
+.ve-accent-text {
+  color: var(--text-accent);
+}
+
+:root[data-font='large'] {
+  font-size: 17px;
+}
+
+:root[data-theme='dark'] .bg-white,
+:root[data-theme='dark'] .bg-white\/90,
+:root[data-theme='dark'] .bg-white\/95 {
+  background-color: var(--bg-surface) !important;
+}
+
+:root[data-theme='dark'] .border-pink-100,
+:root[data-theme='dark'] .border-pink-100\/90,
+:root[data-theme='dark'] .border-pink-200,
+:root[data-theme='dark'] .border-pink-200\/80 {
+  border-color: var(--border-hairline) !important;
+}
+
+:root[data-theme='dark'] .text-slate-900,
+:root[data-theme='dark'] .text-slate-800 {
+  color: var(--text-main) !important;
+}
+
+:root[data-theme='dark'] .text-slate-700,
+:root[data-theme='dark'] .text-slate-600 {
+  color: var(--text-body) !important;
+}
+
+:root[data-theme='dark'] .text-slate-500,
+:root[data-theme='dark'] .text-slate-400 {
+  color: var(--text-muted) !important;
+}
+
+:root[data-theme='dark'] input,
+:root[data-theme='dark'] textarea,
+:root[data-theme='dark'] select {
+  background-color: var(--bg-card) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-strong) !important;
+}

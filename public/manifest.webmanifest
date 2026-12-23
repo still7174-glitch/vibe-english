@@ -1,0 +1,9 @@
+{
+  "name": "VibeEnglish",
+  "short_name": "VibeEnglish",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf6fb",
+  "theme_color": "#f9a8d4",
+  "icons": []
+}
