@@ -227,11 +227,15 @@ export default function AuthGateModal({
                 onChange={(e) => setLevel(e.target.value)}
                 className="ve-input rounded-xl border px-3 py-2 text-sm"
               >
-                {LEVELS.map((l) => (
-                  <option key={l} value={l}>
-                    {l}
-                  </option>
-                ))}
+                {LEVELS.map((l) => {
+                  const val = typeof l === 'string' ? l : l.value;
+                  const label = typeof l === 'string' ? l : (l.label || l.value);
+                  return (
+                    <option key={val} value={val}>
+                      {label}
+                    </option>
+                  );
+                })}
               </select>
             </div>
             <div className="flex flex-wrap gap-1.5">
