@@ -17,9 +17,7 @@ import {
   DEFAULT_GROUP_CODE,
   fetchRemoteProfileById,
   isCloudConfigured,
-  loginAccount,
   normalizeHandle,
-  registerAccount,
   saveRemotePayload,
 } from './lib/syncClient';
 import { DuelPage } from './components/DuelPage';
@@ -33,7 +31,6 @@ import {
   SHADOWING_CLIPS_BY_LEVEL,
 } from './data/mockData';
 
-
 const STORAGE_KEY = 'vibe-english-state-v3';
 const SESSION_KEY = 'vibe_session_v1';
 
@@ -43,7 +40,7 @@ function readSavedSession() {
     if (!raw) return null;
     const parsed = JSON.parse(raw);
     if (!parsed?.id || !parsed?.handle) return null;
-    return { id: String(parsed.id), handle: String(parsed.handle) };
+    return { id: String(parsed.id), handle: normalizeHandle(parsed.handle) || String(parsed.handle) };
   } catch {
     return null;
   }
@@ -57,20 +54,25 @@ function writeSavedSession(session) {
     }
     localStorage.setItem(
       SESSION_KEY,
-      JSON.stringify({ id: String(session.id), handle: String(session.handle) })
+      JSON.stringify({
+        id: String(session.id),
+        handle: normalizeHandle(session.handle) || String(session.handle),
+      })
     );
   } catch {}
 }
-function normalizeState(parsed) {
+
+function normalizeState(parsed, forcedProfileId = null) {
   if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return null;
-  const profiles =
-    Array.isArray(parsed.profiles) && parsed.profiles.length > 0
-      ? parsed.profiles.filter((p) => p && typeof p.id === 'string' && typeof p.name === 'string')
-      : DEFAULT_PROFILES;
-  const safeProfiles = profiles.length > 0 ? profiles : DEFAULT_PROFILES;
-  const activeProfileId = safeProfiles.some((p) => p.id === parsed.activeProfileId)
-    ? parsed.activeProfileId
-    : safeProfiles[0].id;
+  const rawProfiles = Array.isArray(parsed.profiles) ? parsed.profiles : [];
+  const filtered = rawProfiles.filter((p) => p && typeof p.id === 'string' && typeof p.name === 'string');
+  const safeProfiles = filtered.length > 0 ? filtered : DEFAULT_PROFILES;
+
+  const activeProfileId =
+    forcedProfileId ||
+    (safeProfiles.some((p) => p.id === parsed.activeProfileId)
+      ? parsed.activeProfileId
+      : safeProfiles[0].id);
 
   const rawProfileData =
     parsed.profileData && typeof parsed.profileData === 'object' ? parsed.profileData : {};
@@ -104,37 +106,51 @@ function normalizeState(parsed) {
       parsed.translationCache && typeof parsed.translationCache === 'object'
         ? parsed.translationCache
         : {},
+    updatedAt: parsed.updatedAt || '',
   };
 }
 
 function loadState() {
+  const session = readSavedSession();
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return INITIAL_STATE;
-    return normalizeState(JSON.parse(raw)) || INITIAL_STATE;
+    const parsed = raw ? JSON.parse(raw) : null;
+    const base = normalizeState(parsed || INITIAL_STATE, session?.id || null) || INITIAL_STATE;
+    if (session?.id) {
+      const exists = base.profiles.some((p) => p.id === session.id);
+      const profiles = exists
+        ? base.profiles.map((p) => (p.id === session.id ? { ...p, handle: session.handle } : p))
+        : [
+            ...base.profiles,
+            {
+              id: session.id,
+              name: session.handle,
+              handle: session.handle,
+              avatar: '✦',
+              level: 'B1',
+            },
+          ];
+      return {
+        ...base,
+        activeProfileId: session.id,
+        profiles,
+        profileData: {
+          ...base.profileData,
+          [session.id]: base.profileData[session.id] || EMPTY_PROFILE_DATA(),
+        },
+      };
+    }
+    return base;
   } catch {
     return INITIAL_STATE;
   }
 }
 
 export default function App() {
-  const SELECTED_KEY = 've-has-selected-profile';
+  const [session, setSession] = useState(() => readSavedSession());
   const [state, setState] = useState(loadState);
   const [route, setRoute] = useState('home');
-  const [hasSelectedProfile, setHasSelectedProfile] = useState(() => {
-    try {
-      return Boolean(localStorage.getItem(SELECTED_KEY));
-    } catch {
-      return false;
-    }
-  });
-  const [authOpen, setAuthOpen] = useState(() => {
-    try {
-      return !localStorage.getItem(SELECTED_KEY);
-    } catch {
-      return true;
-    }
-  });
+  const [authOpen, setAuthOpen] = useState(() => !readSavedSession());
   const [groupCode, setGroupCode] = useState(() => {
     try {
       return localStorage.getItem('ve-group-code') || DEFAULT_GROUP_CODE;
@@ -145,12 +161,12 @@ export default function App() {
   const [syncStatus, setSyncStatus] = useState(() => (isCloudConfigured() ? 'idle' : 'local'));
   const [lastSyncedAt, setLastSyncedAt] = useState('');
 
+  const hasSession = Boolean(session?.id && session?.handle);
+
   useEffect(() => {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    } catch {
-      // ignore quota errors
-    }
+    } catch {}
     document.documentElement.setAttribute('data-theme', state.preferences.theme || 'light');
     document.documentElement.setAttribute('data-font', state.preferences.fontSize || 'normal');
   }, [state]);
@@ -158,43 +174,107 @@ export default function App() {
   useEffect(() => {
     try {
       localStorage.setItem('ve-group-code', groupCode);
-    } catch {
-      // ignore
-    }
+    } catch {}
   }, [groupCode]);
 
-  const markProfileSelected = () => {
-    setHasSelectedProfile(true);
-    try {
-      localStorage.setItem(SELECTED_KEY, '1');
-    } catch {
-      // ignore
+  const applyAuthenticatedProfile = async (profile) => {
+    if (!profile?.id) return;
+    const cleanHandle = normalizeHandle(profile.handle) || `@${profile.id}`;
+    const nextSession = { id: String(profile.id), handle: cleanHandle };
+    writeSavedSession(nextSession);
+    setSession(nextSession);
+    setAuthOpen(false);
+
+    if (profile.group_code || profile.groupCode) {
+      setGroupCode(profile.group_code || profile.groupCode);
+    }
+
+    const remotePayload =
+      profile.payload && typeof profile.payload === 'object' ? profile.payload : null;
+
+    setState((prev) => {
+      const mergedPayload = remotePayload || {};
+      const existingProfile = {
+        id: nextSession.id,
+        name: profile.name || cleanHandle,
+        handle: cleanHandle,
+        avatar: profile.avatar || '✦',
+        level: profile.level || mergedPayload.level || 'B1',
+      };
+      const otherProfiles = prev.profiles.filter((p) => p.id !== nextSession.id);
+      const nextProfiles = [existingProfile, ...otherProfiles];
+      const nextData =
+        mergedPayload.profileData?.[nextSession.id] ||
+        prev.profileData[nextSession.id] ||
+        EMPTY_PROFILE_DATA();
+
+      return {
+        ...prev,
+        activeProfileId: nextSession.id,
+        profiles: nextProfiles,
+        preferences: { ...prev.preferences, ...(mergedPayload.preferences || {}) },
+        profileData: {
+          ...prev.profileData,
+          [nextSession.id]: nextData,
+        },
+        duels: Array.isArray(mergedPayload.duels) ? mergedPayload.duels : prev.duels,
+        sharedWords: Array.isArray(mergedPayload.sharedWords)
+          ? mergedPayload.sharedWords
+          : prev.sharedWords,
+        updatedAt: profile.updated_at || new Date().toISOString(),
+      };
+    });
+
+    if (isCloudConfigured()) {
+      await pullRemoteIfNewer(nextSession.id);
     }
   };
 
+  const handleLogout = () => {
+    writeSavedSession(null);
+    setSession(null);
+    setAuthOpen(true);
+  };
+
   const pullRemoteIfNewer = async (profileId) => {
-    if (!isCloudConfigured() || !profileId) return;
+    if (!isCloudConfigured() || !profileId || typeof fetchRemoteProfileById !== 'function') return;
     setSyncStatus('syncing');
     try {
-      const remote = await fetchRemoteProfile(profileId);
-      if (!remote || !remote.payload || typeof remote.payload !== 'object') {
+      const remote = await fetchRemoteProfileById(profileId);
+      if (!remote) {
         setSyncStatus('ready');
         return;
       }
+      const cleanHandle = normalizeHandle(remote.handle) || session?.handle || `@${profileId}`;
       const remoteTime = Date.parse(remote.updated_at || 0) || 0;
       const localTime = Date.parse(state.updatedAt || 0) || 0;
-      if (remoteTime > localTime) {
-        const merged = normalizeState({
-          ...state,
-          ...remote.payload,
-          activeProfileId: profileId,
-          updatedAt: remote.updated_at,
-        });
-        if (merged) {
-          setState({ ...merged, updatedAt: remote.updated_at });
-          setLastSyncedAt(remote.updated_at);
+
+      setState((prev) => {
+        const currentProf = {
+          id: profileId,
+          name: remote.name || cleanHandle,
+          handle: cleanHandle,
+          avatar: remote.avatar || '✦',
+          level: remote.level || 'B1',
+        };
+        const profiles = [currentProf, ...prev.profiles.filter((p) => p.id !== profileId)];
+        if (remoteTime > localTime && remote.payload && typeof remote.payload === 'object') {
+          const normalized = normalizeState(
+            {
+              ...prev,
+              ...remote.payload,
+              profiles,
+              activeProfileId: profileId,
+              updatedAt: remote.updated_at,
+            },
+            profileId
+          );
+          return normalized || { ...prev, activeProfileId: profileId, profiles };
         }
-      }
+        return { ...prev, activeProfileId: profileId, profiles };
+      });
+
+      if (remote.updated_at) setLastSyncedAt(remote.updated_at);
       setSyncStatus('synced');
     } catch {
       setSyncStatus('error');
@@ -202,32 +282,31 @@ export default function App() {
   };
 
   useEffect(() => {
-    if (!isCloudConfigured() || !hasSelectedProfile) return;
-    pullRemoteIfNewer(state.activeProfileId);
-    const onFocus = () => pullRemoteIfNewer(state.activeProfileId);
+    if (!isCloudConfigured() || !hasSession) return;
+    pullRemoteIfNewer(session.id);
+    const onFocus = () => pullRemoteIfNewer(session.id);
     window.addEventListener('focus', onFocus);
     return () => window.removeEventListener('focus', onFocus);
-  }, [state.activeProfileId, groupCode, hasSelectedProfile]);
+  }, [session?.id, groupCode, hasSession]);
 
   useEffect(() => {
-    if (!isCloudConfigured() || !hasSelectedProfile) return;
-    const prof = state.profiles.find((p) => p.id === state.activeProfileId) || state.profiles[0];
+    if (!isCloudConfigured() || !hasSession || typeof saveRemotePayload !== 'function') return;
+    const prof = state.profiles.find((p) => p.id === session.id);
     if (!prof) return;
     const timer = setTimeout(async () => {
       setSyncStatus('syncing');
       try {
         const nowIso = new Date().toISOString();
-        await upsertRemoteProfile({
+        await saveRemotePayload({
           id: prof.id,
           groupCode,
-          handle: prof.handle,
+          handle: prof.handle || session.handle,
           name: prof.name,
           avatar: prof.avatar || '✦',
-          pin: prof.pin || '',
+          level: prof.level || 'B1',
           payload: {
-            profiles: state.profiles,
             preferences: state.preferences,
-            profileData: state.profileData,
+            profileData: { [prof.id]: state.profileData[prof.id] || EMPTY_PROFILE_DATA() },
             duels: state.duels,
             sharedWords: state.sharedWords,
           },
@@ -240,63 +319,10 @@ export default function App() {
       }
     }, 900);
     return () => clearTimeout(timer);
-  }, [state, groupCode, hasSelectedProfile]);
-
-  const handleSelectExistingProfile = async (prof) => {
-    markProfileSelected();
-    const cleanHandle = normalizeHandle(prof.handle) || `@${prof.id}`;
-    setState((prev) => {
-      const exists = prev.profiles.some((p) => p.id === prof.id);
-      const nextProfiles = exists
-        ? prev.profiles.map((p) => (p.id === prof.id ? { ...p, ...prof, handle: cleanHandle } : p))
-        : [...prev.profiles, { id: prof.id, name: prof.name, handle: cleanHandle, avatar: prof.avatar || '✦', pin: prof.pin || '', level: prof.level || 'B1' }];
-      return {
-        ...prev,
-        activeProfileId: prof.id,
-        profiles: nextProfiles,
-        profileData: {
-          ...prev.profileData,
-          [prof.id]: prev.profileData[prof.id] || EMPTY_PROFILE_DATA(),
-        },
-        updatedAt: new Date().toISOString(),
-      };
-    });
-    if (isCloudConfigured()) {
-      await pullRemoteIfNewer(prof.id);
-    }
-  };
-
-  const handleCreateOrJoinCloud = async ({ name, handle, pin, avatar, level, groupCode: gc }) => {
-    markProfileSelected();
-    const norm = normalizeHandle(handle);
-    const id = `usr_${norm.replace(/^@/, '')}`;
-    const nextGroup = gc || groupCode || DEFAULT_GROUP_CODE;
-    setGroupCode(nextGroup);
-    if (isCloudConfigured()) {
-      const existing = await fetchRemoteProfile(id);
-      if (existing) {
-        if (existing.pin && String(existing.pin).trim() && String(existing.pin).trim() !== String(pin).trim()) {
-          throw new Error(uiLang === 'en' ? 'Handle already exists with a different PIN' : 'Этот @ник уже занят другим PIN');
-        }
-        await handleSelectExistingProfile({ ...existing, pin: existing.pin || pin });
-        return;
-      }
-    }
-    const newProfile = { id, name, handle: norm, avatar: avatar || '✦', pin: pin || '', level: level || 'B1' };
-    setState((prev) => ({
-      ...prev,
-      activeProfileId: id,
-      profiles: [...prev.profiles.filter((p) => p.id !== id), newProfile],
-      profileData: {
-        ...prev.profileData,
-        [id]: prev.profileData[id] || EMPTY_PROFILE_DATA(),
-      },
-      updatedAt: new Date().toISOString(),
-    }));
-  };
+  }, [state, groupCode, hasSession, session?.id, session?.handle]);
 
   const activeProfile =
-    state.profiles.find((p) => p.id === state.activeProfileId) || state.profiles[0];
+    state.profiles.find((p) => p.id === (session?.id || state.activeProfileId)) || state.profiles[0];
   const activeData = state.profileData[activeProfile.id] || EMPTY_PROFILE_DATA();
 
   const level = activeProfile?.level || 'B2';
@@ -335,14 +361,16 @@ export default function App() {
 
   const updateActiveData = (updater) => {
     setState((prev) => {
-      const pid = prev.activeProfileId;
+      const pid = session?.id || prev.activeProfileId;
       const current = prev.profileData[pid] || EMPTY_PROFILE_DATA();
       return {
         ...prev,
+        activeProfileId: pid,
         profileData: {
           ...prev.profileData,
           [pid]: updater(current, prev.preferences),
         },
+        updatedAt: new Date().toISOString(),
       };
     });
   };
@@ -358,9 +386,11 @@ export default function App() {
   };
 
   const handleLevelChange = (lvl) => {
+    const pid = session?.id || state.activeProfileId;
     setState((prev) => ({
       ...prev,
-      profiles: prev.profiles.map((p) => (p.id === prev.activeProfileId ? { ...p, level: lvl } : p)),
+      profiles: prev.profiles.map((p) => (p.id === pid ? { ...p, level: lvl } : p)),
+      updatedAt: new Date().toISOString(),
     }));
   };
 
@@ -368,6 +398,7 @@ export default function App() {
     setState((prev) => ({
       ...prev,
       preferences: { ...prev.preferences, ...patch },
+      updatedAt: new Date().toISOString(),
     }));
   };
 
@@ -375,23 +406,8 @@ export default function App() {
     setState((prev) => ({
       ...prev,
       profiles: prev.profiles.map((p) => (p.id === id ? { ...p, ...patch } : p)),
+      updatedAt: new Date().toISOString(),
     }));
-  };
-
-  const handleAddProfile = ({ name, handle, avatar, level: lvl }) => {
-    const id = `usr_${Date.now().toString(36)}`;
-    const cleanHandle = handle ? (handle.startsWith('@') ? handle : `@${handle}`) : `@${id}`;
-    const newProfile = { id, name, handle: cleanHandle, avatar: avatar || '⚡', level: lvl || 'B1' };
-    setState((prev) => ({
-      ...prev,
-      activeProfileId: id,
-      profiles: [...prev.profiles, newProfile],
-      profileData: {
-        ...prev.profileData,
-        [id]: EMPTY_PROFILE_DATA(),
-      },
-    }));
-    return newProfile;
   };
 
   const handleAddWord = ({ word, translation, example, level: itemLevel }) => {
@@ -443,14 +459,8 @@ export default function App() {
   const handleDeleteMistake = (id) => updateActiveData((d) => ({ ...d, mistakes: d.mistakes.filter((m) => m.id !== id) }));
 
   const handleAddPodcast = (episode) => {
-    const created = {
-      id: `pod-${Date.now()}`,
-      ...episode,
-    };
-    updateActiveData((d) => ({
-      ...d,
-      podcasts: [created, ...(d.podcasts || DEFAULT_PODCASTS)],
-    }));
+    const created = { id: `pod-${Date.now()}`, ...episode };
+    updateActiveData((d) => ({ ...d, podcasts: [created, ...(d.podcasts || DEFAULT_PODCASTS)] }));
     return created;
   };
 
@@ -529,7 +539,7 @@ export default function App() {
   };
 
   const handleImportState = (parsed) => {
-    const normalized = normalizeState(parsed);
+    const normalized = normalizeState(parsed, session?.id || null);
     if (!normalized) return false;
     setState(normalized);
     return true;
@@ -545,7 +555,7 @@ export default function App() {
       return (
         <DuelPage
           profiles={state.profiles}
-          activeProfileId={state.activeProfileId}
+          activeProfileId={activeProfile.id}
           duels={state.duels}
           sharedWords={state.sharedWords}
           uiLang={uiLang}
@@ -614,9 +624,8 @@ export default function App() {
           levelProgress={levelProgress}
           uiLang={uiLang}
           onUpdatePreferences={handleUpdatePreferences}
-          onSwitchProfile={handleSelectExistingProfile}
           onUpdateProfile={handleUpdateProfile}
-          onAddProfile={handleAddProfile}
+          onLogout={handleLogout}
           onImportState={handleImportState}
           onClearTranslationCache={handleClearTranslationCache}
           onReset={handleReset}
@@ -625,7 +634,7 @@ export default function App() {
           lastSyncedAt={lastSyncedAt}
           groupCode={groupCode}
           onOpenAuthGate={() => setAuthOpen(true)}
-          onSyncNow={() => pullRemoteIfNewer(state.activeProfileId)}
+          onSyncNow={() => pullRemoteIfNewer(activeProfile.id)}
         />
       );
     }
@@ -640,7 +649,7 @@ export default function App() {
             23 {isEn ? 'Dec' : 'дек'} 2026 · {currentLevelLabel} · {levelProgress}%
           </div>
           <h1 className="mt-1 text-xl font-semibold sm:text-2xl">
-            {isEn ? `Hi, ${activeProfile?.name || 'User'}!` : `Привет, ${activeProfile?.name || 'Миша'}!`}
+            {isEn ? `Hi, ${activeProfile?.name || 'User'}!` : `Привет, ${activeProfile?.name || 'Пользователь'}!`}
           </h1>
 
           <div className="ve-surface mt-4 flex flex-col gap-3 rounded-xl border p-3.5 sm:flex-row sm:items-center sm:justify-between">
@@ -730,16 +739,11 @@ export default function App() {
       </div>
       <BottomNav activeRoute={route} onNavigate={setRoute} uiLang={uiLang} />
       <AuthGateModal
-        open={authOpen}
-        forced={!hasSelectedProfile}
+        open={authOpen || !hasSession}
+        forced={!hasSession}
         onClose={() => setAuthOpen(false)}
-        profiles={state.profiles}
-        activeProfileId={state.activeProfileId}
         groupCode={groupCode}
-        onChangeGroupCode={setGroupCode}
-        onSelectExisting={handleSelectExistingProfile}
-        onCreateOrJoinCloud={handleCreateOrJoinCloud}
-        onContinueLocalGuest={markProfileSelected}
+        onAuthSuccess={applyAuthenticatedProfile}
         uiLang={uiLang}
       />
     </div>
