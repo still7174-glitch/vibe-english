@@ -15,6 +15,11 @@ export default function SettingsPage({
   onClearTranslationCache,
   onReset,
   onExport,
+  syncStatus = 'local',
+  lastSyncedAt = '',
+  groupCode = 'vibe-friends',
+  onOpenAuthGate,
+  onSyncNow,
 }) {
   const isEn = uiLang === 'en';
   const fileRef = useRef(null);
@@ -295,6 +300,33 @@ export default function SettingsPage({
             {isEn ? 'Reset all data' : 'Сбросить всё до нуля'}
           </button>
         </div>
+      <div className="ve-surface rounded-2xl border p-5 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 className="text-base font-semibold">
+              {isEn ? 'Accounts & Cloud Sync' : 'Аккаунты и облачная синхронизация'}
+            </h3>
+            <p className="ve-muted text-xs">
+              {isEn
+                ? `Group: ${groupCode} · Status: ${syncStatus}${lastSyncedAt ? ` · ${lastSyncedAt}` : ''}`
+                : `Группа: ${groupCode} · Статус: ${syncStatus}${lastSyncedAt ? ` · ${lastSyncedAt}` : ''}`}
+            </p>
+          </div>
+          <div className="flex gap-2">
+            {onSyncNow && (
+              <button type="button" onClick={onSyncNow} className="ve-btn-ghost rounded-xl border px-3 py-1.5 text-xs">
+                {isEn ? 'Sync now' : 'Синхронизировать'}
+              </button>
+            )}
+            {onOpenAuthGate && (
+              <button type="button" onClick={onOpenAuthGate} className="ve-pill-active rounded-xl border px-3.5 py-1.5 text-xs font-medium">
+                {isEn ? 'Switch / Create @handle' : 'Сменить / Создать @ник'}
+              </button>
+            )}
+          </div>
+        </div>
+      </div>
+
       </div>
     </div>
   );

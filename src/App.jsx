@@ -12,6 +12,8 @@ import MarathonPage from './components/MarathonPage';
 import KnowMorePage from './components/KnowMorePage';
 import TranslatorPage from './components/TranslatorPage';
 import SettingsPage from './components/SettingsPage';
+import AuthGateModal from './components/AuthGateModal';
+import { DEFAULT_GROUP_CODE, fetchRemoteProfile, isCloudConfigured, normalizeHandle, upsertRemoteProfile } from './lib/syncClient';
 import { DuelPage } from './components/DuelPage';
 import {
   DEFAULT_PODCASTS,
@@ -82,8 +84,32 @@ function loadState() {
 }
 
 export default function App() {
+  const SELECTED_KEY = 've-has-selected-profile';
   const [state, setState] = useState(loadState);
   const [route, setRoute] = useState('home');
+  const [hasSelectedProfile, setHasSelectedProfile] = useState(() => {
+    try {
+      return Boolean(localStorage.getItem(SELECTED_KEY));
+    } catch {
+      return false;
+    }
+  });
+  const [authOpen, setAuthOpen] = useState(() => {
+    try {
+      return !localStorage.getItem(SELECTED_KEY);
+    } catch {
+      return true;
+    }
+  });
+  const [groupCode, setGroupCode] = useState(() => {
+    try {
+      return localStorage.getItem('ve-group-code') || DEFAULT_GROUP_CODE;
+    } catch {
+      return DEFAULT_GROUP_CODE;
+    }
+  });
+  const [syncStatus, setSyncStatus] = useState(() => (isCloudConfigured() ? 'idle' : 'local'));
+  const [lastSyncedAt, setLastSyncedAt] = useState('');
 
   useEffect(() => {
     try {
@@ -94,6 +120,146 @@ export default function App() {
     document.documentElement.setAttribute('data-theme', state.preferences.theme || 'light');
     document.documentElement.setAttribute('data-font', state.preferences.fontSize || 'normal');
   }, [state]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('ve-group-code', groupCode);
+    } catch {
+      // ignore
+    }
+  }, [groupCode]);
+
+  const markProfileSelected = () => {
+    setHasSelectedProfile(true);
+    try {
+      localStorage.setItem(SELECTED_KEY, '1');
+    } catch {
+      // ignore
+    }
+  };
+
+  const pullRemoteIfNewer = async (profileId) => {
+    if (!isCloudConfigured() || !profileId) return;
+    setSyncStatus('syncing');
+    try {
+      const remote = await fetchRemoteProfile(profileId);
+      if (!remote || !remote.payload || typeof remote.payload !== 'object') {
+        setSyncStatus('ready');
+        return;
+      }
+      const remoteTime = Date.parse(remote.updated_at || 0) || 0;
+      const localTime = Date.parse(state.updatedAt || 0) || 0;
+      if (remoteTime > localTime) {
+        const merged = normalizeState({
+          ...state,
+          ...remote.payload,
+          activeProfileId: profileId,
+          updatedAt: remote.updated_at,
+        });
+        if (merged) {
+          setState({ ...merged, updatedAt: remote.updated_at });
+          setLastSyncedAt(remote.updated_at);
+        }
+      }
+      setSyncStatus('synced');
+    } catch {
+      setSyncStatus('error');
+    }
+  };
+
+  useEffect(() => {
+    if (!isCloudConfigured() || !hasSelectedProfile) return;
+    pullRemoteIfNewer(state.activeProfileId);
+    const onFocus = () => pullRemoteIfNewer(state.activeProfileId);
+    window.addEventListener('focus', onFocus);
+    return () => window.removeEventListener('focus', onFocus);
+  }, [state.activeProfileId, groupCode, hasSelectedProfile]);
+
+  useEffect(() => {
+    if (!isCloudConfigured() || !hasSelectedProfile) return;
+    const prof = state.profiles.find((p) => p.id === state.activeProfileId) || state.profiles[0];
+    if (!prof) return;
+    const timer = setTimeout(async () => {
+      setSyncStatus('syncing');
+      try {
+        const nowIso = new Date().toISOString();
+        await upsertRemoteProfile({
+          id: prof.id,
+          groupCode,
+          handle: prof.handle,
+          name: prof.name,
+          avatar: prof.avatar || '✦',
+          pin: prof.pin || '',
+          payload: {
+            profiles: state.profiles,
+            preferences: state.preferences,
+            profileData: state.profileData,
+            duels: state.duels,
+            sharedWords: state.sharedWords,
+          },
+          updatedAt: nowIso,
+        });
+        setLastSyncedAt(nowIso);
+        setSyncStatus('synced');
+      } catch {
+        setSyncStatus('error');
+      }
+    }, 900);
+    return () => clearTimeout(timer);
+  }, [state, groupCode, hasSelectedProfile]);
+
+  const handleSelectExistingProfile = async (prof) => {
+    markProfileSelected();
+    const cleanHandle = normalizeHandle(prof.handle) || `@${prof.id}`;
+    setState((prev) => {
+      const exists = prev.profiles.some((p) => p.id === prof.id);
+      const nextProfiles = exists
+        ? prev.profiles.map((p) => (p.id === prof.id ? { ...p, ...prof, handle: cleanHandle } : p))
+        : [...prev.profiles, { id: prof.id, name: prof.name, handle: cleanHandle, avatar: prof.avatar || '✦', pin: prof.pin || '', level: prof.level || 'B1' }];
+      return {
+        ...prev,
+        activeProfileId: prof.id,
+        profiles: nextProfiles,
+        profileData: {
+          ...prev.profileData,
+          [prof.id]: prev.profileData[prof.id] || EMPTY_PROFILE_DATA(),
+        },
+        updatedAt: new Date().toISOString(),
+      };
+    });
+    if (isCloudConfigured()) {
+      await pullRemoteIfNewer(prof.id);
+    }
+  };
+
+  const handleCreateOrJoinCloud = async ({ name, handle, pin, avatar, level, groupCode: gc }) => {
+    markProfileSelected();
+    const norm = normalizeHandle(handle);
+    const id = `usr_${norm.replace(/^@/, '')}`;
+    const nextGroup = gc || groupCode || DEFAULT_GROUP_CODE;
+    setGroupCode(nextGroup);
+    if (isCloudConfigured()) {
+      const existing = await fetchRemoteProfile(id);
+      if (existing) {
+        if (existing.pin && String(existing.pin).trim() && String(existing.pin).trim() !== String(pin).trim()) {
+          throw new Error(uiLang === 'en' ? 'Handle already exists with a different PIN' : 'Этот @ник уже занят другим PIN');
+        }
+        await handleSelectExistingProfile({ ...existing, pin: existing.pin || pin });
+        return;
+      }
+    }
+    const newProfile = { id, name, handle: norm, avatar: avatar || '✦', pin: pin || '', level: level || 'B1' };
+    setState((prev) => ({
+      ...prev,
+      activeProfileId: id,
+      profiles: [...prev.profiles.filter((p) => p.id !== id), newProfile],
+      profileData: {
+        ...prev.profileData,
+        [id]: prev.profileData[id] || EMPTY_PROFILE_DATA(),
+      },
+      updatedAt: new Date().toISOString(),
+    }));
+  };
 
   const activeProfile =
     state.profiles.find((p) => p.id === state.activeProfileId) || state.profiles[0];
@@ -414,13 +580,18 @@ export default function App() {
           levelProgress={levelProgress}
           uiLang={uiLang}
           onUpdatePreferences={handleUpdatePreferences}
-          onSwitchProfile={(id) => setState((prev) => ({ ...prev, activeProfileId: id }))}
+          onSwitchProfile={handleSwitchProfile}
           onUpdateProfile={handleUpdateProfile}
           onAddProfile={handleAddProfile}
           onImportState={handleImportState}
           onClearTranslationCache={handleClearTranslationCache}
           onReset={handleReset}
           onExport={handleExport}
+          syncStatus={syncStatus}
+          lastSyncedAt={lastSyncedAt}
+          groupCode={groupCode}
+          onOpenAuthGate={() => setAuthOpen(true)}
+          onSyncNow={() => pullRemoteIfNewer(state.activeProfileId)}
         />
       );
     }
@@ -495,6 +666,10 @@ export default function App() {
             <button onClick={() => setRoute('duel')} className="ve-pill-active rounded-xl border px-3.5 py-2 text-xs font-medium">{isEn ? 'Open' : 'Открыть'}</button>
           </div>
         </section>
+
+        <footer className="ve-muted pt-2 pb-4 text-right text-xs opacity-75">
+          by Queuehue;)
+        </footer>
       </div>
     );
   };
@@ -520,6 +695,19 @@ export default function App() {
         <main className="min-w-0 flex-1 p-3 sm:p-5">{renderContent()}</main>
       </div>
       <BottomNav activeRoute={route} onNavigate={setRoute} uiLang={uiLang} />
+      <AuthGateModal
+        open={authOpen}
+        forced={!hasSelectedProfile}
+        onClose={() => setAuthOpen(false)}
+        profiles={state.profiles}
+        activeProfileId={state.activeProfileId}
+        groupCode={groupCode}
+        onChangeGroupCode={setGroupCode}
+        onSelectExisting={handleSelectExistingProfile}
+        onCreateOrJoinCloud={handleCreateOrJoinCloud}
+        onContinueLocalGuest={markProfileSelected}
+        uiLang={uiLang}
+      />
     </div>
   );
 }
