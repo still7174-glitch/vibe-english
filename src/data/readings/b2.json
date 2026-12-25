@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "b2-01",
+    "title": "The Illusion of Competence in Passive Reading",
+    "titleRu": "Иллюзия компетентности при пассивном чтении",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Highlighting paragraphs and re-reading chapters feels reassuring, yet it often masks how little information has actually been encoded into memory.",
+        "ru": "Подчёркивание абзацев и перечитывание глав создают приятное чувство уверенности, но часто маскируют то, насколько мало информации на самом деле закрепилось в памяти."
+      },
+      {
+        "en": "Active recall forces the brain to reconstruct arguments without visual cues. Struggling slightly to retrieve a concept is not a sign of failure; it is precisely the friction that strengthens neural pathways.",
+        "ru": "Активное припоминание заставляет мозг восстанавливать аргументы без подсказок. Небольшое усилие при попытке вспомнить концепцию — не признак провала, а именно то трение, которое укрепляет нейронные связи."
+      },
+      {
+        "en": "In academic settings, students routinely confuse fluency with mastery. A familiar-looking diagram can fool you into skipping practice problems until exam day exposes the gap.",
+        "ru": "В учёбе люди регулярно путают беглость узнавания с мастерством. Знакомая схема способна усыпить бдительность и заставить пропустить практику, пока экзамен не вскроет пробел."
+      },
+      {
+        "en": "A practical fix is to close the book after each section, write a three-sentence summary from memory, and only then check where your explanation drifted.",
+        "ru": "Практичное решение — закрыть книгу после раздела, написать по памяти пересказ из трёх предложений и лишь затем свериться, где рассуждение отклонилось от сути."
+      },
+      {
+        "en": "Over time, this habit lowers ego-driven reassurance and replaces it with calibrated confidence grounded in evidence.",
+        "ru": "Со временем эта привычка снижает самоуспокоенность, основанную на эго, и заменяет её точной уверенностью, опирающейся на факты."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "reassuring",
+        "translation": "успокаивающий, обнадёживающий",
+        "example": "A tidy checklist can feel reassuring without moving the project forward."
+      },
+      {
+        "word": "friction",
+        "translation": "трение, сопротивление",
+        "example": "Useful friction in study makes recall sharper later."
+      },
+      {
+        "word": "calibrated",
+        "translation": "выверенный, точный",
+        "example": "Experienced analysts aim for calibrated confidence rather than bravado."
+      },
+      {
+        "word": "drift",
+        "translation": "отклоняться, уходить в сторону",
+        "example": "Meetings tend to drift when nobody owns the agenda."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What common study habit creates the illusion of competence?",
+        "promptRu": "Какая частая учебная привычка создаёт иллюзию компетентности?",
+        "options": [
+          "Highlighting and re-reading passively",
+          "Teaching a peer out loud",
+          "Taking timed mock exams"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why is struggling to retrieve information useful?",
+        "promptRu": "Почему усилие при попытке вспомнить полезно?",
+        "options": [
+          "It wastes study time",
+          "It creates friction that strengthens recall",
+          "It replaces sleep"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What do students often confuse with mastery?",
+        "promptRu": "Что студенты часто путают с мастерством?",
+        "options": [
+          "Familiarity and fluency",
+          "Longer bibliographies",
+          "Faster typing"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does the author recommend right after finishing a section?",
+        "promptRu": "Что автор советует сделать сразу после раздела?",
+        "options": [
+          "Write a brief summary from memory",
+          "Highlight every adjective",
+          "Switch to another subject"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What replaces ego-driven reassurance over time?",
+        "promptRu": "Что со временем заменяет самоуспокоенность?",
+        "options": [
+          "Calibrated confidence based on evidence",
+          "Constant self-doubt",
+          "Avoidance of hard topics"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-02",
+    "title": "Incentives Shape Behavior More Than Intentions",
+    "titleRu": "Стимулы формируют поведение сильнее намерений",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Organizations love publishing values statements, yet employees rarely follow slogans when promotion criteria reward the exact opposite behavior.",
+        "ru": "Организации любят публиковать заявления о ценностях, но сотрудники редко следуют лозунгам, если критерии повышения поощряют прямо противоположное поведение."
+      },
+      {
+        "en": "If a support team is judged solely on ticket-closure speed, agents will rush complex cases or reopen threads prematurely just to hit their quota.",
+        "ru": "Если команду поддержки оценивают исключительно по скорости закрытия тикетов, специалисты будут торопиться со сложными кейсами или закрывать ветки преждевременно ради плана."
+      },
+      {
+        "en": "Good intentions are fragile because they compete with deadlines, bonuses, and social approval. When incentives and values collide, incentives almost always win.",
+        "ru": "Благие намерения хрупки, поскольку конкурируют с дедлайнами, бонусами и одобрением окружения. Когда стимулы и ценности сталкиваются, почти всегда побеждают стимулы."
+      },
+      {
+        "en": "Designing humane systems requires auditing unintended consequences before launch: ask how a clever person could game a metric without helping the customer.",
+        "ru": "Проектирование здоровых систем требует проверки побочных эффектов до запуска: спроси, как сообразительный человек может «накрутить» метрику, не помогая клиенту."
+      },
+      {
+        "en": "Once metrics align with genuine outcomes, teams spend less energy performing compliance and more energy solving real problems.",
+        "ru": "Когда метрики совпадают с реальным результатом, команды тратят меньше сил на имитацию соблюдения правил и больше — на решение задач."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "collide",
+        "translation": "сталкиваться, вступать в противоречие",
+        "example": "Short-term targets can collide with long-term trust."
+      },
+      {
+        "word": "prematurely",
+        "translation": "преждевременно",
+        "example": "The pilot ended prematurely after budget cuts."
+      },
+      {
+        "word": "audit",
+        "translation": "проводить аудит, проверять",
+        "example": "We audit our onboarding flow every quarter."
+      },
+      {
+        "word": "compliance",
+        "translation": "соблюдение требований, формальное соответствие",
+        "example": "Regulatory compliance is only the baseline."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why do corporate values slogans often fail?",
+        "promptRu": "Почему лозунги о ценностях часто не работают?",
+        "options": [
+          "Incentives reward opposite behavior",
+          "Employees cannot read them",
+          "They are too short"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What happens if support is judged only by speed?",
+        "promptRu": "Что происходит, если поддержку оценивают только по скорости?",
+        "options": [
+          "Agents rush or close tickets too early",
+          "Customers stop asking questions",
+          "Software updates halt"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What usually wins when incentives and values clash?",
+        "promptRu": "Что обычно побеждает при столкновении стимулов и ценностей?",
+        "options": [
+          "Incentives",
+          "Poster slogans",
+          "Good intentions"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What question helps spot flawed metrics early?",
+        "promptRu": "Какой вопрос помогает рано заметить плохую метрику?",
+        "options": [
+          "How could someone game this metric?",
+          "Who chose the font?",
+          "How many slides exist?"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What changes when metrics match real outcomes?",
+        "promptRu": "Что меняется, когда метрики совпадают с результатом?",
+        "options": [
+          "Less fake compliance, more real problem-solving",
+          "Longer meetings",
+          "Higher turnover"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-03",
+    "title": "Why Urban Parks Are Infrastructure, Not Decoration",
+    "titleRu": "Почему городские парки — инфраструктура, а не декор",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "During budget debates, municipal parks are frequently treated as ornamental luxuries that can wait until roads and transit lines are funded.",
+        "ru": "Во время бюджетных споров городские парки нередко воспринимают как декоративную роскошь, способную подождать, пока профинансируют дороги и транспорт."
+      },
+      {
+        "en": "Climate data increasingly challenges that view: mature tree canopies lower summer street temperatures, absorb stormwater runoff, and reduce strain on drainage systems.",
+        "ru": "Климатические данные всё чаще оспаривают этот взгляд: зрелые кроны деревьев снижают температуру улиц летом, поглощают ливневый сток и разгружают дренаж."
+      },
+      {
+        "en": "Public health research adds another ledger entry. Accessible green spaces encourage walking, lower chronic stress markers, and offer free social ground across income brackets.",
+        "ru": "Исследования общественного здоровья добавляют ещё одну строку в баланс: доступные зелёные зоны стимулируют ходьбу, снижают маркеры стресса и дают бесплатное пространство для общения людям с разным доходом."
+      },
+      {
+        "en": "Treating parks as civic infrastructure changes maintenance priorities too. A neglected strip of grass with broken lighting fails both ecologically and socially.",
+        "ru": "Отношение к паркам как к инфраструктуре меняет и приоритеты ухода: запущенный газон без освещения проигрывает и в экологии, и в социальной жизни."
+      },
+      {
+        "en": "Cities that budget for shade, biodiversity, and year-round upkeep reap dividends decades after ribbon-cutting ceremonies are forgotten.",
+        "ru": "Города, которые закладывают в бюджет тень, биоразнообразие и круглогодичный уход, получают дивиденды спустя десятилетия после открытия."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "ornamental",
+        "translation": "декоративный, украшающий",
+        "example": "The fountain was ornamental rather than functional."
+      },
+      {
+        "word": "canopy",
+        "translation": "полог, кроны деревьев",
+        "example": "Street canopies noticeably cool dense districts."
+      },
+      {
+        "word": "runoff",
+        "translation": "сток (воды)",
+        "example": "Permeable pavement reduces stormwater runoff."
+      },
+      {
+        "word": "upkeep",
+        "translation": "содержание, текущий уход",
+        "example": "Historic buildings demand steady upkeep."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How are parks often viewed in budget debates?",
+        "promptRu": "Как парки часто воспринимают в бюджетных спорах?",
+        "options": [
+          "As ornamental luxuries",
+          "As power plants",
+          "As private warehouses"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Which environmental role do mature trees play?",
+        "promptRu": "Какую экологическую роль играют взрослые деревья?",
+        "options": [
+          "Cooling streets and absorbing runoff",
+          "Blocking all wind",
+          "Replacing soil"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What social benefit do accessible parks provide?",
+        "promptRu": "Какую социальную пользу дают доступные парки?",
+        "options": [
+          "Shared space across income levels",
+          "Exclusive club access",
+          "Higher tolls"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What makes a park fail socially and ecologically?",
+        "promptRu": "Из-за чего парк проигрывает и в экологии, и в жизни города?",
+        "options": [
+          "Neglect and poor lighting",
+          "Too many benches",
+          "Native wildflowers"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "When do cities see the full return on park investments?",
+        "promptRu": "Когда города видят главный эффект от вложений в парки?",
+        "options": [
+          "Over decades of upkeep",
+          "On opening day only",
+          "Never"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-04",
+    "title": "The Hidden Tax of Ambiguous Ownership",
+    "titleRu": "Скрытый налог размытой ответственности",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Few projects fail on day one because of a catastrophic mistake; far more stall quietly because everyone assumes someone else owns the next step.",
+        "ru": "Немногие проекты проваливаются в первый день из-за катастрофы; гораздо чаще они тихо буксуют, потому что каждый считает, что за следующий шаг отвечает кто-то другой."
+      },
+      {
+        "en": "Ambiguous ownership thrives in polite phrases like 'we should circle back' or 'someone ought to check the logs.' Without a named owner, follow-ups evaporate.",
+        "ru": "Размытая ответственность живёт в вежливых фразах вроде «надо будет вернуться к этому» или «кто-то должен глянуть логи». Без конкретного владельца контроль испаряется."
+      },
+      {
+        "en": "In cross-functional teams, shared responsibility can quickly become diffused accountability. When an issue slips, stakeholders debate definitions instead of fixing the root cause.",
+        "ru": "В кросс-функциональных командах «общая ответственность» быстро превращается в распылённую. Когда сбой проскакивает, стороны спорят о формулировках вместо причины."
+      },
+      {
+        "en": "Clear ownership does not mean isolation. One DRI—directly responsible individual—can still consult experts, yet they remain accountable for a decision or handoff.",
+        "ru": "Чёткое владение не означает изоляцию. Один ответственный человек может советоваться с экспертами, но именно он отвечает за решение или передачу задачи."
+      },
+      {
+        "en": "Naming owners upfront turns status meetings from archaeological digs into brief confirmations of progress.",
+        "ru": "Назначение владельцев заранее превращает статусы из раскопок в короткое подтверждение прогресса."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "stall",
+        "translation": "буксовать, останавливаться",
+        "example": "Negotiations stalled over delivery timelines."
+      },
+      {
+        "word": "evaporate",
+        "translation": "испаряться, сходить на нет",
+        "example": "Enthusiasm evaporates without clear next steps."
+      },
+      {
+        "word": "diffused",
+        "translation": "рассеянный, размытый",
+        "example": "Diffused accountability slows incident response."
+      },
+      {
+        "word": "accountable",
+        "translation": "подотчётный, несущий ответственность",
+        "example": "One lead must be accountable for the release."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How do most projects actually stall?",
+        "promptRu": "Как на самом деле чаще всего буксуют проекты?",
+        "options": [
+          "Through assumed, unnamed ownership",
+          "From sudden fires",
+          "Because of too much documentation"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What happens to follow-ups without a named owner?",
+        "promptRu": "Что происходит с контролем без назначенного владельца?",
+        "options": [
+          "They evaporate",
+          "They double in speed",
+          "They automate themselves"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is the risk of 'shared responsibility' in teams?",
+        "promptRu": "В чём риск «общей ответственности» в командах?",
+        "options": [
+          "Diffused accountability",
+          "Higher salaries",
+          "Fewer bugs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Can a single owner still consult colleagues?",
+        "promptRu": "Может ли один ответственный советоваться с коллегами?",
+        "options": [
+          "Yes, while remaining accountable",
+          "No, they must work alone",
+          "Only after launch"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does clear ownership change status meetings?",
+        "promptRu": "Как чёткое владение меняет статусные встречи?",
+        "options": [
+          "They become shorter and clearer",
+          "They require more slides",
+          "They happen hourly"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-05",
+    "title": "Translation Is Interpretation, Not Substitution",
+    "titleRu": "Перевод — это интерпретация, а не подстановка",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Beginners often imagine bilingual dictionaries as neat vaults where every word has a single, permanent twin waiting in another language.",
+        "ru": "Новички часто представляют двуязычные словари как аккуратные ячейки, где у каждого слова есть единственный постоянный двойник в другом языке."
+      },
+      {
+        "en": "Real translation rarely works by mechanical substitution. Idioms carry cultural history, humor relies on timing, and legal terms anchor themselves in specific institutions.",
+        "ru": "Настоящий перевод редко работает как механическая подстановка: идиомы несут культурный контекст, юмор строится на тайминге, а юридические термины привязаны к институтам."
+      },
+      {
+        "en": "A literal rendering can preserve grammar while destroying register. A polite request in one culture may sound stiff, demanding, or even sarcastic once transferred word for word.",
+        "ru": "Буквальный перевод способен сохранить грамматику, но разрушить регистр. Вежливая просьба в одной культуре при пословной передаче может звучать сухо, резко или саркастично."
+      },
+      {
+        "en": "Skilled translators weigh trade-offs constantly: which nuance must survive, where a footnote helps, and when an equivalent metaphor serves the reader better.",
+        "ru": "Опытные переводчики постоянно взвешивают компромиссы: какой оттенок критично сохранить, где уместно примечание, а где лучше сработает эквивалентная метафора."
+      },
+      {
+        "en": "Recognizing that gap also improves how you read in a foreign language: stop hunting for exact mirrors and learn the surrounding habitat of a phrase.",
+        "ru": "Осознание этого зазора помогает и в чтении: перестаёшь искать точные зеркала и учишься чувствовать «среду обитания» выражения."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "substitution",
+        "translation": "подстановка, замена",
+        "example": "Mechanical substitution misses pragmatic tone."
+      },
+      {
+        "word": "register",
+        "translation": "регистр речи, стиль",
+        "example": "Emails and chats require different registers."
+      },
+      {
+        "word": "trade-off",
+        "translation": "компромисс, обмен",
+        "example": "Every design choice involves a trade-off."
+      },
+      {
+        "word": "habitat",
+        "translation": "среда обитания, контекст",
+        "example": "Words are easier to grasp in their natural habitat."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What misconception do beginners have about dictionaries?",
+        "promptRu": "Какое заблуждение есть у новичков насчёт словарей?",
+        "options": [
+          "Every word has one fixed twin",
+          "Dictionaries contain no examples",
+          "Grammar is optional"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What can literal translation destroy?",
+        "promptRu": "Что может разрушить буквальный перевод?",
+        "options": [
+          "Register and intended politeness",
+          "Alphabetical order",
+          "Sentence length"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What do skilled translators constantly weigh?",
+        "promptRu": "Что постоянно взвешивают опытные переводчики?",
+        "options": [
+          "Trade-offs between nuance and naturalness",
+          "Word counts only",
+          "Font licensing"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What advice does the text give for foreign reading?",
+        "promptRu": "Какой совет даёт текст для чтения на иностранном языке?",
+        "options": [
+          "Learn a phrase's context instead of mirrors",
+          "Translate every word aloud",
+          "Skip idioms"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why do legal terms resist simple substitution?",
+        "promptRu": "Почему юридические термины плохо поддаются замене?",
+        "options": [
+          "They depend on specific institutions",
+          "They never change",
+          "They have no definitions"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-06",
+    "title": "Why Maintenance Deserves Prestige in Tech",
+    "titleRu": "Почему эксплуатация и поддержка заслуживают статуса в IT",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Software culture celebrates launches, keynotes, and greenfield rewrites, while the engineers who keep legacy systems alive rarely get applause.",
+        "ru": "ИТ-культура воспевает запуски, презентации и переписывание с нуля, тогда как инженеры, поддерживающие старые системы, редко получают аплодисменты."
+      },
+      {
+        "en": "Yet real reliability is forged during migrations, schema upgrades, and quiet incident postmortems—work that prevents outages nobody ever hears about.",
+        "ru": "Однако реальная надёжность куётся во время миграций, обновления схем и спокойных разборов инцидентов — в работе, которая предотвращает сбои, о которых никто не узнаёт."
+      },
+      {
+        "en": "When a team treats maintenance as second-class labor, technical debt compounds like high-interest credit until every new feature takes twice as long.",
+        "ru": "Когда команда считает поддержку работой второго сорта, технический долг растёт как кредит под высокий процент, пока каждая новая фича не начинает занимать вдвое больше времени."
+      },
+      {
+        "en": "Rewarding only net-new code also distorts architecture. Engineers may overcomplicate systems just to build something novel rather than simplifying what already exists.",
+        "ru": "Поощрение только нового кода искажает и архитектуру: инженеры могут усложнять системы ради новизны вместо того, чтобы упростить существующее."
+      },
+      {
+        "en": "Sustainable engineering teams measure craftsmanship by calm on-call rotations and predictable delivery, not by how many frameworks they replaced last quarter.",
+        "ru": "Устойчивые команды оценивают мастерство по спокойным дежурствам и предсказуемым релизам, а не по числу заменённых за квартал фреймворков."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "forge",
+        "translation": "ковать, формировать",
+        "example": "Trust is forged through consistent delivery."
+      },
+      {
+        "word": "compound",
+        "translation": "нарастать, накапливаться",
+        "example": "Unaddressed debt compounds over time."
+      },
+      {
+        "word": "outage",
+        "translation": "сбой, отключение",
+        "example": "The maintenance window prevented a major outage."
+      },
+      {
+        "word": "craftsmanship",
+        "translation": "мастерство, ремесленная культура",
+        "example": "Good tests reflect engineering craftsmanship."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does software culture usually celebrate most?",
+        "promptRu": "Что ИТ-культура обычно чествует больше всего?",
+        "options": [
+          "Launches and greenfield rewrites",
+          "Quiet log cleanup",
+          "Old documentation"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What happens when maintenance is treated as second-class?",
+        "promptRu": "Что происходит, когда поддержку считают работой второго сорта?",
+        "options": [
+          "Technical debt compounds and slows delivery",
+          "Servers become faster",
+          "Testing disappears"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How can lopsided rewards distort architecture?",
+        "promptRu": "Как перекос в наградах искажает архитектуру?",
+        "options": [
+          "Encouraging novelty over simplification",
+          "Lowering memory usage",
+          "Eliminating meetings"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is a sign of sustainable engineering?",
+        "promptRu": "Что является признаком устойчивой инженерии?",
+        "options": [
+          "Calm on-call rotations and steady releases",
+          "Constant rewrites",
+          "Zero monitoring"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Where is reliability often forged?",
+        "promptRu": "Где часто куётся реальная надёжность?",
+        "options": [
+          "Migrations, upgrades, and postmortems",
+          "Marketing decks",
+          "Launch parties"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-07",
+    "title": "The Economics of Subscriptions and Friction",
+    "titleRu": "Экономика подписок и ценность трения",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "One-click renewals and free trials were sold as consumer convenience, yet they quietly shift the burden of cancellation onto distracted households.",
+        "ru": "Продление в один клик и бесплатные периоды подавали как удобство для клиента, но они незаметно перекладывают бремя отмены на занятые семьи."
+      },
+      {
+        "en": "Subscription fatigue emerges when dozens of small monthly charges hide inside annual billing cycles, making true recurring costs difficult to audit.",
+        "ru": "Подписочная усталость возникает, когда десятки мелких списаний прячутся в годовых циклах, из-за чего реальные регулярные траты трудно проконтролировать."
+      },
+      {
+        "en": "Interestingly, friction is not universally bad. A deliberate pause before checkout—or requiring confirmation for recurring billing—protects buyers from impulse commitments.",
+        "ru": "Любопытно, что трение не всегда зло: осознанная пауза перед оплатой или подтверждение автопродления защищают покупателя от импульсивных обязательств."
+      },
+      {
+        "en": "Digital platforms increasingly compete for 'default inertia,' knowing that most users will keep an acceptable service rather than invest twenty minutes migrating data.",
+        "ru": "Цифровые платформы всё чаще конкурируют за «инерцию по умолчанию», зная, что большинство оставит приемлемый сервис, чем потратит двадцать минут на перенос данных."
+      },
+      {
+        "en": "A quarterly bill review—canceling anything you would not actively re-buy today—restores agency without turning frugality into an obsession.",
+        "ru": "Ежеквартальный разбор счетов — отмена всего, что ты не купил бы заново сегодня, — возвращает контроль, не превращая бережливость в навязчивую идею."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "burden",
+        "translation": "бремя, нагрузка",
+        "example": "Manual tracking places a burden on busy teams."
+      },
+      {
+        "word": "recurring",
+        "translation": "регулярный, повторяющийся",
+        "example": "Audit recurring charges twice a year."
+      },
+      {
+        "word": "inertia",
+        "translation": "инерция",
+        "example": "Habitual inertia keeps many users on old plans."
+      },
+      {
+        "word": "frugality",
+        "translation": "бережливость",
+        "example": "Frugality works best when paired with clarity."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What burden do one-click renewals often shift?",
+        "promptRu": "Какое бремя часто перекладывают автопродления в один клик?",
+        "options": [
+          "Canceling onto busy households",
+          "Server hosting",
+          "Customer support"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why is subscription fatigue hard to spot?",
+        "promptRu": "Почему подписочную усталость трудно заметить?",
+        "options": [
+          "Annual cycles hide small recurring fees",
+          "Receipts are banned",
+          "Prices never change"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "When can friction actually help consumers?",
+        "promptRu": "Когда трение реально помогает покупателям?",
+        "options": [
+          "During impulse commitments and renewals",
+          "During emergencies",
+          "Never"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is 'default inertia'?",
+        "promptRu": "Что такое «инерция по умолчанию»?",
+        "options": [
+          "Staying put to avoid switching effort",
+          "Deleting all accounts",
+          "Paying cash only"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What habit restores control over subscriptions?",
+        "promptRu": "Какая привычка возвращает контроль над подписками?",
+        "options": [
+          "Quarterly review and cutting unused plans",
+          "Ignoring bank alerts",
+          "Buying lifetime bundles"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-08",
+    "title": "Why Meetings Multiply When Writing Is Weak",
+    "titleRu": "Почему совещаний становится больше, когда страдает письмо",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Teams that complain about endless status calls rarely have a calendar problem; they usually have a clarity problem disguised as collaboration.",
+        "ru": "Команды, жалующиеся на бесконечные созвоны, редко страдают от календаря; чаще всего у них проблема ясности, замаскированная под командную работу."
+      },
+      {
+        "en": "When specifications are vague, synchronous meetings become live debugging sessions where people negotiate basic assumptions out loud for the first time.",
+        "ru": "Когда ТЗ размыто, синхронные встречи превращаются в сеансы отладки вживую, где базовые допущения впервые обсуждают вслух."
+      },
+      {
+        "en": "Writing forces precision. A short memo exposes contradictions—missing edge cases, unclear timelines, conflicting priorities—before six people spend an hour debating them.",
+        "ru": "Письмо требует точности. Короткая записка выявляет противоречия — неучтённые крайние случаи, неясные сроки, конфликты приоритетов — до того как шесть человек потратят на них час."
+      },
+      {
+        "en": "Synchronous time still matters for nuance, debate, and relationship building, but it works far better after participants have read the context asynchronously.",
+        "ru": "Синхронное время по-прежнему нужно для нюансов, споров и сближения, но работает намного лучше, когда участники заранее прочитали контекст асинхронно."
+      },
+      {
+        "en": "Replacing routine updates with written briefs does not kill culture; it reserves live conversations for decisions that genuinely require them.",
+        "ru": "Замена рутинных апдейтов на краткие записки не убивает культуру, а оставляет живые встречи для решений, которые действительно требуют диалога."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "ambiguous",
+        "translation": "двусмысленный, неясный",
+        "example": "Ambiguous requirements lead to costly rework."
+      },
+      {
+        "word": "synchronous",
+        "translation": "синхронный, в реальном времени",
+        "example": "Reserve synchronous calls for high-signal debates."
+      },
+      {
+        "word": "contradiction",
+        "translation": "противоречие",
+        "example": "Drafting the spec exposed a contradiction in scope."
+      },
+      {
+        "word": "brief",
+        "translation": "краткая справка, записка",
+        "example": "Share the brief a day before the review."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is often behind excessive status meetings?",
+        "promptRu": "Что часто стоит за избытком статусных встреч?",
+        "options": [
+          "Weak written clarity",
+          "Too few monitors",
+          "Fast internet"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What advantage does writing have over live talk?",
+        "promptRu": "В чём преимущество письма перед живым обсуждением?",
+        "options": [
+          "It exposes contradictions early",
+          "It removes all deadlines",
+          "It needs no editing"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "When is synchronous time most effective?",
+        "promptRu": "Когда синхронное время наиболее эффективно?",
+        "options": [
+          "After asynchronous reading on complex choices",
+          "For every tiny status check",
+          "Before goals exist"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What do written briefs change about meetings?",
+        "promptRu": "Как краткие записки меняют встречи?",
+        "options": [
+          "They reserve live time for real decisions",
+          "They cancel all teamwork",
+          "They double slide counts"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What happens when specs are vague?",
+        "promptRu": "Что происходит, когда спецификации размыты?",
+        "options": [
+          "Meetings turn into live debugging",
+          "Code writes itself",
+          "QA becomes unnecessary"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-09",
+    "title": "Designing for Recovery, Not Just Peak Output",
+    "titleRu": "Проектировать восстановление, а не только пик нагрузки",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Athletes have long understood that adaptation happens between training sessions, yet knowledge workers still treat recovery as an admission of weakness.",
+        "ru": "Спортсмены давно поняли, что адаптация идёт между тренировками, но люди умственного труда всё ещё считают восстановление признаком слабости."
+      },
+      {
+        "en": "Running at ninety percent capacity for months creates brittle systems—both biological and organizational—where a single illness or delay triggers cascading failures.",
+        "ru": "Работа на 90% мощности месяцами создаёт хрупкие системы — и биологические, и командные, — где одна болезнь или задержка запускают каскад сбоев."
+      },
+      {
+        "en": "Slack is not laziness; it is shock absorption. Without buffer time, teams cannot absorb urgent bugs, mentor juniors, or rethink flawed assumptions.",
+        "ru": "Запас прочности — не лень, а амортизация. Без буферного времени команды не могут переварить срочный баг, обучить новичков или пересмотреть ошибочные гипотезы."
+      },
+      {
+        "en": "Sustainable schedules also respect circadian limits. Late-night sprints may clear a backlog once, but they leave behind defects that cost weeks to untangle.",
+        "ru": "Устойчивые графики учитывают и циркадные ритмы. Ночные спринты могут разгрести бэклог разово, но оставляют дефекты, на распутывание которых уходят недели."
+      },
+      {
+        "en": "Pacing yourself is a strategic capability: steady output over years beats heroic burnout every single time.",
+        "ru": "Умение держать темп — стратегический навык: ровный результат на дистанции лет всегда побеждает героическое выгорание."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "adaptation",
+        "translation": "адаптация, приспособление",
+        "example": "Physical adaptation requires rest intervals."
+      },
+      {
+        "word": "brittle",
+        "translation": "хрупкий, ломкий",
+        "example": "Over-scheduled calendars make plans brittle."
+      },
+      {
+        "word": "cascading",
+        "translation": "каскадный",
+        "example": "One late vendor caused cascading delays."
+      },
+      {
+        "word": "backlog",
+        "translation": "очередь задач, бэклог",
+        "example": "Prioritize the backlog before starting new work."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Where does adaptation happen according to the text?",
+        "promptRu": "Где происходит адаптация согласно тексту?",
+        "options": [
+          "Between training sessions",
+          "Only during overtime",
+          "Inside spreadsheets"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is the risk of sustained 90% capacity?",
+        "promptRu": "В чём риск длительной работы на 90% мощности?",
+        "options": [
+          "Brittle systems and cascading failures",
+          "Higher memory retention",
+          "Fewer bugs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does the author frame slack and buffer time?",
+        "promptRu": "Как автор определяет запас прочности и буферное время?",
+        "options": [
+          "As shock absorption, not laziness",
+          "As wasted budget",
+          "As poor management"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is a hidden cost of late-night sprints?",
+        "promptRu": "Какова скрытая цена ночных спринтов?",
+        "options": [
+          "Defects that take weeks to untangle",
+          "Permanent energy gains",
+          "Zero QA work"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What beats heroic burnout long term?",
+        "promptRu": "Что на долгой дистанции побеждает героическое выгорание?",
+        "options": [
+          "Steady, paced output over years",
+          "Skipping weekends forever",
+          "Working in silence"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-10",
+    "title": "The Case for Boring, Documented Processes",
+    "titleRu": "Защита скучных и задокументированных процессов",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Creative teams sometimes fear checklists, assuming that written procedures stifle intuition and turn thoughtful professionals into robots.",
+        "ru": "Творческие команды порой боятся чек-листов, считая, что регламенты подавляют интуицию и превращают думающих специалистов в роботов."
+      },
+      {
+        "en": "In practice, routine checklists free cognitive bandwidth. Pilots, surgeons, and editors rely on them so they do not waste working memory on preventable omissions.",
+        "ru": "На практике рутинные чек-листы освобождают когнитивный ресурс: пилоты, хирурги и редакторы опираются на них, чтобы не тратить память на предотвратимые упущения."
+      },
+      {
+        "en": "Oral traditions fail as soon as a team grows or someone goes on vacation. Tribal knowledge locked in one person's head is a single point of failure.",
+        "ru": "Устная передача знаний ломается, как только команда растёт или кто-то уходит в отпуск. Знания, запертые в голове одного человека, — единая точка отказа."
+      },
+      {
+        "en": "Good documentation does not need to be a hundred-page manual. A concise runbook with current links and common failure modes solves eighty percent of onboarding friction.",
+        "ru": "Хорошая документация не обязана быть стостраничным талмудом: краткий регламент с актуальными ссылками и типовыми сбоями снимает 80% трений при онбординге."
+      },
+      {
+        "en": "Treat processes as living drafts—update them right after a surprise—so structure serves judgment instead of replacing it.",
+        "ru": "Относитесь к процессам как к живым черновикам — обновляйте сразу после неожиданного сбоя, чтобы структура помогала суждению, а не заменяла его."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "stifle",
+        "translation": "подавлять, душить",
+        "example": "Rigid bureaucracy can stifle experimentation."
+      },
+      {
+        "word": "omission",
+        "translation": "упущение, пропуск",
+        "example": "A checklist catches simple omissions."
+      },
+      {
+        "word": "tribal knowledge",
+        "translation": "неформальные знания команды",
+        "example": "Document tribal knowledge before key handoffs."
+      },
+      {
+        "word": "runbook",
+        "translation": "инструкция по эксплуатации, регламент",
+        "example": "Keep the deployment runbook up to date."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why do some teams fear checklists?",
+        "promptRu": "Почему некоторые команды боятся чек-листов?",
+        "options": [
+          "They fear losing intuition and creativity",
+          "Checklists are illegal",
+          "Paper costs too much"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What do checklists free up in high-stakes work?",
+        "promptRu": "Что чек-листы освобождают в сложной работе?",
+        "options": [
+          "Cognitive bandwidth and working memory",
+          "Server disk space",
+          "Vacation days"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is the problem with oral 'tribal knowledge'?",
+        "promptRu": "В чём проблема устных знаний «внутри команды»?",
+        "options": [
+          "It creates a single point of failure",
+          "It updates automatically",
+          "It scales effortlessly"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What kind of documentation is recommended?",
+        "promptRu": "Какую документацию рекомендует автор?",
+        "options": [
+          "A concise runbook with failure modes",
+          "A 100-page legal binder",
+          "Slides without dates"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "When should processes be updated?",
+        "promptRu": "Когда стоит обновлять процессы?",
+        "options": [
+          "Right after a surprise or issue",
+          "Once every decade",
+          "Never"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-11",
+    "title": "Why We Mistake Confidence for Competence",
+    "titleRu": "Почему мы путаем уверенность с компетентностью",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "In interviews and public debates, articulate speakers often outshine quieter experts—even when the quieter person understands the constraints far better.",
+        "ru": "На собеседованиях и в публичных спорах красноречивые спикеры часто затмевают тихих экспертов — даже если те гораздо лучше понимают ограничения."
+      },
+      {
+        "en": "Humans evolved to read social signals quickly, and smooth delivery triggers an intuitive halo effect: if someone sounds certain, we assume they have verified the facts.",
+        "ru": "Люди эволюционно считывают социальные сигналы быстро, и плавная подача запускает эффект ореола: если кто-то звучит уверенно, мы считаем, что факты проверены."
+      },
+      {
+        "en": "Conversely, genuine expertise often sounds hedged. Specialists know where models break, which edge cases remain untested, and why 'it depends' is sometimes the most honest answer.",
+        "ru": "И наоборот, настоящая экспертиза часто звучит осторожно: специалисты знают, где ломаются модели, какие кейсы не проверены и почему «зависит от контекста» — честнейший ответ."
+      },
+      {
+        "en": "Evaluating ideas rigorously requires separating style from substance. Ask for concrete trade-offs, falsifiable claims, and past examples where the speaker was wrong.",
+        "ru": "Строгая оценка идей требует отделять стиль от сути: спрашивайте о конкретных компромиссах, проверяемых утверждениях и случаях, когда спикер ошибался."
+      },
+      {
+        "en": "Cultivating comfort with 'I don't know yet' protects teams from expensive bets made on theatrical certainty.",
+        "ru": "Привычка спокойно говорить «я пока не знаю» защищает команды от дорогих ставок на театральную уверенность."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "articulate",
+        "translation": "красноречивый, чётко выражающий мысли",
+        "example": "An articulate summary helps align stakeholders."
+      },
+      {
+        "word": "halo effect",
+        "translation": "эффект ореола",
+        "example": "A famous brand can create a halo effect."
+      },
+      {
+        "word": "hedged",
+        "translation": "осторожный, с оговорками",
+        "example": "Scientists often use hedged language."
+      },
+      {
+        "word": "falsifiable",
+        "translation": "опровержимый, проверяемый",
+        "example": "Good hypotheses must be falsifiable."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Who often wins initial impressions in debates?",
+        "promptRu": "Кто часто выигрывает первое впечатление в спорах?",
+        "options": [
+          "Articulate speakers over quiet experts",
+          "People who stay silent",
+          "Whoever reads longest"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does the halo effect do in communication?",
+        "promptRu": "Что делает эффект ореола в общении?",
+        "options": [
+          "Transfers smooth delivery into assumed accuracy",
+          "Deletes all bias",
+          "Guarantees math proofs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why can genuine experts sound hedged?",
+        "promptRu": "Почему настоящие эксперты могут говорить с оговорками?",
+        "options": [
+          "They know edge cases and limits",
+          "They dislike facts",
+          "They lack vocabulary"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What should listeners ask to test substance?",
+        "promptRu": "Что стоит спросить, чтобы проверить суть?",
+        "options": [
+          "Trade-offs, falsifiable claims, past errors",
+          "Only favorite quotes",
+          "Ticket prices"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What protects teams from theatrical certainty?",
+        "promptRu": "Что защищает команды от театральной уверенности?",
+        "options": [
+          "Comfort admitting 'I don't know yet'",
+          "Longer slide decks",
+          "Louder microphones"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-12",
+    "title": "How Nostalgia Edits the Past",
+    "titleRu": "Как ностальгия редактирует прошлое",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Nostalgia rarely presents an unedited archive; instead, it acts like a film editor cutting out traffic jams, awkward silences, and financial anxiety.",
+        "ru": "Ностальгия редко выдаёт неотредактированный архив; скорее она работает как монтажёра, вырезая пробки, неловкие паузы и финансовую тревогу."
+      },
+      {
+        "en": "During stressful transitions, looking backward can offer genuine comfort by reminding you of friendships, milestones, and periods when you felt anchored.",
+        "ru": "Во время стрессовых перемен взгляд назад даёт реальную опору, напоминая о дружбе, вехах и периодах, когда вы чувствовали почву под ногами."
+      },
+      {
+        "en": "Problems start when memory becomes a yardstick used to dismiss the present. Comparing today's unfiltered reality with yesterday's highlight reel guarantees disappointment.",
+        "ru": "Проблемы начинаются, когда память становится мерилом для обесценивания настоящего: сравнение сегодняшней реальности с вчерашней «нарезкой лучших моментов» гарантирует разочарование."
+      },
+      {
+        "en": "Even technology plays a role: photo feeds preserve sunlit vacations while rarely archiving the rainy Tuesday you spent doing laundry and paying bills.",
+        "ru": "Свой вклад вносят и технологии: ленты фото сохраняют солнечный отпуск, но почти не фиксируют дождливый вторник со стиркой и счетами."
+      },
+      {
+        "en": "Healthy nostalgia honors what mattered without demanding that life stay frozen in a single decade.",
+        "ru": "Здоровая ностальгия бережёт то, что было важно, но не требует заморозить жизнь в одном десятилетии."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "unedited",
+        "translation": "неотредактированный",
+        "example": "Raw diaries feel less curated than photo albums."
+      },
+      {
+        "word": "yardstick",
+        "translation": "мерило, эталон",
+        "example": "Do not use a highlight reel as a yardstick."
+      },
+      {
+        "word": "dismiss",
+        "translation": "отвергать, обесценивать",
+        "example": "Dismissing present progress breeds cynicism."
+      },
+      {
+        "word": "curated",
+        "translation": "отобранный, выстроенный",
+        "example": "Social feeds are heavily curated."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How does nostalgia act like a film editor?",
+        "promptRu": "Как ностальгия работает как монтажёра?",
+        "options": [
+          "It cuts out friction and everyday stress",
+          "It adds subtitles",
+          "It doubles runtime"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "When can nostalgia be genuinely helpful?",
+        "promptRu": "Когда ностальгия бывает реально полезной?",
+        "options": [
+          "During stressful transitions as comfort",
+          "When ignoring all bills",
+          "Never"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What causes unfair disappointment in the present?",
+        "promptRu": "Что вызывает несправедливое разочарование в настоящем?",
+        "options": [
+          "Comparing reality to a past highlight reel",
+          "Drinking water",
+          "Reading novels"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What do photo feeds rarely preserve?",
+        "promptRu": "Что фотоленты почти не сохраняют?",
+        "options": [
+          "Ordinary, unglamorous daily chores",
+          "Sunset landscapes",
+          "Birthdays"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What defines healthy nostalgia?",
+        "promptRu": "Что отличает здоровую ностальгию?",
+        "options": [
+          "Valuing past warmth without freezing life",
+          "Refusing new skills",
+          "Deleting memories"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-13",
+    "title": "Designing Interfaces That Respect Attention",
+    "titleRu": "Интерфейсы, которые уважают внимание",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Much of the modern web is engineered around variable rewards—infinite feeds, red badges, and autoplay queues—borrowed directly from behavioral psychology.",
+        "ru": "Значительная часть современного веба построена на переменных наградах — бесконечных лентах, красных счётчиках и автовоспроизведении — из психологии поведения."
+      },
+      {
+        "en": "While those mechanics maximize session length, they often leave users feeling hollow rather than satisfied, as if they ate sugar instead of a meal.",
+        "ru": "Хотя эти механики максимизируют длительность сессий, пользователи часто чувствуют пустоту, словно наелись сахара вместо нормального обеда."
+      },
+      {
+        "en": "Attention-respecting software makes a different wager: clarity, predictable stopping cues, and keyboard-friendly workflows that let people finish and leave.",
+        "ru": "Софт, уважающий внимание, делает другую ставку: ясность, понятные точки остановки и удобную работу, позволяющую завершить дело и уйти."
+      },
+      {
+        "en": "Notice how calm tools behave at boundaries. A digest mode, an explicit 'you're caught up' state, or a quiet export button signals trust in the user's judgment.",
+        "ru": "Заметно, как спокойные инструменты ведут себя на границах: режим дайджеста, статус «всё прочитано» или кнопка экспорта говорят о доверии к пользователю."
+      },
+      {
+        "en": "In an era of abundant software, restraint is becoming a competitive advantage rather than a niche design preference.",
+        "ru": "В эпоху избытка софта сдержанность становится конкурентным преимуществом, а не нишевым вкусом дизайнеров."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "variable",
+        "translation": "переменный, непредсказуемый",
+        "example": "Variable rewards keep people refreshing feeds."
+      },
+      {
+        "word": "hollow",
+        "translation": "пустой, опустошённый",
+        "example": "Doomscrolling often leaves a hollow feeling."
+      },
+      {
+        "word": "restraint",
+        "translation": "сдержанность, самоограничение",
+        "example": "Good UI shows restraint with pop-ups."
+      },
+      {
+        "word": "digest",
+        "translation": "дайджест, сводка",
+        "example": "A weekly digest beats constant pings."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What psychological mechanic powers infinite feeds?",
+        "promptRu": "Какой механизм лежит в основе бесконечных лент?",
+        "options": [
+          "Variable rewards",
+          "Strict alarms",
+          "Paper manuals"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does the text compare feeds to food?",
+        "promptRu": "Как текст сравнивает ленты с едой?",
+        "options": [
+          "Like sugar rather than a meal",
+          "Like vitamins",
+          "Like water"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is the wager of attention-respecting tools?",
+        "promptRu": "На что делают ставку инструменты, уважающие внимание?",
+        "options": [
+          "Clear stopping cues and quick completion",
+          "Maximum ad clicks",
+          "Endless autoplay"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Which feature signals trust in the user?",
+        "promptRu": "Какая функция говорит о доверии к пользователю?",
+        "options": [
+          "A 'caught up' state or digest mode",
+          "Hidden unsubscribe links",
+          "Countdown pop-ups"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is restraint becoming in software?",
+        "promptRu": "Чем становится сдержанность в софте?",
+        "options": [
+          "A competitive advantage",
+          "An obsolete rule",
+          "A legal risk"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-14",
+    "title": "Why Second-Order Thinking Matters",
+    "titleRu": "Почему важно мышление второго порядка",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "First-order thinking asks a single question—'What happens next?'—and stops at the most visible consequence, which is often the easiest to misread.",
+        "ru": "Мышление первого порядка задаёт один вопрос — «Что будет дальше?» — и останавливается на самом заметном следствии, которое проще всего истолковать неверно."
+      },
+      {
+        "en": "Second-order thinking asks 'And then what?'—tracing how competitors adapt, how habits shift, and how a short-term fix alters incentives down the line.",
+        "ru": "Мышление второго порядка спрашивает «А что потом?» — прослеживая, как адаптируются конкуренты, меняются привычки и как временный фикс сдвигает стимулы."
+      },
+      {
+        "en": "Consider a city that widens a highway to ease congestion. Initially traffic flows faster, encouraging more drivers to commute—until gridlock returns at higher volume.",
+        "ru": "Возьмём город, который расширяет шоссе ради борьбы с пробками: сначала поток идёт быстрее, привлекая больше водителей, пока затор не возвращается в большем масштабе."
+      },
+      {
+        "en": "You do not need complex math to practice it. Writing down two downstream effects—one positive, one adverse—already slows down knee-jerk reactions.",
+        "ru": "Для практики не нужна сложная математика: записать два отдалённых эффекта — позитивный и негативный — уже гасит импульсивные реакции."
+      },
+      {
+        "en": "Decisions rarely fail because nobody had an opinion; they fail because nobody mapped the second wave of consequences.",
+        "ru": "Решения редко проваливаются из-за нехватки мнений; они проваливаются, когда никто не просчитал вторую волну последствий."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "consequence",
+        "translation": "следствие, последствие",
+        "example": "Every policy has intended and unintended consequences."
+      },
+      {
+        "word": "congestion",
+        "translation": "затор, перегрузка (движения)",
+        "example": "Off-peak pricing can ease transit congestion."
+      },
+      {
+        "word": "downstream",
+        "translation": "ниже по течению, последующий",
+        "example": "Check downstream effects before changing schemas."
+      },
+      {
+        "word": "adverse",
+        "translation": "неблагоприятный, побочный",
+        "example": "Monitor the system for adverse side effects."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Where does first-order thinking usually stop?",
+        "promptRu": "На чём обычно останавливается мышление первого порядка?",
+        "options": [
+          "At the most visible immediate effect",
+          "At ten-year simulations",
+          "At zero assumptions"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What question defines second-order thinking?",
+        "promptRu": "Какой вопрос определяет мышление второго порядка?",
+        "options": [
+          "And then what happens after that?",
+          "Who spoke first?",
+          "How much does ink cost?"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What happens in the highway-widening example?",
+        "promptRu": "Что происходит в примере с расширением шоссе?",
+        "options": [
+          "More drivers return and congestion reappears",
+          "Traffic disappears forever",
+          "Buses stop running"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What simple exercise curbs knee-jerk decisions?",
+        "promptRu": "Какое простое упражнение сдерживает резкие реакции?",
+        "options": [
+          "Listing one positive and one adverse effect",
+          "Deleting calendars",
+          "Asking ten strangers"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why do many decisions fail according to the author?",
+        "promptRu": "Почему многие решения проваливаются по мнению автора?",
+        "options": [
+          "Nobody mapped the second wave of effects",
+          "Too many spreadsheets",
+          "Short meetings"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-15",
+    "title": "The Quiet Art of Giving Useful Feedback",
+    "titleRu": "Тихое искусство полезной обратной связи",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Vague praise like 'looks great' feels supportive in the moment, yet it gives a creator zero guidance on what actually worked or what to repeat.",
+        "ru": "Расплывчатая похвала вроде «выглядит супер» звучит поддерживающе, но не даёт автору понимания, что именно сработало и что стоит повторить."
+      },
+      {
+        "en": "Harsh vagueness is just as unhelpful. Telling someone their draft 'misses the mark' triggers defensiveness without showing where the argument lost its thread.",
+        "ru": "Резкая расплывчатость не менее бесполезна: сказать, что черновик «не попадает в цель», вызывает защиту, не показывая, где именно потерялась нить."
+      },
+      {
+        "en": "Effective feedback anchors on observable evidence and intent. Naming the specific section, stating how a reader experiences it, and offering a hypothesis keeps ego out of the room.",
+        "ru": "Сильная обратная связь опирается на факты и задачу: назвать конкретный раздел, описать реакцию читателя и предложить гипотезу — так эго не перехватывает разговор."
+      },
+      {
+        "en": "Timing matters too. Giving line-by-line polish advice on a rough outline wastes energy; clarify structure first, then worry about phrasing.",
+        "ru": "Важен и тайминг: давать советы по шлифовке фраз на сыром плане — пустая трата сил; сначала уточните структуру, а потом формулировки."
+      },
+      {
+        "en": "Over time, crisp feedback builds psychological safety because people trust that critique aims at the work, not their character.",
+        "ru": "Со временем чёткий фидбэк укрепляет психологическую безопасность: люди верят, что критика направлена на работу, а не на личность."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "guidance",
+        "translation": "ориентир, руководство",
+        "example": "Clear examples give juniors practical guidance."
+      },
+      {
+        "word": "defensiveness",
+        "translation": "оборонительная реакция",
+        "example": "Specific facts reduce defensiveness in reviews."
+      },
+      {
+        "word": "hypothesis",
+        "translation": "гипотеза",
+        "example": "Frame a rewrite suggestion as a hypothesis."
+      },
+      {
+        "word": "safety",
+        "translation": "безопасность, защищённость",
+        "example": "Psychological safety encourages honest questions."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why is 'looks great' limited as feedback?",
+        "promptRu": "Чем ограничена похвала «выглядит супер»?",
+        "options": [
+          "It gives no clue what to repeat",
+          "It hurts morale",
+          "It takes too long"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does effective feedback anchor on?",
+        "promptRu": "На чём опирается эффективная обратная связь?",
+        "options": [
+          "Observable evidence and clear intent",
+          "Personal insults",
+          "Guesswork"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is a timing mistake during reviews?",
+        "promptRu": "Какая ошибка в тайминге бывает при ревью?",
+        "options": [
+          "Polishing wording on a rough outline",
+          "Reading the draft",
+          "Asking clarifying questions"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does framing advice as a hypothesis help?",
+        "promptRu": "Как подача совета в виде гипотезы помогает?",
+        "options": [
+          "It keeps ego out of the conversation",
+          "It forces agreement",
+          "It skips testing"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What builds psychological safety over time?",
+        "promptRu": "Что со временем укрепляет психологическую безопасность?",
+        "options": [
+          "Critique aimed at the work, not character",
+          "Zero reviews",
+          "Secret scorecards"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-16",
+    "title": "Why Reading Across Disciplines Sparks Insight",
+    "titleRu": "Почему междисциплинарное чтение рождает инсайты",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Specialists often solve hard problems by going deeper, yet breakthroughs frequently happen when someone imports a mental model from a neighboring field.",
+        "ru": "Специалисты часто решают сложные задачи за счёт углубления, но прорывы нередко случаются, когда кто-то переносит ментальную модель из соседней области."
+      },
+      {
+        "en": "Architecture borrows load-bearing concepts from biology; software testing echoes quality control in manufacturing; product design learns from theater staging.",
+        "ru": "Архитектура берёт идеи несущих конструкций у биологии, тестирование софта перекликается с контролем качества на производстве, а дизайн продуктов учится у режиссуры."
+      },
+      {
+        "en": "Reading outside your lane also exposes blind spots. Every profession develops comforting clichés that go unchallenged until an outsider asks a naive question.",
+        "ru": "Чтение за пределами своей колеи обнажает слепые зоны: у каждой профессии есть удобные клише, пока аутсайдер не задаст наивный вопрос."
+      },
+      {
+        "en": "You do not need to earn a second degree to benefit. One book on urban history or cognitive ergonomics each quarter expands your vocabulary of solutions.",
+        "ru": "Чтобы получить пользу, не нужно второе образование: одна книга по истории городов или когнитивной эргономике в квартал расширяет набор решений."
+      },
+      {
+        "en": "Cross-pollination works best when you translate principles carefully rather than forcing superficial analogies where they do not fit.",
+        "ru": "Перекрёстное опыление работает лучше всего, когда принципы переводят бережно, а не натягивают поверхностные аналогии."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "breakthrough",
+        "translation": "прорыв",
+        "example": "The team achieved a breakthrough after reframing the bug."
+      },
+      {
+        "word": "blind spot",
+        "translation": "слепое пятно",
+        "example": "Peer reviews help catch blind spots."
+      },
+      {
+        "word": "ergonomics",
+        "translation": "эргономика",
+        "example": "Cognitive ergonomics reduces interface fatigue."
+      },
+      {
+        "word": "superficial",
+        "translation": "поверхностный",
+        "example": "Avoid superficial analogies in architecture specs."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How do breakthroughs sometimes happen outside pure specialization?",
+        "promptRu": "Как иногда случаются прорывы вне узкой специализации?",
+        "options": [
+          "Importing models from neighboring fields",
+          "Ignoring all data",
+          "Memorizing formulas"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What do professions often develop inside their own bubble?",
+        "promptRu": "Что профессии часто накапливают внутри своего пузыря?",
+        "options": [
+          "Unchallenged clichés and blind spots",
+          "Perfect consensus",
+          "Zero costs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What modest habit expands solution patterns?",
+        "promptRu": "Какая скромная привычка расширяет набор решений?",
+        "options": [
+          "Reading one adjacent book per quarter",
+          "Buying more monitors",
+          "Skipping practice"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What caution does the author give about analogies?",
+        "promptRu": "Какое предостережение даёт автор насчёт аналогий?",
+        "options": [
+          "Do not force superficial comparisons",
+          "Never use metaphors",
+          "Copy every term"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Which pairing is mentioned in the text?",
+        "promptRu": "Какое сопоставление упомянуто в тексте?",
+        "options": [
+          "Software testing and manufacturing quality",
+          "Cooking and astronomy",
+          "Law and chess"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-17",
+    "title": "The Cost of Premature Optimization",
+    "titleRu": "Цена преждевременной оптимизации",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Engineers and planners alike love polishing details early—tuning a database query before real traffic arrives or designing custom packaging for an untested idea.",
+        "ru": "И инженеры, и планировщики любят рано вылизывать детали: тюнить запросы до реального трафика или заказывать упаковку для непроверенной идеи."
+      },
+      {
+        "en": "Premature optimization is seductive because it feels rigorous. You can spend weeks debating edge cases while avoiding the scarier question of whether users care.",
+        "ru": "Преждевременная оптимизация манит, потому что кажется строгой: можно неделями спорить о редких кейсах, избегая пугающего вопроса, нужно ли это людям."
+      },
+      {
+        "en": "It also locks in complexity. Early abstractions built around imaginary scale often make straightforward changes painful once real feedback arrives.",
+        "ru": "Она же фиксирует сложность: ранние абстракции под воображаемый масштаб часто делают простые правки мучительными, когда приходит реальный фидбэк."
+      },
+      {
+        "en": "A disciplined alternative is 'good enough for measurement': ship the simplest coherent version, observe actual bottlenecks, and invest effort where data points.",
+        "ru": "Дисциплинированная альтернатива — «достаточно для замеров»: выпустить простую цельную версию, увидеть узкие места и вкладываться туда, куда указывают данные."
+      },
+      {
+        "en": "Speed in learning does not mean sloppiness; it means spending precision where it actually changes the outcome.",
+        "ru": "Скорость обучения не равна небрежности — это умение тратить точность там, где она реально меняет исход."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "seductive",
+        "translation": "соблазнительный, заманчивый",
+        "example": "Early abstractions can be seductive yet costly."
+      },
+      {
+        "word": "abstraction",
+        "translation": "абстракция",
+        "example": "Wait for three examples before building an abstraction."
+      },
+      {
+        "word": "bottleneck",
+        "translation": "узкое место",
+        "example": "Network latency was the main bottleneck."
+      },
+      {
+        "word": "coherent",
+        "translation": "цельный, согласованный",
+        "example": "Keep the first release small and coherent."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why is premature optimization seductive?",
+        "promptRu": "Почему преждевременная оптимизация так манит?",
+        "options": [
+          "It feels rigorous while avoiding harder tests",
+          "It costs zero hours",
+          "It guarantees sales"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does early complexity affect later changes?",
+        "promptRu": "Как ранняя сложность влияет на дальнейшие правки?",
+        "options": [
+          "It makes straightforward edits painful",
+          "It deletes all bugs",
+          "It shortens docs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does 'good enough for measurement' mean?",
+        "promptRu": "Что значит «достаточно для замеров»?",
+        "options": [
+          "Ship a simple version to find real bottlenecks",
+          "Never measure anything",
+          "Delay launch for years"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does learning speed NOT mean?",
+        "promptRu": "Что НЕ означает скорость обучения?",
+        "options": [
+          "Sloppiness without purpose",
+          "Ignoring users",
+          "Skipping reviews"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Where should precision be spent?",
+        "promptRu": "Куда стоит направлять точность?",
+        "options": [
+          "Where data shows it changes outcomes",
+          "On every unused setting",
+          "Before defining goals"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-18",
+    "title": "How Digital Archives Reshape Memory",
+    "titleRu": "Как цифровые архивы меняют память",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "For most of history, forgetting was the default; letters faded, newspapers deteriorated, and only a tiny fraction of daily life survived for later generations.",
+        "ru": "Большую часть истории нормой было забвение: письма выцветали, газеты ветшали, и до следующих поколений доходила лишь малая доля повседневности."
+      },
+      {
+        "en": "Today, cloud storage preserves millions of drafts, photos, and chats—yet abundance brings its own paradox: when everything is saved, finding meaning takes more curation.",
+        "ru": "Сегодня облака хранят миллионы черновиков, фото и чатов, но у изобилия свой парадокс: когда сохранено всё, поиск смысла требует большего отбора."
+      },
+      {
+        "en": "Digital archives also freeze earlier selves in amber. A decade-old status update can feel jarring out of context, stripping away the humor or nuance of the moment.",
+        "ru": "Цифровые архивы консервируют прежние версии нас: статус десятилетней давности вне контекста может резать слух, лишая момент юмора или оттенка."
+      },
+      {
+        "en": "Intentional archiving—pruning duplicates, exporting key notes, and letting routine chats expire—helps separate personal history from digital hoards.",
+        "ru": "Осознанное архивирование — удаление дублей, экспорт важных заметок и уход рутинных чатов — помогает отделить личную историю от цифрового хлама."
+      },
+      {
+        "en": "Remembering well has always required curation, not merely infinite disk space.",
+        "ru": "Умение помнить всегда требовало отбора, а не просто бесконечного места на диске."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "deteriorate",
+        "translation": "ветшать, разрушаться",
+        "example": "Old paper deteriorates without climate control."
+      },
+      {
+        "word": "abundance",
+        "translation": "изобилие",
+        "example": "Abundance of notes can hide what matters."
+      },
+      {
+        "word": "jarring",
+        "translation": "резкий, режущий слух/глаз",
+        "example": "The sudden tone shift felt jarring."
+      },
+      {
+        "word": "prune",
+        "translation": "подрезать, отсекать лишнее",
+        "example": "Prune outdated files at the end of the year."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What was the historical default for daily records?",
+        "promptRu": "Что исторически было нормой для записей о быте?",
+        "options": [
+          "Forgetting and gradual loss",
+          "Instant cloud backups",
+          "Permanent indexing"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What paradox comes with near-infinite storage?",
+        "promptRu": "Какой парадокс возникает при почти бесконечном хранилище?",
+        "options": [
+          "Finding meaning requires heavier curation",
+          "Files stop opening",
+          "Memory disappears"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why can old posts feel jarring later?",
+        "promptRu": "Почему старые посты позже могут звучать резко?",
+        "options": [
+          "They lose context and nuance",
+          "They change fonts",
+          "They translate automatically"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is part of intentional archiving?",
+        "promptRu": "Что входит в осознанное архивирование?",
+        "options": [
+          "Pruning duplicates and keeping key notes",
+          "Saving every notification",
+          "Never deleting drafts"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does good remembering require beyond disk space?",
+        "promptRu": "Что нужно для хорошей памяти помимо места на диске?",
+        "options": [
+          "Curation",
+          "Faster CPUs",
+          "More tabs"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-19",
+    "title": "Why Craft Requires Deliberate Constraints",
+    "titleRu": "Почему мастерству нужны осознанные ограничения",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Unlimited time and an open-ended brief sound generous, yet artists and engineers frequently report doing their sharpest work inside tight constraints.",
+        "ru": "Неограниченное время и открытое ТЗ звучат щедро, но авторы и инженеры часто признаются, что лучшая работа рождается в жёстких рамках."
+      },
+      {
+        "en": "Constraints act as a creative filter. A strict word count forces you to cut throat-clearing; a fixed budget compels you to distinguish essentials from ornaments.",
+        "ru": "Ограничения работают как фильтр: жёсткий лимит слов заставляет убрать воду, а фиксированный бюджет — отделить главное от украшений."
+      },
+      {
+        "en": "Without boundaries, projects drift into endless scope creep where every nice-to-have idea demands equal polish and nothing ever ships.",
+        "ru": "Без границ проекты расползаются в бесконечный рост объёма, где каждая «неплохая идея» требует равной полировки и ничто не доходит до релиза."
+      },
+      {
+        "en": "The trick is choosing constraints that illuminate the problem rather than arbitrary obstacles that merely punish people.",
+        "ru": "Секрет в выборе рамок, которые высвечивают задачу, а не в произвольных барьерах, которые лишь наказывают людей."
+      },
+      {
+        "en": "Once a constraint is clear, imagination stops wandering in circles and starts solving the actual puzzle.",
+        "ru": "Когда рамка задана ясно, воображение перестаёт ходить кругами и начинает решать настоящую задачу."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "open-ended",
+        "translation": "открытый, без жёстких рамок",
+        "example": "Open-ended briefs can stall early drafts."
+      },
+      {
+        "word": "compel",
+        "translation": "вынуждать, побуждать",
+        "example": "Tight deadlines compel sharper prioritization."
+      },
+      {
+        "word": "scope creep",
+        "translation": "неконтролируемый рост объёма работ",
+        "example": "Clear milestones prevent scope creep."
+      },
+      {
+        "word": "arbitrary",
+        "translation": "произвольный, случайный",
+        "example": "Avoid arbitrary rules that add no clarity."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How do constraints function in creative work?",
+        "promptRu": "Как ограничения работают в творческой работе?",
+        "options": [
+          "As filters that sharpen choices",
+          "As barriers to all ideas",
+          "As replacements for skill"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does a strict word limit push writers to do?",
+        "promptRu": "К чему подталкивает жёсткий лимит слов авторов?",
+        "options": [
+          "Cut filler and keep core points",
+          "Add more footnotes",
+          "Use longer titles"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What happens without project boundaries?",
+        "promptRu": "Что происходит без границ проекта?",
+        "options": [
+          "Endless scope creep and delayed shipping",
+          "Instant perfection",
+          "Lower costs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Which constraints should teams avoid?",
+        "promptRu": "Каких ограничений командам стоит избегать?",
+        "options": [
+          "Arbitrary rules with no clarity",
+          "Clear budgets",
+          "Launch dates"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What shifts once constraints are clear?",
+        "promptRu": "Что меняется, когда рамки ясны?",
+        "options": [
+          "Imagination focuses on the real puzzle",
+          "Work stops completely",
+          "Testing ends"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b2-20",
+    "title": "Negotiating Trade-Offs Without Zero-Sum Thinking",
+    "titleRu": "Переговоры о компромиссах без логики игры с нулевой суммой",
+    "readTime": "6 min",
+    "paragraphs": [
+      {
+        "en": "Zero-sum thinking assumes that every negotiation is a fixed pie: if the other side gains a slice, you must lose an equal one.",
+        "ru": "Логика игры с нулевой суммой исходит из фиксированного пирога: если другая сторона получила кусок, ты обязан потерять ровно столько же."
+      },
+      {
+        "en": "While price splits can be zero-sum, real agreements usually involve multiple variables—timelines, support scope, payment terms, and long-term renewal rights.",
+        "ru": "Хотя делёж цены бывает нулевой суммой, реальные договорённости обычно включают много переменных: сроки, объём поддержки, оплату и продление."
+      },
+      {
+        "en": "Positions—'we need a ten percent discount'—often hide interests, such as predictable cash flow or an easier internal approval path.",
+        "ru": "Позиции вроде «нам нужна скидка 10%» часто скрывают интересы: предсказуемый кэш-флоу или более простой путь согласования внутри."
+      },
+      {
+        "en": "Surfacing those underlying interests lets parties trade low-cost concessions for high-value gains instead of deadlocking over pride.",
+        "ru": "Прояснение этих интересов позволяет обменять недорогие уступки на ценные выгоды вместо тупика из-за самолюбия."
+      },
+      {
+        "en": "Good negotiators remain firm on non-negotiable standards while staying curious about creative structures that satisfy both sides.",
+        "ru": "Сильные переговорщики твёрдо держат принципиальные стандарты, но сохраняют любопытство к решениям, которые устроят обе стороны."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "zero-sum",
+        "translation": "с нулевой суммой",
+        "example": "Not every disagreement is a zero-sum game."
+      },
+      {
+        "word": "concession",
+        "translation": "уступка",
+        "example": "Offer concessions in exchange for clear terms."
+      },
+      {
+        "word": "deadlock",
+        "translation": "тупик",
+        "example": "Both sides moved past the deadlock."
+      },
+      {
+        "word": "underlying",
+        "translation": "лежащий в основе, скрытый",
+        "example": "Address the underlying interest first."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does zero-sum thinking assume?",
+        "promptRu": "Что предполагает логика игры с нулевой суммой?",
+        "options": [
+          "Negotiations are a fixed pie",
+          "All deals are free",
+          "Time does not matter"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What do positions often hide in negotiations?",
+        "promptRu": "Что позиции часто скрывают на переговорах?",
+        "options": [
+          "Underlying interests like cash flow or approval",
+          "Final contracts",
+          "Legal names"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How do parties escape a deadlock?",
+        "promptRu": "Как стороны выходят из тупика?",
+        "options": [
+          "Trading low-cost concessions for key value",
+          "Ending all contact",
+          "Raising prices twice"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What should negotiators keep firm?",
+        "promptRu": "Что переговорщикам стоит держать твёрдо?",
+        "options": [
+          "Non-negotiable standards",
+          "Every minor preference",
+          "Stubborn pride"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Which variable is mentioned besides price?",
+        "promptRu": "Какая переменная упомянута помимо цены?",
+        "options": [
+          "Timelines and support scope",
+          "Office plants",
+          "Font color"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]
