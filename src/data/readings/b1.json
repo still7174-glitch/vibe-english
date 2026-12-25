@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "b1-01",
+    "title": "Why Boring Habits Win",
+    "titleRu": "Почему скучные привычки выигрывают",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Most people love planning big changes for Monday morning. They buy a new notebook, download three productivity apps, and promise themselves they will wake up an hour earlier every single day. By Wednesday, however, work gets busy, sleep feels more important, and the entire plan quietly falls apart.",
+        "ru": "Большинство людей обожает планировать большие перемены на утро понедельника. Они покупают новый блокнот, скачивают три приложения для продуктивности и обещают себе вставать на час раньше каждый день. Однако к среде на работе становится жарко, сон кажется важнее, и весь план тихо разваливается."
+      },
+      {
+        "en": "The reason is rarely a lack of willpower. Big transformations depend heavily on motivation, and motivation is unreliable because it rises and falls with your mood, stress levels, and weather. On a tired Thursday evening, almost nobody feels inspired to study for an hour or run five kilometers.",
+        "ru": "Причина редко кроется в нехватке силы воли. Громкие перемены сильно зависят от мотивации, а мотивация ненадёжна, потому что она скачет вместе с настроением, уровнем стресса и погодой. Усталым вечером в четверг почти никто не чувствует вдохновения заниматься час или бежать пять километров."
+      },
+      {
+        "en": "Small, repeatable routines survive busy weeks much better than bursts of enthusiasm. When a habit is easy to start—like reading one page, reviewing five words, or stretching for three minutes—you do not need to negotiate with yourself every time. You simply do the minimum and keep the chain alive.",
+        "ru": "Небольшие повторяемые рутины переживают загруженные недели гораздо лучше, чем вспышки энтузиазма. Когда привычку легко начать — например, прочитать одну страницу, повторить пять слов или потянуться три минуты, — тебе не приходится каждый раз торговаться с самим собой. Ты просто делаешь минимум и сохраняешь цепочку."
+      },
+      {
+        "en": "Over a few months, these boring actions stop feeling like chores and become part of your identity. Once the habit is automatic, adding extra time or difficulty is surprisingly easy because the hardest part—showing up—is already solved.",
+        "ru": "За несколько месяцев эти скучные действия перестают ощущаться как обязанность и становятся частью твоей идентичности. Когда привычка доведена до автоматизма, добавлять время или сложность на удивление легко, потому что самая трудная часть — просто приступить — уже решена."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "willpower",
+        "translation": "сила воли",
+        "example": "Relying only on willpower rarely works long term."
+      },
+      {
+        "word": "unreliable",
+        "translation": "ненадёжный",
+        "example": "Motivation is unreliable on stressful days."
+      },
+      {
+        "word": "negotiate",
+        "translation": "договариваться, торговаться",
+        "example": "Try not to negotiate with your morning alarm."
+      },
+      {
+        "word": "chore",
+        "translation": "рутинная обязанность",
+        "example": "Studying stops feeling like a chore once it is a habit."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why do big Monday plans usually fail by Wednesday?",
+        "promptRu": "Почему грандиозные планы с понедельника обычно проваливаются к среде?",
+        "options": [
+          "People lose their notebooks",
+          "They rely too much on unreliable motivation",
+          "Work is always easier on Wednesdays"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What affects a person's level of motivation according to the text?",
+        "promptRu": "Что влияет на уровень мотивации согласно тексту?",
+        "options": [
+          "Mood, stress levels, and weather",
+          "Only salary and free time",
+          "The brand of productivity app"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Which example of an easy-to-start habit is mentioned?",
+        "promptRu": "Какой пример привычки, которую легко начать, упомянут в тексте?",
+        "options": [
+          "Running ten kilometers",
+          "Reading one page or reviewing five words",
+          "Cooking a three-course meal"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What happens to boring actions after a few months?",
+        "promptRu": "Что происходит со скучными действиями через несколько месяцев?",
+        "options": [
+          "They become automatic and part of your identity",
+          "They become impossible to maintain",
+          "They always feel like a heavy chore"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does the author call the hardest part of building a habit?",
+        "promptRu": "Что автор называет самой трудной частью формирования привычки?",
+        "options": [
+          "Buying the right gear",
+          "Simply showing up",
+          "Tracking every minute"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "b1-02",
+    "title": "One Tab at a Time",
+    "titleRu": "Одна вкладка за раз",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Keeping twenty browser tabs open feels productive, almost as if you are keeping every important idea within easy reach. In reality, a crowded screen silently forces your brain to switch context every few seconds, which drains focus faster than most people realize.",
+        "ru": "Держать открытыми двадцать вкладок в браузере кажется продуктивным — словно все важные идеи всегда под рукой. На самом деле перегруженный экран незаметно заставляет мозг переключать контекст каждые несколько секунд, и это истощает концентрацию быстрее, чем многие думают."
+      },
+      {
+        "en": "Psychologists often point out that human attention does not actually multitask; it merely jumps rapidly from one item to another. Every jump leaves behind a small mental cost called attention residue, meaning part of your mind is still stuck on the previous tab or message.",
+        "ru": "Психологи часто отмечают, что человеческое внимание на самом деле не работает в режиме многозадачности; оно просто быстро прыгает с одного объекта на другой. Каждый такой прыжок оставляет небольшую цену — остаточное внимание, из-за чего часть мыслей всё ещё застряла на предыдущей вкладке или сообщении."
+      },
+      {
+        "en": "To test this for yourself, try a simple twenty-five-minute experiment tomorrow morning. Bookmark everything you are afraid of losing, close every window except the single task in front of you, and put your phone in another room or face down on silent mode.",
+        "ru": "Чтобы проверить это на себе, попробуй завтра утром простой 25-минутный эксперимент. Добавь в закладки всё, что боишься потерять, закрой все окна, кроме одной задачи перед собой, и убери телефон в другую комнату или положи экраном вниз в беззвучном режиме."
+      },
+      {
+        "en": "The difference is usually noticeable on day one. Tasks that normally dragged on for two hours suddenly take forty minutes, and you finish your work feeling calmer instead of mentally scattered.",
+        "ru": "Разница обычно заметна уже в первый день. Задачи, которые обычно тянулись по два часа, вдруг занимают сорок минут, а ты заканчиваешь работу более спокойным, а не мысленно рассеянным."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "drain",
+        "translation": "истощать, высасывать",
+        "example": "Constant notifications drain your focus."
+      },
+      {
+        "word": "merely",
+        "translation": "всего лишь, просто",
+        "example": "We are merely jumping between tasks."
+      },
+      {
+        "word": "drag on",
+        "translation": "затягиваться, тянуться",
+        "example": "The meeting dragged on for an extra hour."
+      },
+      {
+        "word": "scattered",
+        "translation": "рассеянный",
+        "example": "I feel mentally scattered after checking social media."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the hidden problem with keeping twenty tabs open?",
+        "promptRu": "В чём скрытая проблема двадцати открытых вкладок?",
+        "options": [
+          "It breaks the keyboard",
+          "It forces constant context switching and drains focus",
+          "It makes websites load in black and white"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What do psychologists say about human multitasking?",
+        "promptRu": "Что психологи говорят о многозадачности человека?",
+        "options": [
+          "It actually just jumps rapidly between items",
+          "It doubles memory speed",
+          "It only works in the morning"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What should you do with tabs you are afraid of losing?",
+        "promptRu": "Что нужно сделать с вкладками, которые боишься потерять?",
+        "options": [
+          "Print them on paper",
+          "Bookmark them before closing",
+          "Leave them open anyway"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How long is the suggested experiment?",
+        "promptRu": "Сколько длится предложенный эксперимент?",
+        "options": [
+          "Ten minutes",
+          "Twenty-five minutes",
+          "Three hours"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How do people typically feel after trying single-tasking?",
+        "promptRu": "Как люди обычно себя чувствуют после эксперимента с одной задачей?",
+        "options": [
+          "More stressed",
+          "Calmer instead of mentally scattered",
+          "Bored and sleepy"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "b1-03",
+    "title": "The Hidden Value of Taking Notes by Hand",
+    "titleRu": "Скрытая польза заметок от руки",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Typing on a laptop is undeniably faster than writing with a pen. In lectures and meetings, people who type can capture almost every single word a speaker says, creating neat digital documents that are easy to search later.",
+        "ru": "Печатать на ноутбуке бесспорно быстрее, чем писать ручкой. На лекциях и встречах те, кто печатает, успевают зафиксировать почти каждое слово спикера, создавая аккуратные цифровые документы, по которым легко искать позже."
+      },
+      {
+        "en": "Surprisingly, that speed can sometimes work against real understanding. When you type verbatim, your brain acts mostly like a microphone, moving information from your ears to your fingers without thinking deeply about what the ideas actually mean.",
+        "ru": "Удивительно, но эта скорость иногда работает против настоящего понимания. Когда ты печатаешь дословно, мозг действует в основном как микрофон, передавая информацию от ушей к пальцам без глубокого осмысления сути идей."
+      },
+      {
+        "en": "Because handwriting is much slower, it forces you to filter, summarize, and rephrase information in your own words. You physically cannot write everything down, so you must constantly decide which points truly matter and how they connect to what you already know.",
+        "ru": "Поскольку письмо от руки гораздо медленнее, оно заставляет фильтровать, резюмировать и перефразировать информацию своими словами. Физически невозможно записать всё, поэтому приходится постоянно решать, какие тезисы действительно важны и как они связаны с тем, что ты уже знаешь."
+      },
+      {
+        "en": "A practical compromise is to take rough notes on paper during a class or brainstorm, and then spend five minutes typing a clean summary afterwards. That way, you get both deeper comprehension and a searchable archive.",
+        "ru": "Практичный компромисс — делать черновые заметки на бумаге во время занятия или мозгового штурма, а потом тратить пять минут, чтобы набрать чистовое резюме. Так ты получаешь и более глубокое понимание, и удобный для поиска архив."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "undeniably",
+        "translation": "бесспорно, несомненно",
+        "example": "Typing is undeniably faster than handwriting."
+      },
+      {
+        "word": "verbatim",
+        "translation": "дословно",
+        "example": "He copied the entire speech verbatim."
+      },
+      {
+        "word": "rephrase",
+        "translation": "перефразировать",
+        "example": "Try to rephrase the rule in your own words."
+      },
+      {
+        "word": "compromise",
+        "translation": "компромисс",
+        "example": "We found a practical compromise that suited everyone."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the main advantage of typing notes on a laptop?",
+        "promptRu": "В чём главное преимущество печати заметок на ноутбуке?",
+        "options": [
+          "It is faster and easier to search later",
+          "It improves handwriting",
+          "It requires no battery"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does the brain act like when you type verbatim?",
+        "promptRu": "На что похож мозг, когда ты печатаешь дословно?",
+        "options": [
+          "A dictionary",
+          "A microphone",
+          "A camera"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Why does handwriting help you understand better?",
+        "promptRu": "Почему письмо от руки помогает лучше понимать?",
+        "options": [
+          "Because pens are colorful",
+          "Because its slow speed forces you to filter and summarize",
+          "Because paper never gets lost"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What practical compromise does the author suggest?",
+        "promptRu": "Какой практичный компромисс предлагает автор?",
+        "options": [
+          "Record audio and never write",
+          "Take rough paper notes, then type a short summary",
+          "Stop taking notes completely"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How long should the follow-up typing summary take?",
+        "promptRu": "Сколько времени должно занять составление цифрового резюме?",
+        "options": [
+          "Five minutes",
+          "One hour",
+          "Two days"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-04",
+    "title": "Why We Always Underestimate Time",
+    "titleRu": "Почему мы всегда недооцениваем время",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Have you ever thought a simple task would take twenty minutes, only to look at the clock and realize two hours had disappeared? Psychologists call this everyday trap the planning fallacy, and almost everyone falls into it regularly.",
+        "ru": "Бывало ли у тебя такое: думаешь, что простая задача займёт двадцать минут, а потом смотришь на часы и понимаешь, что пропали два часа? Психологи называют эту повседневную ловушку ошибкой планирования, и в неё регулярно попадает почти каждый."
+      },
+      {
+        "en": "When we imagine completing a project, our brains naturally picture the best-case scenario. We assume the internet will not lag, no unexpected emails will interrupt us, and every single step will go smoothly on the very first try.",
+        "ru": "Когда мы представляем завершение проекта, мозг естественным образом рисует идеальный сценарий. Мы предполагаем, что интернет не зависнет, неожиданные письма не отвлекут, а каждый шаг получится гладко с самой первой попытки."
+      },
+      {
+        "en": "Real life rarely follows that script. Small delays—like forgetting a password, searching for an old file, or waiting for a colleague's reply—quietly add up until your afternoon schedule is completely broken.",
+        "ru": "Реальная жизнь редко следует этому сценарию. Мелкие задержки — забытый пароль, поиск старого файла или ожидание ответа коллеги — незаметно накапливаются, пока твоё расписание на день полностью не рушится."
+      },
+      {
+        "en": "A simple way to fight this bias is to look at how long similar tasks actually took in the past, then add a twenty-five percent buffer. Finishing early feels like a bonus, whereas constantly running late creates unnecessary stress.",
+        "ru": "Простой способ бороться с этим искажением — посмотреть, сколько времени похожие задачи реально занимали в прошлом, и добавить запас в 25%. Закончить раньше приятно как бонус, тогда как постоянные опоздания создают лишний стресс."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "underestimate",
+        "translation": "недооценивать",
+        "example": "Do not underestimate how long packing takes."
+      },
+      {
+        "word": "unexpected",
+        "translation": "неожиданный",
+        "example": "An unexpected call interrupted our meeting."
+      },
+      {
+        "word": "add up",
+        "translation": "накапливаться, складываться",
+        "example": "Small expenses add up quickly over a month."
+      },
+      {
+        "word": "buffer",
+        "translation": "запас (времени)",
+        "example": "Always leave a ten-minute buffer before a train."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What do psychologists call the habit of underestimating time?",
+        "promptRu": "Как психологи называют привычку недооценивать время?",
+        "options": [
+          "The memory gap",
+          "The planning fallacy",
+          "The focus paradox"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What scenario do our brains picture when planning?",
+        "promptRu": "Какой сценарий рисует мозг при планировании?",
+        "options": [
+          "The worst-case scenario",
+          "The best-case scenario",
+          "No scenario at all"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Which small delay is mentioned in the text?",
+        "promptRu": "Какая мелкая задержка упомянута в тексте?",
+        "options": [
+          "Forgetting a password or searching for a file",
+          "Losing a suitcase",
+          "Missing a flight"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How big of a time buffer does the author recommend?",
+        "promptRu": "Какой запас времени рекомендует автор?",
+        "options": [
+          "Five percent",
+          "Twenty-five percent",
+          "Eighty percent"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What should you check before estimating a new task?",
+        "promptRu": "Что стоит проверить перед оценкой новой задачи?",
+        "options": [
+          "How long similar tasks took in the past",
+          "The weather forecast",
+          "Your friend's calendar"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-05",
+    "title": "Learning to Say No Politely",
+    "titleRu": "Учимся вежливо говорить «нет»",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Many people agree to every invitation, extra project, and small favor simply because they do not want to seem rude or selfish. At first, saying yes feels easier than risking an awkward conversation, even when your calendar is already full.",
+        "ru": "Многие соглашаются на каждое приглашение, дополнительный проект и мелкую просьбу просто потому, что не хотят показаться грубыми или эгоистичными. Сначала сказать «да» кажется проще, чем рисковать неловким разговором, даже когда календарь уже забит."
+      },
+      {
+        "en": "The problem is that every yes has a hidden price. When you say yes to something you do not really want or have time for, you are quietly saying no to your own rest, health, or more important goals.",
+        "ru": "Проблема в том, что у каждого «да» есть скрытая цена. Когда ты соглашаешься на то, чего на самом деле не хочешь или на что нет времени, ты молча говоришь «нет» собственному отдыху, здоровью или более важным целям."
+      },
+      {
+        "en": "You do not need to invent long excuses to decline politely. A short, honest sentence such as 'Thank you for thinking of me, but I cannot commit to this week' shows respect for the other person while still protecting your boundaries.",
+        "ru": "Не нужно придумывать длинные оправдания, чтобы вежливо отказать. Короткая честная фраза вроде «Спасибо, что вспомнили обо мне, но на этой неделе я не смогу взяться за это» проявляет уважение к собеседнику и при этом защищает твои границы."
+      },
+      {
+        "en": "Surprisingly, people usually respect clear boundaries more than unreliable promises. Over time, saying no when necessary makes the times you do say yes far more genuine and reliable.",
+        "ru": "Удивительно, но люди обычно уважают чёткие границы больше, чем ненадёжные обещания. Со временем умение говорить «нет» делает те случаи, когда ты всё-таки соглашаешься, гораздо более искренними и надёжными."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "awkward",
+        "translation": "неловкий",
+        "example": "It was an awkward silence during dinner."
+      },
+      {
+        "word": "decline",
+        "translation": "вежливо отказываться",
+        "example": "He had to decline the invitation due to work."
+      },
+      {
+        "word": "boundaries",
+        "translation": "личные границы",
+        "example": "Healthy boundaries protect your energy."
+      },
+      {
+        "word": "genuine",
+        "translation": "искренний, настоящий",
+        "example": "Her apology sounded very genuine."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why do many people say yes to everything?",
+        "promptRu": "Почему многие соглашаются на всё подряд?",
+        "options": [
+          "They have too much free time",
+          "They do not want to seem rude or selfish",
+          "They love awkward conversations"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What is the hidden price of saying yes too often?",
+        "promptRu": "Какова скрытая цена частых согласий?",
+        "options": [
+          "You sacrifice your rest, health, or key goals",
+          "You earn too much money",
+          "You forget people's names"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What should you avoid when declining an offer?",
+        "promptRu": "Чего стоит избегать при отказе?",
+        "options": [
+          "Saying thank you",
+          "Inventing long excuses",
+          "Being honest"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What do people generally respect more?",
+        "promptRu": "Что люди обычно уважают больше?",
+        "options": [
+          "Unreliable promises",
+          "Clear boundaries",
+          "Late cancellations"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How does saying no affect your future 'yes'?",
+        "promptRu": "Как умение говорить «нет» влияет на твои будущие «да»?",
+        "options": [
+          "Makes them more genuine and reliable",
+          "Makes people ignore you",
+          "Nothing changes"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-06",
+    "title": "The Rise of Repair Cafés",
+    "titleRu": "Рост популярности ремонтных кафе",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "For decades, the easiest solution to a broken toaster, a torn jacket, or a slow lamp was simply to throw it away and buy a new one. Many modern products are made with cheap plastic and glued parts, making them difficult for ordinary consumers to fix at home.",
+        "ru": "Десятилетиями самым простым решением для сломанного тостера, порванной куртки или барахлящей лампы было просто выбросить вещь и купить новую. Многие современные товары делают из дешёвого пластика и склеенных деталей, поэтому обычным покупателям трудно чинить их дома."
+      },
+      {
+        "en": "In recent years, however, community spaces known as Repair Cafés have popped up across Europe and beyond. Once or twice a month, volunteers with skills in electronics, sewing, and woodworking gather in a local hall or café to help neighbors fix broken items for free.",
+        "ru": "Однако в последние годы по всей Европе и за её пределами появились общественные пространства — ремонтные кафе. Раз или два в месяц волонтёры, разбирающиеся в электронике, шитье и столярном деле, собираются в местном зале или кафе, чтобы бесплатно помочь соседям починить вещи."
+      },
+      {
+        "en": "Visitors do not just drop off their broken objects and leave; they sit beside the volunteer, watch the process, and learn how the device actually works. Even when a repair is unsuccessful, people leave with a better understanding of what went wrong.",
+        "ru": "Посетители не просто сдают сломанные вещи и уходят; они сидят рядом с волонтёром, наблюдают за процессом и узнают, как устроен прибор. Даже если починка не удаётся, люди уходят с лучшим пониманием того, что пошло не так."
+      },
+      {
+        "en": "Beyond saving money and reducing electronic waste, Repair Cafés bring strangers together around a shared table. In a fast-moving city, spending an hour fixing a kettle with a helpful neighbor feels surprisingly meaningful.",
+        "ru": "Помимо экономии денег и сокращения электронного мусора, ремонтные кафе объединяют незнакомцев за общим столом. В быстром городе провести час за починкой чайника с отзывчивым соседом ощущается на удивление осмысленно."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "pop up",
+        "translation": "внезапно появляться, открываться",
+        "example": "New cafés have popped up near the station."
+      },
+      {
+        "word": "volunteer",
+        "translation": "волонтёр",
+        "example": "The volunteers work on weekends for free."
+      },
+      {
+        "word": "waste",
+        "translation": "отходы, мусор",
+        "example": "Repairing items helps reduce electronic waste."
+      },
+      {
+        "word": "meaningful",
+        "translation": "осмысленный, значимый",
+        "example": "It was a meaningful way to spend Sunday."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why are modern items hard to fix at home?",
+        "promptRu": "Почему современные вещи трудно чинить дома?",
+        "options": [
+          "They use cheap plastic and glued parts",
+          "They are made of solid gold",
+          "They have no manuals in English"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How often do Repair Cafés usually meet?",
+        "promptRu": "Как часто обычно собираются ремонтные кафе?",
+        "options": [
+          "Every morning",
+          "Once or twice a month",
+          "Once a year"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What do visitors do during the repair?",
+        "promptRu": "Что делают посетители во время ремонта?",
+        "options": [
+          "Go shopping nearby",
+          "Sit beside the volunteer and learn",
+          "Pay a high repair fee"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Which skill is NOT mentioned for the volunteers?",
+        "promptRu": "Какой навык НЕ упомянут среди навыков волонтёров?",
+        "options": [
+          "Electronics",
+          "Sewing",
+          "Cooking gourmet meals"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "prompt": "Besides reducing waste, what social benefit do these cafés offer?",
+        "promptRu": "Какую социальную пользу, кроме снижения мусора, дают эти кафе?",
+        "options": [
+          "They bring neighbors together",
+          "They offer free flights",
+          "They sell new phones"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-07",
+    "title": "Why Traveling Slow Feels Better",
+    "titleRu": "Почему медленные путешествия приятнее",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "When people plan a one-week holiday in a foreign country, they often try to squeeze in five cities, twelve museums, and twenty famous restaurants. By the time they return home, they have hundreds of photos but feel so exhausted that they need another vacation just to recover.",
+        "ru": "Планируя недельную поездку за границу, люди часто пытаются втиснуть пять городов, двенадцать музеев и двадцать знаменитых ресторанов. К возвращению домой у них сотни фотографий, но они так вымотаны, что нужен ещё один отпуск, чтобы просто восстановиться."
+      },
+      {
+        "en": "Slow travel takes the opposite approach. Instead of checking landmarks off a crowded list, you choose one neighborhood or small town and stay there long enough to notice its daily rhythm—when the bakery opens, which park bench gets the morning sun, and where locals actually eat.",
+        "ru": "Медленные путешествия предлагают обратный подход. Вместо того чтобы отмечать достопримечательности галочками в плотном списке, ты выбираешь один район или небольшой городок и остаёшься там достаточно долго, чтобы заметить его ритм: когда открывается пекарня, на какую скамейку падает утреннее солнце и где на самом деле едят местные."
+      },
+      {
+        "en": "Staying in one place also lowers your travel stress and saves money on constant train tickets and luggage transfers. You stop spending half your trip staring at maps and rushing toward the next bus stop.",
+        "ru": "Жизнь в одном месте также снижает стресс от переездов и экономит деньги на постоянных билетах и багаже. Ты перестаёшь тратить половину поездки, уставившись в карты и бегом догоняя следующий автобус."
+      },
+      {
+        "en": "Years later, most travelers do not remember every painting in a crowded gallery. What stays with them are ordinary, unhurried moments: a long conversation with a café owner or an unplanned walk down a quiet side street.",
+        "ru": "Спустя годы большинство путешественников не помнит каждую картину в переполненной галерее. В памяти остаются обычные, неспешные моменты: долгий разговор с владельцем кафе или незапланированная прогулка по тихому переулку."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "squeeze in",
+        "translation": "втиснуть (в график)",
+        "example": "We tried to squeeze in too many cities."
+      },
+      {
+        "word": "exhausted",
+        "translation": "вымотанный, без сил",
+        "example": "I felt exhausted after the overnight train."
+      },
+      {
+        "word": "landmark",
+        "translation": "достопримечательность",
+        "example": "The tower is the city's most famous landmark."
+      },
+      {
+        "word": "unhurried",
+        "translation": "неспешный",
+        "example": "We enjoyed an unhurried breakfast by the sea."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is a common downside of rushed one-week holidays?",
+        "promptRu": "Какой частый минус у спешных недельных отпусков?",
+        "options": [
+          "Returning home feeling exhausted",
+          "Running out of photos",
+          "Too much sleep"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does slow travel focus on instead of landmarks?",
+        "promptRu": "На чём фокусируется медленное путешествие вместо достопримечательностей?",
+        "options": [
+          "Daily rhythm of one place",
+          "Buying souvenirs at airports",
+          "Staying inside the hotel room"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does slow travel save money?",
+        "promptRu": "Как медленное путешествие экономит деньги?",
+        "options": [
+          "Fewer train tickets and luggage transfers",
+          "Free five-star hotels",
+          "Skipping all meals"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What memories usually stay with travelers years later?",
+        "promptRu": "Какие воспоминания обычно остаются спустя годы?",
+        "options": [
+          "Every painting in a museum",
+          "Ordinary, unhurried moments",
+          "The price of every taxi"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What do rushed travelers spend half their trip doing?",
+        "promptRu": "На что спешащие туристы тратят половину поездки?",
+        "options": [
+          "Staring at maps and rushing to buses",
+          "Talking with locals",
+          "Reading books in parks"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-08",
+    "title": "Reading News Without Anxiety",
+    "titleRu": "Как читать новости без тревоги",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Twenty years ago, staying informed meant reading a morning newspaper or watching the evening news once a day. Today, breaking news alerts pop up on our phones every hour, often written with dramatic headlines designed to trigger fear or anger.",
+        "ru": "Двадцать лет назад быть в курсе событий означало прочитать утреннюю газету или посмотреть вечерние новости раз в день. Сегодня уведомления о срочных новостях прилетают на телефон каждый час, часто с драматичными заголовками, созданными, чтобы вызвать страх или гнев."
+      },
+      {
+        "en": "When you check headlines ten times a day, your nervous system reacts as if every distant crisis is happening right outside your front door. Yet constantly refreshing the feed rarely gives you any practical control over the situation.",
+        "ru": "Когда ты проверяешь заголовки десять раз в день, нервная система реагирует так, будто каждый далёкий кризис происходит прямо у твоей входной двери. При этом постоянное обновление ленты редко даёт какой-либо реальный контроль над ситуацией."
+      },
+      {
+        "en": "A healthier habit is to choose one or two reliable sources and read them at a fixed time, such as during your lunch break. Turning off push notifications immediately removes the constant urge to check what happened in the last ten minutes.",
+        "ru": "Более здоровая привычка — выбрать один-два надёжных источника и читать их в фиксированное время, например во время обеденного перерыва. Отключение push-уведомлений сразу убирает постоянное желание проверять, что случилось за последние десять минут."
+      },
+      {
+        "en": "You will still know about major events in the world, only with more context and less noise. Staying informed should help you understand life clearly, not leave you stressed before breakfast.",
+        "ru": "Ты всё равно будешь знать о главных событиях в мире, только с большим контекстом и меньшим шумом. Информированность должна помогать ясно понимать жизнь, а не доводить до стресса ещё до завтрака."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "trigger",
+        "translation": "вызывать, запускать",
+        "example": "Loud headlines are written to trigger emotion."
+      },
+      {
+        "word": "distant",
+        "translation": "далёкий",
+        "example": "She worried about distant events all night."
+      },
+      {
+        "word": "reliable",
+        "translation": "надёжный",
+        "example": "Stick to one or two reliable news sources."
+      },
+      {
+        "word": "urge",
+        "translation": "побуждение, сильное желание",
+        "example": "Resist the urge to check the feed at night."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How did people stay informed twenty years ago?",
+        "promptRu": "Как люди узнавали новости двадцать лет назад?",
+        "options": [
+          "Hourly phone alerts",
+          "A morning paper or evening broadcast once a day",
+          "Social media feeds"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Why are modern headlines often dramatic?",
+        "promptRu": "Почему современные заголовки часто драматичны?",
+        "options": [
+          "To trigger fear or anger",
+          "To save screen space",
+          "To teach grammar"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What happens when you check headlines ten times a day?",
+        "promptRu": "Что происходит, если проверять заголовки десять раз в день?",
+        "options": [
+          "You gain total control",
+          "Your nervous system stays stressed",
+          "You read faster"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What healthier habit does the author suggest?",
+        "promptRu": "Какую здоровую привычку предлагает автор?",
+        "options": [
+          "Read reliable sources once at a fixed time",
+          "Never read anything again",
+          "Turn on all alerts"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What should staying informed actually do for you?",
+        "promptRu": "Что информированность должна давать на самом деле?",
+        "options": [
+          "Stress before breakfast",
+          "Clear understanding with less noise",
+          "More phone notifications"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "b1-09",
+    "title": "The Power of a Short Walk",
+    "titleRu": "Сила короткой прогулки",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Whenever people feel stuck on a difficult problem at work or school, their first instinct is usually to stare harder at the screen. They keep typing, deleting, and rereading the same paragraph while their frustration slowly grows.",
+        "ru": "Когда люди застревают на сложной задаче на работе или учёбе, их первый инстинкт — уставиться в экран ещё пристальнее. Они печатают, удаляют и перечитывают один и тот же абзац, пока раздражение медленно растёт."
+      },
+      {
+        "en": "Stepping away for a fifteen-minute walk often solves what hours of sitting could not. When your body starts moving, blood flow increases and your mind switches from narrow focus into a looser, more creative mode.",
+        "ru": "Выйти на пятнадцатиминутную прогулку часто помогает решить то, что не давалось часами сидения. Когда тело начинает двигаться, кровоток усиливается, и мозг переключается с узкого фокуса в более свободный и творческий режим."
+      },
+      {
+        "en": "That is why great ideas frequently appear in the shower or halfway around the block, rather than at your desk. The brain continues working quietly in the background while you notice trees, passing dogs, or changing light.",
+        "ru": "Именно поэтому отличные идеи часто приходят в душе или на полпути вокруг квартала, а не за рабочим столом. Мозг продолжает тихо работать в фоновом режиме, пока ты замечаешь деревья, проходящих собак или меняющийся свет."
+      },
+      {
+        "en": "The next time your thoughts hit a brick wall, do not force them. Stand up, leave your headphones behind for once, and take a slow loop outside. Chances are the answer will feel much clearer when you return.",
+        "ru": "В следующий раз, когда мысли упрутся в стену, не заставляй их силой. Встань, хотя бы раз оставь наушники дома и сделай неспешный круг на улице. Велика вероятность, что ответ станет гораздо яснее, когда ты вернёшься."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "stuck",
+        "translation": "застрявший",
+        "example": "I got stuck on the second question."
+      },
+      {
+        "word": "frustration",
+        "translation": "раздражение, досада",
+        "example": "Take a break when frustration starts growing."
+      },
+      {
+        "word": "switch",
+        "translation": "переключаться",
+        "example": "Walking helps the brain switch modes."
+      },
+      {
+        "word": "brick wall",
+        "translation": "тупик (досл. кирпичная стена)",
+        "example": "My writing hit a brick wall this afternoon."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What do people instinctively do when stuck on a problem?",
+        "promptRu": "Что люди инстинктивно делают, когда застревают на задаче?",
+        "options": [
+          "Go for a walk",
+          "Stare harder at the screen",
+          "Call a neighbor"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What happens to the mind during a short walk?",
+        "promptRu": "Что происходит с мозгом во время короткой прогулки?",
+        "options": [
+          "It shuts down completely",
+          "It shifts into a looser, creative mode",
+          "It only thinks about food"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Where else do great ideas often appear?",
+        "promptRu": "Где ещё часто приходят хорошие идеи?",
+        "options": [
+          "In the shower",
+          "In a traffic jam",
+          "During long tests"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What should you leave behind on this walk?",
+        "promptRu": "Что стоит оставить дома на эту прогулку?",
+        "options": [
+          "Your shoes",
+          "Your headphones",
+          "Your jacket"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How long is the walk recommended in the text?",
+        "promptRu": "Какой длины прогулка рекомендуется в тексте?",
+        "options": [
+          "Two minutes",
+          "Fifteen minutes",
+          "Two hours"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "b1-10",
+    "title": "Why First Drafts Are Supposed to Be Messy",
+    "titleRu": "Почему первые черновики должны быть неряшливыми",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "One of the biggest reasons people postpone writing an email, essay, or report is perfectionism. They want the very first sentence to sound brilliant, so they write five words, delete four, and stare at a blank page for half an hour.",
+        "ru": "Одна из главных причин, почему люди откладывают написание письма, эссе или отчёта, — перфекционизм. Им хочется, чтобы самое первое предложение звучало гениально, поэтому они пишут пять слов, удаляют четыре и полчаса смотрят на пустой лист."
+      },
+      {
+        "en": "Professional writers know a simple secret: writing and editing are two completely different jobs. When you try to do both at the same time, it feels like driving a car with one foot on the gas and the other foot on the brake.",
+        "ru": "Профессиональные авторы знают простой секрет: написание и редактирование — две совершенно разные работы. Когда пытаешься делать их одновременно, это похоже на вождение машины, где одна нога на газу, а другая на тормозе."
+      },
+      {
+        "en": "The only goal of a first draft is to get ideas out of your head and onto the screen, even if the sentences are clumsy or repetitive. You can fix awkward wording, cut extra paragraphs, and polish the tone later—but you cannot edit a blank page.",
+        "ru": "Единственная цель первого черновика — вытащить идеи из головы на экран, даже если предложения выходят неуклюжими или повторяются. Позже можно исправить кривые формулировки, вырезать лишние абзацы и отполировать тон — но пустую страницу отредактировать невозможно."
+      },
+      {
+        "en": "Give yourself permission to write badly for twenty minutes. Once the rough structure is sitting in front of you, the anxiety disappears and improving it becomes almost enjoyable.",
+        "ru": "Разреши себе писать плохо в течение двадцати минут. Как только черновая структура окажется перед глазами, тревога исчезнет, а улучшать текст станет почти приятно."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "postpone",
+        "translation": "откладывать",
+        "example": "Stop postponing that email until Friday."
+      },
+      {
+        "word": "clumsy",
+        "translation": "неуклюжий",
+        "example": "My first sentence sounded clumsy, so I fixed it later."
+      },
+      {
+        "word": "polish",
+        "translation": "отшлифовать, довести до ума",
+        "example": "She spent an hour polishing her presentation."
+      },
+      {
+        "word": "permission",
+        "translation": "разрешение",
+        "example": "Give yourself permission to make mistakes."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What often causes people to stare at a blank page?",
+        "promptRu": "Что часто заставляет людей смотреть на пустой лист?",
+        "options": [
+          "Perfectionism",
+          "Broken keyboards",
+          "Fast typing"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What metaphor describes writing and editing at the same time?",
+        "promptRu": "Какая метафора описывает одновременное написание и редактирование?",
+        "options": [
+          "Swimming against the wind",
+          "One foot on the gas, one on the brake",
+          "Running in the dark"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What is the only goal of a first draft?",
+        "promptRu": "В чём единственная цель первого черновика?",
+        "options": [
+          "Getting ideas onto the screen",
+          "Having zero grammar mistakes",
+          "Using rare vocabulary"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why can't you edit a blank page?",
+        "promptRu": "Почему нельзя отредактировать пустую страницу?",
+        "options": [
+          "There is no text to improve yet",
+          "The editor blocks empty files",
+          "It takes too much paper"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does the author recommend doing for twenty minutes?",
+        "promptRu": "Что автор советует делать двадцать минут?",
+        "options": [
+          "Give yourself permission to write badly",
+          "Memorize a dictionary",
+          "Read ten news articles"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-11",
+    "title": "Renting Instead of Buying",
+    "titleRu": "Аренда вместо покупки",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "In many city apartments, storage closets are packed with expensive items that get used once a year: a power drill, a camping tent, a formal suit, or a bulky carpet cleaner. We buy them because owning feels convenient, yet we forget about the space and money they quietly take up.",
+        "ru": "Во многих городских квартирах шкафы забиты дорогими вещами, которыми пользуются раз в год: дрелью, палаткой, строгим костюмом или громоздким моющим пылесосом. Мы покупаем их, потому что владеть кажется удобным, но забываем о месте и деньгах, которые они незаметно съедают."
+      },
+      {
+        "en": "Over the last decade, local tool libraries and rental platforms have made it much easier to borrow items only when you need them. For a small daily fee, you can pick up a professional drill for the weekend and return it on Monday without worrying about maintenance.",
+        "ru": "За последнее десятилетие местные библиотеки инструментов и сервисы аренды сильно упростили задачу: можно брать вещи только тогда, когда они нужны. За небольшую плату в день можно взять профессиональную дрель на выходные и вернуть в понедельник, не думая об обслуживании."
+      },
+      {
+        "en": "Of course, renting does not make sense for everything. Items you reach for every week—like good shoes, a laptop, or kitchen knives—are still worth owning. The trick is simply asking yourself how many times a year you will realistically use a purchase.",
+        "ru": "Конечно, аренда подходит не для всего. Вещи, к которым ты тянешься каждую неделю — хорошая обувь, ноутбук или кухонные ножи, — по-прежнему стоит покупать. Секрет в том, чтобы просто спросить себя, сколько раз в год ты реально будешь пользоваться покупкой."
+      },
+      {
+        "en": "Owning fewer things often creates a calmer, cleaner home while leaving more cash in your bank account for experiences that actually matter.",
+        "ru": "Меньшее количество вещей часто делает дом спокойнее и чище, оставляя на счету больше денег на впечатления, которые действительно имеют значение."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "bulky",
+        "translation": "громоздкий",
+        "example": "A bulky suitcase is hard to carry on stairs."
+      },
+      {
+        "word": "maintenance",
+        "translation": "обслуживание, уход",
+        "example": "Old cars require regular maintenance."
+      },
+      {
+        "word": "realistically",
+        "translation": "реально, трезво",
+        "example": "How often will you realistically use this machine?"
+      },
+      {
+        "word": "take up",
+        "translation": "занимать (место/время)",
+        "example": "That box takes up half the closet."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Which item is given as an example of something rarely used?",
+        "promptRu": "Какая вещь приведена как пример редко используемой?",
+        "options": [
+          "A toothbrush",
+          "A power drill or camping tent",
+          "A coffee mug"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What benefit do tool libraries offer?",
+        "promptRu": "Какое преимущество дают библиотеки инструментов?",
+        "options": [
+          "Free houses",
+          "Using items without worrying about storage or maintenance",
+          "Lifetime warranties"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Which items are still worth buying?",
+        "promptRu": "Какие вещи всё-таки стоит покупать?",
+        "options": [
+          "Things you use every week",
+          "Things used once every five years",
+          "Broken antiques"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What question helps decide between renting and buying?",
+        "promptRu": "Какой вопрос помогает выбрать между арендой и покупкой?",
+        "options": [
+          "How heavy is the box?",
+          "How many times a year will you realistically use it?",
+          "What color is the brand logo?"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What is one side effect of owning fewer things?",
+        "promptRu": "Какой приятный эффект даёт меньшее количество вещей?",
+        "options": [
+          "A calmer home and more money for experiences",
+          "Zero rent forever",
+          "No need to clean"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-12",
+    "title": "How Good Questions Improve Conversations",
+    "titleRu": "Как хорошие вопросы улучшают разговор",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Most small talk follows a predictable loop: 'What do you do?', 'Where are you from?', and 'How is the weather?'. While these questions are polite and safe, they rarely lead to memorable conversations because people answer them on autopilot.",
+        "ru": "Большинство светских бесед идёт по предсказуемому кругу: «Чем занимаешься?», «Откуда ты?» и «Как погода?». Хотя эти вопросы вежливы и безопасны, они редко приводят к запоминающимся разговорам, потому что люди отвечают на автопилоте."
+      },
+      {
+        "en": "If you want to connect more genuinely, try replacing closed questions—which invite a simple yes or no—with open ones that encourage a short story. Asking 'What has been the best part of your week?' feels far warmer than 'Did you have a good week?'.",
+        "ru": "Если хочется общаться более искренне, попробуй заменять закрытые вопросы (на которые отвечают «да» или «нет») открытыми, которые подталкивают к короткой истории. Спросить «Что было лучшим на этой неделе?» звучит гораздо теплее, чем «Неделя прошла хорошо?»."
+      },
+      {
+        "en": "Equally important is what you do after the other person finishes speaking. Instead of immediately jumping in with your own opinion, ask one simple follow-up question like 'How did you end up choosing that?' or 'What surprised you most?'.",
+        "ru": "Не менее важно, что ты делаешь, когда собеседник заканчивает говорить. Вместо того чтобы сразу вклиниваться со своим мнением, задай один простой уточняющий вопрос вроде «Как ты вообще к этому пришёл?» или «Что удивило больше всего?»."
+      },
+      {
+        "en": "Being a great conversationalist is rarely about being the funniest or smartest person in the room. More often, it is simply about showing real curiosity and listening closely enough to remember the details.",
+        "ru": "Быть отличным собеседником редко означает быть самым смешным или умным в комнате. Чаще всего это просто проявление живого любопытства и умение слушать достаточно внимательно, чтобы запоминать детали."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "predictable",
+        "translation": "предсказуемый",
+        "example": "The movie ending was very predictable."
+      },
+      {
+        "word": "encourage",
+        "translation": "поощрять, подталкивать",
+        "example": "Open questions encourage people to share stories."
+      },
+      {
+        "word": "follow-up",
+        "translation": "уточняющий, последующий",
+        "example": "She asked a smart follow-up question."
+      },
+      {
+        "word": "curiosity",
+        "translation": "любопытство",
+        "example": "Real curiosity makes any conversation better."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why do typical small-talk questions rarely lead to great chats?",
+        "promptRu": "Почему типичные вопросы в светской беседе редко ведут к классному разговору?",
+        "options": [
+          "People answer them on autopilot",
+          "They are considered rude",
+          "Nobody knows the answers"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is better than a closed yes/no question?",
+        "promptRu": "Что лучше закрытого вопроса с ответом «да/нет»?",
+        "options": [
+          "No question at all",
+          "An open question inviting a short story",
+          "A math quiz"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What should you do right after someone finishes speaking?",
+        "promptRu": "Что стоит сделать сразу после того, как собеседник закончил?",
+        "options": [
+          "Change the subject fast",
+          "Ask a simple follow-up question",
+          "Check your phone"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What makes someone a great conversationalist according to the text?",
+        "promptRu": "Что делает человека отличным собеседником согласно тексту?",
+        "options": [
+          "Being the loudest speaker",
+          "Showing real curiosity and listening closely",
+          "Knowing every trivia fact"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Which question is given as a warmer alternative?",
+        "promptRu": "Какой вопрос приведён как более тёплая альтернатива?",
+        "options": [
+          "What has been the best part of your week?",
+          "Did you sleep?",
+          "What time is it?"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-13",
+    "title": "Why Sleep Affects Memory",
+    "titleRu": "Почему сон влияет на память",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Before an important exam or presentation, many students stay up half the night trying to memorize extra facts. Ironically, cutting back on sleep to study longer often destroys the very progress you were working so hard to build.",
+        "ru": "Перед важным экзаменом или презентацией многие студенты не спят пол-ночи, пытаясь зазубрить дополнительные факты. По иронии судьбы, урезать сон ради долгой учёбы часто разрушает тот самый прогресс, над которым ты так усердно работал."
+      },
+      {
+        "en": "Sleep is not just passive rest when the brain turns off. During deep sleep and dreaming cycles, your mind carefully sorts through the day's experiences, deletes useless clutter, and transfers new vocabulary or skills into long-term memory.",
+        "ru": "Сон — это не просто пассивный отдых, когда мозг выключается. Во время глубокого сна и фаз сновидений разум тщательно сортирует дневной опыт, удаляет лишний мусор и переносит новые слова или навыки в долговременную память."
+      },
+      {
+        "en": "Without enough rest, those fragile connections remain weak, making it much harder to recall even simple words the next morning. You may have felt this yourself: everything looks clear at midnight, yet by nine a.m. your mind feels completely blank.",
+        "ru": "Без достаточного отдыха эти хрупкие связи остаются слабыми, из-за чего на следующее утро намного труднее вспомнить даже простые слова. Возможно, ты и сам это чувствовал: в полночь всё кажется понятным, а к девяти утра в голове полная пустота."
+      },
+      {
+        "en": "If you are learning a language, studying for twenty minutes and getting a solid eight hours of sleep will almost always beat cramming for two hours on a tired brain.",
+        "ru": "Если ты учишь язык, позаниматься двадцать минут и крепко поспать восемь часов почти всегда окажется эффективнее, чем зубрить два часа на уставший мозг."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "memorize",
+        "translation": "запоминать, зазубривать",
+        "example": "Try to memorize five phrases before bed."
+      },
+      {
+        "word": "clutter",
+        "translation": "хлам, лишний мусор",
+        "example": "Sleep helps clear mental clutter."
+      },
+      {
+        "word": "fragile",
+        "translation": "хрупкий",
+        "example": "New memories are fragile without good rest."
+      },
+      {
+        "word": "cramming",
+        "translation": "зубрёжка (в последний момент)",
+        "example": "Late-night cramming rarely works."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What ironic mistake do students often make before exams?",
+        "promptRu": "Какую ироничную ошибку часто совершают студенты перед экзаменами?",
+        "options": [
+          "Sleeping too much",
+          "Cutting sleep to study longer",
+          "Forgetting their pens"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What happens during deep sleep cycles?",
+        "promptRu": "Что происходит во время циклов глубокого сна?",
+        "options": [
+          "The brain shuts off completely",
+          "The brain sorts experiences and builds long-term memory",
+          "All memories are deleted"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What happens to new connections without enough rest?",
+        "promptRu": "Что происходит с новыми связями без достаточного отдыха?",
+        "options": [
+          "They remain weak and fragile",
+          "They double in strength",
+          "They turn into dreams"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does the author compare twenty minutes of study + eight hours of sleep against?",
+        "promptRu": "С чем автор сравнивает 20 минут учёбы и 8 часов сна?",
+        "options": [
+          "Two hours of cramming on a tired brain",
+          "One week of vacation",
+          "Listening to music"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How might your mind feel at 9 a.m. after studying at midnight?",
+        "promptRu": "Как может ощущаться голова в 9 утра после ночной зубрёжки?",
+        "options": [
+          "Sharp and fresh",
+          "Completely blank",
+          "Overly excited"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "b1-14",
+    "title": "The Problem with Too Many Choices",
+    "titleRu": "Проблема слишком большого выбора",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "On paper, having endless options sounds like total freedom. Yet anyone who has spent forty minutes scrolling through a streaming app only to turn off the TV without watching a film knows how exhausting too much choice can be.",
+        "ru": "На бумаге бесконечный выбор звучит как абсолютная свобода. Но любой, кто сорок минут листал стриминговое приложение, чтобы в итоге выключить телевизор и ничего не посмотреть, знает, как утомляет избыток вариантов."
+      },
+      {
+        "en": "Researchers call this effect choice overload. When there are thirty types of jam on a shelf or a hundred apps for learning English, our brains spend so much energy comparing tiny differences that making a decision feels stressful.",
+        "ru": "Исследователи называют этот эффект перегрузкой выбором. Когда на полке тридцать видов джема или сто приложений для изучения английского, мозг тратит столько сил на сравнение мелочей, что само решение вызывает стресс."
+      },
+      {
+        "en": "Worse still, even after picking something, we often feel less satisfied because we keep wondering if another option might have been slightly better. A restaurant with a short, well-made menu frequently leaves guests happier than one offering ten pages of dishes.",
+        "ru": "Хуже того, даже сделав выбор, мы часто чувствуем меньше удовлетворения, потому что продолжаем думать, а не был ли другой вариант чуть лучше. Ресторан с коротким продуманным меню часто оставляет гостей более довольными, чем место с десятью страницами блюд."
+      },
+      {
+        "en": "When you feel stuck choosing, set a strict rule: pick three reasonable candidates, give yourself two minutes to decide, and commit without looking back.",
+        "ru": "Когда застреваешь в выборе, введи строгое правило: выбери три разумных варианта, дай себе две минуты на решение и остановись на нём без оглядки."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "overload",
+        "translation": "перегрузка",
+        "example": "Information overload makes decisions harder."
+      },
+      {
+        "word": "satisfied",
+        "translation": "удовлетворённый, довольный",
+        "example": "Are you satisfied with your new phone?"
+      },
+      {
+        "word": "reasonable",
+        "translation": "разумный, подходящий",
+        "example": "That sounds like a reasonable plan."
+      },
+      {
+        "word": "commit",
+        "translation": "остановиться на выборе, посвятить себя",
+        "example": "Pick one method and commit to it for a month."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What everyday example introduces the idea of too much choice?",
+        "promptRu": "Какой бытовой пример вводит идею избыточного выбора?",
+        "options": [
+          "Cooking soup",
+          "Scrolling a streaming app for 40 minutes",
+          "Buying a bus ticket"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What term do researchers use for this effect?",
+        "promptRu": "Какой термин используют исследователи для этого эффекта?",
+        "options": [
+          "Choice overload",
+          "Screen fatigue",
+          "Memory block"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why do people feel less satisfied after picking from many options?",
+        "promptRu": "Почему люди менее довольны после выбора из множества вариантов?",
+        "options": [
+          "They wonder if another option was better",
+          "They always lose money",
+          "They forget what they picked"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What kind of restaurant menu often makes guests happier?",
+        "promptRu": "Какое меню в ресторане часто радует гостей больше?",
+        "options": [
+          "Ten pages of dishes",
+          "A short, well-made menu",
+          "No menu at all"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How much time does the author suggest giving yourself to decide?",
+        "promptRu": "Сколько времени автор советует дать себе на решение?",
+        "options": [
+          "Two minutes",
+          "Two hours",
+          "Two days"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-15",
+    "title": "Learning a Skill in Public",
+    "titleRu": "Осваивать навык на публике",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Most learners prefer to practice in complete privacy until they feel confident. They hesitate to publish a simple blog post, share a drawing, or speak a foreign language out loud because they worry other people will notice their beginner mistakes.",
+        "ru": "Большинство предпочитает тренироваться в полном уединении, пока не появится уверенность. Люди не решаются выложить простой пост в блог, показать рисунок или заговорить вслух на иностранном языке, боясь, что окружающие заметят ошибки новичка."
+      },
+      {
+        "en": "However, hiding your early attempts often slows down progress. When you share small updates publicly—even with a tiny group of friends—you naturally receive helpful feedback, fresh ideas, and gentle encouragement to keep going.",
+        "ru": "Однако прятать первые попытки часто замедляет прогресс. Когда ты открыто делишься небольшими успехами — даже в узком кругу друзей, — ты естественным образом получаешь полезную обратную связь, свежие идеи и мягкую поддержку, чтобы идти дальше."
+      },
+      {
+        "en": "Another unexpected benefit is realizing that almost nobody is judging you as harshly as you judge yourself. In fact, people generally enjoy watching someone learn honestly and improve step by step over time.",
+        "ru": "Ещё один неожиданный плюс — понимание, что почти никто не судит тебя так строго, как ты сам. На самом деле людям обычно нравится наблюдать, как кто-то честно учится и растёт шаг за шагом."
+      },
+      {
+        "en": "You do not need a huge audience. Posting a weekly summary, keeping a shared study log, or showing a draft to one trusted friend is enough to turn a lonely project into a motivating journey.",
+        "ru": "Огромная аудитория не нужна. Выкладывать еженедельное резюме, вести общий дневник учёбы или показывать черновик одному близкому другу вполне достаточно, чтобы превратить одиночный проект в мотивирующий путь."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "hesitate",
+        "translation": "сомневаться, не решаться",
+        "example": "Do not hesitate to ask for help."
+      },
+      {
+        "word": "encouragement",
+        "translation": "поддержка, ободрение",
+        "example": "A little encouragement keeps learners going."
+      },
+      {
+        "word": "harshly",
+        "translation": "сурово, строго",
+        "example": "We often judge ourselves too harshly."
+      },
+      {
+        "word": "trusted",
+        "translation": "проверенный, доверенный",
+        "example": "Ask a trusted friend to read your draft."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why do beginners prefer practicing in privacy?",
+        "promptRu": "Почему новички предпочитают тренироваться наедине?",
+        "options": [
+          "They worry others will notice mistakes",
+          "Public spaces are too loud",
+          "It costs too much"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What do you gain by sharing small updates?",
+        "promptRu": "Что получаешь, делясь небольшими обновлениями?",
+        "options": [
+          "Feedback, ideas, and encouragement",
+          "Instant perfection",
+          "Guaranteed fame"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What unexpected realization do learners often have?",
+        "promptRu": "Какое неожиданное осознание часто приходит к ученикам?",
+        "options": [
+          "Nobody judges them as harshly as they judge themselves",
+          "Everyone is an expert",
+          "Mistakes are illegal"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Do you need a huge audience for this approach?",
+        "promptRu": "Нужна ли огромная аудитория для этого подхода?",
+        "options": [
+          "Yes, at least 10,000 people",
+          "No, even one trusted friend is enough",
+          "Only paid followers work"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What can turn a lonely project into a motivating journey?",
+        "promptRu": "Что превращает одиночный проект в мотивирующий путь?",
+        "options": [
+          "Keeping a shared study log or weekly summary",
+          "Buying a second laptop",
+          "Waiting five years"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-16",
+    "title": "Coffee Breaks That Actually Refresh You",
+    "titleRu": "Кофе-брейки, которые реально перезагружают",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Most office workers take short breaks every couple of hours, yet they spend the entire ten minutes scrolling through social media or reading work emails on their phone. When they return to their desk, their eyes feel tired and their minds are even busier than before.",
+        "ru": "Большинство офисных сотрудников делают короткие перерывы каждые пару часов, но все десять минут листают соцсети или читают рабочую почту в телефоне. Возвращаясь за стол, они чувствуют усталость в глазах, а в голове шумит ещё сильнее."
+      },
+      {
+        "en": "A real break gives your brain a rest from screens and incoming information. Standing up to stretch, drinking a glass of water by the window, or chatting casually with a colleague lets your eyes relax and lowers mental tension.",
+        "ru": "Настоящий перерыв даёт мозгу отдохнуть от экранов и потока информации. Встать и потянуться, выпить стакан воды у окна или непринуждённо поболтать с коллегой помогает глазам расслабиться и снимает умственное напряжение."
+      },
+      {
+        "en": "Timing matters as well. Waiting until you are completely exhausted makes recovery much slower. Taking a five-minute pause while you still have energy helps keep your concentration steady throughout the entire afternoon.",
+        "ru": "Время тоже важно. Ждать полного истощения сильно замедляет восстановление. Короткая пятиминутная пауза, пока силы ещё есть, помогает удерживать стабильную концентрацию весь день."
+      },
+      {
+        "en": "Think of breaks not as wasted time, but as small pit stops that keep you running smoothly. Even a quick look at distant trees outside can noticeably calm an overworked mind.",
+        "ru": "Думай о перерывах не как о потерянном времени, а как о коротких пит-стопах, которые помогают двигаться ровно. Даже быстрый взгляд на далёкие деревья за окном заметно успокаивает перегруженный ум."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "incoming",
+        "translation": "входящий, поступающий",
+        "example": "Mute incoming messages during deep work."
+      },
+      {
+        "word": "tension",
+        "translation": "напряжение",
+        "example": "Stretching helps release tension in your shoulders."
+      },
+      {
+        "word": "steady",
+        "translation": "ровный, стабильный",
+        "example": "Short pauses keep your focus steady."
+      },
+      {
+        "word": "overworked",
+        "translation": "переутомлённый, перегруженный",
+        "example": "An overworked mind needs quiet time."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why don't typical phone breaks refresh workers?",
+        "promptRu": "Почему обычные перерывы с телефоном не освежают?",
+        "options": [
+          "They keep eyes tired and minds busy",
+          "Phones run out of battery",
+          "Break rooms are too cold"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Which activity counts as a real break?",
+        "promptRu": "Какое занятие считается настоящим перерывом?",
+        "options": [
+          "Reading work emails",
+          "Stretching or drinking water by the window",
+          "Scrolling short videos"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "When is the best time to take a short pause?",
+        "promptRu": "Когда лучше всего делать короткую паузу?",
+        "options": [
+          "While you still have energy",
+          "Only after midnight",
+          "When you are totally exhausted"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What metaphor describes good breaks?",
+        "promptRu": "Какая метафора описывает хорошие перерывы?",
+        "options": [
+          "Small pit stops",
+          "Heavy anchors",
+          "Closed doors"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What simple visual action can calm an overworked mind?",
+        "promptRu": "Какое простое действие для глаз успокаивает ум?",
+        "options": [
+          "Looking at distant trees outside",
+          "Turning up screen brightness",
+          "Reading tiny footnotes"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-17",
+    "title": "Why We Remember Stories Better Than Facts",
+    "titleRu": "Почему мы запоминаем истории лучше фактов",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Think back to the last presentation or lesson you attended. Chances are you have forgotten most of the percentages and bullet points on the slides, yet you can still clearly recall the short personal story the speaker shared at the beginning.",
+        "ru": "Вспомни последнюю презентацию или урок, на котором ты был. Скорее всего, ты уже забыл большинство процентов и списков на слайдах, но всё ещё чётко помнишь короткую личную историю, которую спикер рассказал в начале."
+      },
+      {
+        "en": "For thousands of years before books existed, humans passed knowledge from one generation to the next through storytelling. As a result, our brains are naturally wired to connect events, emotions, and characters much more easily than dry lists of data.",
+        "ru": "Тысячи лет до появления книг люди передавали знания из поколения в поколение через истории. В результате наш мозг от природы настроен связывать события, эмоции и персонажей гораздо легче, чем сухие списки данных."
+      },
+      {
+        "en": "A good story creates a clear picture in your mind and links new ideas to feelings you have already experienced. That emotional hook acts like glue, holding the lesson in place long after the meeting ends.",
+        "ru": "Хорошая история создаёт чёткую картинку в голове и связывает новые идеи с чувствами, которые ты уже переживал. Этот эмоциональный крючок работает как клей, удерживая урок в памяти ещё долго после окончания встречи."
+      },
+      {
+        "en": "That is why language learners benefit so much from reading short stories and dialogues. Seeing a word inside a memorable situation teaches you both its meaning and its natural tone far faster than a plain vocabulary table.",
+        "ru": "Вот почему тем, кто учит язык, так полезно читать короткие рассказы и диалоги. Увидеть слово внутри запоминающейся ситуации учит и его значению, и естественному тону гораздо быстрее, чем простая таблица слов."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "recall",
+        "translation": "вспоминать, припоминать",
+        "example": "I can clearly recall that funny story."
+      },
+      {
+        "word": "wired",
+        "translation": "устроенный, «запрограммированный»",
+        "example": "Our brains are wired for storytelling."
+      },
+      {
+        "word": "glue",
+        "translation": "клей",
+        "example": "Emotion acts like glue for memory."
+      },
+      {
+        "word": "tone",
+        "translation": "тон, оттенок речи",
+        "example": "Pay attention to the tone of each phrase."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What do people usually remember from a presentation?",
+        "promptRu": "Что люди обычно запоминают с презентации?",
+        "options": [
+          "Every percentage on the slides",
+          "A short personal story",
+          "The font size"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How did humans share knowledge before books?",
+        "promptRu": "Как люди передавали знания до появления книг?",
+        "options": [
+          "Through storytelling",
+          "Through spreadsheets",
+          "Through email"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What acts like glue in memory?",
+        "promptRu": "Что работает как клей для памяти?",
+        "options": [
+          "Emotional hooks",
+          "Small fonts",
+          "Loud alarms"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why should language learners read short stories?",
+        "promptRu": "Зачем изучающим язык читать короткие истории?",
+        "options": [
+          "They teach meaning and tone in context",
+          "They contain zero grammar",
+          "They replace sleeping"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is harder for the brain to retain than stories?",
+        "promptRu": "Что мозгу сложнее удержать в памяти, чем истории?",
+        "options": [
+          "Dry lists of data",
+          "Funny jokes",
+          "Personal events"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-18",
+    "title": "Minimalist Workspaces",
+    "titleRu": "Минималистичное рабочее место",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Walking up to a desk covered in old receipts, tangled cables, and half-empty coffee mugs subtly drains your energy before you even open your laptop. Even when you are not actively looking at the mess, your eyes still register every object sitting in your field of view.",
+        "ru": "Подходя к столу, заваленному старыми чеками, запутанными кабелями и недопитыми кружками, ты незаметно теряешь энергию ещё до того, как открыл ноутбук. Даже если ты не смотришь на бардак специально, глаза всё равно фиксируют каждый предмет в поле зрения."
+      },
+      {
+        "en": "A minimalist workspace is not about owning expensive white furniture or living in an empty room. It simply means keeping only the tools you actually need for today's work within reach and storing everything else out of sight.",
+        "ru": "Минималистичное рабочее место — это не про дорогую белую мебель или жизнь в пустой комнате. Оно просто означает держать под рукой только те инструменты, которые реально нужны для сегодняшней работы, а всё остальное убирать с глаз."
+      },
+      {
+        "en": "Spend two minutes every Friday evening resetting your desk. Throw away scrap paper, coil up loose chargers, and return borrowed books to the shelf. That tiny ritual turns Monday morning into a clean fresh start instead of a frustrating chore.",
+        "ru": "Трать две минуты каждую пятницу вечером, чтобы привести стол в порядок. Выброси лишние бумажки, сверни свободные зарядки и верни книги на полку. Этот крошечный ритуал превращает утро понедельника в чистый свежий старт вместо раздражающей рутины."
+      },
+      {
+        "en": "When the space around you feels calm and organized, it becomes noticeably easier to focus on the single task that deserves your attention.",
+        "ru": "Когда пространство вокруг кажется спокойным и организованным, заметно легче сосредоточиться на одной задаче, которая заслуживает твоего внимания."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "tangled",
+        "translation": "запутанный",
+        "example": "My bag was full of tangled cables."
+      },
+      {
+        "word": "subtly",
+        "translation": "незаметно, тонко",
+        "example": "Clutter subtly affects your mood."
+      },
+      {
+        "word": "within reach",
+        "translation": "под рукой, в пределах досягаемости",
+        "example": "Keep only today's notebook within reach."
+      },
+      {
+        "word": "ritual",
+        "translation": "ритуал, привычный порядок",
+        "example": "A two-minute reset is a great Friday ritual."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How does a messy desk affect you?",
+        "promptRu": "Как захламлённый стол влияет на человека?",
+        "options": [
+          "It subtly drains energy before you start",
+          "It boosts typing speed",
+          "It prevents eye strain"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is a minimalist workspace really about?",
+        "promptRu": "О чём на самом деле минималистичное рабочее место?",
+        "options": [
+          "Expensive white furniture",
+          "Keeping only today's essential tools within reach",
+          "Having no chair"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "When does the author suggest resetting your desk?",
+        "promptRu": "Когда автор советует приводить стол в порядок?",
+        "options": [
+          "Every Friday evening",
+          "Once a year",
+          "Never"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How long should that reset take?",
+        "promptRu": "Сколько должен занимать этот ритуал?",
+        "options": [
+          "Two minutes",
+          "Two hours",
+          "Half a day"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does a calm space make easier?",
+        "promptRu": "Что облегчает спокойное пространство вокруг?",
+        "options": [
+          "Focusing on one task",
+          "Opening fifty tabs",
+          "Sleeping during work"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "b1-19",
+    "title": "The Myth of Overnight Success",
+    "titleRu": "Миф о мгновенном успехе",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Whenever an app goes viral, a musician tops the charts, or an athlete wins a gold medal, headlines often make it sound like success happened overnight. We see the bright final moment without witnessing the years of quiet effort hidden behind the curtain.",
+        "ru": "Каждый раз, когда приложение становится вирусным, музыкант возглавляет чарты или спортсмен берёт золото, заголовки часто подают это так, будто успех случился за одну ночь. Мы видим яркий финал, не наблюдая за годами тихого труда, скрытыми за кулисами."
+      },
+      {
+        "en": "In reality, almost every impressive achievement grows out of hundreds of unglamorous days: rejected drafts, buggy prototypes, empty rooms, and boring repetition. People keep showing up long before anyone claps for their work.",
+        "ru": "На самом деле почти каждое впечатляющее достижение вырастает из сотен неброских дней: отклонённых черновиков, сырых прототипов, пустых залов и скучных повторений. Люди продолжают работать задолго до того, как кто-то начинает им аплодировать."
+      },
+      {
+        "en": "Believing in the myth of overnight success can easily discourage beginners. If you compare your very first month of learning a language or coding with someone else's fifth year, it is easy to assume you simply lack talent.",
+        "ru": "Вера в миф о мгновенном успехе легко отбивает желание у новичков. Если сравнивать свой первый месяц в языке или программировании с чьим-то пятым годом, легко решить, что у тебя просто нет таланта."
+      },
+      {
+        "en": "A healthier mindset is to focus on your own steady trajectory. Progress rarely happens in one dramatic leap; more often, it arrives quietly through patience and consistent practice.",
+        "ru": "Более здоровый настрой — фокусироваться на собственной ровной траектории. Прогресс редко происходит одним резким скачком; чаще всего он приходит тихо — через терпение и регулярную практику."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "witness",
+        "translation": "наблюдать, быть свидетелем",
+        "example": "We rarely witness the years of quiet practice."
+      },
+      {
+        "word": "unglamorous",
+        "translation": "неброский, будничный",
+        "example": "Most real work is unglamorous repetition."
+      },
+      {
+        "word": "discourage",
+        "translation": "обескураживать, отбивать охоту",
+        "example": "Unfair comparisons discourage beginners."
+      },
+      {
+        "word": "consistent",
+        "translation": "последовательный, регулярный",
+        "example": "Consistent practice beats random bursts of effort."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What do headlines often hide about big achievements?",
+        "promptRu": "Что заголовки часто скрывают о больших достижениях?",
+        "options": [
+          "Years of quiet effort behind the scenes",
+          "The winner's name",
+          "The year it happened"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Which phrase describes the daily reality of growth?",
+        "promptRu": "Какая фраза описывает будничную реальность роста?",
+        "options": [
+          "Unglamorous days and repetition",
+          "Instant luck every morning",
+          "Working once a month"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why does comparing yourself to experts discourage beginners?",
+        "promptRu": "Почему сравнение с профи отбивает желание у новичков?",
+        "options": [
+          "You compare month one to someone's year five",
+          "Experts never make mistakes",
+          "Beginners cannot read"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What should you focus on instead?",
+        "promptRu": "На чём стоит сосредоточиться вместо этого?",
+        "options": [
+          "Your own steady trajectory",
+          "Viral headlines",
+          "Winning immediately"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does progress usually arrive?",
+        "promptRu": "Как обычно приходит прогресс?",
+        "options": [
+          "In one dramatic leap",
+          "Quietly through patience and consistent practice",
+          "By waiting for inspiration"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "b1-20",
+    "title": "Writing Down Three Good Things",
+    "titleRu": "Записывать три хорошие вещи",
+    "readTime": "4 min",
+    "paragraphs": [
+      {
+        "en": "Our brains are naturally built to notice problems faster than pleasant moments. Evolution trained us to scan for danger, which is why you can have ten polite interactions during the day and still spend the entire evening thinking about one rude comment.",
+        "ru": "Наш мозг от природы устроен так, чтобы замечать проблемы быстрее, чем приятные моменты. Эволюция научила нас выискивать опасность, поэтому можно десять раз вежливо пообщаться за день, а весь вечер всё равно думать об одном грубом комментарии."
+      },
+      {
+        "en": "To gently balance that habit, psychologists often recommend a quick evening exercise: write down three good things that happened today, no matter how ordinary they seem. It could be a warm cup of tea, a helpful message from a friend, or finally finishing a stubborn task.",
+        "ru": "Чтобы мягко уравновесить эту привычку, психологи часто советуют простое вечернее упражнение: запиши три хорошие вещи, которые случились сегодня, какими бы обычными они ни казались. Это может быть тёплая чашка чая, приятное сообщение от друга или наконец-то закрытая упрямая задача."
+      },
+      {
+        "en": "The secret is not forcing fake positivity or pretending bad days do not exist. Instead, it trains your attention to notice the smaller, positive details that usually pass by without getting any credit.",
+        "ru": "Секрет не в том, чтобы выдавливать наигранный позитив или притворяться, что плохих дней не бывает. Это просто тренирует внимание замечать маленькие приятные детали, которые обычно проходят мимо без всякой оценки."
+      },
+      {
+        "en": "It takes less than two minutes before bed and costs nothing. After a few weeks, many people report falling asleep more calmly because their minds end the day with gratitude rather than an endless worry list.",
+        "ru": "Это занимает меньше двух минут перед сном и ничего не стоит. Через несколько недель многие отмечают, что засыпают спокойнее, потому что завершают день благодарностью, а не бесконечным списком тревог."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "scan",
+        "translation": "выискивать, сканировать",
+        "example": "Our minds constantly scan for problems."
+      },
+      {
+        "word": "stubborn",
+        "translation": "упрямый (о задаче/проблеме)",
+        "example": "I finally fixed a stubborn bug today."
+      },
+      {
+        "word": "credit",
+        "translation": "заслуженное внимание, оценка",
+        "example": "Small wins deserve more credit."
+      },
+      {
+        "word": "gratitude",
+        "translation": "благодарность",
+        "example": "Ending the day with gratitude helps you relax."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why do our brains remember rude comments longer than polite ones?",
+        "promptRu": "Почему мозг помнит грубость дольше, чем вежливость?",
+        "options": [
+          "Evolution trained us to scan for problems",
+          "Rude words are always louder",
+          "Polite words have fewer letters"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is the recommended evening exercise?",
+        "promptRu": "Какое вечернее упражнение рекомендуется?",
+        "options": [
+          "Write down three good things from today",
+          "List every mistake you made",
+          "Check tomorrow's emails"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Does the exercise ask you to ignore bad days?",
+        "promptRu": "Требует ли упражнение игнорировать плохие дни?",
+        "options": [
+          "Yes, pretend they never happen",
+          "No, it just trains attention to notice small positives",
+          "Only on weekends"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How long does the exercise take?",
+        "promptRu": "Сколько времени занимает упражнение?",
+        "options": [
+          "Less than two minutes",
+          "Twenty minutes",
+          "An hour"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What benefit do many people report after a few weeks?",
+        "promptRu": "Какую пользу отмечают многие через несколько недель?",
+        "options": [
+          "Falling asleep more calmly",
+          "Never waking up early",
+          "Zero stress at work forever"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]
