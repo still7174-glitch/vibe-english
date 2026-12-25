@@ -1,5 +1,4 @@
-
- import extraVocab from './vocabExtra.json';
+import extraVocab from './vocabExtra.json';
 
 const makeCard = (level, index, word, pos, transcription, translation, example, exampleTranslation, topic) => ({
   id: `vocab-${level.toLowerCase()}-${String(index).padStart(3, '0')}`,
@@ -146,7 +145,8 @@ export const STARTER_VOCAB_BY_LEVEL = {
     makeCard('B2', 29, 'streamline', 'verb', '/ˈstriːm.laɪn/', 'упрощать, оптимизировать процесс', 'Streamline the review loop.', 'Оптимизируй цикл повторения.', 'ux'),
     makeCard('B2', 30, 'robust', 'adjective', '/rəʊˈbʌst/', 'надёжный, отказоустойчивый', 'Static packs make the app robust.', 'Статические паки делают приложение надёжным.', 'architecture'),
   ],
-C1: [
+
+  C1: [
     makeCard('C1', 1, 'ubiquitous', 'adjective', '/juːˈbɪk.wɪ.təs/', 'вездесущий, повсеместный', 'Cloud backups are now ubiquitous.', 'Облачные бэкапы теперь повсеместны.', 'tech'),
     makeCard('C1', 2, 'pragmatic', 'adjective', '/præɡˈmæt.ɪk/', 'прагматичный, практичный', 'We took a pragmatic approach to MVP.', 'Мы выбрали прагматичный подход к MVP.', 'strategy'),
     makeCard('C1', 3, 'tenuous', 'adjective', '/ˈten.ju.əs/', 'слабый, шаткий, притянутый', 'The link between the two bugs is tenuous.', 'Связь между этими двумя багами шаткая.', 'analysis'),
@@ -183,7 +183,10 @@ C1: [
 export const FLAT_STARTER_VOCAB = Object.values(STARTER_VOCAB_BY_LEVEL).flat();
 
 export function getVocabByLevel(level = 'B1') {
- 
+  const normalized = String(level || 'B1').trim().toUpperCase();
+  return STARTER_VOCAB_BY_LEVEL[normalized] || STARTER_VOCAB_BY_LEVEL.B1;
+}
+
 export function getAllVocabWithExtra() {
   const byId = new Map();
   for (const item of FLAT_STARTER_VOCAB) {
@@ -193,6 +196,4 @@ export function getAllVocabWithExtra() {
     if (item?.id && !byId.has(item.id)) byId.set(item.id, item);
   }
   return Array.from(byId.values());
-}
-  return STARTER_VOCAB_BY_LEVEL[level] || STARTER_VOCAB_BY_LEVEL.B1;
 }
