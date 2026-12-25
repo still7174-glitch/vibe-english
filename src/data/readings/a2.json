@@ -1,0 +1,1782 @@
+[
+  {
+    "id": "a2-01",
+    "title": "Missing the Early Train",
+    "titleRu": "Опоздание на утренний поезд",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Liam woke up on time, drank his coffee, and packed his bag for an important meeting in the city center. Just as he closed the front door, he noticed dark clouds in the sky.",
+        "ru": "Лиам проснулся вовремя, выпил кофе и собрал сумку на важную встречу в центре города. Как только он закрыл входную дверь, он заметил тёмные тучи на небе."
+      },
+      {
+        "en": "He ran back inside to grab his umbrella from the hallway. That small decision took only three minutes, but when he arrived at the station, the 8:15 train was already leaving the platform.",
+        "ru": "Он побежал обратно, чтобы забрать зонт из прихожей. Это маленькое решение заняло всего три минуты, но когда он пришёл на станцию, поезд в 8:15 уже отъезжал от платформы."
+      },
+      {
+        "en": "Instead of panicking, Liam checked his phone and saw a bus arriving in five minutes. During the ride, he sat near the back and reviewed his notes so he could still arrive calm and prepared.",
+        "ru": "Вместо паники Лиам проверил телефон и увидел, что автобус приедет через пять минут. Во время поездки он сел в конце салона и повторил свои заметки, чтобы всё равно приехать спокойным и подготовленным."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "instead of",
+        "translation": "вместо",
+        "example": "He took the bus instead of waiting for the next train."
+      },
+      {
+        "word": "review",
+        "translation": "повторять, проверять",
+        "example": "I always review my notes before a meeting."
+      },
+      {
+        "word": "prepared",
+        "translation": "подготовленный",
+        "example": "She felt calm and prepared for the presentation."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did Liam run back inside his house?",
+        "promptRu": "Почему Лиам побежал обратно домой?",
+        "options": [
+          "He forgot his phone",
+          "He wanted his umbrella",
+          "He lost his keys"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What time was the train he missed?",
+        "promptRu": "На какой поезд он опоздал?",
+        "options": [
+          "8:05",
+          "8:15",
+          "8:50"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How long did Liam wait for the bus?",
+        "promptRu": "Сколько Лиам ждал автобус?",
+        "options": [
+          "Two minutes",
+          "Five minutes",
+          "Ten minutes"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What did he do during the bus ride?",
+        "promptRu": "Что он делал во время поездки на автобусе?",
+        "options": [
+          "He slept",
+          "He reviewed his notes",
+          "He called a friend"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How did Liam feel about the delay?",
+        "promptRu": "Как Лиам отреагировал на опоздание?",
+        "options": [
+          "He panicked",
+          "He stayed calm",
+          "He went back home"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-02",
+    "title": "A Surprise Dinner Plan",
+    "titleRu": "Неожиданный план на ужин",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "On Thursday evening, Hannah planned to stay at home and watch a film after a long week at work. However, around six o'clock, her old college friend Maya sent her a message asking if she was free.",
+        "ru": "В четверг вечером Ханна планировала остаться дома и посмотреть фильм после долгой рабочей недели. Однако около шести часов её старая подруга по колледжу Майя написала и спросила, свободна ли она."
+      },
+      {
+        "en": "Maya was only in town for one night before flying to Lisbon. Hannah quickly changed her clothes and took the metro to a small Italian restaurant near the river.",
+        "ru": "Майя была в городе всего на одну ночь перед вылетом в Лиссабон. Ханна быстро переоделась и поехала на метро в маленький итальянский ресторан у реки."
+      },
+      {
+        "en": "They ordered pasta and talked for almost three hours about their jobs, families, and travel plans. When Hannah got home, she was tired, but she was very glad she did not stay on the sofa.",
+        "ru": "Они заказали пасту и проговорили почти три часа о работе, семьях и планах на путешествия. Когда Ханна вернулась домой, она устала, но была очень рада, что не осталась на диване."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "however",
+        "translation": "однако",
+        "example": "I wanted to rest; however, my friend called."
+      },
+      {
+        "word": "almost",
+        "translation": "почти",
+        "example": "We talked for almost three hours."
+      },
+      {
+        "word": "glad",
+        "translation": "рад, доволен",
+        "example": "I am glad you came tonight."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did Hannah originally plan to do on Thursday?",
+        "promptRu": "Что Ханна изначально планировала делать в четверг?",
+        "options": [
+          "Go to the gym",
+          "Stay home and watch a film",
+          "Visit her parents"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Where was Maya flying the next day?",
+        "promptRu": "Куда Майя улетала на следующий день?",
+        "options": [
+          "To Lisbon",
+          "To London",
+          "To Paris"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How did Hannah get to the restaurant?",
+        "promptRu": "Как Ханна добралась до ресторана?",
+        "options": [
+          "By taxi",
+          "By metro",
+          "On foot"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How long did they talk at dinner?",
+        "promptRu": "Как долго они разговаривали за ужином?",
+        "options": [
+          "About one hour",
+          "Almost three hours",
+          "Twenty minutes"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How did Hannah feel when she got home?",
+        "promptRu": "Как Ханна себя чувствовала, когда пришла домой?",
+        "options": [
+          "Angry and cold",
+          "Tired but glad",
+          "Bored"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-03",
+    "title": "Learning to Ride a Bike Again",
+    "titleRu": "Снова учусь кататься на велосипеде",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Daniel last rode a bicycle when he was ten years old. Last spring, he moved to a city with many flat streets and safe bike lanes, so he decided to buy a used bike from a local shop.",
+        "ru": "В последний раз Дэниел катался на велосипеде, когда ему было десять лет. Прошлой весной он переехал в город с ровными улицами и безопасными велодорожками, поэтому решил купить подержанный велосипед в местном магазине."
+      },
+      {
+        "en": "On his first Saturday, he felt nervous and wobbled a lot in an empty parking lot. After twenty minutes, his balance came back and he slowly rode around the neighborhood park.",
+        "ru": "В первую субботу он нервничал и сильно вилял на пустой парковке. Через двадцать минут равновесие вернулось, и он медленно проехался по соседнему парку."
+      },
+      {
+        "en": "Now Daniel rides to work three times a week. It saves him money on bus tickets and helps him wake up faster in the morning.",
+        "ru": "Теперь Дэниел ездит на работу на велосипеде три раза в неделю. Это экономит деньги на билетах на автобус и помогает быстрее проснуться утром."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "lane",
+        "translation": "полоса, дорожка",
+        "example": "Always stay in the bike lane."
+      },
+      {
+        "word": "used",
+        "translation": "подержанный",
+        "example": "He bought a used bicycle online."
+      },
+      {
+        "word": "balance",
+        "translation": "равновесие",
+        "example": "It took a few minutes to find my balance."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When did Daniel last ride a bike before moving?",
+        "promptRu": "Когда Дэниел последний раз катался до переезда?",
+        "options": [
+          "At age ten",
+          "Last year",
+          "In college"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Where did he buy the bike?",
+        "promptRu": "Где он купил велосипед?",
+        "options": [
+          "At a big mall",
+          "From a local shop",
+          "From his brother"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Where did he practice on his first Saturday?",
+        "promptRu": "Где он тренировался в первую субботу?",
+        "options": [
+          "On a busy road",
+          "In an empty parking lot",
+          "Near the river"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How often does Daniel ride to work now?",
+        "promptRu": "Как часто Дэниел теперь ездит на работу на велосипеде?",
+        "options": [
+          "Every day",
+          "Three times a week",
+          "Once a month"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What is one benefit of cycling for Daniel?",
+        "promptRu": "В чём один из плюсов велосипеда для Дэниела?",
+        "options": [
+          "He saves money on bus tickets",
+          "He sleeps later",
+          "He works fewer hours"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "a2-04",
+    "title": "The Broken Coffee Machine",
+    "titleRu": "Сломанная кофемашина",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Every Monday morning in our small office starts the same way: people arrive, turn on their computers, and walk straight to the coffee machine. Last week, however, the machine made a loud noise and stopped working.",
+        "ru": "Каждое утро понедельника в нашем небольшом офисе начинается одинаково: люди приходят, включают компьютеры и сразу идут к кофемашине. Однако на прошлой неделе машина издала громкий звук и перестала работать."
+      },
+      {
+        "en": "Everyone looked disappointed because the nearest café was a ten-minute walk away. Our manager called the repair service, and they promised to send a technician on Wednesday.",
+        "ru": "Все выглядели расстроенными, потому что ближайшее кафе было в десяти минутах ходьбы. Наш менеджер позвонил в ремонт, и там пообещали прислать мастера в среду."
+      },
+      {
+        "en": "For two days, we drank green tea and took turns bringing thermoses from home. Surprisingly, the office felt quieter and more relaxed without the usual rush around the machine.",
+        "ru": "Два дня мы пили зелёный чай и по очереди приносили термосы из дома. Удивительно, но в офисе стало тише и спокойнее без обычной суеты вокруг машины."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "disappointed",
+        "translation": "разочарованный, расстроенный",
+        "example": "We were disappointed by the news."
+      },
+      {
+        "word": "repair",
+        "translation": "ремонт",
+        "example": "The repair took two days."
+      },
+      {
+        "word": "take turns",
+        "translation": "делать по очереди",
+        "example": "We take turns making tea."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When did the coffee machine break?",
+        "promptRu": "Когда сломалась кофемашина?",
+        "options": [
+          "Last week",
+          "Yesterday night",
+          "Two months ago"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How far away was the nearest café?",
+        "promptRu": "Как далеко было ближайшее кафе?",
+        "options": [
+          "Two minutes",
+          "Ten minutes on foot",
+          "Across the street"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "When did the repair service promise to send someone?",
+        "promptRu": "Когда сервис пообещал прислать мастера?",
+        "options": [
+          "On Tuesday",
+          "On Wednesday",
+          "On Friday"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What did the team drink for two days?",
+        "promptRu": "Что команда пила два дня?",
+        "options": [
+          "Cold water only",
+          "Green tea and coffee from thermoses",
+          "Hot chocolate"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What surprised the narrator?",
+        "promptRu": "Что удивило автора?",
+        "options": [
+          "The tea was expensive",
+          "The office felt quieter and more relaxed",
+          "Nobody came to work"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-05",
+    "title": "A Rainy Day at the Museum",
+    "titleRu": "Дождливый день в музее",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Claire and her younger brother Tom planned to spend Saturday hiking in the hills outside town. When they woke up, heavy rain was hitting the windows and the forecast showed storms all day.",
+        "ru": "Клэр и её младший брат Том планировали провести субботу в походе по холмам за городом. Когда они проснулись, сильный дождь бил в окна, а прогноз обещал грозы весь день."
+      },
+      {
+        "en": "They changed their plan and visited the city history museum instead. Neither of them had been there since middle school, and they were surprised to see a new exhibition about ancient maps.",
+        "ru": "Они изменили план и вместо этого пошли в городской исторический музей. Никто из них не был там со средней школы, и они удивились новой выставке о древних картах."
+      },
+      {
+        "en": "After two hours of walking through the galleries, they stopped at the museum café for hot chocolate. By the time they went outside, the sky was clear again.",
+        "ru": "После двух часов прогулки по залам они зашли в музейное кафе за горячим шоколадом. К тому времени, как они вышли на улицу, небо снова прояснилось."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "forecast",
+        "translation": "прогноз погоды",
+        "example": "Check the weather forecast before you leave."
+      },
+      {
+        "word": "exhibition",
+        "translation": "выставка",
+        "example": "There is a new art exhibition downtown."
+      },
+      {
+        "word": "ancient",
+        "translation": "древний",
+        "example": "They studied ancient maps."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What was the original Saturday plan?",
+        "promptRu": "Каким был изначальный план на субботу?",
+        "options": [
+          "Hiking in the hills",
+          "Going to the beach",
+          "Shopping at the mall"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why did they change their plan?",
+        "promptRu": "Почему они изменили план?",
+        "options": [
+          "Tom was sick",
+          "Heavy rain and storms",
+          "The bus was broken"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What new exhibition did they see?",
+        "promptRu": "Какую новую выставку они увидели?",
+        "options": [
+          "Modern cars",
+          "Ancient maps",
+          "Space rockets"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How long did they walk through the museum?",
+        "promptRu": "Сколько времени они гуляли по музею?",
+        "options": [
+          "One hour",
+          "Two hours",
+          "Four hours"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What was the weather like when they left?",
+        "promptRu": "Какая была погода, когда они вышли?",
+        "options": [
+          "Still storming",
+          "Snowing",
+          "The sky was clear"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "id": "a2-06",
+    "title": "Booking the Wrong Hotel Date",
+    "titleRu": "Бронь отеля не на ту дату",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Two days before his trip to Prague, Martin opened his email to print his hotel confirmation. Suddenly, his heart dropped when he saw the check-in date: it was for the following month, not this Friday.",
+        "ru": "За два дня до поездки в Прагу Мартин открыл почту, чтобы распечатать подтверждение отеля. Внезапно у него ёкнуло сердце, когда он увидел дату заезда: она была на следующий месяц, а не на эту пятницу."
+      },
+      {
+        "en": "He immediately called the hotel reception and explained the mistake. Fortunately, the receptionist was friendly and checked their system for empty rooms.",
+        "ru": "Он сразу позвонил на ресепшн отеля и объяснил ошибку. К счастью, администратор оказалась дружелюбной и проверила систему на наличие свободных номеров."
+      },
+      {
+        "en": "They moved his booking to the correct weekend with no extra fee. Since that day, Martin always checks his travel dates twice before clicking the pay button.",
+        "ru": "Его бронь перенесли на нужные выходные без доплаты. С того дня Мартин всегда проверяет даты поездок дважды перед тем, как нажать кнопку оплаты."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "confirmation",
+        "translation": "подтверждение",
+        "example": "I received the booking confirmation by email."
+      },
+      {
+        "word": "fortunately",
+        "translation": "к счастью",
+        "example": "Fortunately, they had one room left."
+      },
+      {
+        "word": "extra fee",
+        "translation": "дополнительная плата",
+        "example": "They changed the date with no extra fee."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Where was Martin traveling?",
+        "promptRu": "Куда ехал Мартин?",
+        "options": [
+          "To Prague",
+          "To Vienna",
+          "To Rome"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What mistake did he notice?",
+        "promptRu": "Какую ошибку он заметил?",
+        "options": [
+          "Wrong city",
+          "Wrong check-in month",
+          "Wrong room size"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Who did Martin call?",
+        "promptRu": "Кому позвонил Мартин?",
+        "options": [
+          "His boss",
+          "The hotel reception",
+          "The airline"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How much extra money did he pay?",
+        "promptRu": "Сколько он доплатил?",
+        "options": [
+          "50 euros",
+          "20 euros",
+          "Nothing (no extra fee)"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "prompt": "What habit did Martin learn from this?",
+        "promptRu": "Какую привычку усвоил Мартин?",
+        "options": [
+          "Always check travel dates twice",
+          "Never travel in winter",
+          "Only stay with friends"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "a2-07",
+    "title": "Cooking Together on Sunday",
+    "titleRu": "Готовим вместе в воскресенье",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Nora and her roommate Lucas usually order takeout during the week because they both finish work late. On Sunday, they decided to cook a proper meal from scratch and save some money.",
+        "ru": "Нора и её сосед по квартире Лукас обычно заказывают еду на вынос в будни, потому что оба поздно заканчивают работу. В воскресенье они решили приготовить нормальный ужин с нуля и сэкономить деньги."
+      },
+      {
+        "en": "They found a simple recipe for lemon chicken with roasted vegetables. Nora chopped the carrots and potatoes while Lucas prepared the sauce with garlic and olive oil.",
+        "ru": "Они нашли простой рецепт лимонной курицы с запечёнными овощами. Нора нарезала морковь и картошку, пока Лукас готовил соус с чесноком и оливковым маслом."
+      },
+      {
+        "en": "The kitchen was a little messy afterwards, but the food tasted amazing. They even had enough leftovers to take to work for lunch on Monday.",
+        "ru": "После этого на кухне был небольшой беспорядок, но еда получилась потрясающей. У них даже осталось достаточно порций, чтобы взять с собой на обед в понедельник."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "roommate",
+        "translation": "сосед по квартире",
+        "example": "My roommate cooks on Sundays."
+      },
+      {
+        "word": "from scratch",
+        "translation": "с нуля",
+        "example": "She baked the cake from scratch."
+      },
+      {
+        "word": "leftovers",
+        "translation": "остатки еды",
+        "example": "We ate leftovers for lunch."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why do Nora and Lucas usually order takeout?",
+        "promptRu": "Почему Нора и Лукас обычно заказывают еду?",
+        "options": [
+          "They don't have a kitchen",
+          "They finish work late",
+          "They hate vegetables"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What did they cook on Sunday?",
+        "promptRu": "Что они приготовили в воскресенье?",
+        "options": [
+          "Lemon chicken with vegetables",
+          "Beef soup",
+          "Tomato pasta"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What was Nora's job in the kitchen?",
+        "promptRu": "Что делала Нора на кухне?",
+        "options": [
+          "She made the sauce",
+          "She chopped carrots and potatoes",
+          "She washed all plates"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How did the kitchen look afterwards?",
+        "promptRu": "Как выглядела кухня потом?",
+        "options": [
+          "Perfectly clean",
+          "A little messy",
+          "Completely empty"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What did they take to work on Monday?",
+        "promptRu": "Что они взяли на работу в понедельник?",
+        "options": [
+          "Sandwiches",
+          "Leftovers for lunch",
+          "Fruit salad"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-08",
+    "title": "A New Neighbor Upstairs",
+    "titleRu": "Новый сосед сверху",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "For almost a year, the apartment above Ben was completely empty, so his evenings were very quiet. Last week, a young couple moved in with many boxes and a small piano.",
+        "ru": "Почти год квартира над Беном была полностью пустой, поэтому его вечера были очень тихими. На прошлой неделе туда въехала молодая пара с кучей коробок и маленьким пианино."
+      },
+      {
+        "en": "On Tuesday afternoon, Ben heard piano music through the ceiling. At first he worried it might bother him at night, but the music stopped right at eight o'clock.",
+        "ru": "Во вторник днём Бен услышал музыку пианино сквозь потолок. Сначала он переживал, что это будет мешать ему ночью, но музыка прекратилась ровно в восемь часов."
+      },
+      {
+        "en": "The next day, he met his new neighbor in the elevator. She politely asked if the piano was too loud, and Ben smiled and said he actually enjoyed listening to it.",
+        "ru": "На следующий день он встретил новую соседку в лифте. Она вежливо спросила, не слишком ли громко звучит пианино, а Бен улыбнулся и сказал, что ему на самом деле приятно слушать."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "ceiling",
+        "translation": "потолок",
+        "example": "I can hear footsteps through the ceiling."
+      },
+      {
+        "word": "bother",
+        "translation": "беспокоить, мешать",
+        "example": "Does the noise bother you?"
+      },
+      {
+        "word": "politely",
+        "translation": "вежливо",
+        "example": "He politely asked for directions."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How long was the upstairs apartment empty?",
+        "promptRu": "Сколько времени квартира сверху была пустой?",
+        "options": [
+          "Two months",
+          "Almost a year",
+          "Three years"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What musical instrument did the couple bring?",
+        "promptRu": "Какой музыкальный инструмент привезла пара?",
+        "options": [
+          "A guitar",
+          "A small piano",
+          "Drums"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "When did the music stop on Tuesday?",
+        "promptRu": "Когда музыка остановилась во вторник?",
+        "options": [
+          "At eight o'clock",
+          "At midnight",
+          "At six o'clock"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Where did Ben meet his new neighbor?",
+        "promptRu": "Где Бен встретил новую соседку?",
+        "options": [
+          "In the park",
+          "In the elevator",
+          "At the shop"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What did Ben tell her?",
+        "promptRu": "Что Бен ей сказал?",
+        "options": [
+          "To sell the piano",
+          "He enjoyed listening to it",
+          "He was moving out"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-09",
+    "title": "Finding a Lost Wallet",
+    "titleRu": "Найденный кошелёк",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "While walking home from the supermarket, Omar saw a black leather wallet lying under a park bench. He picked it up and looked inside to find the owner's contact details.",
+        "ru": "Идя домой из супермаркета, Омар увидел чёрный кожаный кошелёк под скамейкой в парке. Он поднял его и заглянул внутрь, чтобы найти контакты владельца."
+      },
+      {
+        "en": "There was some cash, two bank cards, and a small business card with a phone number. Omar called the number right away, and a worried man answered on the first ring.",
+        "ru": "Там было немного наличных, две банковские карты и маленькая визитка с номером телефона. Омар сразу позвонил, и взволнованный мужчина ответил с первого гудка."
+      },
+      {
+        "en": "They agreed to meet outside the metro station twenty minutes later. The man was so thankful that he insisted on buying Omar a coffee from a nearby bakery.",
+        "ru": "Они договорились встретиться у входа в метро через двадцать минут. Мужчина был так благодарен, что настоял на том, чтобы купить Омару кофе в соседней пекарне."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "owner",
+        "translation": "владелец",
+        "example": "We returned the phone to its owner."
+      },
+      {
+        "word": "worried",
+        "translation": "взволнованный, встревоженный",
+        "example": "She looked worried about the exam."
+      },
+      {
+        "word": "insist on",
+        "translation": "настаивать на",
+        "example": "He insisted on paying for dinner."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Where did Omar find the wallet?",
+        "promptRu": "Где Омар нашёл кошелёк?",
+        "options": [
+          "On a bus",
+          "Under a park bench",
+          "Inside the store"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How did Omar find the owner's phone number?",
+        "promptRu": "Как Омар нашёл номер владельца?",
+        "options": [
+          "On a business card",
+          "On a bank card",
+          "From the police"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Where did they agree to meet?",
+        "promptRu": "Где они договорились встретиться?",
+        "options": [
+          "At Omar's house",
+          "Outside the metro station",
+          "In a restaurant"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How long later did they meet?",
+        "promptRu": "Через сколько времени они встретились?",
+        "options": [
+          "Five minutes",
+          "Twenty minutes",
+          "Two hours"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How did the man thank Omar?",
+        "promptRu": "Как мужчина отблагодарил Омара?",
+        "options": [
+          "He bought him a coffee",
+          "He gave him a book",
+          "He drove him home"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "a2-10",
+    "title": "Starting a Morning Walk",
+    "titleRu": "Начало утренних прогулок",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "For months, Emma felt tired all morning even after eight hours of sleep. She used to sit down at her desk immediately after waking up and check emails for an hour.",
+        "ru": "Месяцами Эмма чувствовала усталость всё утро даже после восьми часов сна. Раньше она садилась за стол сразу после пробуждения и час проверяла почту."
+      },
+      {
+        "en": "Her doctor suggested spending fifteen minutes outside in natural light before starting work. Emma decided to try a short walk around the block with no phone in her hand.",
+        "ru": "Её врач посоветовал проводить пятнадцать минут на улице при естественном свете перед началом работы. Эмма решила попробовать короткую прогулку вокруг квартала без телефона в руке."
+      },
+      {
+        "en": "After just two weeks, she noticed a big difference in her energy and mood. Now the morning walk is her favorite part of the day, even when the air is chilly.",
+        "ru": "Всего через две недели она заметила большую разницу в энергии и настроении. Теперь утренняя прогулка — её любимая часть дня, даже когда на улице прохладно."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "suggest",
+        "translation": "предлагать, советовать",
+        "example": "The doctor suggested more rest."
+      },
+      {
+        "word": "mood",
+        "translation": "настроение",
+        "example": "A walk always improves my mood."
+      },
+      {
+        "word": "chilly",
+        "translation": "прохладный",
+        "example": "It is a bit chilly this morning."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What problem did Emma have for months?",
+        "promptRu": "Какая проблема была у Эммы месяцами?",
+        "options": [
+          "She couldn't sleep",
+          "She felt tired all morning",
+          "She had no job"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What did her doctor suggest?",
+        "promptRu": "Что посоветовал её врач?",
+        "options": [
+          "Drink more coffee",
+          "Spend 15 minutes outside in natural light",
+          "Go to bed at 8 p.m."
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What did Emma leave behind during her walk?",
+        "promptRu": "Что Эмма не брала в руки на прогулку?",
+        "options": [
+          "Her coat",
+          "Her phone",
+          "Her keys"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "When did she notice a big difference?",
+        "promptRu": "Когда она заметила большую разницу?",
+        "options": [
+          "After two days",
+          "After two weeks",
+          "After two months"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How does Emma feel about the walk now?",
+        "promptRu": "Как Эмма относится к прогулке сейчас?",
+        "options": [
+          "She skips it",
+          "It is her favorite part of the day",
+          "She only walks in summer"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-11",
+    "title": "A Haircut in a New Country",
+    "titleRu": "Стрижка в новой стране",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "When Victor moved abroad for work, simple daily tasks suddenly felt challenging. His first visit to a local barbershop made him nervous because he only knew a few basic words.",
+        "ru": "Когда Виктор переехал за границу по работе, простые повседневные дела внезапно показались сложными. Его первый визит в местную парикмахерскую заставил его понервничать, потому что он знал лишь несколько базовых слов."
+      },
+      {
+        "en": "To avoid confusion, he saved a clear photo on his phone showing the haircut he wanted. He greeted the barber, pointed to the picture, and smiled.",
+        "ru": "Чтобы избежать путаницы, он сохранил на телефоне чёткое фото желаемой стрижки. Он поздоровался с мастером, указал на картинку и улыбнулся."
+      },
+      {
+        "en": "The barber understood immediately and did a great job. Twenty minutes later, Victor walked out feeling confident and proud that he handled it smoothly.",
+        "ru": "Парикмахер всё понял сразу и отлично справился. Через двадцать минут Виктор вышел уверенным и гордым, что так гладко со всем разобрался."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "challenging",
+        "translation": "сложный, требующий усилий",
+        "example": "Learning a new language is challenging."
+      },
+      {
+        "word": "avoid",
+        "translation": "избегать",
+        "example": "Save a photo to avoid confusion."
+      },
+      {
+        "word": "confident",
+        "translation": "уверенный",
+        "example": "She feels more confident speaking English."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why was Victor nervous at the barbershop?",
+        "promptRu": "Почему Виктор нервничал в парикмахерской?",
+        "options": [
+          "It was too expensive",
+          "He only knew a few basic words",
+          "He was late"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How did he explain what he wanted?",
+        "promptRu": "Как он объяснил, что хочет?",
+        "options": [
+          "He drew a picture",
+          "He showed a photo on his phone",
+          "He called a friend"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Did the barber understand him?",
+        "promptRu": "Понял ли его парикмахер?",
+        "options": [
+          "No, they argued",
+          "Yes, immediately",
+          "Only after an hour"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How long did the haircut take?",
+        "promptRu": "Сколько длилась стрижка?",
+        "options": [
+          "Ten minutes",
+          "Twenty minutes",
+          "One hour"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How did Victor feel leaving the shop?",
+        "promptRu": "Как Виктор чувствовал себя на выходе?",
+        "options": [
+          "Angry",
+          "Confident and proud",
+          "Still nervous"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-12",
+    "title": "Saving Up for a Camera",
+    "titleRu": "Коплю на камеру",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Sofie loved taking photos of city streets and sunsets with her phone, but she dreamed of owning a real digital camera. Unfortunately, the model she liked cost almost five hundred euros.",
+        "ru": "Софи любила фотографировать городские улицы и закаты на телефон, но мечтала о настоящей цифровой камере. К сожалению, понравившаяся модель стоила почти пятьсот евро."
+      },
+      {
+        "en": "She made a simple rule for herself: every time she skipped buying a takeaway coffee or an unnecessary shirt, she moved that money into a separate savings jar.",
+        "ru": "Она придумала простое правило: каждый раз, когда она пропускала покупку кофе навынос или лишней футболки, она переводила эти деньги в отдельную копилку."
+      },
+      {
+        "en": "It took her five months, and sometimes it was hard to be patient. When she finally bought the camera, every photo felt even more special because she had earned it slowly.",
+        "ru": "На это ушло пять месяцев, и иногда было трудно сохранять терпение. Когда она наконец купила камеру, каждый снимок казался ещё особеннее, потому что она накопила на него постепенно."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "own",
+        "translation": "владеть",
+        "example": "He dreams of owning a small café."
+      },
+      {
+        "word": "unnecessary",
+        "translation": "ненужный, лишний",
+        "example": "Stop buying unnecessary things."
+      },
+      {
+        "word": "patient",
+        "translation": "терпеливый",
+        "example": "It is hard to be patient when saving money."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did Sofie dream of buying?",
+        "promptRu": "О какой покупке мечтала Софи?",
+        "options": [
+          "A laptop",
+          "A real digital camera",
+          "A bicycle"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How much did the camera cost?",
+        "promptRu": "Сколько стоила камера?",
+        "options": [
+          "200 euros",
+          "Almost 500 euros",
+          "1000 euros"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How did she save money?",
+        "promptRu": "Как она копила деньги?",
+        "options": [
+          "She worked nights",
+          "She skipped takeaway coffee and extra clothes",
+          "She sold her phone"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How long did it take her to save up?",
+        "promptRu": "Сколько времени ей понадобилось?",
+        "options": [
+          "Two weeks",
+          "Five months",
+          "Two years"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Why did the photos feel special?",
+        "promptRu": "Почему снимки казались особенными?",
+        "options": [
+          "She had earned the camera slowly",
+          "It was a gift",
+          "She won a contest"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "a2-13",
+    "title": "The Power Cut on Friday Night",
+    "titleRu": "Отключение света в пятницу вечером",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Last Friday evening, a strong summer storm hit our town. Right in the middle of dinner, the lights went out and the Wi-Fi stopped working across the whole street.",
+        "ru": "В прошлую пятницу вечером сильная летняя гроза обрушилась на наш город. Прямо посреди ужина погас свет, и Wi-Fi перестал работать на всей улице."
+      },
+      {
+        "en": "My sister found three candles and a box of matches in the kitchen drawer. Without television or laptops, we sat around the living room table and played a board game we had forgotten about.",
+        "ru": "Моя сестра нашла три свечи и коробок спичек в кухонном ящике. Без телевизора и ноутбуков мы сели за стол в гостиной и сыграли в настольную игру, о которой давно забыли."
+      },
+      {
+        "en": "The electricity returned two hours later, around ten o'clock. Everyone actually cheered, but we agreed that the quiet evening by candlelight was surprisingly fun.",
+        "ru": "Электричество вернулось через два часа, около десяти. Все обрадовались, но мы согласились, что тихий вечер при свечах был на удивление весёлым."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "drawer",
+        "translation": "выдвижной ящик",
+        "example": "The candles are in the top drawer."
+      },
+      {
+        "word": "candle",
+        "translation": "свеча",
+        "example": "We lit three candles during the storm."
+      },
+      {
+        "word": "cheer",
+        "translation": "радостно восклицать",
+        "example": "The crowd began to cheer."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What caused the power cut?",
+        "promptRu": "Что вызвало отключение света?",
+        "options": [
+          "A strong summer storm",
+          "Road work",
+          "An old lamp"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What did the sister find in the drawer?",
+        "promptRu": "Что сестра нашла в ящике?",
+        "options": [
+          "Flashlights",
+          "Candles and matches",
+          "Batteries"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What did the family do without electricity?",
+        "promptRu": "Что семья делала без света?",
+        "options": [
+          "Went to sleep",
+          "Played a board game",
+          "Went outside"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "When did the electricity return?",
+        "promptRu": "Когда вернулось электричество?",
+        "options": [
+          "At eight o'clock",
+          "Around ten o'clock",
+          "The next morning"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How did they describe the evening?",
+        "promptRu": "Как они описали тот вечер?",
+        "options": [
+          "Boring",
+          "Surprisingly fun",
+          "Scary"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-14",
+    "title": "Taking Care of a Friend's Cat",
+    "titleRu": "Присмотр за котом друга",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "When Paul went on vacation for a week, he asked me to take care of his cat, Milo. He left a clear note explaining when to feed him and where to find his favorite toys.",
+        "ru": "Когда Пол уехал в отпуск на неделю, он попросил меня присмотреть за его котом Майло. Он оставил понятную записку о том, когда его кормить и где лежат его любимые игрушки."
+      },
+      {
+        "en": "On the first two days, Milo was shy and hid under the bed whenever I walked into the apartment. I sat quietly on the floor and read a book so he could get used to my voice.",
+        "ru": "В первые два дня Майло стеснялся и прятался под кроватью, когда я заходил в квартиру. Я тихо сидел на полу и читал книгу, чтобы он привык к моему голосу."
+      },
+      {
+        "en": "By the fourth day, he jumped onto the sofa next to me and fell asleep. When Paul returned, he laughed because Milo barely wanted to leave my lap.",
+        "ru": "К четвёртому дню он запрыгнул на диван рядом со мной и уснул. Когда Пол вернулся, он засмеялся, потому что Майло едва хотел слезать с моих колен."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "take care of",
+        "translation": "заботиться о, присматривать",
+        "example": "Can you take care of my plants?"
+      },
+      {
+        "word": "shy",
+        "translation": "застенчивый, пугливый",
+        "example": "The cat is shy around strangers."
+      },
+      {
+        "word": "get used to",
+        "translation": "привыкнуть к",
+        "example": "It takes time to get used to a new city."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How long was Paul on vacation?",
+        "promptRu": "Сколько длился отпуск Пола?",
+        "options": [
+          "Two days",
+          "One week",
+          "One month"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Where did Milo hide at first?",
+        "promptRu": "Где Майло прятался сначала?",
+        "options": [
+          "In the kitchen",
+          "Under the bed",
+          "On the balcony"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What did the narrator do on the floor?",
+        "promptRu": "Что автор делал на полу?",
+        "options": [
+          "Played music",
+          "Read a book quietly",
+          "Watched TV"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "When did Milo fall asleep on the sofa?",
+        "promptRu": "Когда Майло уснул на диване?",
+        "options": [
+          "On day one",
+          "By the fourth day",
+          "After Paul returned"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Why did Paul laugh when he got back?",
+        "promptRu": "Почему Пол засмеялся, когда вернулся?",
+        "options": [
+          "The cat was gone",
+          "Milo didn't want to leave the narrator's lap",
+          "The sofa was broken"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-15",
+    "title": "A Small Mistake in the Email",
+    "titleRu": "Маленькая ошибка в письме",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Elena wanted to send a project report to her team before lunch. In a hurry, she attached an old draft instead of the final version and pressed the send button.",
+        "ru": "Елена хотела отправить отчёт по проекту команде до обеда. В спешке она прикрепила старый черновик вместо финальной версии и нажала кнопку отправки."
+      },
+      {
+        "en": "Two minutes later, she realized what had happened and felt her face turn red. For a second she wanted to ignore it, but she knew honesty would be much better.",
+        "ru": "Через две минуты она поняла, что произошло, и почувствовала, как покраснела. На секунду ей захотелось проигнорировать это, но она знала, что честность намного лучше."
+      },
+      {
+        "en": "She immediately replied with the correct file and a short apology. Her manager thanked her for catching it quickly, and nobody thought badly of her at all.",
+        "ru": "Она сразу ответила с правильным файлом и коротким извинением. Менеджер поблагодарил её за то, что она быстро это заметила, и никто совсем не подумал о ней плохо."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "attach",
+        "translation": "прикреплять (файл)",
+        "example": "Please attach the PDF to the email."
+      },
+      {
+        "word": "realize",
+        "translation": "осознать, понять",
+        "example": "She realized her mistake right away."
+      },
+      {
+        "word": "apology",
+        "translation": "извинение",
+        "example": "He sent a short apology."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did Elena send by mistake?",
+        "promptRu": "Что Елена отправила по ошибке?",
+        "options": [
+          "An empty email",
+          "An old draft",
+          "A private photo"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Why did she make the mistake?",
+        "promptRu": "Почему она ошиблась?",
+        "options": [
+          "She was in a hurry",
+          "Her laptop broke",
+          "She was sleepy"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "When did she realize the error?",
+        "promptRu": "Когда она заметила ошибку?",
+        "options": [
+          "Two minutes later",
+          "The next day",
+          "After lunch"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What did she do to fix it?",
+        "promptRu": "Как она это исправила?",
+        "options": [
+          "Ignored it",
+          "Replied with the correct file and an apology",
+          "Called IT"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How did her manager react?",
+        "promptRu": "Как отреагировал её менеджер?",
+        "options": [
+          "Got angry",
+          "Thanked her for catching it quickly",
+          "Said nothing"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-16",
+    "title": "Trying a Language Exchange",
+    "titleRu": "Пробую языковой обмен",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Reading grammar books helped Jonas understand English rules, but he still froze whenever he tried to speak. A friend suggested joining a weekly language exchange at a café downtown.",
+        "ru": "Чтение учебников по грамматике помогало Йонасу понимать правила английского, но он всё равно терялся, когда пытался говорить. Друг посоветовал сходить на еженедельный языковой обмен в кафе в центре."
+      },
+      {
+        "en": "At his first meeting, he paired up with an American student named Rachel who wanted to practice German. They agreed to speak English for thirty minutes and then switch to German.",
+        "ru": "На первой встрече он сел в пару с американской студенткой Рэйчел, которая хотела практиковать немецкий. Они договорились говорить полчаса на английском, а потом переключиться на немецкий."
+      },
+      {
+        "en": "Jonas made plenty of mistakes, yet nobody laughed at him. Leaving the café, he felt excited because he had finally held a real conversation without translating every word in his head.",
+        "ru": "Йонас сделал кучу ошибок, но никто над ним не смеялся. Выходя из кафе, он чувствовал воодушевление, потому что наконец-то поддержал живой разговор без перевода каждого слова в голове."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "freeze",
+        "translation": "замирать, теряться",
+        "example": "I freeze when I have to speak fast."
+      },
+      {
+        "word": "switch",
+        "translation": "переключаться",
+        "example": "Let's switch to English for ten minutes."
+      },
+      {
+        "word": "plenty of",
+        "translation": "много, предостаточно",
+        "example": "We have plenty of time."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What problem did Jonas have with English?",
+        "promptRu": "Какая проблема была у Йонаса с английским?",
+        "options": [
+          "He couldn't read",
+          "He froze when trying to speak",
+          "He didn't like books"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Where was the language exchange held?",
+        "promptRu": "Где проходил языковой обмен?",
+        "options": [
+          "At a library",
+          "At a café downtown",
+          "Online"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What language did Rachel want to practice?",
+        "promptRu": "Какой язык хотела практиковать Рэйчел?",
+        "options": [
+          "French",
+          "Spanish",
+          "German"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "prompt": "How long did they speak each language?",
+        "promptRu": "Сколько они говорили на каждом языке?",
+        "options": [
+          "Ten minutes",
+          "Thirty minutes",
+          "One hour"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Why was Jonas excited afterwards?",
+        "promptRu": "Почему Йонас был воодушевлён потом?",
+        "options": [
+          "He won a prize",
+          "He held a real conversation",
+          "He got free coffee"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-17",
+    "title": "The Street Market on Saturday",
+    "titleRu": "Уличный рынок в субботу",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Every Saturday morning, the square near my apartment turns into a colorful street market. Farmers from nearby villages arrive early to sell fresh berries, honey, cheese, and homemade bread.",
+        "ru": "Каждое субботнее утро площадь рядом с моей квартирой превращается в яркий уличный рынок. Фермеры из соседних деревень приезжают рано, чтобы продавать свежие ягоды, мёд, сыр и домашний хлеб."
+      },
+      {
+        "en": "I usually bring a cloth bag and arrive before nine o'clock to avoid the biggest crowds. My favorite stand belongs to an older baker who always shares a tiny sample of his new walnut loaf.",
+        "ru": "Я обычно беру тканевую сумку и прихожу до девяти утра, чтобы избежать самой большой толпы. Мой любимый прилавок принадлежит пожилому пекарю, который всегда угощает кусочком нового орехового хлеба."
+      },
+      {
+        "en": "Shopping there takes a little longer than going to the supermarket, yet the quality is much better. Besides, chatting with the sellers makes the weekend feel warmer and more social.",
+        "ru": "Покупки там занимают чуть больше времени, чем в супермаркете, но качество намного лучше. К тому же разговоры с продавцами делают выходные теплее и душевнее."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "square",
+        "translation": "площадь",
+        "example": "Meet me at the main square."
+      },
+      {
+        "word": "crowd",
+        "translation": "толпа",
+        "example": "We arrived early to avoid the crowd."
+      },
+      {
+        "word": "sample",
+        "translation": "проба, маленький кусочек",
+        "example": "Would you like a sample of this cheese?"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When does the street market open on the square?",
+        "promptRu": "Когда на площади работает рынок?",
+        "options": [
+          "Friday nights",
+          "Saturday mornings",
+          "Sunday afternoons"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Why does the narrator arrive before nine o'clock?",
+        "promptRu": "Почему автор приходит до девяти?",
+        "options": [
+          "To avoid big crowds",
+          "The market closes at ten",
+          "Prices are lower"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does the older baker share?",
+        "promptRu": "Чем угощает пожилой пекарь?",
+        "options": [
+          "Hot tea",
+          "A sample of walnut loaf",
+          "Fresh apples"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What kind of bag does the narrator bring?",
+        "promptRu": "Какую сумку берёт автор?",
+        "options": [
+          "A plastic bag",
+          "A cloth bag",
+          "A paper box"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What does the narrator prefer about the market?",
+        "promptRu": "Что автору больше нравится на рынке?",
+        "options": [
+          "Better quality and chatting with sellers",
+          "It is faster",
+          "It accepts only cards"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "a2-18",
+    "title": "A Long Wait at the Airport",
+    "titleRu": "Долгое ожидание в аэропорту",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Kate's flight to Madrid was delayed by three hours because of heavy fog. At first, she felt annoyed as she sat near the gate watching people hurry past with heavy suitcases.",
+        "ru": "Рейс Кейт в Мадрид задержали на три часа из-за сильного тумана. Сначала она рассердилась, сидя у выхода и наблюдая, как люди спешат мимо с тяжёлыми чемоданами."
+      },
+      {
+        "en": "Instead of scrolling on her phone for hours, she walked to the airport bookstore and bought a short mystery novel. Then she found a quiet corner with a charging outlet and ordered a sandwich.",
+        "ru": "Вместо того чтобы часами листать телефон, она сходила в книжный магазин аэропорта и купила короткий детектив. Затем она нашла тихий угол с розеткой и заказала сэндвич."
+      },
+      {
+        "en": "By the time boarding finally started, Kate had already read half of the book and felt completely relaxed. Sometimes a boring delay just needs a good backup plan.",
+        "ru": "К тому моменту, как наконец началась посадка, Кейт уже прочитала половину книги и чувствовала себя полностью расслабленной. Иногда скучной задержке просто нужен хороший запасной план."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "delay",
+        "translation": "задерживать, задержка",
+        "example": "The flight was delayed by three hours."
+      },
+      {
+        "word": "annoyed",
+        "translation": "раздражённый",
+        "example": "He felt annoyed by the noise."
+      },
+      {
+        "word": "backup plan",
+        "translation": "запасной план",
+        "example": "Always have a backup plan."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why was Kate's flight delayed?",
+        "promptRu": "Почему задержали рейс Кейт?",
+        "options": [
+          "Heavy fog",
+          "A broken engine",
+          "Strong snow"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How long was the delay?",
+        "promptRu": "Сколько длилась задержка?",
+        "options": [
+          "One hour",
+          "Three hours",
+          "Six hours"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What did she buy at the airport bookstore?",
+        "promptRu": "Что она купила в книжном магазине аэропорта?",
+        "options": [
+          "A magazine",
+          "A short mystery novel",
+          "A map"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How much of the book did she read before boarding?",
+        "promptRu": "Сколько книги она прочитала до посадки?",
+        "options": [
+          "One page",
+          "Half of the book",
+          "All of it"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "What is the main lesson at the end?",
+        "promptRu": "Какой главный вывод в конце?",
+        "options": [
+          "Never fly in fog",
+          "A delay just needs a good backup plan",
+          "Always bring two phones"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-19",
+    "title": "Fixing a Loose Chair",
+    "titleRu": "Починка шатающегося стула",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "One of our wooden kitchen chairs had been wobbly for months. Everyone kept saying we should fix it someday, yet nobody wanted to look for the toolbox in the hallway closet.",
+        "ru": "Один из наших деревянных кухонных стульев шатался уже несколько месяцев. Все повторяли, что надо его когда-нибудь починить, но никто не хотел искать ящик с инструментами в шкафу."
+      },
+      {
+        "en": "On Sunday afternoon, Leo finally opened the closet, pulled out a screwdriver, and flipped the chair upside down. Two small screws under the seat had simply come loose over time.",
+        "ru": "В воскресенье днём Лео наконец открыл шкаф, достал отвёртку и перевернул стул. Два маленьких шурупа под сиденьем просто ослабли со временем."
+      },
+      {
+        "en": "Tightening them took less than five minutes. We all laughed because we had spent months complaining about a problem that was so quick and easy to solve.",
+        "ru": "Закрутить их заняло меньше пяти минут. Мы все засмеялись, потому что потратили месяцы на жалобы о проблеме, которую оказалось так быстро и легко решить."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "wobbly",
+        "translation": "шатающийся",
+        "example": "This table is a bit wobbly."
+      },
+      {
+        "word": "screwdriver",
+        "translation": "отвёртка",
+        "example": "Pass me the screwdriver, please."
+      },
+      {
+        "word": "solve",
+        "translation": "решать (проблему)",
+        "example": "That was an easy problem to solve."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What was wrong with the kitchen chair?",
+        "promptRu": "Что было не так с кухонным стулом?",
+        "options": [
+          "It was broken in half",
+          "It was wobbly",
+          "It was too tall"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Where was the toolbox?",
+        "promptRu": "Где лежал ящик с инструментами?",
+        "options": [
+          "In the garage",
+          "In the hallway closet",
+          "Under the bed"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Which tool did Leo use?",
+        "promptRu": "Какой инструмент использовал Лео?",
+        "options": [
+          "A hammer",
+          "A screwdriver",
+          "A knife"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How long did it take to fix the chair?",
+        "promptRu": "Сколько времени заняла починка?",
+        "options": [
+          "Less than five minutes",
+          "Half an hour",
+          "Two hours"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why did everyone laugh afterwards?",
+        "promptRu": "Почему все засмеялись потом?",
+        "options": [
+          "The chair broke again",
+          "They complained for months about a 5-minute fix",
+          "Leo fell off"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "a2-20",
+    "title": "A Digital-Free Sunday",
+    "titleRu": "Воскресенье без гаджетов",
+    "readTime": "3 min",
+    "paragraphs": [
+      {
+        "en": "Last weekend, Anna realized she spent almost six hours a day looking at her phone screen. To give her eyes and mind a break, she decided to try a digital-free Sunday.",
+        "ru": "На прошлых выходных Анна поняла, что проводит почти шесть часов в день в экране телефона. Чтобы дать глазам и голове передышку, она решила попробовать воскресенье без гаджетов."
+      },
+      {
+        "en": "She turned off notifications on Saturday night and placed her phone in a drawer inside the bedroom. The next morning, she felt a strange urge to check the news, but she made tea and read a paper magazine instead.",
+        "ru": "Она отключила уведомления в субботу вечером и убрала телефон в ящик в спальне. На следующее утро она почувствовала странное желание проверить новости, но вместо этого заварила чай и почитала бумажный журнал."
+      },
+      {
+        "en": "In the afternoon, she visited a friend, went for a long walk, and cooked soup. That night, Anna fell asleep faster than usual and decided to repeat the experiment once a month.",
+        "ru": "Днём она навестила подругу, долго гуляла и сварила суп. Той ночью Анна уснула быстрее обычного и решила повторять этот эксперимент раз в месяц."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "break",
+        "translation": "передышка, перерыв",
+        "example": "My eyes need a short break from the screen."
+      },
+      {
+        "word": "urge",
+        "translation": "побуждение, желание",
+        "example": "I felt a strong urge to check my messages."
+      },
+      {
+        "word": "experiment",
+        "translation": "эксперимент",
+        "example": "Let's try this small experiment."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How many hours a day did Anna spend on her phone?",
+        "promptRu": "Сколько часов в день Анна проводила в телефоне?",
+        "options": [
+          "Two hours",
+          "Almost six hours",
+          "Ten hours"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Where did she put her phone on Saturday night?",
+        "promptRu": "Куда она убрала телефон в субботу вечером?",
+        "options": [
+          "In a bedroom drawer",
+          "In her car",
+          "In the kitchen"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What did she read instead of checking the news?",
+        "promptRu": "Что она почитала вместо новостей?",
+        "options": [
+          "A paper magazine",
+          "An e-book",
+          "A comic"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How did she sleep that night?",
+        "promptRu": "Как она спала той ночью?",
+        "options": [
+          "Very badly",
+          "Faster than usual",
+          "She stayed awake"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "How often does she want to repeat this?",
+        "promptRu": "Как часто она хочет это повторять?",
+        "options": [
+          "Every day",
+          "Once a month",
+          "Once a year"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]
