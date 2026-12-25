@@ -59,6 +59,7 @@ export default function ReadingPage({
   hideXp = false,
   uiLang = 'ru',
   onCompleteReading,
+  onResetReading,
   onQuickAddWord,
 }) {
   const isEn = uiLang === 'en';
@@ -66,6 +67,12 @@ export default function ReadingPage({
   const [showTranslation, setShowTranslation] = useState(false);
   const [selectedAnswers, setSelectedAnswers] = useState({});
   const [savedWords, setSavedWords] = useState({});
+  const [clearedKeys, setClearedKeys] = useState({});
+
+  const completedSet = useMemo(
+    () => new Set(Array.isArray(completedReadings) ? completedReadings : []),
+    [completedReadings]
+  );
 
   const articles = useMemo(() => {
     const fromLibrary = READING_LIBRARY?.[level];
@@ -80,8 +87,7 @@ export default function ReadingPage({
   const article = articles[safeIndex];
   const fallbackMeta = READING_ARTICLES_BY_LEVEL?.[level] || {};
   const completionKey = `${level}:${article?.id || safeIndex}`;
-  const isCompleted =
-    completedReadings.includes(completionKey) || completedReadings.includes(level);
+  const isCompleted = completedSet.has(completionKey) && !clearedKeys[completionKey];
 
   useEffect(() => {
     setArticleIndex(0);
@@ -126,9 +132,23 @@ export default function ReadingPage({
     setSavedWords((prev) => ({ ...prev, [key]: true }));
   };
 
-  const handleFinish = () => {
+  const handleMarkCompleted = () => {
+    setClearedKeys((prev) => {
+      const next = { ...prev };
+      delete next[completionKey];
+      return next;
+    });
     if (typeof onCompleteReading === 'function') {
       onCompleteReading(completionKey);
+    }
+  };
+
+  const handleRetry = () => {
+    setSelectedAnswers({});
+    setShowTranslation(false);
+    setClearedKeys((prev) => ({ ...prev, [completionKey]: true }));
+    if (typeof onResetReading === 'function') {
+      onResetReading(completionKey);
     }
   };
 
@@ -165,6 +185,8 @@ export default function ReadingPage({
         <div className="mt-3 flex gap-1.5 overflow-x-auto pb-1">
           {articles.map((item, idx) => {
             const active = idx === safeIndex;
+            const itemKey = `${level}:${item.id || idx}`;
+            const itemDone = completedSet.has(itemKey) && !clearedKeys[itemKey];
             return (
               <button
                 key={item.id || idx}
@@ -174,6 +196,7 @@ export default function ReadingPage({
                   active ? 've-pill-active font-medium' : 've-card'
                 }`}
               >
+                {itemDone ? '✓ ' : ''}
                 {idx + 1}. {item.title}
               </button>
             );
@@ -314,20 +337,31 @@ export default function ReadingPage({
             {article.questions.length > 0 &&
               ` · ${isEn ? 'Answered' : 'Отвечено'}: ${answeredCount}/${article.questions.length}`}
           </span>
-          <button
-            type="button"
-            onClick={handleFinish}
-            disabled={isCompleted}
-            className="ve-btn-primary rounded-xl border px-4 py-2 text-sm font-medium disabled:opacity-60"
-          >
-            {isCompleted
-              ? isEn
-                ? 'Completed'
-                : 'Засчитано'
-              : isEn
-                ? 'Complete reading'
-                : 'Завершить чтение'}
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={handleRetry}
+              className="ve-btn-ghost rounded-xl border px-3.5 py-2 text-sm"
+            >
+              {isEn ? 'Retry' : 'Пройти ещё раз'}
+            </button>
+            <button
+              type="button"
+              onClick={handleMarkCompleted}
+              disabled={isCompleted}
+              className={`ve-btn-primary rounded-xl border px-4 py-2 text-sm font-medium disabled:opacity-60 ${
+                isCompleted ? 've-pill-active' : ''
+              }`}
+            >
+              {isCompleted
+                ? isEn
+                  ? 'Completed'
+                  : 'Пройдено'
+                : isEn
+                  ? 'Complete'
+                  : 'Пройдено'}
+            </button>
+          </div>
         </div>
       </section>
     </div>
