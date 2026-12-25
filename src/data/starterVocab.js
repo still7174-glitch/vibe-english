@@ -182,5 +182,17 @@ C1: [
 export const FLAT_STARTER_VOCAB = Object.values(STARTER_VOCAB_BY_LEVEL).flat();
 
 export function getVocabByLevel(level = 'B1') {
+  import extraVocab from './vocabExtra.json';
+
+export function getAllVocabWithExtra() {
+  const byId = new Map();
+  for (const item of FLAT_STARTER_VOCAB) {
+    if (item?.id) byId.set(item.id, item);
+  }
+  for (const item of extraVocab || []) {
+    if (item?.id && !byId.has(item.id)) byId.set(item.id, item);
+  }
+  return Array.from(byId.values());
+}
   return STARTER_VOCAB_BY_LEVEL[level] || STARTER_VOCAB_BY_LEVEL.B1;
 }
