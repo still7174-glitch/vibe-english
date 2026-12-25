@@ -1,4 +1,5 @@
-// src/data/starterVocab.js
+
+ import extraVocab from './vocabExtra.json';
 
 const makeCard = (level, index, word, pos, transcription, translation, example, exampleTranslation, topic) => ({
   id: `vocab-${level.toLowerCase()}-${String(index).padStart(3, '0')}`,
@@ -182,8 +183,7 @@ C1: [
 export const FLAT_STARTER_VOCAB = Object.values(STARTER_VOCAB_BY_LEVEL).flat();
 
 export function getVocabByLevel(level = 'B1') {
-  import extraVocab from './vocabExtra.json';
-
+ 
 export function getAllVocabWithExtra() {
   const byId = new Map();
   for (const item of FLAT_STARTER_VOCAB) {
