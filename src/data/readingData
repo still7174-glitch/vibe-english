@@ -2,7 +2,7 @@ import a1 from './readings/a1.json';
 
 export const READING_LIBRARY = {
   A1: a1,
-  A2: [],
+  A2: a2,
   B1: [],
   B2: [],
   C1: [],
