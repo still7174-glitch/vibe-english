@@ -1,4 +1,5 @@
 import a1 from './readings/a1.json';
+import a2 from './readings/a2.json';
 
 export const READING_LIBRARY = {
   A1: a1,
