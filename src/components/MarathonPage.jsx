@@ -1,3 +1,4 @@
+import { FLAT_STARTER_VOCAB, getVocabByLevel } from '../data/starterVocab';
 import { useEffect, useState } from 'react';
 
 export default function MarathonPage({ level, words, hideXp, uiLang, onCompleteSprint }) {
