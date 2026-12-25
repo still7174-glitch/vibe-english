@@ -1,6 +1,5 @@
-import { FLAT_STARTER_VOCAB, getVocabByLevel } from '../data/starterVocab';
 import { useEffect, useMemo, useState } from 'react';
-import { STARTER_PACK_BY_LEVEL } from '../data/mockData';
+import { getVocabByLevel } from '../data/starterVocab';
 
 export default function VocabPage({ level, words, hideXp, uiLang, onAddWord, onLoadStarter, onReviewWord, onDeleteWord }) {
   const isEn = uiLang === 'en';
@@ -28,7 +27,7 @@ export default function VocabPage({ level, words, hideXp, uiLang, onAddWord, onL
   }, [filter, level, levelWords.length]);
 
   const current = queue.length > 0 ? queue[idx % queue.length] : null;
-  const starterPack = STARTER_PACK_BY_LEVEL[level] || STARTER_PACK_BY_LEVEL.B2;
+  const starterPack = useMemo(() => getVocabByLevel(level), [level]);
 
   const handleRate = (status, label, baseXp) => {
     if (!current) return;
@@ -83,8 +82,12 @@ export default function VocabPage({ level, words, hideXp, uiLang, onAddWord, onL
               </button>
             ))}
             {levelWords.length === 0 && (
-              <button onClick={() => onLoadStarter(starterPack)} className="ve-btn-primary rounded-xl border px-3 py-1 text-xs font-medium">
-                {isEn ? `Load 4 words (${level})` : `Загрузить 4 слова (${level})`}
+              <button
+                type="button"
+                onClick={() => onLoadStarter(starterPack)}
+                className="ve-btn-primary rounded-xl border px-3 py-1 text-xs font-medium"
+              >
+                {isEn ? `Load ${starterPack.length} words (${level})` : `Загрузить ${starterPack.length} слов (${level})`}
               </button>
             )}
           </div>
@@ -109,6 +112,9 @@ export default function VocabPage({ level, words, hideXp, uiLang, onAddWord, onL
               <span className="mt-2 text-2xl font-semibold">
                 {flipped ? current.translation : current.word}
               </span>
+              {flipped && current.transcription && (
+                <span className="ve-accent-text mt-1 text-xs">{current.transcription}</span>
+              )}
               {flipped && current.example && (
                 <span className="ve-muted mt-2 max-w-md text-xs">“{current.example}”</span>
               )}
