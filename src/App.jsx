@@ -62,6 +62,37 @@ function writeSavedSession(session) {
   } catch {}
 }
 
+function dedupeWords(words = [], fallbackLevel = 'B2') {
+  if (!Array.isArray(words)) return [];
+  const seen = new Set();
+  const result = [];
+
+  for (const w of words) {
+    if (!w || typeof w !== 'object') continue;
+    const lvl = String(w.level || fallbackLevel || 'B2').trim().toUpperCase();
+    const wordText = String(w.word || '').trim();
+    const wordKey = wordText.toLowerCase();
+    const id = w.id ? String(w.id) : '';
+    const isStarterGeneratedId = id.startsWith('starter-');
+    const key =
+      id && !isStarterGeneratedId
+        ? `id:${id}`
+        : wordKey
+          ? `lw:${lvl}::${wordKey}`
+          : `id:${id}`;
+
+    if (seen.has(key)) continue;
+    seen.add(key);
+
+    result.push({
+      ...w,
+      level: lvl,
+    });
+  }
+
+  return result;
+}
+
 function normalizeState(parsed, forcedProfileId = null) {
   if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return null;
   const rawProfiles = Array.isArray(parsed.profiles) ? parsed.profiles : [];
@@ -83,7 +114,7 @@ function normalizeState(parsed, forcedProfileId = null) {
     } else {
       const d = profileData[p.id];
       profileData[p.id] = {
-        words: Array.isArray(d.words) ? d.words : [],
+        words: dedupeWords(d.words, p.level || 'B2'),
         mistakes: Array.isArray(d.mistakes) ? d.mistakes : [],
         speakingNotes: Array.isArray(d.speakingNotes) ? d.speakingNotes : [],
         completedClips: Array.isArray(d.completedClips) ? d.completedClips : [],
@@ -130,13 +161,17 @@ function loadState() {
               level: 'B1',
             },
           ];
+      const existingData = base.profileData[session.id] || EMPTY_PROFILE_DATA();
       return {
         ...base,
         activeProfileId: session.id,
         profiles,
         profileData: {
           ...base.profileData,
-          [session.id]: base.profileData[session.id] || EMPTY_PROFILE_DATA(),
+          [session.id]: {
+            ...existingData,
+            words: dedupeWords(existingData.words, 'B1'),
+          },
         },
       };
     }
@@ -203,10 +238,15 @@ export default function App() {
       };
       const otherProfiles = prev.profiles.filter((p) => p.id !== nextSession.id);
       const nextProfiles = [existingProfile, ...otherProfiles];
-      const nextData =
+      const rawData =
         mergedPayload.profileData?.[nextSession.id] ||
         prev.profileData[nextSession.id] ||
         EMPTY_PROFILE_DATA();
+      const nextData = {
+        ...EMPTY_PROFILE_DATA(),
+        ...rawData,
+        words: dedupeWords(rawData.words, existingProfile.level),
+      };
 
       return {
         ...prev,
@@ -297,6 +337,11 @@ export default function App() {
       setSyncStatus('syncing');
       try {
         const nowIso = new Date().toISOString();
+        const rawData = state.profileData[prof.id] || EMPTY_PROFILE_DATA();
+        const cleanData = {
+          ...rawData,
+          words: dedupeWords(rawData.words, prof.level || 'B1'),
+        };
         await saveRemotePayload({
           id: prof.id,
           groupCode,
@@ -306,7 +351,7 @@ export default function App() {
           level: prof.level || 'B1',
           payload: {
             preferences: state.preferences,
-            profileData: { [prof.id]: state.profileData[prof.id] || EMPTY_PROFILE_DATA() },
+            profileData: { [prof.id]: cleanData },
             duels: state.duels,
             sharedWords: state.sharedWords,
           },
@@ -338,7 +383,9 @@ export default function App() {
     activeData.activity.lastActiveDate === today ? activeData.activity.xpToday : 0;
 
   const currentLevelLabel = LEVELS.find((l) => l.value === level)?.label || level;
-  const levelWords = activeData.words.filter((w) => (w.level || 'B2') === level);
+  const levelWords = dedupeWords(activeData.words, level).filter(
+    (w) => (w.level || 'B2') === level
+  );
   const knownLevelWords = levelWords.filter((w) => w.status === 'known').length;
   const levelClips = SHADOWING_CLIPS_BY_LEVEL[level] || [];
   const doneLevelClips = levelClips.filter((c) => activeData.completedClips.includes(c.id)).length;
@@ -363,12 +410,16 @@ export default function App() {
     setState((prev) => {
       const pid = session?.id || prev.activeProfileId;
       const current = prev.profileData[pid] || EMPTY_PROFILE_DATA();
+      const nextData = updater(current, prev.preferences);
       return {
         ...prev,
         activeProfileId: pid,
         profileData: {
           ...prev.profileData,
-          [pid]: updater(current, prev.preferences),
+          [pid]: {
+            ...nextData,
+            words: dedupeWords(nextData.words, level),
+          },
         },
         updatedAt: new Date().toISOString(),
       };
@@ -411,38 +462,66 @@ export default function App() {
   };
 
   const handleAddWord = ({ word, translation, example, level: itemLevel }) => {
-    updateActiveData((d) => ({
-      ...d,
-      words: [
-        {
-          id: `${Date.now()}-${Math.random().toString(16).slice(2)}`,
-          word,
-          translation,
-          example,
-          level: itemLevel || level,
-          status: 'new',
-          reviews: 0,
-          lastXpDate: null,
-        },
-        ...d.words,
-      ],
-    }));
+    const targetLevel = String(itemLevel || level).trim().toUpperCase();
+    const cleanWord = String(word || '').trim();
+    updateActiveData((d) => {
+      const exists = (d.words || []).some(
+        (w) =>
+          String(w.level || 'B2').trim().toUpperCase() === targetLevel &&
+          String(w.word || '').trim().toLowerCase() === cleanWord.toLowerCase()
+      );
+      if (exists) return d;
+      return {
+        ...d,
+        words: [
+          {
+            id: `${Date.now()}-${Math.random().toString(16).slice(2)}`,
+            word: cleanWord,
+            translation,
+            example,
+            level: targetLevel,
+            status: 'new',
+            reviews: 0,
+            lastXpDate: null,
+          },
+          ...(d.words || []),
+        ],
+      };
+    });
   };
 
   const handleLoadStarter = (pack) => {
-    updateActiveData((d) => ({
-      ...d,
-      words: [
-        ...pack.map((item, i) => ({
-          id: `starter-${Date.now()}-${i}`,
+    updateActiveData((d) => {
+      const existingKeys = new Set(
+        (d.words || []).map(
+          (w) =>
+            `${String(w.level || level).trim().toUpperCase()}::${String(w.word || '')
+              .trim()
+              .toLowerCase()}`
+        )
+      );
+      const fresh = (pack || [])
+        .filter((item) => {
+          const itemLevel = String(item?.level || level).trim().toUpperCase();
+          const key = `${itemLevel}::${String(item?.word || '').trim().toLowerCase()}`;
+          if (existingKeys.has(key)) return false;
+          existingKeys.add(key);
+          return true;
+        })
+        .map((item, i) => ({
+          id: item.id || `starter-${String(item?.level || level).toLowerCase()}-${i}`,
           ...item,
+          level: String(item?.level || level).trim().toUpperCase(),
           status: 'new',
           reviews: 0,
           lastXpDate: null,
-        })),
-        ...d.words,
-      ],
-    }));
+        }));
+
+      return {
+        ...d,
+        words: dedupeWords([...fresh, ...(d.words || [])], level),
+      };
+    });
   };
 
   const handleReviewWord = (id, status, xp, day) => {
@@ -565,7 +644,7 @@ export default function App() {
       );
     }
     if (route === 'ex:vocab' || route === 'dictionary' || route === 'word-of-day') {
-      return <VocabPage level={level} words={activeData.words} hideXp={hideXp} uiLang={uiLang} onAddWord={handleAddWord} onLoadStarter={handleLoadStarter} onReviewWord={handleReviewWord} onDeleteWord={handleDeleteWord} />;
+      return <VocabPage level={level} words={levelWords} hideXp={hideXp} uiLang={uiLang} onAddWord={handleAddWord} onLoadStarter={handleLoadStarter} onReviewWord={handleReviewWord} onDeleteWord={handleDeleteWord} />;
     }
     if (route === 'translator') {
       return <TranslatorPage level={level} cache={state.translationCache || {}} uiLang={uiLang} onCacheTranslation={handleCacheTranslation} onSaveWord={handleAddWord} />;
@@ -607,7 +686,7 @@ export default function App() {
       return <ReadingPage level={level} completedReadings={activeData.completedReadings} hideXp={hideXp} uiLang={uiLang} onCompleteReading={handleCompleteReading} onQuickAddWord={handleAddWord} />;
     }
     if (route === 'ex:marathon') {
-      return <MarathonPage level={level} words={activeData.words} hideXp={hideXp} uiLang={uiLang} onCompleteSprint={handleSprintXp} />;
+      return <MarathonPage level={level} words={dedupeWords(activeData.words, level)} hideXp={hideXp} uiLang={uiLang} onCompleteSprint={handleSprintXp} />;
     }
     if (route.startsWith('know:')) {
       return <KnowMorePage level={level} sectionKey={route.replace('know:', '')} defaultStyle={state.preferences.defaultStyle} uiLang={uiLang} onSaveToVocab={handleAddWord} />;
