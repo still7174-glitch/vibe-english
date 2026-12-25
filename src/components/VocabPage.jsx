@@ -1,3 +1,4 @@
+import { FLAT_STARTER_VOCAB, getVocabByLevel } from '../data/starterVocab';
 import { useEffect, useMemo, useState } from 'react';
 import { STARTER_PACK_BY_LEVEL } from '../data/mockData';
 
