@@ -1,141 +1,57 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { READING_ARTICLES_BY_LEVEL } from '../data/mockData';
+import { READING_LIBRARY } from '../data/readingData';
 
 const EXTRA_READINGS_BY_LEVEL = {
-  A1: {
-    title: 'A Quiet Morning at Home',
-    titleRu: 'Тихое утро дома',
-    readTime: '2 min',
-    paragraphs: [
-      {
-        en: 'I wake up at seven and make a cup of tea. The kitchen is quiet, and the street outside is still empty.',
-        ru: 'Я просыпаюсь в семь и завариваю чай. На кухне тихо, а улица за окном ещё пустая.',
-      },
-      {
-        en: 'Before I open my laptop, I write three short tasks on paper. It helps me start the day without stress.',
-        ru: 'Перед тем как открыть ноутбук, я записываю три короткие задачи на бумаге. Это помогает начать день без стресса.',
-      },
-    ],
-    vocabulary: [
-      { word: 'quiet', translation: 'тихий', example: 'The kitchen is quiet in the morning.' },
-      { word: 'empty', translation: 'пустой', example: 'The street is still empty.' },
-    ],
-    question: {
-      prompt: 'What does the narrator do before opening the laptop?',
-      promptRu: 'Что автор делает до того, как открыть ноутбук?',
-      options: ['Writes three short tasks', 'Goes to the store', 'Calls a friend'],
-      correctIndex: 0,
-    },
-  },
-  A2: {
-    title: 'Missing the Early Train',
-    titleRu: 'Опоздание на утренний поезд',
-    readTime: '3 min',
-    paragraphs: [
-      {
-        en: 'Liam left his umbrella at home and ran back for it. Because of that, he missed the 8:15 train by two minutes.',
-        ru: 'Лиам оставил дома зонт и вернулся за ним. Из-за этого он опоздал на поезд в 8:15 на две минуты.',
-      },
-      {
-        en: 'Instead of panicking, he took the bus and used the ride to review his notes for the meeting.',
-        ru: 'Вместо паники он поехал на автобусе и потратил дорогу на повторение заметок ко встрече.',
-      },
-    ],
-    vocabulary: [
-      { word: 'instead of', translation: 'вместо', example: 'He took the bus instead of waiting.' },
-      { word: 'review', translation: 'повторять, проверять', example: 'I review my notes before a call.' },
-    ],
-    question: {
-      prompt: 'How did Liam use his extra time on the bus?',
-      promptRu: 'Как Лиам использовал время в автобусе?',
-      options: ['He slept', 'He reviewed meeting notes', 'He ordered food'],
-      correctIndex: 1,
-    },
-  },
-  B1: {
-    title: 'Why Boring Habits Win',
-    titleRu: 'Почему скучные привычки выигрывают',
-    readTime: '4 min',
-    paragraphs: [
-      {
-        en: 'Most people plan big changes for Monday, yet they quit by Wednesday. Small, repeatable routines survive busy weeks much better than bursts of motivation.',
-        ru: 'Большинство планирует большие перемены с понедельника, но бросает к среде. Небольшие повторяемые привычки переживают загруженные недели лучше, чем вспышки мотивации.',
-      },
-      {
-        en: 'When a habit is easy to start, you do not need to negotiate with yourself every single time.',
-        ru: 'Когда привычку легко начать, тебе не нужно каждый раз торговаться с самим собой.',
-      },
-    ],
-    vocabulary: [
-      { word: 'repeatable', translation: 'повторяемый', example: 'Build a repeatable study loop.' },
-      { word: 'survive', translation: 'переживать, выдерживать', example: 'Good notes survive busy weeks.' },
-    ],
-    question: {
-      prompt: 'What makes a routine last through busy weeks?',
-      promptRu: 'Что помогает привычке сохраняться в загруженные недели?',
-      options: ['High initial excitement', 'Being small and easy to start', 'Strict punishments'],
-      correctIndex: 1,
-    },
-  },
-  B2: {
-    title: 'The Cost of Always-On Tools',
-    titleRu: 'Цена постоянной доступности',
-    readTime: '4 min',
-    paragraphs: [
-      {
-        en: 'Instant notifications create an illusion of urgency. Teams often mistake fast replies for meaningful progress, fragmenting deep work into ten-minute scraps.',
-        ru: 'Мгновенные уведомления создают иллюзию срочности. Команды часто путают быстрые ответы с реальным прогрессом, дробя глубокую работу на десятиминутные обрывки.',
-      },
-      {
-        en: 'Async updates restore context without forcing everyone into synchronous interruptions.',
-        ru: 'Асинхронные апдейты возвращают контекст, не заставляя всех постоянно отвлекаться.',
-      },
-    ],
-    vocabulary: [
-      { word: 'urgency', translation: 'срочность', example: 'Notifications manufacture urgency.' },
-      { word: 'fragment', translation: 'дробить, разбивать', example: 'Meetings can fragment deep work.' },
-    ],
-    question: {
-      prompt: 'What problem does the text highlight?',
-      promptRu: 'Какую проблему выделяет текст?',
-      options: [
-        'Lack of communication tools',
-        'Confusing speed with real progress',
-        'Too few status updates',
+  A1: [
+    {
+      id: 'a1-fallback',
+      title: 'A Quiet Morning at Home',
+      titleRu: 'Тихое утро дома',
+      readTime: '2 min',
+      paragraphs: [
+        {
+          en: 'I wake up at seven and make a cup of tea. The kitchen is quiet, and the street outside is still empty.',
+          ru: 'Я просыпаюсь в семь и завариваю чай. На кухне тихо, а улица за окном ещё пустая.',
+        },
+        {
+          en: 'Before I open my laptop, I write three short tasks on paper. It helps me start the day without stress.',
+          ru: 'Перед тем как открыть ноутбук, я записываю три короткие задачи на бумаге. Это помогает начать день без стресса.',
+        },
       ],
-      correctIndex: 1,
-    },
-  },
-  C1: {
-    title: 'Designing for Deliberate Friction',
-    titleRu: 'Зачем интерфейсам осознанное трение',
-    readTime: '5 min',
-    paragraphs: [
-      {
-        en: 'Friction is not inherently a flaw; removing it indiscriminately can turn reflection into reflex. In learning software, a brief pause before revealing an answer often strengthens retrieval.',
-        ru: 'Трение само по себе не ошибка: если убирать его без разбора, рефлексия превращается в рефлекс. В учебных приложениях короткая пауза перед ответом часто усиливает вспоминание.',
-      },
-      {
-        en: 'The craft lies in automating mechanical overhead while preserving moments of judgment.',
-        ru: 'Мастерство в том, чтобы автоматизировать рутину, сохраняя точки для осознанного выбора.',
-      },
-    ],
-    vocabulary: [
-      { word: 'indiscriminately', translation: 'без разбора', example: 'Do not cut features indiscriminately.' },
-      { word: 'retrieval', translation: 'извлечение из памяти', example: 'Active retrieval beats passive rereading.' },
-    ],
-    question: {
-      prompt: 'According to the passage, when is friction helpful?',
-      promptRu: 'Когда, согласно тексту, трение полезно?',
-      options: [
-        'When it slows down memory retrieval',
-        'When it replaces mechanical tasks',
-        'When it encourages brief reflection before answering',
+      vocabulary: [
+        { word: 'quiet', translation: 'тихий', example: 'The kitchen is quiet in the morning.' },
+        { word: 'empty', translation: 'пустой', example: 'The street is still empty.' },
       ],
-      correctIndex: 2,
+      questions: [
+        {
+          prompt: 'What does the narrator do before opening the laptop?',
+          promptRu: 'Что автор делает до того, как открыть ноутбук?',
+          options: ['Writes three short tasks', 'Goes to the store', 'Calls a friend'],
+          correctIndex: 0,
+        },
+      ],
     },
-  },
+  ],
 };
+
+function normalizeArticle(article, level, idx) {
+  const questions = Array.isArray(article?.questions)
+    ? article.questions
+    : article?.question
+      ? [article.question]
+      : [];
+
+  return {
+    id: article?.id || `${level.toLowerCase()}-${idx + 1}`,
+    title: article?.title || 'Untitled',
+    titleRu: article?.titleRu || '',
+    readTime: article?.readTime || '2 min',
+    paragraphs: Array.isArray(article?.paragraphs) ? article.paragraphs : [],
+    vocabulary: Array.isArray(article?.vocabulary) ? article.vocabulary : [],
+    questions,
+  };
+}
 
 export default function ReadingPage({
   level = 'B1',
@@ -146,22 +62,59 @@ export default function ReadingPage({
   onQuickAddWord,
 }) {
   const isEn = uiLang === 'en';
+  const [articleIndex, setArticleIndex] = useState(0);
   const [showTranslation, setShowTranslation] = useState(false);
-  const [selectedOption, setSelectedOption] = useState(null);
+  const [selectedAnswers, setSelectedAnswers] = useState({});
   const [savedWords, setSavedWords] = useState({});
 
-  const fallbackMeta = READING_ARTICLES_BY_LEVEL?.[level] || {};
-  const article = EXTRA_READINGS_BY_LEVEL[level] || EXTRA_READINGS_BY_LEVEL.B1;
-  const isCompleted = completedReadings.includes(level);
-
-  useEffect(() => {
-    setSelectedOption(null);
-    setShowTranslation(false);
+  const articles = useMemo(() => {
+    const fromLibrary = READING_LIBRARY?.[level];
+    if (Array.isArray(fromLibrary) && fromLibrary.length > 0) {
+      return fromLibrary.map((item, idx) => normalizeArticle(item, level, idx));
+    }
+    const fallbackList = EXTRA_READINGS_BY_LEVEL[level] || EXTRA_READINGS_BY_LEVEL.A1 || [];
+    return fallbackList.map((item, idx) => normalizeArticle(item, level, idx));
   }, [level]);
 
-  const isAnswerCorrect = selectedOption === article.question.correctIndex;
+  const safeIndex = Math.min(articleIndex, Math.max(articles.length - 1, 0));
+  const article = articles[safeIndex];
+  const fallbackMeta = READING_ARTICLES_BY_LEVEL?.[level] || {};
+  const completionKey = `${level}:${article?.id || safeIndex}`;
+  const isCompleted =
+    completedReadings.includes(completionKey) || completedReadings.includes(level);
+
+  useEffect(() => {
+    setArticleIndex(0);
+    setShowTranslation(false);
+    setSelectedAnswers({});
+  }, [level]);
+
+  useEffect(() => {
+    setShowTranslation(false);
+    setSelectedAnswers({});
+  }, [safeIndex]);
+
+  if (!article) {
+    return (
+      <section className="ve-surface rounded-2xl border p-5">
+        <p className="ve-muted text-sm">
+          {isEn ? 'No readings for this level yet.' : 'Для этого уровня пока нет текстов.'}
+        </p>
+      </section>
+    );
+  }
+
+  const answeredCount = Object.keys(selectedAnswers).length;
+  const correctCount = article.questions.reduce((acc, q, qIdx) => {
+    return selectedAnswers[qIdx] === q.correctIndex ? acc + 1 : acc;
+  }, 0);
+
+  const handleSelectOption = (qIdx, optIdx) => {
+    setSelectedAnswers((prev) => ({ ...prev, [qIdx]: optIdx }));
+  };
 
   const handleQuickSave = (item) => {
+    const key = `${article.id}:${item.word}`;
     if (typeof onQuickAddWord === 'function') {
       onQuickAddWord({
         word: item.word,
@@ -170,17 +123,64 @@ export default function ReadingPage({
         level,
       });
     }
-    setSavedWords((prev) => ({ ...prev, [item.word]: true }));
+    setSavedWords((prev) => ({ ...prev, [key]: true }));
   };
 
   const handleFinish = () => {
     if (typeof onCompleteReading === 'function') {
-      onCompleteReading(level);
+      onCompleteReading(completionKey);
     }
   };
 
   return (
     <div className="space-y-4">
+      <section className="ve-surface rounded-2xl border p-3.5 sm:p-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="ve-muted text-xs">
+            {isEn ? 'Texts in level' : 'Тексты уровня'} {level}:{' '}
+            <span className="font-medium">
+              {safeIndex + 1} / {articles.length}
+            </span>
+          </div>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              disabled={safeIndex === 0}
+              onClick={() => setArticleIndex((i) => Math.max(0, i - 1))}
+              className="ve-btn-ghost rounded-xl border px-3 py-1 text-xs disabled:opacity-50"
+            >
+              {isEn ? 'Prev' : 'Назад'}
+            </button>
+            <button
+              type="button"
+              disabled={safeIndex >= articles.length - 1}
+              onClick={() => setArticleIndex((i) => Math.min(articles.length - 1, i + 1))}
+              className="ve-btn-ghost rounded-xl border px-3 py-1 text-xs disabled:opacity-50"
+            >
+              {isEn ? 'Next' : 'Далее'}
+            </button>
+          </div>
+        </div>
+
+        <div className="mt-3 flex gap-1.5 overflow-x-auto pb-1">
+          {articles.map((item, idx) => {
+            const active = idx === safeIndex;
+            return (
+              <button
+                key={item.id || idx}
+                type="button"
+                onClick={() => setArticleIndex(idx)}
+                className={`shrink-0 rounded-lg border px-2.5 py-1 text-xs ${
+                  active ? 've-pill-active font-medium' : 've-card'
+                }`}
+              >
+                {idx + 1}. {item.title}
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
       <section className="ve-surface rounded-2xl border p-4 sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="ve-muted text-xs">
@@ -210,13 +210,15 @@ export default function ReadingPage({
         </div>
 
         <h1 className="mt-2 text-xl font-semibold sm:text-2xl">{article.title}</h1>
-        {!isEn && <p className="ve-muted text-sm">{article.titleRu}</p>}
+        {!isEn && article.titleRu && <p className="ve-muted text-sm">{article.titleRu}</p>}
 
         <div className="mt-4 space-y-3">
           {article.paragraphs.map((p, idx) => (
             <div key={idx} className="ve-card rounded-xl border p-3.5">
               <p className="text-sm leading-relaxed sm:text-base">{p.en}</p>
-              {showTranslation && <p className="ve-muted mt-2 text-xs sm:text-sm">{p.ru}</p>}
+              {showTranslation && p.ru && (
+                <p className="ve-muted mt-2 text-xs sm:text-sm">{p.ru}</p>
+              )}
             </div>
           ))}
         </div>
@@ -226,7 +228,7 @@ export default function ReadingPage({
         <h2 className="text-sm font-semibold">{isEn ? 'Key words' : 'Слова из текста'}</h2>
         <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
           {article.vocabulary.map((item) => {
-            const added = Boolean(savedWords[item.word]);
+            const added = Boolean(savedWords[`${article.id}:${item.word}`]);
             return (
               <div
                 key={item.word}
@@ -251,42 +253,66 @@ export default function ReadingPage({
       </section>
 
       <section className="ve-surface rounded-2xl border p-4 sm:p-5">
-        <h2 className="text-sm font-semibold">
-          {isEn ? article.question.prompt : article.question.promptRu}
-        </h2>
-        <div className="mt-3 space-y-2">
-          {article.question.options.map((opt, idx) => {
-            const picked = selectedOption === idx;
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-sm font-semibold">
+            {isEn ? 'Comprehension check' : 'Вопросы на понимание'}
+          </h2>
+          {article.questions.length > 0 && (
+            <span className="ve-muted text-xs">
+              {isEn ? 'Correct' : 'Верно'}: {correctCount} / {article.questions.length}
+            </span>
+          )}
+        </div>
+
+        <div className="mt-3 space-y-4">
+          {article.questions.map((q, qIdx) => {
+            const picked = selectedAnswers[qIdx];
+            const hasPicked = picked !== undefined;
+            const isRight = picked === q.correctIndex;
+
             return (
-              <button
-                key={opt}
-                type="button"
-                onClick={() => setSelectedOption(idx)}
-                className={`w-full rounded-xl border px-3.5 py-2.5 text-left text-sm ${
-                  picked ? 've-pill-active' : 've-card'
-                }`}
-              >
-                {opt}
-              </button>
+              <div key={qIdx} className="ve-card rounded-xl border p-3.5">
+                <div className="text-sm font-medium">
+                  {qIdx + 1}. {isEn ? q.prompt : q.promptRu || q.prompt}
+                </div>
+                <div className="mt-2.5 space-y-2">
+                  {(q.options || []).map((opt, optIdx) => {
+                    const isSelected = picked === optIdx;
+                    return (
+                      <button
+                        key={opt}
+                        type="button"
+                        onClick={() => handleSelectOption(qIdx, optIdx)}
+                        className={`w-full rounded-xl border px-3.5 py-2 text-left text-sm ${
+                          isSelected ? 've-pill-active' : 've-surface'
+                        }`}
+                      >
+                        {opt}
+                      </button>
+                    );
+                  })}
+                </div>
+                {hasPicked && (
+                  <p className="ve-muted mt-2 text-xs">
+                    {isRight
+                      ? isEn
+                        ? 'Correct.'
+                        : 'Верно.'
+                      : isEn
+                        ? 'Not quite — try another option.'
+                        : 'Не совсем — попробуй другой вариант.'}
+                  </p>
+                )}
+              </div>
             );
           })}
         </div>
 
-        {selectedOption !== null && (
-          <p className="ve-muted mt-3 text-xs">
-            {isAnswerCorrect
-              ? isEn
-                ? 'Spot on — ready to mark the reading complete.'
-                : 'Точно — можно засчитывать чтение.'
-              : isEn
-                ? 'Not quite — re-read the second paragraph and try again.'
-                : 'Не совсем — перечитай второй абзац и попробуй ещё раз.'}
-          </p>
-        )}
-
-        <div className="mt-4 flex items-center justify-between gap-3">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
           <span className="ve-muted text-xs">
             {!hideXp && (isEn ? '+15 XP on completion' : '+15 XP за прохождение')}
+            {article.questions.length > 0 &&
+              ` · ${isEn ? 'Answered' : 'Отвечено'}: ${answeredCount}/${article.questions.length}`}
           </span>
           <button
             type="button"
