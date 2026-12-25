@@ -235,15 +235,19 @@ export default function ReadingPage({
         <h1 className="mt-2 text-xl font-semibold sm:text-2xl">{article.title}</h1>
         {!isEn && article.titleRu && <p className="ve-muted text-sm">{article.titleRu}</p>}
 
-        <div className="mt-4 space-y-3">
-          {article.paragraphs.map((p, idx) => (
-            <div key={idx} className="ve-card rounded-xl border p-3.5">
-              <p className="text-sm leading-relaxed sm:text-base">{p.en}</p>
-              {showTranslation && p.ru && (
-                <p className="ve-muted mt-2 text-xs sm:text-sm">{p.ru}</p>
-              )}
-            </div>
-          ))}
+        <div className="ve-card mt-4 rounded-xl border p-4 sm:p-6">
+          <div className="space-y-4">
+            {article.paragraphs.map((p, idx) => (
+              <div key={idx} className="space-y-1.5">
+                <p className="text-sm leading-7 sm:text-base sm:leading-8">{p.en}</p>
+                {showTranslation && p.ru && (
+                  <p className="ve-muted border-l-2 pl-3 text-xs leading-relaxed sm:text-sm">
+                    {p.ru}
+                  </p>
+                )}
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
