@@ -1,0 +1,562 @@
+[
+  {
+    "id": "a1-01",
+    "title": "A Quiet Morning at Home",
+    "titleRu": "Тихое утро дома",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "I wake up at seven and make a cup of tea. The kitchen is quiet, and the street outside is still empty.",
+        "ru": "Я просыпаюсь в семь и завариваю чай. На кухне тихо, а улица за окном ещё пустая."
+      },
+      {
+        "en": "Before I open my laptop, I write three short tasks on paper. It helps me start the day without stress.",
+        "ru": "Перед тем как открыть ноутбук, я записываю три короткие задачи на бумаге. Это помогает начать день без стресса."
+      }
+    ],
+    "vocabulary": [
+      { "word": "quiet", "translation": "тихий", "example": "The kitchen is quiet in the morning." },
+      { "word": "empty", "translation": "пустой", "example": "The street is still empty." },
+      { "word": "task", "translation": "задача", "example": "I write three short tasks every day." }
+    ],
+    "questions": [
+      { "prompt": "What time does the narrator wake up?", "promptRu": "Во сколько просыпается автор?", "options": ["At seven", "At eight", "At nine"], "correctIndex": 0 },
+      { "prompt": "What does the narrator drink?", "promptRu": "Что пьёт автор?", "options": ["Coffee", "Tea", "Juice"], "correctIndex": 1 },
+      { "prompt": "How is the kitchen in the morning?", "promptRu": "Какая кухня утром?", "options": ["Noisy", "Small", "Quiet"], "correctIndex": 2 },
+      { "prompt": "Where are the tasks written?", "promptRu": "Где записаны задачи?", "options": ["On paper", "On a phone", "On a wall"], "correctIndex": 0 },
+      { "prompt": "How many tasks are on the list?", "promptRu": "Сколько задач в списке?", "options": ["Two", "Three", "Five"], "correctIndex": 1 }
+    ]
+  },
+  {
+    "id": "a1-02",
+    "title": "At the Coffee Shop",
+    "titleRu": "В кофейне",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Anna goes to a small coffee shop near her office. She orders a latte and a fresh croissant.",
+        "ru": "Анна заходит в маленькую кофейню рядом с офисом. Она заказывает латте и свежий круассан."
+      },
+      {
+        "en": "She sits by the window, listens to music, and reads five pages of her English book.",
+        "ru": "Она садится у окна, слушает музыку и читает пять страниц своей книги на английском."
+      }
+    ],
+    "vocabulary": [
+      { "word": "near", "translation": "рядом с", "example": "The shop is near my office." },
+      { "word": "order", "translation": "заказывать", "example": "I always order a latte." },
+      { "word": "fresh", "translation": "свежий", "example": "This bread is very fresh." }
+    ],
+    "questions": [
+      { "prompt": "Where is the coffee shop?", "promptRu": "Где находится кофейня?", "options": ["Near her office", "Near the park", "At the station"], "correctIndex": 0 },
+      { "prompt": "What does Anna order to drink?", "promptRu": "Что Анна заказывает попить?", "options": ["Green tea", "A latte", "Water"], "correctIndex": 1 },
+      { "prompt": "What does Anna eat?", "promptRu": "Что Анна ест?", "options": ["A sandwich", "A cake", "A fresh croissant"], "correctIndex": 2 },
+      { "prompt": "Where does she sit?", "promptRu": "Где она садится?", "options": ["By the window", "Outside", "At the bar"], "correctIndex": 0 },
+      { "prompt": "How many pages does she read?", "promptRu": "Сколько страниц она читает?", "options": ["Three", "Five", "Ten"], "correctIndex": 1 }
+    ]
+  },
+  {
+    "id": "a1-03",
+    "title": "My Little Dog Max",
+    "titleRu": "Моя маленькая собака Макс",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "I have a small brown dog named Max. He is three years old and loves to run in the park.",
+        "ru": "У меня есть маленькая коричневая собака по кличке Макс. Ему три года, и он любит бегать в парке."
+      },
+      {
+        "en": "Every evening we walk for thirty minutes. After the walk, Max eats dinner and sleeps on the sofa.",
+        "ru": "Каждый вечер мы гуляем тридцать минут. После прогулки Макс ужинает и спит на диване."
+      }
+    ],
+    "vocabulary": [
+      { "word": "brown", "translation": "коричневый", "example": "Max is a brown dog." },
+      { "word": "walk", "translation": "гулять", "example": "We walk in the park every evening." },
+      { "word": "sofa", "translation": "диван", "example": "The dog sleeps on the sofa." }
+    ],
+    "questions": [
+      { "prompt": "What color is Max?", "promptRu": "Какого цвета Макс?", "options": ["Black", "Brown", "White"], "correctIndex": 1 },
+      { "prompt": "How old is Max?", "promptRu": "Сколько лет Максу?", "options": ["Two", "Three", "Five"], "correctIndex": 1 },
+      { "prompt": "Where does Max love to run?", "promptRu": "Где Макс любит бегать?", "options": ["In the park", "In the street", "At home"], "correctIndex": 0 },
+      { "prompt": "How long is the evening walk?", "promptRu": "Сколько длится вечерняя прогулка?", "options": ["15 minutes", "30 minutes", "1 hour"], "correctIndex": 1 },
+      { "prompt": "Where does Max sleep after dinner?", "promptRu": "Где Макс спит после ужина?", "options": ["Under the bed", "In the garden", "On the sofa"], "correctIndex": 2 }
+    ]
+  },
+  {
+    "id": "a1-04",
+    "title": "A Trip to the Supermarket",
+    "titleRu": "Поход в супермаркет",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Tom goes to the supermarket on Friday afternoon. He has a short shopping list in his pocket.",
+        "ru": "Том идёт в супермаркет в пятницу днём. У него в кармане короткий список покупок."
+      },
+      {
+        "en": "He buys milk, apples, rice, and chicken. Then he pays by card and walks home.",
+        "ru": "Он покупает молоко, яблоки, рис и курицу. Затем он платит картой и идёт домой пешком."
+      }
+    ],
+    "vocabulary": [
+      { "word": "pocket", "translation": "карман", "example": "The list is in his pocket." },
+      { "word": "buy", "translation": "покупать", "example": "I buy apples every week." },
+      { "word": "pay", "translation": "платить", "example": "She pays by card." }
+    ],
+    "questions": [
+      { "prompt": "When does Tom go to the supermarket?", "promptRu": "Когда Том идёт в супермаркет?", "options": ["Friday afternoon", "Monday morning", "Sunday evening"], "correctIndex": 0 },
+      { "prompt": "Where is his shopping list?", "promptRu": "Где его список покупок?", "options": ["In his bag", "In his pocket", "On his phone"], "correctIndex": 1 },
+      { "prompt": "Which fruit does Tom buy?", "promptRu": "Какой фрукт покупает Том?", "options": ["Bananas", "Oranges", "Apples"], "correctIndex": 2 },
+      { "prompt": "How does Tom pay?", "promptRu": "Как Том платит?", "options": ["By card", "With cash", "Online"], "correctIndex": 0 },
+      { "prompt": "How does he go home?", "promptRu": "Как он возвращается домой?", "options": ["By bus", "By taxi", "On foot (walks)"], "correctIndex": 2 }
+    ]
+  },
+  {
+    "id": "a1-05",
+    "title": "My New Apartment",
+    "titleRu": "Моя новая квартира",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Sara has a new apartment on the fourth floor. It has one bedroom, a small kitchen, and a bright living room.",
+        "ru": "У Сары новая квартира на четвёртом этаже. В ней одна спальня, маленькая кухня и светлая гостиная."
+      },
+      {
+        "en": "There is a green plant near the window and a comfortable desk for her computer.",
+        "ru": "У окна стоит зелёное растение и удобный стол для её компьютера."
+      }
+    ],
+    "vocabulary": [
+      { "word": "floor", "translation": "этаж", "example": "I live on the fourth floor." },
+      { "word": "bright", "translation": "светлый", "example": "The living room is very bright." },
+      { "word": "comfortable", "translation": "удобный", "example": "This desk is comfortable." }
+    ],
+    "questions": [
+      { "prompt": "Which floor is Sara's apartment on?", "promptRu": "На каком этаже квартира Сары?", "options": ["Second", "Third", "Fourth"], "correctIndex": 2 },
+      { "prompt": "How many bedrooms are there?", "promptRu": "Сколько там спален?", "options": ["One", "Two", "Three"], "correctIndex": 0 },
+      { "prompt": "How is the living room?", "promptRu": "Какая гостиная?", "options": ["Dark", "Bright", "Huge"], "correctIndex": 1 },
+      { "prompt": "What is near the window?", "promptRu": "Что стоит у окна?", "options": ["A green plant", "A TV", "A chair"], "correctIndex": 0 },
+      { "prompt": "What is on or for the desk?", "promptRu": "Для чего этот стол?", "options": ["For cooking", "For her computer", "For shoes"], "correctIndex": 1 }
+    ]
+  },
+  {
+    "id": "a1-06",
+    "title": "Rainy Tuesday",
+    "titleRu": "Дождливый вторник",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "It is Tuesday, and the weather is cold and rainy. People walk fast with black umbrellas.",
+        "ru": "Сегодня вторник, погода холодная и дождливая. Люди быстро идут с чёрными зонтами."
+      },
+      {
+        "en": "David stays inside today. He cooks warm vegetable soup and watches an old comedy film.",
+        "ru": "Дэвид сегодня остаётся дома. Он варит тёплый овощной суп и смотрит старую комедию."
+      }
+    ],
+    "vocabulary": [
+      { "word": "weather", "translation": "погода", "example": "The weather is cold today." },
+      { "word": "umbrella", "translation": "зонт", "example": "Take your umbrella." },
+      { "word": "warm", "translation": "тёплый", "example": "I love warm soup." }
+    ],
+    "questions": [
+      { "prompt": "What day of the week is it?", "promptRu": "Какой сегодня день недели?", "options": ["Monday", "Tuesday", "Friday"], "correctIndex": 1 },
+      { "prompt": "What is the weather like?", "promptRu": "Какая погода?", "options": ["Cold and rainy", "Hot and sunny", "Windy and warm"], "correctIndex": 0 },
+      { "prompt": "What color are the umbrellas?", "promptRu": "Какого цвета зонты?", "options": ["Red", "Blue", "Black"], "correctIndex": 2 },
+      { "prompt": "What does David cook?", "promptRu": "Что готовит Дэвид?", "options": ["Pasta", "Vegetable soup", "Salad"], "correctIndex": 1 },
+      { "prompt": "What kind of film does he watch?", "promptRu": "Какой фильм он смотрит?", "options": ["An old comedy", "A horror film", "A documentary"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "a1-07",
+    "title": "My Best Friend Leo",
+    "titleRu": "Мой лучший друг Лео",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "My best friend is Leo. He works as a graphic designer in a small studio downtown.",
+        "ru": "Мой лучший друг — Лео. Он работает графическим дизайнером в небольшой студии в центре города."
+      },
+      {
+        "en": "On weekends we play football in the morning and then eat pizza together.",
+        "ru": "По выходным мы утром играем в футбол, а потом вместе едим пиццу."
+      }
+    ],
+    "vocabulary": [
+      { "word": "downtown", "translation": "в центре города", "example": "His studio is downtown." },
+      { "word": "weekend", "translation": "выходные", "example": "We meet on weekends." },
+      { "word": "together", "translation": "вместе", "example": "Let's eat pizza together." }
+    ],
+    "questions": [
+      { "prompt": "What is Leo's job?", "promptRu": "Кем работает Лео?", "options": ["Teacher", "Graphic designer", "Doctor"], "correctIndex": 1 },
+      { "prompt": "Where is his studio?", "promptRu": "Где его студия?", "options": ["Downtown", "At home", "Near the airport"], "correctIndex": 0 },
+      { "prompt": "What sport do they play?", "promptRu": "В какой спорт они играют?", "options": ["Tennis", "Basketball", "Football"], "correctIndex": 2 },
+      { "prompt": "When do they play football?", "promptRu": "Когда они играют в футбол?", "options": ["Weekend mornings", "Friday nights", "Monday mornings"], "correctIndex": 0 },
+      { "prompt": "What do they eat after the game?", "promptRu": "Что они едят после игры?", "options": ["Burgers", "Sushi", "Pizza"], "correctIndex": 2 }
+    ]
+  },
+  {
+    "id": "a1-08",
+    "title": "Learning English at Night",
+    "titleRu": "Английский по вечерам",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Every night at nine o'clock, Kate studies English for twenty minutes. She uses flashcards on her phone.",
+        "ru": "Каждый вечер в девять часов Кейт учит английский двадцать минут. Она использует карточки на телефоне."
+      },
+      {
+        "en": "She learns ten new words a day and says each word out loud two times.",
+        "ru": "Она учит десять новых слов в день и произносит каждое слово вслух два раза."
+      }
+    ],
+    "vocabulary": [
+      { "word": "study", "translation": "учиться, изучать", "example": "She studies English every night." },
+      { "word": "loud", "translation": "громкий, вслух", "example": "Say the word out loud." },
+      { "word": "each", "translation": "каждый", "example": "Repeat each word twice." }
+    ],
+    "questions": [
+      { "prompt": "What time does Kate study English?", "promptRu": "Во сколько Кейт учит английский?", "options": ["At eight", "At nine", "At ten"], "correctIndex": 1 },
+      { "prompt": "How long does she study?", "promptRu": "Как долго она занимается?", "options": ["20 minutes", "40 minutes", "1 hour"], "correctIndex": 0 },
+      { "prompt": "What does she use on her phone?", "promptRu": "Что она использует на телефоне?", "options": ["Flashcards", "Maps", "Games"], "correctIndex": 0 },
+      { "prompt": "How many new words does she learn a day?", "promptRu": "Сколько новых слов в день она учит?", "options": ["Five", "Ten", "Twenty"], "correctIndex": 1 },
+      { "prompt": "How many times does she say each word?", "promptRu": "Сколько раз она произносит каждое слово?", "options": ["Once", "Two times", "Five times"], "correctIndex": 1 }
+    ]
+  },
+  {
+    "id": "a1-09",
+    "title": "A Short Bus Ride",
+    "titleRu": "Короткая поездка на автобусе",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Paul takes bus number 14 to work every morning. The bus stop is two minutes from his house.",
+        "ru": "Пол каждое утро ездит на работу на автобусе номер 14. Остановка в двух минутах от его дома."
+      },
+      {
+        "en": "The ride takes fifteen minutes. Paul always listens to a short English podcast on the bus.",
+        "ru": "Поездка занимает пятнадцать минут. Пол всегда слушает короткий подкаст на английском в автобусе."
+      }
+    ],
+    "vocabulary": [
+      { "word": "stop", "translation": "остановка", "example": "The bus stop is very close." },
+      { "word": "ride", "translation": "поездка", "example": "The ride takes fifteen minutes." },
+      { "word": "always", "translation": "всегда", "example": "He always listens to podcasts." }
+    ],
+    "questions": [
+      { "prompt": "What bus number does Paul take?", "promptRu": "На каком номере автобуса ездит Пол?", "options": ["12", "14", "40"], "correctIndex": 1 },
+      { "prompt": "How far is the bus stop from his house?", "promptRu": "Как далеко остановка от дома?", "options": ["Two minutes", "Ten minutes", "Twenty minutes"], "correctIndex": 0 },
+      { "prompt": "Where is Paul going?", "promptRu": "Куда едет Пол?", "options": ["To school", "To work", "To the gym"], "correctIndex": 1 },
+      { "prompt": "How long is the bus ride?", "promptRu": "Сколько длится поездка?", "options": ["5 minutes", "15 minutes", "30 minutes"], "correctIndex": 1 },
+      { "prompt": "What does Paul do on the bus?", "promptRu": "Что Пол делает в автобусе?", "options": ["Reads news", "Sleeps", "Listens to a podcast"], "correctIndex": 2 }
+    ]
+  },
+  {
+    "id": "a1-10",
+    "title": "Dinner with Family",
+    "titleRu": "Ужин с семьёй",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "On Sunday evening, Nina visits her parents. Her father cooks fish and potatoes, and her mother makes a green salad.",
+        "ru": "В воскресенье вечером Нина навещает родителей. Её папа готовит рыбу с картошкой, а мама делает зелёный салат."
+      },
+      {
+        "en": "They sit around the big table, talk about the week, and drink tea with lemon.",
+        "ru": "Они сидят за большим столом, обсуждают неделю и пьют чай с лимоном."
+      }
+    ],
+    "vocabulary": [
+      { "word": "visit", "translation": "навещать", "example": "I visit my parents on Sunday." },
+      { "word": "parents", "translation": "родители", "example": "Her parents live nearby." },
+      { "word": "around", "translation": "вокруг, за", "example": "They sit around the big table." }
+    ],
+    "questions": [
+      { "prompt": "When does Nina visit her parents?", "promptRu": "Когда Нина навещает родителей?", "options": ["Saturday morning", "Sunday evening", "Friday afternoon"], "correctIndex": 1 },
+      { "prompt": "What does her father cook?", "promptRu": "Что готовит её папа?", "options": ["Fish and potatoes", "Chicken and rice", "Soup"], "correctIndex": 0 },
+      { "prompt": "What does her mother make?", "promptRu": "Что делает её мама?", "options": ["A cake", "A green salad", "Pizza"], "correctIndex": 1 },
+      { "prompt": "What do they talk about?", "promptRu": "О чём они разговаривают?", "options": ["Movies", "Work only", "The week"], "correctIndex": 2 },
+      { "prompt": "What do they drink with lemon?", "promptRu": "Что они пьют с лимоном?", "options": ["Water", "Tea", "Coffee"], "correctIndex": 1 }
+    ]
+  },
+  {
+    "id": "a1-11",
+    "title": "At the Post Office",
+    "titleRu": "На почте",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Sam goes to the post office to send a small box to his brother in Berlin. The line is short, so he waits only three minutes.",
+        "ru": "Сэм идёт на почту, чтобы отправить небольшую коробку брату в Берлин. Очередь короткая, поэтому он ждёт всего три минуты."
+      },
+      {
+        "en": "The clerk weighs the box, prints a label, and gives Sam a receipt. Sam pays in cash and walks back home.",
+        "ru": "Сотрудник взвешивает коробку, печатает наклейку и даёт Сэму чек. Сэм платит наличными и возвращается домой пешком."
+      }
+    ],
+    "vocabulary": [
+      { "word": "send", "translation": "отправлять", "example": "I send a letter every month." },
+      { "word": "receipt", "translation": "чек, квитанция", "example": "Keep the receipt in your bag." },
+      { "word": "cash", "translation": "наличные", "example": "Do you take cash here?" }
+    ],
+    "questions": [
+      { "prompt": "Who is Sam sending the box to?", "promptRu": "Кому Сэм отправляет коробку?", "options": ["His brother", "His boss", "His neighbor"], "correctIndex": 0 },
+      { "prompt": "Where does his brother live?", "promptRu": "Где живёт его брат?", "options": ["In London", "In Berlin", "In Madrid"], "correctIndex": 1 },
+      { "prompt": "How long does Sam wait in line?", "promptRu": "Как долго Сэм ждёт в очереди?", "options": ["Three minutes", "Fifteen minutes", "Thirty minutes"], "correctIndex": 0 },
+      { "prompt": "What does the clerk give Sam?", "promptRu": "Что сотрудник даёт Сэму?", "options": ["A ticket", "A receipt", "A map"], "correctIndex": 1 },
+      { "prompt": "How does Sam pay?", "promptRu": "Как платит Сэм?", "options": ["By card", "In cash", "By phone"], "correctIndex": 1 }
+    ]
+  },
+  {
+    "id": "a1-12",
+    "title": "A Busy Bakery",
+    "titleRu": "Оживлённая пекарня",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "The bakery on Green Street opens at six in the morning. The smell of warm bread fills the street.",
+        "ru": "Пекарня на Грин-стрит открывается в шесть утра. Запах тёплого хлеба наполняет улицу."
+      },
+      {
+        "en": "Maya buys two loaves of rye bread and six small rolls for her guests.",
+        "ru": "Майя покупает две буханки ржаного хлеба и шесть маленьких булочек для гостей."
+      }
+    ],
+    "vocabulary": [
+      { "word": "smell", "translation": "запах", "example": "I love the smell of coffee." },
+      { "word": "loaf", "translation": "буханка", "example": "Please buy one loaf of bread." },
+      { "word": "guest", "translation": "гость", "example": "Our guests arrive at seven." }
+    ],
+    "questions": [
+      { "prompt": "What time does the bakery open?", "promptRu": "Во сколько открывается пекарня?", "options": ["At six", "At seven", "At eight"], "correctIndex": 0 },
+      { "prompt": "What fills the street?", "promptRu": "Что наполняет улицу?", "options": ["Music", "The smell of warm bread", "Rain"], "correctIndex": 1 },
+      { "prompt": "How many loaves of bread does Maya buy?", "promptRu": "Сколько буханок хлеба покупает Майя?", "options": ["One", "Two", "Four"], "correctIndex": 1 },
+      { "prompt": "How many small rolls does she buy?", "promptRu": "Сколько маленьких булочек она покупает?", "options": ["Three", "Six", "Twelve"], "correctIndex": 1 },
+      { "prompt": "Who are the rolls for?", "promptRu": "Для кого булочки?", "options": ["Her dog", "Her guests", "Her coworker"], "correctIndex": 1 }
+    ]
+  },
+  {
+    "id": "a1-13",
+    "title": "Forgot My Password",
+    "titleRu": "Забыл пароль",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Alex wants to check his bank account on his laptop, but he cannot remember his password.",
+        "ru": "Алекс хочет проверить банковский счёт на ноутбуке, но не может вспомнить пароль."
+      },
+      {
+        "en": "He clicks the reset link, checks his email, and creates a new password with twelve letters and numbers.",
+        "ru": "Он нажимает ссылку сброса, проверяет почту и придумывает новый пароль из двенадцати букв и цифр."
+      }
+    ],
+    "vocabulary": [
+      { "word": "remember", "translation": "помнить, вспоминать", "example": "I cannot remember his name." },
+      { "word": "click", "translation": "нажимать, кликать", "example": "Click the link in the email." },
+      { "word": "create", "translation": "создавать, придумывать", "example": "Create a strong password." }
+    ],
+    "questions": [
+      { "prompt": "What does Alex want to check?", "promptRu": "Что хочет проверить Алекс?", "options": ["His bank account", "The weather", "A train schedule"], "correctIndex": 0 },
+      { "prompt": "Which device is he using?", "promptRu": "Каким устройством он пользуется?", "options": ["A tablet", "A laptop", "A smart watch"], "correctIndex": 1 },
+      { "prompt": "What is the problem?", "promptRu": "В чём проблема?", "options": ["No internet", "Forgot his password", "Broken screen"], "correctIndex": 1 },
+      { "prompt": "Where does he look after clicking reset?", "promptRu": "Куда он смотрит после нажатия на сброс?", "options": ["His SMS", "His email", "A notebook"], "correctIndex": 1 },
+      { "prompt": "How long is the new password?", "promptRu": "Какой длины новый пароль?", "options": ["Six characters", "Eight characters", "Twelve letters and numbers"], "correctIndex": 2 }
+    ]
+  },
+  {
+    "id": "a1-14",
+    "title": "A Quick Lunch Break",
+    "titleRu": "Быстрый обеденный перерыв",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "At one o'clock, Elena leaves her desk and eats lunch in the park across the road.",
+        "ru": "В час дня Елена выходит из-за стола и обедает в парке через дорогу."
+      },
+      {
+        "en": "She has a cheese sandwich, a banana, and a bottle of water. Then she sits on a bench for ten minutes.",
+        "ru": "У неё сэндвич с сыром, банан и бутылка воды. Затем она десять минут сидит на скамейке."
+      }
+    ],
+    "vocabulary": [
+      { "word": "across", "translation": "через, напротив", "example": "The park is across the road." },
+      { "word": "bottle", "translation": "бутылка", "example": "Drink a bottle of water." },
+      { "word": "bench", "translation": "скамейка", "example": "We sat on a wooden bench." }
+    ],
+    "questions": [
+      { "prompt": "When does Elena have lunch?", "promptRu": "Во сколько Елена обедает?", "options": ["At noon", "At one o'clock", "At three o'clock"], "correctIndex": 1 },
+      { "prompt": "Where does she eat?", "promptRu": "Где она ест?", "options": ["At her desk", "In a restaurant", "In the park across the road"], "correctIndex": 2 },
+      { "prompt": "What kind of sandwich does she have?", "promptRu": "Какой у неё сэндвич?", "options": ["Cheese", "Chicken", "Egg"], "correctIndex": 0 },
+      { "prompt": "What fruit does she eat?", "promptRu": "Какой фрукт она ест?", "options": ["An apple", "A banana", "Grapes"], "correctIndex": 1 },
+      { "prompt": "How long does she sit on the bench?", "promptRu": "Сколько она сидит на скамейке?", "options": ["Five minutes", "Ten minutes", "Twenty minutes"], "correctIndex": 1 }
+    ]
+  },
+  {
+    "id": "a1-15",
+    "title": "Cleaning the Desk",
+    "titleRu": "Уборка на столе",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Mark's desk is full of old receipts, empty cups, and cables. On Saturday he throws away the trash.",
+        "ru": "Стол Марка завален старыми чеками, пустыми кружками и проводами. В субботу он выбрасывает мусор."
+      },
+      {
+        "en": "He wipes the surface, puts his notebooks on the shelf, and keeps only a lamp and a pen on top.",
+        "ru": "Он протирает поверхность, ставит тетради на полку и оставляет сверху только лампу и ручку."
+      }
+    ],
+    "vocabulary": [
+      { "word": "trash", "translation": "мусор", "example": "Throw the trash in the bin." },
+      { "word": "shelf", "translation": "полка", "example": "Put the books on the shelf." },
+      { "word": "wipe", "translation": "протирать", "example": "Wipe the table with a cloth." }
+    ],
+    "questions": [
+      { "prompt": "What is on Mark's desk at the start?", "promptRu": "Что на столе у Марка в начале?", "options": ["Receipts, cups, and cables", "Flowers and books", "Plates and forks"], "correctIndex": 0 },
+      { "prompt": "When does he clean it?", "promptRu": "Когда он убирается?", "options": ["On Tuesday", "On Saturday", "On Sunday"], "correctIndex": 1 },
+      { "prompt": "Where does he put his notebooks?", "promptRu": "Куда он кладёт тетради?", "options": ["In a drawer", "On the shelf", "In his bag"], "correctIndex": 1 },
+      { "prompt": "Which two things stay on top?", "promptRu": "Какие две вещи остаются сверху?", "options": ["A cup and a phone", "A lamp and a pen", "A laptop and a mug"], "correctIndex": 1 },
+      { "prompt": "What does he do to the surface?", "promptRu": "Что он делает с поверхностью?", "options": ["Paints it", "Covers it", "Wipes it"], "correctIndex": 2 }
+    ]
+  },
+  {
+    "id": "a1-16",
+    "title": "Buying Train Tickets",
+    "titleRu": "Покупка билетов на поезд",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Julia and Ben are at the train station. They want two tickets to Porto for tomorrow morning.",
+        "ru": "Джулия и Бен на вокзале. Им нужны два билета в Порту на завтрашнее утро."
+      },
+      {
+        "en": "They buy the tickets at the machine, check platform 4, and get a coffee before boarding.",
+        "ru": "Они покупают билеты в автомате, проверяют платформу 4 и берут кофе перед посадкой."
+      }
+    ],
+    "vocabulary": [
+      { "word": "station", "translation": "вокзал, станция", "example": "Meet me at the station." },
+      { "word": "platform", "translation": "платформа", "example": "The train leaves from platform 4." },
+      { "word": "ticket", "translation": "билет", "example": "Show your ticket at the gate." }
+    ],
+    "questions": [
+      { "prompt": "Where are Julia and Ben?", "promptRu": "Где находятся Джулия и Бен?", "options": ["At the airport", "At the train station", "At the hotel"], "correctIndex": 1 },
+      { "prompt": "How many tickets do they need?", "promptRu": "Сколько билетов им нужно?", "options": ["One", "Two", "Four"], "correctIndex": 1 },
+      { "prompt": "Where are they going?", "promptRu": "Куда они едут?", "options": ["To Porto", "To Lisbon", "To Rome"], "correctIndex": 0 },
+      { "prompt": "How do they buy the tickets?", "promptRu": "Как они покупают билеты?", "options": ["At the machine", "From a driver", "By phone"], "correctIndex": 0 },
+      { "prompt": "Which platform do they check?", "promptRu": "Какую платформу они проверяют?", "options": ["Platform 2", "Platform 4", "Platform 9"], "correctIndex": 1 }
+    ]
+  },
+  {
+    "id": "a1-17",
+    "title": "A Small Pharmacy Visit",
+    "titleRu": "Заход в аптеку",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Omar has a headache after work, so he stops at a pharmacy near the metro.",
+        "ru": "У Омара болит голова после работы, поэтому он заходит в аптеку рядом с метро."
+      },
+      {
+        "en": "The pharmacist gives him a small box of pills and reminds him to drink plenty of water.",
+        "ru": "Фармацевт даёт ему небольшую упаковку таблеток и напоминает пить побольше воды."
+      }
+    ],
+    "vocabulary": [
+      { "word": "headache", "translation": "головная боль", "example": "I have a bad headache." },
+      { "word": "pill", "translation": "таблетка", "example": "Take one pill with water." },
+      { "word": "remind", "translation": "напоминать", "example": "Remind me to call later." }
+    ],
+    "questions": [
+      { "prompt": "Why does Omar stop at the pharmacy?", "promptRu": "Зачем Омар заходит в аптеку?", "options": ["He has a headache", "He needs stamps", "He wants food"], "correctIndex": 0 },
+      { "prompt": "Where is the pharmacy?", "promptRu": "Где находится аптека?", "options": ["Near the metro", "In the mall", "At the school"], "correctIndex": 0 },
+      { "prompt": "When does this happen?", "promptRu": "Когда это происходит?", "options": ["Before breakfast", "After work", "At midnight"], "correctIndex": 1 },
+      { "prompt": "What does the pharmacist give him?", "promptRu": "Что даёт ему фармацевт?", "options": ["A box of pills", "A bandage", "A syrup bottle"], "correctIndex": 0 },
+      { "prompt": "What should Omar drink more of?", "promptRu": "Чего Омару нужно пить больше?", "options": ["Coffee", "Juice", "Water"], "correctIndex": 2 }
+    ]
+  },
+  {
+    "id": "a1-18",
+    "title": "Watering the Balcony Plants",
+    "titleRu": "Полив растений на балконе",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "In summer, Sofia waters her balcony plants every morning before the sun gets too hot.",
+        "ru": "Летом София поливает растения на балконе каждое утро, пока солнце не стало слишком жарким."
+      },
+      {
+        "en": "She has tomatoes, mint, and two pots of basil. The mint smells great for tea.",
+        "ru": "У неё есть помидоры, мята и два горшка базилика. Мята отлично подходит для чая."
+      }
+    ],
+    "vocabulary": [
+      { "word": "balcony", "translation": "балкон", "example": "We have chairs on the balcony." },
+      { "word": "pot", "translation": "горшок", "example": "Put the herb in a clay pot." },
+      { "word": "hot", "translation": "жаркий, горячий", "example": "It is very hot in July." }
+    ],
+    "questions": [
+      { "prompt": "When does Sofia water her plants in summer?", "promptRu": "Когда София поливает растения летом?", "options": ["Every morning", "At midnight", "Once a month"], "correctIndex": 0 },
+      { "prompt": "Where are the plants?", "promptRu": "Где находятся растения?", "options": ["In the cellar", "On the balcony", "In the garage"], "correctIndex": 1 },
+      { "prompt": "Which vegetable is on her balcony?", "promptRu": "Какой овощ растёт на балконе?", "options": ["Carrots", "Tomatoes", "Onions"], "correctIndex": 1 },
+      { "prompt": "How many pots of basil does she have?", "promptRu": "Сколько у неё горшков базилика?", "options": ["One", "Two", "Four"], "correctIndex": 1 },
+      { "prompt": "What is the mint good for?", "promptRu": "Для чего хороша мята?", "options": ["Soup", "Tea", "Bread"], "correctIndex": 1 }
+    ]
+  },
+  {
+    "id": "a1-19",
+    "title": "Returning a Library Book",
+    "titleRu": "Возврат книги в библиотеку",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Noah finishes his history book two days early and brings it back to the city library.",
+        "ru": "Ноа заканчивает книгу по истории на два дня раньше срока и относит её в городскую библиотеку."
+      },
+      {
+        "en": "He drops it in the return box, borrows a short story collection, and goes home.",
+        "ru": "Он опускает её в ящик возврата, берёт сборник рассказов и идёт домой."
+      }
+    ],
+    "vocabulary": [
+      { "word": "early", "translation": "рано, раньше срока", "example": "She arrived two days early." },
+      { "word": "return", "translation": "возвращать", "example": "Return the book by Friday." },
+      { "word": "borrow", "translation": "брать на время", "example": "Can I borrow your pen?" }
+    ],
+    "questions": [
+      { "prompt": "What kind of book did Noah finish?", "promptRu": "Какую книгу дочитал Ноа?", "options": ["A history book", "A cookbook", "A dictionary"], "correctIndex": 0 },
+      { "prompt": "How early does he return it?", "promptRu": "Насколько раньше срока он её возвращает?", "options": ["One day", "Two days", "One week"], "correctIndex": 1 },
+      { "prompt": "Where does he put the old book?", "promptRu": "Куда он кладёт старую книгу?", "options": ["On a bench", "In the return box", "On the floor"], "correctIndex": 1 },
+      { "prompt": "What does he borrow next?", "promptRu": "Что он берёт дальше?", "options": ["A map", "A short story collection", "A magazine"], "correctIndex": 1 },
+      { "prompt": "Where does he go after that?", "promptRu": "Куда он идёт после этого?", "options": ["Home", "To the cinema", "To a cafe"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "a1-20",
+    "title": "Packing for a Short Trip",
+    "titleRu": "Сборы в короткую поездку",
+    "readTime": "2 min",
+    "paragraphs": [
+      {
+        "en": "Hana packs a small backpack for a two-day trip to the coast. She takes two T-shirts, jeans, and a sweater.",
+        "ru": "Хана собирает небольшой рюкзак для двухдневной поездки на побережье. Она берёт две футболки, джинсы и свитер."
+      },
+      {
+        "en": "She also puts her charger, sunglasses, and passport inside, then locks the front door.",
+        "ru": "Она также кладёт внутрь зарядку, солнцезащитные очки и паспорт, а затем запирает входную дверь."
+      }
+    ],
+    "vocabulary": [
+      { "word": "backpack", "translation": "рюкзак", "example": "My backpack is light." },
+      { "word": "coast", "translation": "побережье", "example": "We drove to the coast." },
+      { "word": "charger", "translation": "зарядное устройство", "example": "Do not forget your phone charger." }
+    ],
+    "questions": [
+      { "prompt": "How long is Hana's trip?", "promptRu": "Сколько длится поездка Ханы?", "options": ["One day", "Two days", "One week"], "correctIndex": 1 },
+      { "prompt": "Where is she going?", "promptRu": "Куда она едет?", "options": ["To the mountains", "To the coast", "To a farm"], "correctIndex": 1 },
+      { "prompt": "How many T-shirts does she pack?", "promptRu": "Сколько футболок она берёт?", "options": ["Two", "Three", "Five"], "correctIndex": 0 },
+      { "prompt": "Which document is in her bag?", "promptRu": "Какой документ лежит в сумке?", "options": ["Driver license", "Passport", "ID card"], "correctIndex": 1 },
+      { "prompt": "What does she do before leaving?", "promptRu": "Что она делает перед выходом?", "options": ["Locks the front door", "Calls a taxi", "Waters the plants"], "correctIndex": 0 }
+    ]
+  }
+]
