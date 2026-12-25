@@ -1,45 +1,64 @@
 import { useEffect, useMemo, useState } from 'react';
 import { FLAT_STARTER_VOCAB, getVocabByLevel } from '../data/starterVocab';
 
+function shuffleArray(list) {
+  const arr = [...list];
+  for (let i = arr.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
 export default function MarathonPage({ level, words, hideXp, uiLang, onCompleteSprint }) {
   const isEn = uiLang === 'en';
+  const normalizedLevel = String(level || 'B2').trim().toUpperCase();
+
   const [seconds, setSeconds] = useState(60);
   const [running, setRunning] = useState(false);
+  const [finished, setFinished] = useState(false);
   const [doneCount, setDoneCount] = useState(0);
   const [poolMode, setPoolMode] = useState('level'); // 'level' | 'mix'
+  const [shuffleSeed, setShuffleSeed] = useState(0);
   const [cardIdx, setCardIdx] = useState(0);
   const [showTranslation, setShowTranslation] = useState(false);
 
   const userLevelWords = useMemo(
-    () => (words || []).filter((w) => (w.level || 'B2') === level),
-    [words, level]
+    () =>
+      (words || []).filter(
+        (w) => String(w?.level || 'B2').trim().toUpperCase() === normalizedLevel
+      ),
+    [words, normalizedLevel]
   );
 
   const sprintPool = useMemo(() => {
-    const base = poolMode === 'mix' ? FLAT_STARTER_VOCAB : getVocabByLevel(level);
+    const base = poolMode === 'mix' ? FLAT_STARTER_VOCAB : getVocabByLevel(normalizedLevel);
     const byId = new Map();
 
-    if (poolMode === 'level') {
-      for (const item of userLevelWords) {
-        if (item?.id) byId.set(item.id, item);
-      }
-    } else {
-      for (const item of words || []) {
-        if (item?.id) byId.set(item.id, item);
-      }
+    const sourceWords =
+      poolMode === 'level' ? userLevelWords : [...(words || [])].reverse();
+
+    for (const item of sourceWords) {
+      if (item?.id) byId.set(item.id, item);
     }
 
     for (const item of base || []) {
       if (item?.id && !byId.has(item.id)) byId.set(item.id, item);
     }
 
-    return Array.from(byId.values());
-  }, [poolMode, level, userLevelWords, words]);
+    const pool = Array.from(byId.values());
+    if (poolMode === 'mix') {
+      // shuffleSeed принудительно перетасовывает пул при нажатии «Перемешать»
+      void shuffleSeed;
+      return shuffleArray(pool);
+    }
+    return pool;
+  }, [poolMode, normalizedLevel, userLevelWords, words, shuffleSeed]);
 
   useEffect(() => {
     setCardIdx(0);
     setShowTranslation(false);
-  }, [level, poolMode]);
+  }, [normalizedLevel, poolMode, shuffleSeed]);
 
   useEffect(() => {
     if (!running) return;
@@ -47,6 +66,7 @@ export default function MarathonPage({ level, words, hideXp, uiLang, onCompleteS
       setSeconds((s) => {
         if (s <= 1) {
           setRunning(false);
+          setFinished(true);
           return 0;
         }
         return s - 1;
@@ -71,12 +91,12 @@ export default function MarathonPage({ level, words, hideXp, uiLang, onCompleteS
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 className="text-lg font-semibold">
-            {isEn ? 'Marathon' : 'Марафон'} · {level}
+            {isEn ? 'Marathon' : 'Марафон'} · {normalizedLevel}
           </h2>
           <p className="ve-muted text-xs">
             {isEn
-              ? `Your words at ${level}: ${userLevelWords.length} · Sprint pool: ${sprintPool.length}`
-              : `Твоих слов уровня ${level}: ${userLevelWords.length} · В пуле спринта: ${sprintPool.length}`}
+              ? `Your words at ${normalizedLevel}: ${userLevelWords.length} · Sprint pool: ${sprintPool.length}`
+              : `Твоих слов уровня ${normalizedLevel}: ${userLevelWords.length} · В пуле спринта: ${sprintPool.length}`}
           </p>
         </div>
 
@@ -87,11 +107,14 @@ export default function MarathonPage({ level, words, hideXp, uiLang, onCompleteS
               onClick={() => setPoolMode('level')}
               className={`rounded-full px-2.5 py-1 ${poolMode === 'level' ? 've-pill-active' : 've-pill'}`}
             >
-              {level}
+              {normalizedLevel}
             </button>
             <button
               type="button"
-              onClick={() => setPoolMode('mix')}
+              onClick={() => {
+                setPoolMode('mix');
+                setShuffleSeed((s) => s + 1);
+              }}
               className={`rounded-full px-2.5 py-1 ${poolMode === 'mix' ? 've-pill-active' : 've-pill'}`}
             >
               {isEn ? 'Mix' : 'Микс'}
@@ -103,11 +126,11 @@ export default function MarathonPage({ level, words, hideXp, uiLang, onCompleteS
         </div>
       </div>
 
-      {currentCard && (
+      {currentCard ? (
         <div className="ve-card rounded-2xl border p-4">
           <div className="flex items-center justify-between gap-2 text-[11px] uppercase tracking-wider">
             <span className="ve-accent-text">
-              {currentCard.level || level} · {(cardIdx % sprintPool.length) + 1}/{sprintPool.length}
+              {currentCard.level || normalizedLevel} · {(cardIdx % sprintPool.length) + 1}/{sprintPool.length}
             </span>
             {currentCard.transcription && (
               <span className="ve-muted normal-case">{currentCard.transcription}</span>
@@ -129,6 +152,10 @@ export default function MarathonPage({ level, words, hideXp, uiLang, onCompleteS
             </div>
           </button>
         </div>
+      ) : (
+        <div className="ve-card ve-muted rounded-2xl border p-4 text-sm">
+          {isEn ? 'No words available for this sprint.' : 'Для этого спринта пока нет слов.'}
+        </div>
       )}
 
       <div className="flex flex-wrap gap-2">
@@ -136,6 +163,7 @@ export default function MarathonPage({ level, words, hideXp, uiLang, onCompleteS
           type="button"
           onClick={() => {
             setSeconds(60);
+            setFinished(false);
             setRunning(true);
           }}
           className="ve-btn-primary rounded-xl border px-4 py-2 text-sm font-medium"
@@ -152,7 +180,8 @@ export default function MarathonPage({ level, words, hideXp, uiLang, onCompleteS
         <button
           type="button"
           onClick={() => handleNextCard(true)}
-          className="ve-btn-ghost rounded-xl border px-4 py-2 text-sm"
+          disabled={!currentCard}
+          className="ve-btn-ghost rounded-xl border px-4 py-2 text-sm disabled:opacity-50"
         >
           {isEn ? '+1 card' : '+1 карточка'}
           {hideXp ? '' : ' (+5 XP)'}
@@ -170,10 +199,29 @@ export default function MarathonPage({ level, words, hideXp, uiLang, onCompleteS
             {isEn ? 'Skip' : 'Пропустить'}
           </button>
         )}
+
+        {poolMode === 'mix' && sprintPool.length > 1 && (
+          <button
+            type="button"
+            onClick={() => setShuffleSeed((s) => s + 1)}
+            className="ve-btn-ghost rounded-xl border px-3 py-2 text-xs"
+          >
+            {isEn ? 'Shuffle' : 'Перемешать'}
+          </button>
+        )}
       </div>
 
-      <div className="ve-muted text-xs">
-        {isEn ? 'Logged' : 'Отмечено'}: {doneCount}
+      <div className="ve-muted flex flex-wrap items-center justify-between gap-2 text-xs">
+        <span>
+          {isEn ? 'Logged' : 'Отмечено'}: {doneCount}
+        </span>
+        {finished && (
+          <span className="ve-accent-text font-medium">
+            {isEn
+              ? `Sprint finished! Cards logged: ${doneCount}`
+              : `Спринт завершён! Отмечено карточек: ${doneCount}`}
+          </span>
+        )}
       </div>
     </div>
   );
