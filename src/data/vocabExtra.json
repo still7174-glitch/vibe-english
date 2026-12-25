@@ -1,0 +1,57 @@
+[
+  {
+    "id": "A1-31",
+    "level": "A1",
+    "word": "breakfast",
+    "partOfSpeech": "noun",
+    "transcription": "/ˈbrek.fəst/",
+    "translation": "завтрак",
+    "example": "I eat breakfast at eight.",
+    "exampleTranslation": "Я завтракаю в восемь.",
+    "tag": "food"
+  },
+  {
+    "id": "A2-31",
+    "level": "A2",
+    "word": "commute",
+    "partOfSpeech": "verb",
+    "transcription": "/kəˈmjuːt/",
+    "translation": "ездить на работу",
+    "example": "She commutes by train.",
+    "exampleTranslation": "Она ездит на работу на поезде.",
+    "tag": "travel"
+  },
+  {
+    "id": "B1-31",
+    "level": "B1",
+    "word": "outcome",
+    "partOfSpeech": "noun",
+    "transcription": "/ˈaʊt.kʌm/",
+    "translation": "итог, результат",
+    "example": "Let us wait for the outcome.",
+    "exampleTranslation": "Давай дождёмся результата.",
+    "tag": "work"
+  },
+  {
+    "id": "B2-31",
+    "level": "B2",
+    "word": "feasible",
+    "partOfSpeech": "adjective",
+    "transcription": "/ˈfiː.zə.bəl/",
+    "translation": "осуществимый",
+    "example": "That deadline is feasible.",
+    "exampleTranslation": "Этот дедлайн осуществим.",
+    "tag": "planning"
+  },
+  {
+    "id": "C1-31",
+    "level": "C1",
+    "word": "ubiquitous",
+    "partOfSpeech": "adjective",
+    "transcription": "/juːˈbɪk.wɪ.təs/",
+    "translation": "повсеместный",
+    "example": "Smartphones are ubiquitous now.",
+    "exampleTranslation": "Смартфоны теперь повсеместны.",
+    "tag": "tech"
+  }
+]
