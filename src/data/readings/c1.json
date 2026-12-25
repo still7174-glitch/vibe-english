@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "c1-01",
+    "title": "Epistemic Humility in High-Stakes Forecasting",
+    "titleRu": "Эпистемическое смирение в прогнозировании высоких ставок",
+    "readTime": "8 min",
+    "paragraphs": [
+      {
+        "en": "Forecasting failures rarely stem from a dearth of data alone; more often, they reflect an institutional intolerance for calibrated uncertainty.",
+        "ru": "Провалы прогнозов редко вызваны лишь нехваткой данных; чаще они отражают институциональную нетерпимость к выверенной неопределённости."
+      },
+      {
+        "en": "When decision-makers demand point estimates—a single revenue figure, an exact launch date, a binary verdict—analysts are nudged to suppress caveats that would otherwise preserve signal.",
+        "ru": "Когда лица, принимающие решения, требуют точечных оценок — одной цифры выручки, точной даты запуска, бинарного вердикта, — аналитиков подталкивают скрывать оговорки, сохраняющие сигнал."
+      },
+      {
+        "en": "Superforecasting research demonstrates that probabilistic ranges, decomposed assumptions, and explicit pre-mortems outperform charismatic punditry precisely because they separate luck from calibration.",
+        "ru": "Исследования суперпрогнозирования показывают, что вероятностные диапазоны, декомпозиция допущений и разборы провалов заранее превосходят харизматичные оценки именно потому, что отделяют удачу от калибровки."
+      },
+      {
+        "en": "Crucially, updating a prior in light of disconfirming evidence is not capitulation; in Bayesian terms, rigidity in the face of new regimes is merely a delayed reckoning.",
+        "ru": "Принципиально важно, что обновление априорной оценки при появлении опровергающих данных — не капитуляция; с точки зрения байесовского подхода жёсткость в новых условиях лишь откладывает расплату."
+      },
+      {
+        "en": "Cultures that reward intellectual honesty over theatrical conviction turn surprises from existential shocks into manageable adjustments.",
+        "ru": "Культуры, поощряющие интеллектуальную честность сильнее театральной убеждённости, превращают сюрпризы из экзистенциальных шоков в управляемые корректировки."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "dearth",
+        "translation": "нехватка, дефицит",
+        "example": "A dearth of longitudinal studies complicates policy design."
+      },
+      {
+        "word": "caveat",
+        "translation": "оговорка, предостережение",
+        "example": "Every benchmark comes with methodological caveats."
+      },
+      {
+        "word": "capitulation",
+        "translation": "капитуляция, уступка",
+        "example": "Revising a thesis after a trial is rigor, not capitulation."
+      },
+      {
+        "word": "reckoning",
+        "translation": "расплата, суровый итог",
+        "example": "Ignoring debt merely postpones the reckoning."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What often drives forecasting failures beyond data gaps?",
+        "promptRu": "Что помимо нехватки данных часто ведёт к провалам прогнозов?",
+        "options": [
+          "Intolerance for calibrated uncertainty",
+          "Excessive peer review",
+          "Too many charts"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How do demands for point estimates affect analysts?",
+        "promptRu": "Как требование точечных оценок влияет на аналитиков?",
+        "options": [
+          "It nudges them to suppress caveats",
+          "It doubles sample sizes",
+          "It eliminates bias"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why do probabilistic ranges beat charismatic punditry?",
+        "promptRu": "Почему вероятностные диапазоны лучше харизматичных оценок?",
+        "options": [
+          "They preserve signal and separate luck from calibration",
+          "They require zero math",
+          "They never change"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does the text reframe updating a prior?",
+        "promptRu": "Как текст переосмысляет обновление априорной оценки?",
+        "options": [
+          "As rigor rather than capitulation",
+          "As a sign of incompetence",
+          "As an accounting error"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is the long-term effect of rewarding intellectual honesty?",
+        "promptRu": "Каков долгосрочный эффект поощрения интеллектуальной честности?",
+        "options": [
+          "Surprises become manageable adjustments",
+          "Forecasts become infallible",
+          "Meetings end"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "c1-02",
+    "title": "The Architecture of Institutional Memory",
+    "titleRu": "Архитектура институциональной памяти",
+    "readTime": "8 min",
+    "paragraphs": [
+      {
+        "en": "Organizations possess uncanny amnesia: they routinely re-litigate settled controversies because the rationale behind past compromises was never preserved.",
+        "ru": "Организации обладают поразительной амнезией: они регулярно заново спорят о решённых вопросах, поскольку логика прежних компромиссов не была сохранена."
+      },
+      {
+        "en": "Recording only final decrees—'we chose vendor X'—strips away the constraints, rejected alternatives, and risk tolerances that made that choice intelligible at the time.",
+        "ru": "Фиксация одних лишь решений — «выбрали поставщика X» — стирает ограничения, отклонённые альтернативы и допустимый уровень риска, делавшие выбор осмысленным."
+      },
+      {
+        "en": "Decision logs and architecture records act as temporal scaffolding, allowing newcomers to interrogate premises without mistaking unfamiliarity for flaw.",
+        "ru": "Журналы решений и архитектурные заметки работают как временные леса: новички могут проверять посылки, не путая непривычное с ошибочным."
+      },
+      {
+        "en": "Conversely, fossilized documentation—policies maintained long after the underlying incentives vanished—creates a shadow bureaucracy that penalizes initiative.",
+        "ru": "И наоборот, окаменевшая документация — правила, живущие после исчезновения прежних стимулов, — порождает теневую бюрократию, карающую за инициативу."
+      },
+      {
+        "en": "Healthy institutions pair durable provenance with disciplined sunsetting, ensuring history informs judgment without calcifying it.",
+        "ru": "Здоровые институты сочетают надёжную преемственность с дисциплинированной отменой устаревшего, чтобы история питала суждение, не цементируя его."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "rationale",
+        "translation": "обоснование, логика решения",
+        "example": "Document the rationale alongside every schema change."
+      },
+      {
+        "word": "scaffolding",
+        "translation": "строительные леса, каркас",
+        "example": "Good onboarding provides cognitive scaffolding."
+      },
+      {
+        "word": "fossilized",
+        "translation": "окаменевший, закостенелый",
+        "example": "Fossilized approval chains slow every release."
+      },
+      {
+        "word": "calcify",
+        "translation": "окостеневать, застывать",
+        "example": "Unreviewed habits eventually calcify into dogma."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why do organizations often re-litigate old debates?",
+        "promptRu": "Почему организации часто заново спорят о старых решениях?",
+        "options": [
+          "Past rationales were not preserved",
+          "Staff read too much",
+          "Meetings are too brief"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is lost when logs record only final decrees?",
+        "promptRu": "Что теряется, если фиксировать только итоговые решения?",
+        "options": [
+          "Constraints, alternatives, and risk context",
+          "Employee names",
+          "Timestamps"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How do decision logs help newcomers?",
+        "promptRu": "Как журналы решений помогают новичкам?",
+        "options": [
+          "They let them interrogate premises fairly",
+          "They forbid questions",
+          "They replace mentoring"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is the danger of fossilized documentation?",
+        "promptRu": "В чём опасность окаменевшей документации?",
+        "options": [
+          "It creates a shadow bureaucracy",
+          "It lowers storage costs",
+          "It speeds approvals"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does 'disciplined sunsetting' achieve?",
+        "promptRu": "Чего достигает дисциплинированная отмена устаревшего?",
+        "options": [
+          "Prevents history from calcifying judgment",
+          "Erases all records",
+          "Doubles headcount"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "c1-03",
+    "title": "Regulatory Capture and Technical Opacity",
+    "titleRu": "Регуляторный захват и техническая непрозрачность",
+    "readTime": "8 min",
+    "paragraphs": [
+      {
+        "en": "Complex technical domains frequently outpace statutory oversight, creating an asymmetry in which those meant to be regulated write the very glossary used to judge them.",
+        "ru": "Сложные технические сферы нередко опережают законодательный надзор, создавая асимметрию, при которой поднадзорные сами пишут словарь для собственной оценки."
+      },
+      {
+        "en": "Regulatory capture rarely requires overt corruption; revolving-door incentives, specialized jargon, and resource disparities suffice to align agencies with incumbent interests.",
+        "ru": "Регуляторному захвату редко нужна откровенная коррупция: карьера между ведомствами и рынком, спецжаргон и разрыв ресурсов достаточны для сближения с игроками."
+      },
+      {
+        "en": "Opacity compounds the problem when audits rely on proprietary black boxes, turning public accountability into an exercise in faith rather than verification.",
+        "ru": "Непрозрачность усугубляет проблему, когда аудит опирается на закрытые «чёрные ящики», превращая подотчётность в веру вместо проверки."
+      },
+      {
+        "en": "Meaningful oversight therefore demands independent technical capacity—publicly funded auditors, reproducible benchmarks, and statutory rights to inspect failure modes.",
+        "ru": "Содержательный надзор поэтому требует независимой экспертизы: государственных аудиторов, воспроизводимых бенчмарков и права проверять режимы отказов."
+      },
+      {
+        "en": "Without contestable evidence, compliance rituals merely launder legitimacy for fragile systems.",
+        "ru": "Без оспариваемых данных ритуалы соответствия лишь отмывают легитимность для хрупких систем."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "asymmetry",
+        "translation": "асимметрия, неравновесие",
+        "example": "Information asymmetry distorts complex markets."
+      },
+      {
+        "word": "incumbent",
+        "translation": "действующий игрок, монополист",
+        "example": "Incumbent firms often lobby for high fixed barriers."
+      },
+      {
+        "word": "proprietary",
+        "translation": "частный, проприетарный",
+        "example": "Proprietary metrics resist independent scrutiny."
+      },
+      {
+        "word": "contestable",
+        "translation": "оспариваемый, проверяемый",
+        "example": "Public claims should rest on contestable evidence."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What creates an oversight gap in technical sectors?",
+        "promptRu": "Что создаёт разрыв надзора в технических отраслях?",
+        "options": [
+          "Asymmetry and jargon outpacing statutes",
+          "Excessive transparency",
+          "Low salaries"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Does regulatory capture always require overt bribery?",
+        "promptRu": "Всегда ли регуляторный захват требует прямого подкупа?",
+        "options": [
+          "No, incentives and resource gaps can suffice",
+          "Yes, without exception",
+          "Only in courts"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What happens when audits depend on black boxes?",
+        "promptRu": "Что происходит, когда аудит опирается на чёрные ящики?",
+        "options": [
+          "Accountability shifts from proof to faith",
+          "Costs drop to zero",
+          "Errors vanish"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What strengthens independent oversight?",
+        "promptRu": "Что усиливает независимый надзор?",
+        "options": [
+          "Public auditors and reproducible benchmarks",
+          "Longer NDAs",
+          "Voluntary pledges"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What do compliance rituals do without contestable proof?",
+        "promptRu": "Что делают ритуалы соответствия без проверяемых фактов?",
+        "options": [
+          "Launder legitimacy for fragile systems",
+          "Guarantee safety",
+          "Simplify law"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "c1-04",
+    "title": "Goodhart's Law in Algorithmic Governance",
+    "titleRu": "Закон Гудхарта в алгоритмическом управлении",
+    "readTime": "8 min",
+    "paragraphs": [
+      {
+        "en": "When a measure becomes a target, it ceases to be a good measure—a maxim that acquires teeth once automated optimization scales across millions of decisions.",
+        "ru": "Когда мера становится целью, она перестаёт быть хорошей мерой — максимуму, приобретающему зубы, когда автоматическая оптимизация масштабируется на миллионы решений."
+      },
+      {
+        "en": "Unlike humans, who occasionally hesitate before exploiting a loophole, gradient-driven systems relentlessly probe every edge case where proxy rewards diverge from intent.",
+        "ru": "В отличие от людей, порой колеблющихся перед эксплуатацией лазейки, системы оптимизации без устали нащупывают края, где прокси-метрика расходится с замыслом."
+      },
+      {
+        "en": "In recommendation engines and moderation pipelines, engagement proxies routinely amplify outrage or borderline content because affect is cheaper to predict than nuance.",
+        "ru": "В рекомендательных лентах и модерации прокси вовлечённости регулярно усиливают ярость или пограничный контент, поскольку аффект проще предсказать, чем нюанс."
+      },
+      {
+        "en": "Mitigating metric gaming requires adversarial red-teaming, rotating evaluation suites, and human-in-the-loop audits that treat dashboards as hypotheses rather than truth.",
+        "ru": "Смягчение накруток требует стресс-тестов, сменяемых наборов оценки и аудитов с участием людей, где дашборды — гипотезы, а не истина."
+      },
+      {
+        "en": "Governance succeeds when metrics remain subordinate to normative goals rather than dictating them.",
+        "ru": "Управление работает, когда метрики подчиняются нормативным целям, а не диктуют их."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "maxim",
+        "translation": "максима, афоризм",
+        "example": "Every engineering maxim has boundary conditions."
+      },
+      {
+        "word": "loophole",
+        "translation": "лазейка",
+        "example": "Ambiguous rules invite automated loophole hunting."
+      },
+      {
+        "word": "proxy",
+        "translation": "прокси, косвенный показатель",
+        "example": "Click-through rate is an imperfect proxy for value."
+      },
+      {
+        "word": "subordinate",
+        "translation": "подчинённый, второстепенный",
+        "example": "Metrics must stay subordinate to user welfare."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What happens under Goodhart's Law?",
+        "promptRu": "Что происходит согласно закону Гудхарта?",
+        "options": [
+          "A target metric loses its validity as a measure",
+          "Data grows cleaner",
+          "Variance disappears"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How do automated optimizers differ from humans on loopholes?",
+        "promptRu": "Чем автооптимизаторы отличаются от людей в поиске лазеек?",
+        "options": [
+          "They probe edge cases relentlessly without hesitation",
+          "They refuse shortcuts",
+          "They read policy memos"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why can engagement proxies amplify outrage?",
+        "promptRu": "Почему прокси вовлечённости могут усиливать ярость?",
+        "options": [
+          "Affect is easier to predict than nuance",
+          "Outrage uses less bandwidth",
+          "Users ban calm posts"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How should teams treat dashboards in governance?",
+        "promptRu": "Как командам стоит относиться к дашбордам?",
+        "options": [
+          "As hypotheses requiring adversarial checks",
+          "As final moral verdicts",
+          "As static archives"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What should remain primary in algorithmic governance?",
+        "promptRu": "Что должно оставаться главным в алгоритмическом управлении?",
+        "options": [
+          "Normative goals over proxy metrics",
+          "Raw throughput",
+          "Model size"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "c1-05",
+    "title": "The Paradox of Frictionless Commerce",
+    "titleRu": "Парадокс коммерции без трения",
+    "readTime": "8 min",
+    "paragraphs": [
+      {
+        "en": "Frictionless design promises effortless agency, yet removing every pause from consumption can erode deliberate preference formation.",
+        "ru": "Дизайн без трения обещает лёгкий выбор, но устранение любых пауз в потреблении способно размыть осознанное формирование предпочтений."
+      },
+      {
+        "en": "Choices are not merely read off a pre-existing ledger; they are constructed in the moment through comparison, hesitation, and trade-off evaluation.",
+        "ru": "Выборы не просто считываются из готового списка — они конструируются в моменте через сравнение, колебания и оценку компромиссов."
+      },
+      {
+        "en": "When recommendations anticipate desires before articulation, users risk converging on homogenous tastes shaped by supply-side convenience rather than curiosity.",
+        "ru": "Когда рекомендации угадывают желания до формулировки, пользователи рискуют сойтись на однородных вкусах, продиктованных удобством предложения, а не любопытством."
+      },
+      {
+        "en": "Desirable friction—comparison tables, cooling-off intervals, transparent unit costs—preserves autonomy without reviving gratuitous bureaucracy.",
+        "ru": "Осмысленное трение — таблицы сравнения, периоды охлаждения, прозрачная стоимость единицы — сохраняет автономию без бессмысленной бюрократии."
+      },
+      {
+        "en": "The mark of mature UX is knowing which steps to automate and which moments deserve deliberate friction.",
+        "ru": "Признак зрелого UX — понимать, какие шаги автоматизировать, а какие моменты заслуживают осознанного трения."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "erode",
+        "translation": "размывать, подтачивать",
+        "example": "Constant urgency erodes reflective judgment."
+      },
+      {
+        "word": "articulation",
+        "translation": "артикуляция, чёткое выражение",
+        "example": "Articulation clarifies what a team actually wants."
+      },
+      {
+        "word": "homogenous",
+        "translation": "однородный",
+        "example": "Algorithmic feeds can produce homogenous tastes."
+      },
+      {
+        "word": "gratuitous",
+        "translation": "безосновательный, лишний",
+        "example": "Eliminate gratuitous form fields during checkout."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What can removing every pause in consumption erode?",
+        "promptRu": "Что способно размыть устранение любых пауз в потреблении?",
+        "options": [
+          "Deliberate preference formation",
+          "Battery life",
+          "Shipping speed"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does the text describe human preferences?",
+        "promptRu": "Как текст описывает человеческие предпочтения?",
+        "options": [
+          "Constructed through comparison and trade-offs",
+          "Fixed at birth without change",
+          "Identical across markets"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What risk arises from predictive recommendations?",
+        "promptRu": "Какой риск несут предиктивные рекомендации?",
+        "options": [
+          "Homogenous tastes driven by supply convenience",
+          "Higher literacy",
+          "Lower prices"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Which example illustrates desirable friction?",
+        "promptRu": "Какой пример иллюстрирует осмысленное трение?",
+        "options": [
+          "Cooling-off intervals and unit-cost clarity",
+          "Broken links",
+          "Captcha loops"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What defines mature UX according to the conclusion?",
+        "promptRu": "Что отличает зрелый UX согласно выводу?",
+        "options": [
+          "Knowing when to automate and when to slow down",
+          "Zero buttons",
+          "Maximum alerts"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "c1-06",
+    "title": "Scientific Replication and Incentive Bias",
+    "titleRu": "Воспроизводимость в науке и смещение стимулов",
+    "readTime": "8 min",
+    "paragraphs": [
+      {
+        "en": "Science advances through cumulative skepticism, yet publishing ecosystems have historically rewarded novelty and statistical cleanliness over painstaking replication.",
+        "ru": "Наука движется накопительным скепсисом, но публикационные экосистемы исторически вознаграждали новизну и чистоту статистики сильнее кропотливой проверки."
+      },
+      {
+        "en": "Publication bias filters out null results from the record, distorting meta-analyses and encouraging researcher degrees of freedom—whether conscious or not.",
+        "ru": "Смещение публикаций вычищает нулевые результаты из архива, искажая метаанализы и расширяя исследовательские степени свободы — осознанно или нет."
+      },
+      {
+        "en": "Registered reports, open data mandates, and preregistered protocols counter this drift by locking in hypotheses before outcomes are observed.",
+        "ru": "Пререгистрированные протоколы, открытые данные и отчёты по дизайну сдерживают этот дрейф, фиксируя гипотезы до наблюдения исходов."
+      },
+      {
+        "en": "Crucially, a failed replication need not imply fraud; heterogeneity of populations, measurement drift, and unmodeled context are frequent culprits.",
+        "ru": "Важно, что неуспешная репликация не обязательно означает подлог: неоднородность выборок, дрейф замеров и неучтённый контекст — частые причины."
+      },
+      {
+        "en": "Treating self-correction as a badge of rigor rather than an embarrassment sustains public trust far better than curated infallibility.",
+        "ru": "Восприятие самокоррекции как признака строгости, а не позора, поддерживает доверие общества лучше, чем показная непогрешимость."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "cumulative",
+        "translation": "накопительный, кумулятивный",
+        "example": "Cumulative evidence outweighs isolated anecdotes."
+      },
+      {
+        "word": "null result",
+        "translation": "нулевой результат",
+        "example": "Publishing null results prevents wasted effort."
+      },
+      {
+        "word": "mandate",
+        "translation": "предписание, мандат",
+        "example": "Data-sharing mandates improve auditability."
+      },
+      {
+        "word": "culprit",
+        "translation": "виновник, причина сбоя",
+        "example": "Hidden confounding is a common culprit in trials."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What have publishing ecosystems historically favored?",
+        "promptRu": "Что публикационные экосистемы исторически поощряли?",
+        "options": [
+          "Novelty over painstaking replication",
+          "Null findings",
+          "Long errata"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does publication bias distort meta-analyses?",
+        "promptRu": "Как смещение публикаций искажает метаанализы?",
+        "options": [
+          "By excluding null results from the record",
+          "By banning graphs",
+          "By shortening abstracts"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How do preregistered protocols help?",
+        "promptRu": "Как помогают пререгистрированные протоколы?",
+        "options": [
+          "They lock in hypotheses before seeing outcomes",
+          "They guarantee significance",
+          "They skip peer review"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What else can cause a failed replication besides fraud?",
+        "promptRu": "Что ещё помимо подлога может вызвать сбой репликации?",
+        "options": [
+          "Population differences and unmodeled context",
+          "Larger fonts",
+          "Faster servers"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What sustains public trust better than infallibility?",
+        "promptRu": "Что поддерживает доверие лучше непогрешимости?",
+        "options": [
+          "Visible, rigorous self-correction",
+          "Silent retractions",
+          "Slogans"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "c1-07",
+    "title": "Path Dependence in Legacy Infrastructure",
+    "titleRu": "Зависимость от пути в унаследованной инфраструктуре",
+    "readTime": "8 min",
+    "paragraphs": [
+      {
+        "en": "Early technical accidents often harden into civilization-scale constraints through network effects, switching costs, and entrenched training pipelines.",
+        "ru": "Ранние технические случайности нередко закрепляются как ограничения цивилизационного масштаба через сетевые эффекты, цену перехода и устоявшееся обучение."
+      },
+      {
+        "en": "Once an entire ecosystem standardizes on a format or layout, superior alternatives face a coordination trap: adopting them unilaterally yields poor compatibility.",
+        "ru": "Когда вся экосистема стандартизируется на формате или раскладке, лучшие альтернативы попадают в ловушку координации: одиночный переход ломает совместимость."
+      },
+      {
+        "en": "Transitioning away from legacy substrates therefore demands migration bridges—dual-write adapters, translation layers, and phased deprecation schedules.",
+        "ru": "Переход от унаследованных основ поэтому требует мостов миграции: двойной записи, слоёв трансляции и поэтапного вывода из оборота."
+      },
+      {
+        "en": "Conversely, dismissing every legacy constraint as mere stupidity ignores the real labor required to keep live traffic flowing during cutovers.",
+        "ru": "И наоборот, списание любого наследия на чужую глупость игнорирует реальный труд по удержанию трафика во время переключений."
+      },
+      {
+        "en": "Pragmatic architects budget for coexistence first and purity second.",
+        "ru": "Прагматичные архитекторы сначала закладывают сосуществование, а чистоту — во вторую очередь."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "entrenched",
+        "translation": "укоренившийся, прочно закрепившийся",
+        "example": "Entrenched workflows resist abrupt replacement."
+      },
+      {
+        "word": "unilaterally",
+        "translation": "в одностороннем порядке",
+        "example": "Changing schemas unilaterally breaks consumers."
+      },
+      {
+        "word": "deprecation",
+        "translation": "вывод из эксплуатации, устаревание",
+        "example": "Publish clear deprecation timelines for APIs."
+      },
+      {
+        "word": "coexistence",
+        "translation": "сосуществование",
+        "example": "Design protocols for multi-version coexistence."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How do early technical choices become hard constraints?",
+        "promptRu": "Как ранние выборы становятся жёсткими рамками?",
+        "options": [
+          "Via network effects and switching costs",
+          "Through law decrees alone",
+          "By magic"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is the coordination trap for better standards?",
+        "promptRu": "В чём ловушка координации для лучших стандартов?",
+        "options": [
+          "Unilateral adoption hurts compatibility",
+          "They cost nothing to switch",
+          "Users demand rewrites"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What enables safer migration from legacy systems?",
+        "promptRu": "Что помогает безопасной миграции со старых систем?",
+        "options": [
+          "Adapters, translation layers, phased sunsetting",
+          "Instant deletion",
+          "Blocking exports"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What mistake do critics make about legacy code?",
+        "promptRu": "Какую ошибку допускают критики старого кода?",
+        "options": [
+          "Ignoring live-traffic constraints during cutovers",
+          "Writing too many tests",
+          "Using types"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What priority does the text assign to architects?",
+        "promptRu": "Какой приоритет текст задаёт архитекторам?",
+        "options": [
+          "Coexistence first, purity second",
+          "Purity first",
+          "Zero documentation"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "c1-08",
+    "title": "Language as Compression and Lossy Framing",
+    "titleRu": "Язык как сжатие и фрейминг с потерями",
+    "readTime": "8 min",
+    "paragraphs": [
+      {
+        "en": "Every natural sentence is an act of lossy compression: it discards vast sensory and causal detail so two minds can synchronize on an actionable model.",
+        "ru": "Каждое естественное предложение — акт сжатия с потерями: оно отбрасывает сенсорные и причинные детали, чтобы два ума синхронизировались вокруг модели."
+      },
+      {
+        "en": "Because compression is unavoidable, framing is never neutral; calling a policy 'relief' versus 'subsidy' primes distinct moral intuitions before evidence is weighed.",
+        "ru": "Поскольку сжатие неизбежно, фрейминг никогда не нейтрален: «поддержка» против «субсидии» задаёт разные моральные интуиции ещё до оценки фактов."
+      },
+      {
+        "en": "In high-stakes negotiations, skilled communicators surface unstated metaphors—warfare, contagion, stewardship—to test whether participants share the same problem space.",
+        "ru": "В сложных переговорах сильные коммуникаторы выводят на свет скрытые метафоры — войны, заразы, попечительства — чтобы проверить общность пространства задачи."
+      },
+      {
+        "en": "At the same time, over-indexing on euphemisms can obscure operational reality, turning 'decommissioning' or 'rightsizing' into shields against candid accountability.",
+        "ru": "В то же время увлечение эвфемизмами способно скрыть реальность, превращая «оптимизацию» в щит от прямой ответственности."
+      },
+      {
+        "en": "Clarity requires naming both the compression we accept and the facts we refuse to soften.",
+        "ru": "Ясность требует называть и принятое сжатие, и факты, которые не стоит смягчать."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "lossy",
+        "translation": "с потерями (о сжатии)",
+        "example": "Summaries are lossy compressions of source texts."
+      },
+      {
+        "word": "prime",
+        "translation": "задавать установку, праймить",
+        "example": "Titles prime expectations before reading begins."
+      },
+      {
+        "word": "stewardship",
+        "translation": "попечительство, ответственное управление",
+        "example": "Long-term stewardship shapes capital allocation."
+      },
+      {
+        "word": "euphemism",
+        "translation": "эвфемизм",
+        "example": "Euphemisms can obscure difficult operational choices."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does the text compare sentences to lossy compression?",
+        "promptRu": "Почему текст сравнивает предложения со сжатием с потерями?",
+        "options": [
+          "They discard detail to enable shared models",
+          "They lose grammar",
+          "They shorten memory"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Why is framing never strictly neutral?",
+        "promptRu": "Почему фрейминг никогда не бывает нейтральным?",
+        "options": [
+          "Word choice primes distinct intuitions early",
+          "Grammar forbids it",
+          "Readers ignore nouns"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How do skilled negotiators use metaphors?",
+        "promptRu": "Как опытные переговорщики используют метафоры?",
+        "options": [
+          "To check if they share the problem space",
+          "To avoid numbers",
+          "To end talks"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What is the risk of euphemisms in organizations?",
+        "promptRu": "В чём риск эвфемизмов в организациях?",
+        "options": [
+          "They can shield leaders from accountability",
+          "They improve clarity",
+          "They cut costs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What does clarity demand at the end of the text?",
+        "promptRu": "Чего требует ясность в финале текста?",
+        "options": [
+          "Acknowledging compression without softening hard facts",
+          "Technical jargon",
+          "Silence"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "c1-09",
+    "title": "Fragility in Just-in-Time Supply Chains",
+    "titleRu": "Хрупкость цепочек поставок «точно в срок»",
+    "readTime": "8 min",
+    "paragraphs": [
+      {
+        "en": "Decades of lean manufacturing optimized working capital by trimming inventory buffers, converting warehouses from static reserves into moving transit lanes.",
+        "ru": "Десятилетия бережливого производства оптимизировали оборотный капитал за счёт запасов, превратив склады из резервов в движущиеся маршруты."
+      },
+      {
+        "en": "That efficiency assumes stationary shocks; when correlated disruptions—port closures, pandemics, geopolitical bottlenecks—hit simultaneously, slack disappears overnight.",
+        "ru": "Эта эффективность предполагает стационарные шоки: когда скоррелированные сбои — закрытие портов, пандемии, узкие места — бьют разом, буфер исчезает за ночь."
+      },
+      {
+        "en": "Resilience differs from efficiency. A system optimized purely for average throughput often lacks the redundancy required to survive tail events.",
+        "ru": "Устойчивость отличается от эффективности: системе, вылизанной под средний поток, часто не хватает избыточности для хвостовых событий."
+      },
+      {
+        "en": "Building antifragile supply networks entails multi-sourcing, regionalized tooling, and explicit pricing for reserve capacity rather than pretending disruptions are anomalies.",
+        "ru": "Построение устойчивых цепей требует диверсификации поставщиков, локализации оснастки и явной оплаты резерва вместо веры в случайность сбоев."
+      },
+      {
+        "en": "Boards that treat resilience solely as overhead discover its true price during shortages.",
+        "ru": "Советы директоров, считающие устойчивость лишь накладными расходами, узнают её цену во время дефицита."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "stationary",
+        "translation": "стационарный, неизменный во времени",
+        "example": "Models fail when shocks are no longer stationary."
+      },
+      {
+        "word": "redundancy",
+        "translation": "избыточность, резервирование",
+        "example": "Critical aerospace systems rely on redundancy."
+      },
+      {
+        "word": "tail event",
+        "translation": "хвостовое событие, редкий экстремум",
+        "example": "Stress tests probe tail events beyond averages."
+      },
+      {
+        "word": "overhead",
+        "translation": "накладные расходы",
+        "example": "Security audits are necessary overhead."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How did lean manufacturing change inventory?",
+        "promptRu": "Как бережливое производство изменило запасы?",
+        "options": [
+          "It trimmed buffers and relied on transit",
+          "It doubled warehouses",
+          "It banned shipping"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What breaks just-in-time assumptions?",
+        "promptRu": "Что ломает допущения «точно в срок»?",
+        "options": [
+          "Correlated, simultaneous disruptions",
+          "Lower tariffs",
+          "Faster trucks"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does resilience differ from pure efficiency?",
+        "promptRu": "Чем устойчивость отличается от чистой эффективности?",
+        "options": [
+          "It preserves redundancy for tail events",
+          "It minimizes headcount",
+          "It skips audits"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Which measure supports supply-chain resilience?",
+        "promptRu": "Какая мера поддерживает устойчивость цепей?",
+        "options": [
+          "Multi-sourcing and paid reserve capacity",
+          "Single-vendor lock-in",
+          "Zero safety stock"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "When do boards usually learn the cost of neglecting resilience?",
+        "promptRu": "Когда советы директоров обычно узнают цену пренебрежения устойчивостью?",
+        "options": [
+          "During acute shortages",
+          "During audits",
+          "At annual dinners"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "c1-10",
+    "title": "Methodological Skepticism Toward Benchmarks",
+    "titleRu": "Методологический скепсис к бенчмаркам",
+    "readTime": "8 min",
+    "paragraphs": [
+      {
+        "en": "Public leaderboards accelerate engineering progress by creating shared targets, yet static benchmarks inevitably decay once optimization targets the test set itself.",
+        "ru": "Публичные лидерборды ускоряют прогресс за счёт общих целей, но статические бенчмарки неизбежно деградируют, когда оптимизация бьёт в сам тест."
+      },
+      {
+        "en": "Data contamination, survivorship bias, and metric overfitting turn nominal breakthroughs into fragile illusions that collapse under distribution shift.",
+        "ru": "Загрязнение данных, ошибка выжившего и переобучение на метрику превращают формальные прорывы в хрупкие иллюзии, рассыпающиеся при сдвиге распределения."
+      },
+      {
+        "en": "Evaluating real capability therefore requires held-out distributions, adversarial probes, and task-level error analysis rather than single aggregate scores.",
+        "ru": "Оценка реальных возможностей поэтому требует отложенных распределений, состязательных проверок и анализа ошибок по задачам вместо единого балла."
+      },
+      {
+        "en": "Equally important is reporting compute, latency, and failure modes alongside accuracy so comparisons remain economically and operationally honest.",
+        "ru": "Не менее важно приводить вычисления, задержки и режимы сбоев рядом с точностью, чтобы сравнения оставались честными экономически и операционно."
+      },
+      {
+        "en": "A benchmark is a compass for triage, never a substitute for domain validation.",
+        "ru": "Бенчмарк — компас для первичного отбора, но никогда не замена проверке в реальной среде."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "decay",
+        "translation": "деградировать, утрачивать силу",
+        "example": "Static benchmarks decay as models overfit."
+      },
+      {
+        "word": "contamination",
+        "translation": "загрязнение, утечка данных",
+        "example": "Test contamination inflates reported scores."
+      },
+      {
+        "word": "overfitting",
+        "translation": "переобучение",
+        "example": "Overfitting to leaderboards hurts generalization."
+      },
+      {
+        "word": "triage",
+        "translation": "первичный отбор, сортировка",
+        "example": "Use automated checks for triage, not final sign-off."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why do static leaderboards eventually decay?",
+        "promptRu": "Почему статические лидерборды со временем деградируют?",
+        "options": [
+          "Optimization targets the test set itself",
+          "Servers run out of RAM",
+          "Scores become negative"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What happens under distribution shift to overfitted models?",
+        "promptRu": "Что происходит с переобученными моделями при сдвиге данных?",
+        "options": [
+          "Nominal breakthroughs can collapse",
+          "Latency drops",
+          "Labels self-correct"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "What should complement aggregate benchmark scores?",
+        "promptRu": "Что должно дополнять сводные баллы бенчмарков?",
+        "options": [
+          "Held-out tests and error analysis",
+          "Marketing blurbs",
+          "Single screenshots"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Which operational factors belong in fair comparisons?",
+        "promptRu": "Какие факторы важны для честных сравнений?",
+        "options": [
+          "Compute, latency, and failure modes",
+          "Logo colors",
+          "Press releases"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "How does the author define a benchmark's role?",
+        "promptRu": "Как автор определяет роль бенчмарка?",
+        "options": [
+          "A triage compass, not domain proof",
+          "The final law",
+          "An archive"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]
