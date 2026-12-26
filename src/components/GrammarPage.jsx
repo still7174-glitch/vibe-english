@@ -1,8 +1,18 @@
 import { useEffect, useState } from 'react';
 import { GRAMMAR_LIBRARY } from '../data/grammarData';
 
-export default function GrammarPage({ level = 'A1' }) {
+export default function GrammarPage({
+  level = 'A1',
+  uiLang = 'ru',
+  hideXp = false,
+  completedGrammar = [],
+  onCompleteGrammar,
+  onResetGrammar,
+}) {
+  const isEn = uiLang === 'en';
   const rules = GRAMMAR_LIBRARY[level] || [];
+  const completedList = Array.isArray(completedGrammar) ? completedGrammar : [];
+
   const [activeIndex, setActiveIndex] = useState(0);
   const [showRu, setShowRu] = useState(true);
   const [answers, setAnswers] = useState({});
@@ -21,57 +31,88 @@ export default function GrammarPage({ level = 'A1' }) {
 
   if (!rule) {
     return (
-      <div className="ve-surface">
-        <div className="ve-card">
-          <h2>Грамматика · {level}</h2>
-          <p>Для этого уровня правила ещё не добавлены.</p>
+      <div className="ve-surface rounded-2xl border p-4 sm:p-5">
+        <div className="ve-card rounded-xl border p-4">
+          <h2 className="text-lg font-semibold">
+            {isEn ? 'Grammar' : 'Грамматика'} · {level}
+          </h2>
+          <p className="ve-muted mt-2 text-sm">
+            {isEn
+              ? 'No rules have been added for this level yet.'
+              : 'Для этого уровня правила ещё не добавлены.'}
+          </p>
         </div>
       </div>
     );
   }
 
+  const isCompleted = completedList.includes(rule.id);
+  const doneCount = rules.filter((r) => completedList.includes(r.id)).length;
+  const practiceTotal = rule.practice.length;
+  const practiceCorrect = rule.practice.filter((q) => answers[q.id] === q.correctIndex).length;
+
   return (
-    <div className="ve-surface space-y-4">
+    <div className="ve-surface space-y-4 rounded-2xl border p-4 sm:p-5">
+      {/* Верхняя строка прогресса */}
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="text-sm font-medium">
+          {isEn ? 'Grammar' : 'Грамматика'} · {level}{' '}
+          <span className="ve-muted ml-2 text-xs">
+            {isEn ? 'Completed' : 'Пройдено'}: {doneCount}/{rules.length}
+          </span>
+        </div>
+        {!hideXp && (
+          <span className="ve-pill rounded-full border px-2.5 py-1 text-xs">+10 XP</span>
+        )}
+      </div>
+
       {/* Переключатель правил внутри уровня */}
       <div className="flex flex-wrap gap-2">
-        {rules.map((item, idx) => (
-          <button
-            key={item.id}
-            type="button"
-            onClick={() => handleSelectRule(idx)}
-            className={idx === activeIndex ? 've-pill-active' : 've-pill'}
-          >
-            {item.title}
-          </button>
-        ))}
+        {rules.map((item, idx) => {
+          const itemDone = completedList.includes(item.id);
+          return (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => handleSelectRule(idx)}
+              className={`${idx === activeIndex ? 've-pill-active' : 've-pill'} rounded-xl border px-3 py-1.5 text-xs font-medium`}
+            >
+              {item.title} {itemDone ? '✓' : ''}
+            </button>
+          );
+        })}
       </div>
 
       {/* Теория */}
-      <div className="ve-card space-y-3">
+      <div className="ve-card space-y-3 rounded-xl border p-4">
         <div className="flex items-start justify-between gap-4">
           <div>
             <h2 className="text-xl font-semibold">{rule.title}</h2>
-            {rule.titleRu && <p className="text-sm opacity-80">{rule.titleRu}</p>}
+            {showRu && rule.titleRu && <p className="text-sm opacity-80">{rule.titleRu}</p>}
           </div>
           <button
             type="button"
             onClick={() => setShowRu((v) => !v)}
-            className="ve-btn"
+            className="ve-btn rounded-xl border px-3 py-1.5 text-xs"
           >
-            {showRu ? 'Скрыть перевод' : 'Показать перевод'}
+            {showRu
+              ? isEn ? 'Hide RU' : 'Скрыть перевод'
+              : isEn ? 'Show RU' : 'Показать перевод'}
           </button>
         </div>
 
         {rule.formula && (
-          <div className="rounded-lg p-3 font-mono text-sm bg-black/5">
+          <div className="rounded-lg border bg-black/5 p-3 font-mono text-sm">
             {rule.formula}
           </div>
         )}
 
-        <p className="leading-7">{showRu && rule.summaryRu ? rule.summaryRu : rule.summary}</p>
+        <p className="leading-7">
+          {showRu && rule.summaryRu ? rule.summaryRu : rule.summary}
+        </p>
 
         {rule.notes.length > 0 && (
-          <ul className="list-disc pl-5 space-y-1 text-sm">
+          <ul className="list-disc space-y-1 pl-5 text-sm">
             {rule.notes.map((note, i) => (
               <li key={i}>{note}</li>
             ))}
@@ -80,16 +121,18 @@ export default function GrammarPage({ level = 'A1' }) {
       </div>
 
       {/* Примеры (7–10+ на правило) */}
-      <div className="ve-card space-y-3">
-        <h3 className="text-lg font-semibold">Примеры ({rule.examples.length})</h3>
+      <div className="ve-card space-y-3 rounded-xl border p-4">
+        <h3 className="text-lg font-semibold">
+          {isEn ? 'Examples' : 'Примеры'} ({rule.examples.length})
+        </h3>
         <div className="space-y-2">
           {rule.examples.map((ex, i) => (
-            <div key={i} className="border-b last:border-b-0 pb-2">
+            <div key={i} className="border-b pb-2 last:border-b-0 last:pb-0">
               <div className="font-medium">{ex.en}</div>
               {showRu && ex.ru && <div className="text-sm opacity-80">{ex.ru}</div>}
               {(ex.highlight || ex.note) && (
                 <div className="text-xs opacity-70">
-                  {ex.highlight ? `Фокус: ${ex.highlight}` : ''}
+                  {ex.highlight ? `${isEn ? 'Focus' : 'Фокус'}: ${ex.highlight}` : ''}
                   {ex.highlight && ex.note ? ' · ' : ''}
                   {ex.note || ''}
                 </div>
@@ -101,15 +144,23 @@ export default function GrammarPage({ level = 'A1' }) {
 
       {/* Практика */}
       {rule.practice.length > 0 && (
-        <div className="ve-card space-y-4">
-          <h3 className="text-lg font-semibold">Практика</h3>
+        <div className="ve-card space-y-4 rounded-xl border p-4">
+          <div className="flex items-center justify-between gap-2">
+            <h3 className="text-lg font-semibold">
+              {isEn ? 'Practice' : 'Практика'}
+            </h3>
+            <span className="ve-muted text-xs">
+              {practiceCorrect}/{practiceTotal}
+            </span>
+          </div>
+
           {rule.practice.map((q) => {
             const picked = answers[q.id];
             const isChecked = picked !== undefined;
             const isCorrect = picked === q.correctIndex;
 
             return (
-              <div key={q.id} className="space-y-2 border-b last:border-b-0 pb-3">
+              <div key={q.id} className="space-y-2 border-b pb-3 last:border-b-0 last:pb-0">
                 <div className="font-medium">{q.prompt}</div>
                 {showRu && q.promptRu && (
                   <div className="text-sm opacity-75">{q.promptRu}</div>
@@ -120,7 +171,7 @@ export default function GrammarPage({ level = 'A1' }) {
                       key={optIdx}
                       type="button"
                       onClick={() => setAnswers((prev) => ({ ...prev, [q.id]: optIdx }))}
-                      className={picked === optIdx ? 've-pill-active' : 've-pill'}
+                      className={`${picked === optIdx ? 've-pill-active' : 've-pill'} rounded-xl border px-3 py-1.5 text-xs`}
                     >
                       {opt}
                     </button>
@@ -128,13 +179,43 @@ export default function GrammarPage({ level = 'A1' }) {
                 </div>
                 {isChecked && (
                   <div className="text-sm">
-                    {isCorrect ? 'Верно.' : 'Есть ошибка.'}{' '}
+                    {isCorrect
+                      ? isEn ? 'Correct.' : 'Верно.'
+                      : isEn ? 'Not quite.' : 'Есть ошибка.'}{' '}
                     {q.explanation && <span className="opacity-80">{q.explanation}</span>}
                   </div>
                 )}
               </div>
             );
           })}
+
+          <div className="flex flex-wrap items-center gap-2 pt-1">
+            {!isCompleted ? (
+              <button
+                type="button"
+                onClick={() => onCompleteGrammar?.(rule.id)}
+                className="ve-btn-primary rounded-xl border px-4 py-2 text-sm font-medium"
+              >
+                {isEn ? 'Mark as completed' : 'Отметить пройденным'}
+              </button>
+            ) : (
+              <>
+                <span className="ve-pill-active rounded-xl border px-3 py-1.5 text-xs font-medium">
+                  ✓ {isEn ? 'Completed' : 'Пройдено'}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setAnswers({});
+                    onResetGrammar?.(rule.id);
+                  }}
+                  className="ve-btn rounded-xl border px-3 py-1.5 text-xs"
+                >
+                  {isEn ? 'Try again' : 'Пройти ещё раз'}
+                </button>
+              </>
+            )}
+          </div>
         </div>
       )}
     </div>
