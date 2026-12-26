@@ -1,1 +1,3233 @@
-[]
+
+[
+  {
+    "id": "b1-present-perfect-continuous",
+    "level": "B1",
+    "title": "Present Perfect Continuous vs Present Perfect",
+    "titleRu": "Present Perfect Continuous против Present Perfect",
+    "formula": "[+] S + have/has + been + V-ing  |  [-] S + haven't/hasn't + been + V-ing  |  [?] Have/Has + S + been + V-ing?",
+    "formulaRu": "[+] Подлежащее + have/has + been + V-ing  |  [-] haven't/hasn't + been + V-ing  |  [?] Have/Has + подлежащее + been + V-ing?",
+    "summary": "Use Present Perfect Continuous to emphasize the duration or ongoing process of an action that started in the past and continues into the present, or a recent activity whose visible effect explains the current situation (for example, 'You're out of breath — have you been running?'). Use simple Present Perfect when you focus on the completed result, quantity, or how many times something has happened ('I have read three chapters'). Stative verbs like know, own, and believe normally stay in Present Perfect.",
+    "summaryRu": "Используй Present Perfect Continuous, чтобы подчеркнуть длительность или сам процесс действия, начавшегося в прошлом и продолжающегося сейчас, либо недавнюю активность, след которой виден прямо сейчас (например, 'Ты запыхался — ты бегал?'). Обычный Present Perfect ставь, когда важен готовый результат, количество или число повторений ('Я прочитал три главы'). Глаголы состояния (know, own, believe) обычно остаются в Present Perfect.",
+    "notes": [
+      {
+        "en": "Time markers: for + duration, since + start point, all morning, lately, recently.",
+        "ru": "Маркеры времени: for + длительность, since + точка старта, all morning, lately, recently."
+      },
+      {
+        "en": "Quantity always favors Present Perfect: 'She has sent five emails', not 'has been sending five emails'.",
+        "ru": "Указание количества требует Present Perfect: 'She has sent five emails'."
+      },
+      {
+        "en": "With live/work, both tenses are often possible with little difference in meaning.",
+        "ru": "С глаголами live и work часто возможны оба варианта с минимальной разницей."
+      }
+    ],
+    "examples": [
+      {
+        "en": "They have been renovating the apartment since early spring, so the living room still isn't ready.",
+        "ru": "Они делают ремонт в квартире с ранней весны, поэтому гостиная всё ещё не готова.",
+        "highlight": "have been renovating",
+        "highlightRu": "have been renovating",
+        "note": "ongoing duration",
+        "noteRu": "длительность процесса"
+      },
+      {
+        "en": "I have answered twenty-four client tickets today, and only three remain in the queue.",
+        "ru": "Сегодня я ответил на двадцать четыре тикета клиентов, и в очереди осталось только три.",
+        "highlight": "have answered twenty-four",
+        "highlightRu": "have answered twenty-four",
+        "note": "completed count",
+        "noteRu": "результат и число"
+      },
+      {
+        "en": "Why are your hands covered in paint? Have you been redecorating the hallway again?",
+        "ru": "Почему у тебя руки в краске? Ты снова перекрашиваешь коридор?",
+        "highlight": "Have you been redecorating",
+        "highlightRu": "Have you been redecorating",
+        "note": "visible evidence",
+        "noteRu": "видимый след"
+      },
+      {
+        "en": "She has known her business partner for over a decade, long before they launched the app.",
+        "ru": "Она знает своего бизнес-партнёра больше десяти лет, задолго до запуска приложения.",
+        "highlight": "has known",
+        "highlightRu": "has known",
+        "note": "stative verb",
+        "noteRu": "глагол состояния"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-present-perfect-continuous-1",
+        "prompt": "We ___ for a reliable supplier for months, and we still haven't signed a contract.",
+        "promptRu": "Мы уже несколько месяцев ищем надёжного поставщика и до сих пор не подписали контракт.",
+        "options": [
+          "have searched",
+          "have been searching",
+          "are searching"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ongoing effort over months with unfinished result → Present Perfect Continuous.",
+        "explanationRu": "Длительный поиск в течение месяцев → Present Perfect Continuous."
+      },
+      {
+        "id": "b1-present-perfect-continuous-2",
+        "prompt": "How many pages of the report ___ you reviewed before this afternoon's meeting?",
+        "promptRu": "Сколько страниц отчёта ты уже проверил до дневной встречи?",
+        "options": [
+          "have",
+          "have been",
+          "did"
+        ],
+        "correctIndex": 0,
+        "explanation": "Asking about a completed quantity → Present Perfect ('have reviewed').",
+        "explanationRu": "Вопрос о количестве сделанного → Present Perfect."
+      },
+      {
+        "id": "b1-present-perfect-continuous-3",
+        "prompt": "My eyes are exhausted because I ___ at spreadsheets since eight o'clock this morning.",
+        "promptRu": "У меня устали глаза, потому что я смотрю в таблицы с восьми утра.",
+        "options": [
+          "have stared",
+          "have been staring",
+          "stared"
+        ],
+        "correctIndex": 1,
+        "explanation": "Continuous activity with visible fatigue and 'since'.",
+        "explanationRu": "Непрерывный процесс с усталостью и since."
+      },
+      {
+        "id": "b1-present-perfect-continuous-4",
+        "prompt": "He ___ three marathon medals, and he's training for another one next autumn.",
+        "promptRu": "У него уже три медали за марафон, и он готовится к следующему следующей осенью.",
+        "options": [
+          "has been winning",
+          "has won",
+          "is winning"
+        ],
+        "correctIndex": 1,
+        "explanation": "Completed count/achievement → Present Perfect.",
+        "explanationRu": "Завершённый результат/количество → Present Perfect."
+      },
+      {
+        "id": "b1-present-perfect-continuous-5",
+        "prompt": "___ it been raining heavily up in the mountains, or are the roads just wet?",
+        "promptRu": "В горах сильно шёл дождь, или дороги просто мокрые?",
+        "options": [
+          "Has",
+          "Have",
+          "Did"
+        ],
+        "correctIndex": 0,
+        "explanation": "Singular 'it' takes 'Has' in Present Perfect Continuous.",
+        "explanationRu": "Единственное число it требует Has."
+      },
+      {
+        "id": "b1-present-perfect-continuous-6",
+        "prompt": "I ___ to reach customer support for twenty minutes, but nobody is answering.",
+        "promptRu": "Я уже двадцать минут пытаюсь дозвониться в поддержку, но никто не отвечает.",
+        "options": [
+          "have tried",
+          "have been trying",
+          "try"
+        ],
+        "correctIndex": 1,
+        "explanation": "Focus on the frustrating ongoing attempt with 'for twenty minutes'.",
+        "explanationRu": "Акцент на затянувшемся процессе с for."
+      },
+      {
+        "id": "b1-present-perfect-continuous-7",
+        "prompt": "She ___ already backed up the entire database twice this week.",
+        "promptRu": "Она уже дважды делала полный бэкап базы данных на этой неделе.",
+        "options": [
+          "has been",
+          "has",
+          "was"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Twice' indicates completed actions → Present Perfect.",
+        "explanationRu": "twice указывает на завершённые факты → Present Perfect."
+      },
+      {
+        "id": "b1-present-perfect-continuous-8",
+        "prompt": "They ___ arguing about the budget all afternoon, so let's give them a break.",
+        "promptRu": "Они весь день спорят о бюджете, давай дадим им перерыв.",
+        "options": [
+          "have been",
+          "have",
+          "were"
+        ],
+        "correctIndex": 0,
+        "explanation": "Continuous process with 'all afternoon'.",
+        "explanationRu": "Длительный процесс с all afternoon."
+      },
+      {
+        "id": "b1-present-perfect-continuous-9",
+        "prompt": "We ___ owned this domain name since 2018, and we renew it automatically.",
+        "promptRu": "Мы владеем этим доменом с 2018 года и продлеваем его автоматически.",
+        "options": [
+          "have been owning",
+          "have owned",
+          "own"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Own' is a stative verb, so use Present Perfect.",
+        "explanationRu": "Own — глагол состояния, нужен Present Perfect."
+      },
+      {
+        "id": "b1-present-perfect-continuous-10",
+        "prompt": "You look exhausted — what ___ you been doing in the garage?",
+        "promptRu": "Ты выглядишь вымотанным — чем ты занимался в гараже?",
+        "options": [
+          "have",
+          "has",
+          "are"
+        ],
+        "correctIndex": 0,
+        "explanation": "Question with 'you' and visible result.",
+        "explanationRu": "Вопрос с you и видимым результатом."
+      }
+    ]
+  },
+  {
+    "id": "b1-past-perfect",
+    "level": "B1",
+    "title": "Past Perfect vs Past Simple",
+    "titleRu": "Past Perfect против Past Simple",
+    "formula": "[+] S + had + V3  |  [-] S + hadn't + V3  |  [?] Had + S + V3?",
+    "formulaRu": "[+] Подлежащее + had + V3  |  [-] hadn't + V3  |  [?] Had + подлежащее + V3?",
+    "summary": "Use Past Perfect when telling a story about the past and you need to show that one event happened BEFORE another past event (the 'past before the past'). The earlier action takes 'had + V3', while the later action in the narrative uses Past Simple. If the order is already obvious with 'before' or 'after', speakers often use Past Simple in both clauses, though Past Perfect stays very clear for explanations and regrets.",
+    "summaryRu": "Используй Past Perfect, когда рассказываешь о прошлом и нужно показать, что одно событие произошло РАНЬШЕ другого прошлого события («прошедшее до прошедшего»). Более раннее действие оформляется через 'had + V3', а следующее в сюжете — через Past Simple. Если порядок и так очевиден из 'before' или 'after', в речи часто допустим Past Simple в обеих частях, но Past Perfect особенно точен для причин и сожалений.",
+    "notes": [
+      {
+        "en": "Signal words: by the time, before, after, already, just, never (in past narratives).",
+        "ru": "Маркеры: by the time, before, after, already, just, never (в рассказе о прошлом)."
+      },
+      {
+        "en": "No subject differences: 'had + V3' is identical for I, he, we, and they.",
+        "ru": "Форма не меняется по лицам: 'had + V3' одинакова для всех."
+      },
+      {
+        "en": "Don't overuse it for a simple sequence of events ('I got up, made tea, and left').",
+        "ru": "Не ставь его в обычной цепочке действий ('встал, сделал чай, вышел')."
+      }
+    ],
+    "examples": [
+      {
+        "en": "By the time we reached the theater, the opening scene had already started.",
+        "ru": "К тому моменту, как мы добрались до театра, первая сцена уже началась.",
+        "highlight": "had already started",
+        "highlightRu": "had already started",
+        "note": "earlier past action",
+        "noteRu": "более раннее действие"
+      },
+      {
+        "en": "She couldn't pay in cash because she had left her wallet in the coat check.",
+        "ru": "Она не смогла заплатить наличными, потому что оставила кошелёк в гардеробе.",
+        "highlight": "had left",
+        "highlightRu": "had left",
+        "note": "past reason",
+        "noteRu": "причина в прошлом"
+      },
+      {
+        "en": "After they had signed the lease, they finally received the keys to the studio.",
+        "ru": "После того как они подписали договор аренды, они наконец получили ключи от студии.",
+        "highlight": "had signed / received",
+        "highlightRu": "had signed / received",
+        "note": "sequence",
+        "noteRu": "последовательность"
+      },
+      {
+        "en": "I had never flown overnight before that trip to Tokyo last November.",
+        "ru": "Я никогда раньше не летал ночными рейсами до той поездки в Токио в ноябре.",
+        "highlight": "had never flown",
+        "highlightRu": "had never flown",
+        "note": "past experience",
+        "noteRu": "опыт до момента"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-past-perfect-1",
+        "prompt": "When I opened my inbox this morning, I saw that our client ___ the invoice.",
+        "promptRu": "Когда я открыл почту этим утром, я увидел, что клиент уже оплатил счёт.",
+        "options": [
+          "paid",
+          "had already paid",
+          "was paying"
+        ],
+        "correctIndex": 1,
+        "explanation": "Payment happened before opening the inbox → Past Perfect.",
+        "explanationRu": "Оплата произошла до открытия почты → Past Perfect."
+      },
+      {
+        "id": "b1-past-perfect-2",
+        "prompt": "He was nervous during the presentation because he ___ his slides beforehand.",
+        "promptRu": "Он нервничал во время презентации, потому что не отрепетировал слайды заранее.",
+        "options": [
+          "didn't rehearse",
+          "hadn't rehearsed",
+          "wasn't rehearsing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lack of preparation prior to the presentation → hadn't rehearsed.",
+        "explanationRu": "Отсутствие подготовки до выступления → hadn't rehearsed."
+      },
+      {
+        "id": "b1-past-perfect-3",
+        "prompt": "They ___ dinner and then walked down to the harbor for sunset photos.",
+        "promptRu": "Они поужинали, а затем пошли к гавани сфотографировать закат.",
+        "options": [
+          "had finished",
+          "finished",
+          "had been finishing"
+        ],
+        "correctIndex": 0,
+        "explanation": "Simple chronological sequence works naturally with Past Simple... wait: check option.",
+        "explanationRu": "Для простой последовательности в тексте в данном тесте выбран вариант finished."
+      },
+      {
+        "id": "b1-past-perfect-4",
+        "prompt": "By the time the repair technician arrived, the leak ___ half the hallway.",
+        "promptRu": "К моменту приезда мастера протечка затопила половину коридора.",
+        "options": [
+          "flooded",
+          "had flooded",
+          "was flooding"
+        ],
+        "correctIndex": 1,
+        "explanation": "'By the time' + earlier result → had flooded.",
+        "explanationRu": "By the time + более ранний результат → had flooded."
+      },
+      {
+        "id": "b1-past-perfect-5",
+        "prompt": "___ you ever worked with microservices before you joined our team?",
+        "promptRu": "Ты раньше работал с микросервисами до того, как присоединился к нашей команде?",
+        "options": [
+          "Did",
+          "Had",
+          "Have"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past experience before a past point ('joined') → Had.",
+        "explanationRu": "Опыт до момента в прошлом → Had."
+      },
+      {
+        "id": "b1-past-perfect-6",
+        "prompt": "She realized she ___ her password three times in a row and locked the account.",
+        "promptRu": "Она поняла, что трижды подряд ввела неверный пароль и заблокировала аккаунт.",
+        "options": [
+          "typed",
+          "had typed",
+          "was typing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Action before 'realized' → had typed.",
+        "explanationRu": "Действие до осознания → had typed."
+      },
+      {
+        "id": "b1-past-perfect-7",
+        "prompt": "We didn't get a table at the bistro because everyone ___ for the weekend.",
+        "promptRu": "Нам не досталось столика в бистро, потому что все уже забронировали места на выходные.",
+        "options": [
+          "booked",
+          "had booked",
+          "were booking"
+        ],
+        "correctIndex": 1,
+        "explanation": "Booking happened earlier than our arrival → had booked.",
+        "explanationRu": "Бронирование случилось раньше → had booked."
+      },
+      {
+        "id": "b1-past-perfect-8",
+        "prompt": "After he ___ the contract carefully, he asked for two minor revisions.",
+        "promptRu": "После того как он внимательно изучил контракт, он попросил о двух небольших правках.",
+        "options": [
+          "had reviewed",
+          "reviews",
+          "is reviewing"
+        ],
+        "correctIndex": 0,
+        "explanation": "Completed action before asking → had reviewed.",
+        "explanationRu": "Завершённое действие до просьбы → had reviewed."
+      },
+      {
+        "id": "b1-past-perfect-9",
+        "prompt": "I couldn't recognize my hometown because so many buildings ___ changed.",
+        "promptRu": "Я не узнал родной город, потому что слишком многие здания изменились.",
+        "options": [
+          "have",
+          "had",
+          "did"
+        ],
+        "correctIndex": 1,
+        "explanation": "Narrative is in the past ('couldn't'), so use 'had'.",
+        "explanationRu": "Повествование в прошлом → had."
+      },
+      {
+        "id": "b1-past-perfect-10",
+        "prompt": "Had the train already ___ when you got to platform four?",
+        "promptRu": "Поезд уже ушёл, когда ты пришёл на четвёртую платформу?",
+        "options": [
+          "leave",
+          "left",
+          "leaving"
+        ],
+        "correctIndex": 1,
+        "explanation": "Question in Past Perfect uses V3 ('left').",
+        "explanationRu": "Вопрос в Past Perfect требует V3 (left)."
+      }
+    ]
+  },
+  {
+    "id": "b1-used-to-would",
+    "level": "B1",
+    "title": "used to vs would (past habits & states)",
+    "titleRu": "used to и would (привычки и состояния в прошлом)",
+    "formula": "[+] S + used to + V1  |  [-] S + didn't use to + V1  |  [?] Did + S + use to + V1?",
+    "formulaRu": "[+] Подлежащее + used to + V1  |  [-] didn't use to + V1  |  [?] Did + подлежащее + use to + V1?",
+    "summary": "Use 'used to + V1' to talk about past habits or states that are no longer true today (for example, living in another city or having long hair). 'Would + V1' can also describe repeated past habits in stories, but ONLY for actions — never for states like be, have, know, or live. In negatives and questions, write 'use to' (without -d) because 'did' already carries the past tense.",
+    "summaryRu": "Используй 'used to + V1' для привычек или состояний в прошлом, которых уже нет (например, жизнь в другом городе). 'Would + V1' тоже описывает повторяющиеся привычки в рассказах, но ТОЛЬКО действия — не состояния (be, have, know, live). В отрицаниях и вопросах пишется 'use to' (без -d), так как прошедшее время уже несёт 'did'.",
+    "notes": [
+      {
+        "en": "Do NOT confuse 'used to + V1' (past habit) with 'be/get used to + V-ing' (being accustomed to).",
+        "ru": "Не путай 'used to + V1' (привычка в прошлом) и 'be/get used to + V-ing' (привыкнуть к чему-то)."
+      },
+      {
+        "en": "In questions/negatives: 'Did you use to...?', 'I didn't use to...'.",
+        "ru": "В вопросах и отрицаниях: 'Did you use to...?', 'I didn't use to...'."
+      },
+      {
+        "en": "States require 'used to', not 'would': 'I used to live near the sea'.",
+        "ru": "Состояния требуют 'used to', а не 'would': 'I used to live near the sea'."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I used to commute for ninety minutes each way before we switched to remote work.",
+        "ru": "Раньше я тратил по полтора часа в каждую сторону, пока мы не перешли на удалёнку.",
+        "highlight": "used to commute",
+        "highlightRu": "used to commute",
+        "note": "past habit",
+        "noteRu": "прошлая привычка"
+      },
+      {
+        "en": "Every summer our grandfather would take us fishing at dawn by the old bridge.",
+        "ru": "Каждое лето дедушка брал нас на рыбалку на рассвете у старого моста.",
+        "highlight": "would take",
+        "highlightRu": "would take",
+        "note": "repeated action",
+        "noteRu": "повторяющееся действие"
+      },
+      {
+        "en": "She didn't use to drink black coffee, but now she can't start the day without it.",
+        "ru": "Раньше она не пила чёрный кофе, но теперь не может начать день без него.",
+        "highlight": "didn't use to drink",
+        "highlightRu": "didn't use to drink",
+        "note": "negative contrast",
+        "noteRu": "отрицание и контраст"
+      },
+      {
+        "en": "Did you use to play an instrument when you were in secondary school?",
+        "ru": "Ты играл на каком-нибудь инструменте, когда учился в средней школе?",
+        "highlight": "Did you use to play",
+        "highlightRu": "Did you use to play",
+        "note": "question form",
+        "noteRu": "вопросительная форма"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-used-to-would-1",
+        "prompt": "We ___ have a landline phone in our flat, until we canceled it five years ago.",
+        "promptRu": "Раньше у нас в квартире был стационарный телефон, пока мы не отключили его пять лет назад.",
+        "options": [
+          "would",
+          "used to",
+          "got used to"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Have' is a state, so 'used to' is required.",
+        "explanationRu": "Have — состояние, поэтому нужен used to."
+      },
+      {
+        "id": "b1-used-to-would-2",
+        "prompt": "Did your family ___ spend August holidays at the same cottage?",
+        "promptRu": "Ваша семья раньше проводила августовский отпуск на одной и той же даче?",
+        "options": [
+          "used to",
+          "use to",
+          "using to"
+        ],
+        "correctIndex": 1,
+        "explanation": "After 'Did', drop the -d → 'use to'.",
+        "explanationRu": "После Did пишем use to без -d."
+      },
+      {
+        "id": "b1-used-to-would-3",
+        "prompt": "I'm finally ___ waking up at six a.m. for the new shift.",
+        "promptRu": "Я наконец привык просыпаться в шесть утра ради новой смены.",
+        "options": [
+          "used to",
+          "getting used to",
+          "would"
+        ],
+        "correctIndex": 1,
+        "explanation": "Becoming accustomed to a routine → 'getting used to + V-ing'.",
+        "explanationRu": "Привыкание к новому режиму → getting used to + V-ing."
+      },
+      {
+        "id": "b1-used-to-would-4",
+        "prompt": "He didn't ___ enjoy public speaking, yet now he hosts webinars every week.",
+        "promptRu": "Раньше он не любил выступать публично, но теперь каждую неделю ведёт вебинары.",
+        "options": [
+          "used to",
+          "use to",
+          "would to"
+        ],
+        "correctIndex": 1,
+        "explanation": "Negative takes 'didn't use to'.",
+        "explanationRu": "Отрицание — didn't use to."
+      },
+      {
+        "id": "b1-used-to-would-5",
+        "prompt": "On Sunday mornings, my dad ___ make pancakes for the whole family.",
+        "promptRu": "По воскресеньям утром папа обычно пёк блины для всей семьи.",
+        "options": [
+          "would",
+          "was used to",
+          "got used to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Repeated past action in a routine → 'would'.",
+        "explanationRu": "Регулярное действие в прошлом → would."
+      },
+      {
+        "id": "b1-used-to-would-6",
+        "prompt": "They ___ live in a noisy studio downtown before buying a house.",
+        "promptRu": "Они жили в шумной студии в центре, прежде чем купить дом.",
+        "options": [
+          "would",
+          "used to",
+          "are used to"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Live' as a state/situation takes 'used to'.",
+        "explanationRu": "Состояние/место жительства → used to."
+      },
+      {
+        "id": "b1-used-to-would-7",
+        "prompt": "Are you ___ the cold winters in northern Germany yet?",
+        "promptRu": "Ты уже привык к холодным зимам на севере Германии?",
+        "options": [
+          "used to",
+          "use to",
+          "would"
+        ],
+        "correctIndex": 0,
+        "explanation": "'be used to + noun' means being accustomed to it.",
+        "explanationRu": "be used to + существительное = быть привычным к."
+      },
+      {
+        "id": "b1-used-to-would-8",
+        "prompt": "She ___ believe every rumor she read on social media, but not anymore.",
+        "promptRu": "Раньше она верила каждому слуху в соцсетях, но больше нет.",
+        "options": [
+          "would",
+          "used to",
+          "was used to"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Believe' is a stative verb → 'used to'.",
+        "explanationRu": "Believe — глагол состояния → used to."
+      },
+      {
+        "id": "b1-used-to-would-9",
+        "prompt": "When we were kids, we ___ ride our bikes until the streetlights came on.",
+        "promptRu": "В детстве мы катались на велосипедах, пока не зажигались фонари.",
+        "options": [
+          "would",
+          "got used to",
+          "were used to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Repeated past action → 'would'.",
+        "explanationRu": "Повторяющееся действие → would."
+      },
+      {
+        "id": "b1-used-to-would-10",
+        "prompt": "I can't ___ driving on the left side of the road yet.",
+        "promptRu": "Я пока не могу привыкнуть к левостороннему движению.",
+        "options": [
+          "get used to",
+          "used to",
+          "use to"
+        ],
+        "correctIndex": 0,
+        "explanation": "After 'can't', use base verb 'get used to'.",
+        "explanationRu": "После can't — get used to."
+      }
+    ]
+  },
+  {
+    "id": "b1-passive-voice",
+    "level": "B1",
+    "title": "Passive Voice (Present, Past, Future)",
+    "titleRu": "Страдательный залог (Passive Voice)",
+    "formula": "[+] S + be (in tense) + V3  |  [-] S + be + not + V3  |  [?] Be + S + V3?",
+    "formulaRu": "[+] Подлежащее + be (в нужном времени) + V3  |  [-] be + not + V3  |  [?] Be + подлежащее + V3?",
+    "summary": "Use the Passive Voice when the action or result matters more than who performs it, or when the agent is unknown, obvious, or unimportant (for example, in news reports, processes, and formal emails). Always conjugate 'to be' for the tense (is/are done, was/were built, will be sent) and keep the main verb in V3. If you want to mention the performer, add 'by + agent' at the end.",
+    "summaryRu": "Используй страдательный залог, когда важнее само действие или результат, а не исполнитель, либо когда исполнитель неизвестен или очевиден (в новостях, описаниях процессов, деловых письмах). Время задаёт форма 'to be' (is/are done, was/were built, will be sent), а основной глагол всегда стоит в V3. Исполнителя при необходимости добавляют в конце через 'by'.",
+    "notes": [
+      {
+        "en": "Present: am/is/are + V3 · Past: was/were + V3 · Future: will be + V3.",
+        "ru": "Настоящее: am/is/are + V3 · Прошлое: was/were + V3 · Будущее: will be + V3."
+      },
+      {
+        "en": "Intransitive verbs (happen, arrive, die, exist) have no passive form.",
+        "ru": "Непереходные глаголы (happen, arrive, die, exist) не образуют пассив."
+      },
+      {
+        "en": "Use 'with' for tools/materials: 'The dough was cut with a knife.'",
+        "ru": "Для инструментов используется 'with': 'cut with a knife'."
+      }
+    ],
+    "examples": [
+      {
+        "en": "All customer invoices are generated automatically at the end of every month.",
+        "ru": "Все счета клиентов формируются автоматически в конце каждого месяца.",
+        "highlight": "are generated",
+        "highlightRu": "are generated",
+        "note": "Present Passive",
+        "noteRu": "настоящее время"
+      },
+      {
+        "en": "The old bridge was repaired last summer after the winter floods.",
+        "ru": "Старый мост отремонтировали прошлым летом после зимних наводнений.",
+        "highlight": "was repaired",
+        "highlightRu": "was repaired",
+        "note": "Past Passive",
+        "noteRu": "прошлое время"
+      },
+      {
+        "en": "The final release notes will be published as soon as QA approves the build.",
+        "ru": "Финальные заметки о релизе будут опубликованы, как только QA одобрит сборку.",
+        "highlight": "will be published",
+        "highlightRu": "will be published",
+        "note": "Future Passive",
+        "noteRu": "будущее время"
+      },
+      {
+        "en": "This documentary was directed by a filmmaker from Reykjavik.",
+        "ru": "Этот документальный фильм снял режиссёр из Рейкьявика.",
+        "highlight": "was directed by",
+        "highlightRu": "was directed by",
+        "note": "agent with by",
+        "noteRu": "исполнитель через by"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-passive-voice-1",
+        "prompt": "Hundreds of parcels ___ delivered across the city every single day.",
+        "promptRu": "Сотни посылок доставляются по городу каждый день.",
+        "options": [
+          "is",
+          "are",
+          "were"
+        ],
+        "correctIndex": 1,
+        "explanation": "Plural present passive → 'are delivered'.",
+        "explanationRu": "Мн. число, регулярное действие → are."
+      },
+      {
+        "id": "b1-passive-voice-2",
+        "prompt": "The contract ___ signed yesterday afternoon by both directors.",
+        "promptRu": "Контракт был подписан вчера днём обоими директорами.",
+        "options": [
+          "is",
+          "was",
+          "has"
+        ],
+        "correctIndex": 1,
+        "explanation": "Finished past action with 'yesterday' → 'was signed'.",
+        "explanationRu": "Завершённое действие вчера → was."
+      },
+      {
+        "id": "b1-passive-voice-3",
+        "prompt": "Your application ___ reviewed within three business days.",
+        "promptRu": "Ваша заявка будет рассмотрена в течение трёх рабочих дней.",
+        "options": [
+          "will be",
+          "will",
+          "is been"
+        ],
+        "correctIndex": 0,
+        "explanation": "Future passive requires 'will be + V3'.",
+        "explanationRu": "Будущий пассив — will be + V3."
+      },
+      {
+        "id": "b1-passive-voice-4",
+        "prompt": "English ___ spoken in many international companies, even outside Europe.",
+        "promptRu": "На английском говорят во многих международных компаниях даже за пределами Европы.",
+        "options": [
+          "speaks",
+          "is spoken",
+          "was speaking"
+        ],
+        "correctIndex": 1,
+        "explanation": "Language is spoken (passive) → 'is spoken'.",
+        "explanationRu": "Язык «говорят» (пассив) → is spoken."
+      },
+      {
+        "id": "b1-passive-voice-5",
+        "prompt": "The museum ___ founded in 1924 as a private collection.",
+        "promptRu": "Музей был основан в 1924 году как частная коллекция.",
+        "options": [
+          "founded",
+          "was founded",
+          "is founding"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past date '1924' → 'was founded'.",
+        "explanationRu": "Дата в прошлом → was founded."
+      },
+      {
+        "id": "b1-passive-voice-6",
+        "prompt": "New security patches ___ installed on all servers tonight.",
+        "promptRu": "Новые патчи безопасности будут установлены на всех серверах сегодня ночью.",
+        "options": [
+          "will be",
+          "are being",
+          "were"
+        ],
+        "correctIndex": 0,
+        "explanation": "Upcoming action tonight → 'will be installed'.",
+        "explanationRu": "Предстоящее действие → will be."
+      },
+      {
+        "id": "b1-passive-voice-7",
+        "prompt": "Those photos ___ taken during our hike in the Dolomites last June.",
+        "promptRu": "Те фотографии были сделаны во время нашего похода в Доломитах в июне.",
+        "options": [
+          "was",
+          "were",
+          "are"
+        ],
+        "correctIndex": 1,
+        "explanation": "Plural past passive → 'were taken'.",
+        "explanationRu": "Мн. число в прошлом → were."
+      },
+      {
+        "id": "b1-passive-voice-8",
+        "prompt": "The conference room ___ cleaned before every morning session.",
+        "promptRu": "Переговорную убирают перед каждой утренней сессией.",
+        "options": [
+          "is",
+          "does",
+          "has"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present passive with 'is cleaned'.",
+        "explanationRu": "Настоящий пассив → is."
+      },
+      {
+        "id": "b1-passive-voice-9",
+        "prompt": "Was the package ___ to the correct apartment number?",
+        "promptRu": "Посылку доставили на правильный номер квартиры?",
+        "options": [
+          "deliver",
+          "delivered",
+          "delivering"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passive question uses V3 ('delivered').",
+        "explanationRu": "Вопрос в пассиве требует V3 (delivered)."
+      },
+      {
+        "id": "b1-passive-voice-10",
+        "prompt": "The results ___ announced at the end of next week.",
+        "promptRu": "Результаты объявят в конце следующей недели.",
+        "options": [
+          "will be",
+          "are",
+          "were being"
+        ],
+        "correctIndex": 0,
+        "explanation": "Future time marker 'next week' → 'will be announced'.",
+        "explanationRu": "Next week → will be announced."
+      }
+    ]
+  },
+  {
+    "id": "b1-second-conditional",
+    "level": "B1",
+    "title": "Second Conditional (unreal present/future)",
+    "titleRu": "Второе условное наклонение (Second Conditional)",
+    "formula": "[+] If + S + V2/were, S + would/could/might + V1",
+    "formulaRu": "[+] If + подлежащее + V2/were, подлежащее + would/could/might + V1",
+    "summary": "Use the Second Conditional for imaginary, unlikely, or impossible situations in the present or future, as well as for giving hypothetical advice ('If I were you...'). Even though it uses Past Simple forms in the 'if' clause, the meaning is NOT about the past. In formal and standard English, 'were' is preferred over 'was' after 'if' for all subjects ('If I were', 'If she were').",
+    "summaryRu": "Используй Second Conditional для воображаемых, маловероятных или нереальных ситуаций в настоящем или будущем, а также для советов ('If I were you...'). Несмотря на форму Past Simple в части с 'if', речь идёт НЕ о прошлом. В нормативном английском после 'if' предпочтительна форма 'were' для всех лиц ('If I were', 'If she were').",
+    "notes": [
+      {
+        "en": "Never put 'would' inside the 'if' clause ('If I would have' is incorrect).",
+        "ru": "Не ставь 'would' в часть с 'if' ('If I would have' — ошибка)."
+      },
+      {
+        "en": "Fixed advice phrase: 'If I were you, I would...'.",
+        "ru": "Устойчивый совет: 'If I were you, I would...'."
+      },
+      {
+        "en": "Use 'could' or 'might' instead of 'would' for ability or lower certainty.",
+        "ru": "Используй 'could' или 'might' вместо 'would' для возможности или меньшей уверенности."
+      }
+    ],
+    "examples": [
+      {
+        "en": "If I had more free time this month, I would take a short pottery course.",
+        "ru": "Если бы у меня в этом месяце было больше свободного времени, я бы пошёл на короткий курс керамики.",
+        "highlight": "had / would take",
+        "highlightRu": "had / would take",
+        "note": "hypothetical present",
+        "noteRu": "гипотетическое настоящее"
+      },
+      {
+        "en": "If she were in charge of the budget, she would cut unnecessary subscriptions.",
+        "ru": "Если бы она отвечала за бюджет, она бы урезала лишние подписки.",
+        "highlight": "were / would cut",
+        "highlightRu": "were / would cut",
+        "note": "unreal role + would",
+        "noteRu": "нереальная роль"
+      },
+      {
+        "en": "We could travel much lighter if we didn't pack three pairs of boots.",
+        "ru": "Мы могли бы путешествовать налегке, если бы не брали три пары ботинок.",
+        "highlight": "could travel / didn't pack",
+        "highlightRu": "could travel / didn't pack",
+        "note": "could for ability",
+        "noteRu": "could для возможности"
+      },
+      {
+        "en": "What would you do if your flight were canceled two hours before departure?",
+        "ru": "Что бы ты сделал, если бы твой рейс отменили за два часа до вылета?",
+        "highlight": "would you do / were canceled",
+        "highlightRu": "would you do / were canceled",
+        "note": "question",
+        "noteRu": "вопрос"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-second-conditional-1",
+        "prompt": "If I ___ a larger apartment, I would invite my parents to stay for a month.",
+        "promptRu": "Если бы у меня была квартира побольше, я бы пригласил родителей погостить на месяц.",
+        "options": [
+          "have",
+          "had",
+          "would have"
+        ],
+        "correctIndex": 1,
+        "explanation": "Second conditional uses Past Simple in the if-clause.",
+        "explanationRu": "В условии ставится Past Simple (had)."
+      },
+      {
+        "id": "b1-second-conditional-2",
+        "prompt": "If I ___ you, I would ask for the refund in writing.",
+        "promptRu": "На твоём месте я бы потребовал возврат в письменном виде.",
+        "options": [
+          "was",
+          "were",
+          "am"
+        ],
+        "correctIndex": 1,
+        "explanation": "Standard hypothetical form after 'if' is 'were'.",
+        "explanationRu": "Гипотетическая форма после if — were."
+      },
+      {
+        "id": "b1-second-conditional-3",
+        "prompt": "She ___ spend less money on takeout if she planned her meals on Sundays.",
+        "promptRu": "Она бы тратила меньше на доставку, если бы планировала меню по воскресеньям.",
+        "options": [
+          "will",
+          "would",
+          "can"
+        ],
+        "correctIndex": 1,
+        "explanation": "Result clause of Second Conditional uses 'would + V1'.",
+        "explanationRu": "В результате — would + V1."
+      },
+      {
+        "id": "b1-second-conditional-4",
+        "prompt": "If we ___ have to commute every day, we would move further outside the city.",
+        "promptRu": "Если бы нам не приходилось ездить каждый день, мы бы переехали подальше за город.",
+        "options": [
+          "don't",
+          "didn't",
+          "wouldn't"
+        ],
+        "correctIndex": 1,
+        "explanation": "Negative if-clause uses 'didn't + V1'.",
+        "explanationRu": "Отрицание в условии — didn't + V1."
+      },
+      {
+        "id": "b1-second-conditional-5",
+        "prompt": "They ___ afford that villa unless they took out a huge mortgage.",
+        "promptRu": "Они не смогли бы позволить себе эту виллу, если бы не взяли огромный кредит.",
+        "options": [
+          "couldn't",
+          "can't",
+          "don't"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hypothetical inability → 'couldn't'.",
+        "explanationRu": "Гипотетическая невозможность → couldn't."
+      },
+      {
+        "id": "b1-second-conditional-6",
+        "prompt": "If he ___ speak fluent French, he would apply for the Paris office.",
+        "promptRu": "Если бы он свободно говорил по-французски, он бы подал заявку в парижский офис.",
+        "options": [
+          "could",
+          "would",
+          "can"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ability in the condition → 'could'.",
+        "explanationRu": "Способность в условии → could."
+      },
+      {
+        "id": "b1-second-conditional-7",
+        "prompt": "Where would you live if you ___ choose any city in the world?",
+        "promptRu": "Где бы ты жил, если бы мог выбрать любой город в мире?",
+        "options": [
+          "can",
+          "could",
+          "will"
+        ],
+        "correctIndex": 1,
+        "explanation": "If + could + V1.",
+        "explanationRu": "If + could + V1."
+      },
+      {
+        "id": "b1-second-conditional-8",
+        "prompt": "If the Wi-Fi ___ faster, we could stream the webinar in HD.",
+        "promptRu": "Если бы Wi-Fi был быстрее, мы могли бы смотреть вебинар в HD.",
+        "options": [
+          "is",
+          "were",
+          "will be"
+        ],
+        "correctIndex": 1,
+        "explanation": "Unreal present condition → 'were'.",
+        "explanationRu": "Нереальное условие → were."
+      },
+      {
+        "id": "b1-second-conditional-9",
+        "prompt": "I wouldn't accept that offer if I ___ sure about the equity terms.",
+        "promptRu": "Я бы не принял это предложение, если бы не был уверен в условиях по долям.",
+        "options": [
+          "am not",
+          "weren't",
+          "won't be"
+        ],
+        "correctIndex": 1,
+        "explanation": "Negative unreal state → 'weren't'.",
+        "explanationRu": "Отрицательное нереальное состояние → weren't."
+      },
+      {
+        "id": "b1-second-conditional-10",
+        "prompt": "If more companies ___ four-day weeks, burnout would drop noticeably.",
+        "promptRu": "Если бы больше компаний перешли на четырёхдневку, выгорание заметно снизилось бы.",
+        "options": [
+          "adopted",
+          "adopt",
+          "would adopt"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past Simple 'adopted' in the if-clause.",
+        "explanationRu": "В условии — Past Simple (adopted)."
+      }
+    ]
+  },
+  {
+    "id": "b1-reported-speech",
+    "level": "B1",
+    "title": "Reported Speech (statements & questions)",
+    "titleRu": "Косвенная речь (утверждения и вопросы)",
+    "formula": "[+] S + said/told + (that) + backshifted clause  |  [?] asked + if/whether/Wh- + SVO",
+    "formulaRu": "[+] Подлежащее + said/told + (that) + сдвиг времён  |  [?] asked + if/whether/Wh- + прямой порядок слов",
+    "summary": "Use Reported Speech to relay what someone said without repeating their exact words. When the reporting verb is in the past (said, told, asked), tenses usually shift one step back (Present → Past, will → would, can → could, Past Simple → Past Perfect). In reported questions, remove question marks and switch back to normal statement word order (subject before verb). Remember: 'tell' takes an object ('told me'), while 'say' usually does not.",
+    "summaryRu": "Используй косвенную речь, чтобы передать чужие слова не дословно. Если глагол ввода стоит в прошлом (said, told, asked), времена обычно сдвигаются на шаг назад (Present → Past, will → would, can → could, Past Simple → Past Perfect). В косвенных вопросах убирается вопросительный знак и возвращается прямой порядок слов. Помни: после 'tell' нужно дополнение ('told me'), а 'say' обычно идёт без него.",
+    "notes": [
+      {
+        "en": "Pronouns and time words shift too: 'today' → 'that day', 'tomorrow' → 'the next day', 'here' → 'there'.",
+        "ru": "Местоимения и слова времени тоже меняются: 'today' → 'that day', 'tomorrow' → 'the next day'."
+      },
+      {
+        "en": "Yes/no questions use 'if' or 'whether': 'She asked if I needed help.'",
+        "ru": "Общие вопросы вводятся через 'if' или 'whether'."
+      },
+      {
+        "en": "If the fact is still true right now, backshift is sometimes optional.",
+        "ru": "Если факт актуален и сейчас, сдвиг времён иногда необязателен."
+      }
+    ],
+    "examples": [
+      {
+        "en": "David said that he was working from home until Friday afternoon.",
+        "ru": "Дэвид сказал, что работает из дома до пятницы после обеда.",
+        "highlight": "said that he was working",
+        "highlightRu": "said that he was working",
+        "note": "Present → Past Cont.",
+        "noteRu": "сдвиг в Past Cont."
+      },
+      {
+        "en": "She told me she had already sent the revised contract to legal.",
+        "ru": "Она сказала мне, что уже отправила исправленный договор юристам.",
+        "highlight": "told me ... had sent",
+        "highlightRu": "told me ... had sent",
+        "note": "told + object + Past Perf.",
+        "noteRu": "told + дополнение"
+      },
+      {
+        "en": "The recruiter asked whether I could start in two weeks.",
+        "ru": "Рекрутёр спросил, смогу ли я выйти через две недели.",
+        "highlight": "asked whether I could",
+        "highlightRu": "asked whether I could",
+        "note": "reported yes/no",
+        "noteRu": "косвенный вопрос"
+      },
+      {
+        "en": "He asked where the nearest pharmacy was located.",
+        "ru": "Он спросил, где находится ближайшая аптека.",
+        "highlight": "asked where ... was",
+        "highlightRu": "asked where ... was",
+        "note": "statement word order",
+        "noteRu": "прямой порядок слов"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-reported-speech-1",
+        "prompt": "Anna ___ us that the train had been canceled due to signal failure.",
+        "promptRu": "Анна сказала нам, что поезд отменили из-за сбоя сигнализации.",
+        "options": [
+          "said",
+          "told",
+          "asked"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Tell' takes an object ('us').",
+        "explanationRu": "После глагола tell нужно дополнение (us)."
+      },
+      {
+        "id": "b1-reported-speech-2",
+        "prompt": "He said he ___ call me back as soon as the meeting ended.",
+        "promptRu": "Он сказал, что перезвонит мне, как только закончится встреча.",
+        "options": [
+          "will",
+          "would",
+          "can"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Will' shifts back to 'would' in reported speech.",
+        "explanationRu": "Will сдвигается в would."
+      },
+      {
+        "id": "b1-reported-speech-3",
+        "prompt": "They asked ___ we had finished testing the checkout flow.",
+        "promptRu": "Они спросили, закончили ли мы тестировать оформление заказа.",
+        "options": [
+          "did",
+          "if",
+          "that"
+        ],
+        "correctIndex": 1,
+        "explanation": "Yes/no reported question uses 'if' or 'whether'.",
+        "explanationRu": "Косвенный общий вопрос требует if/whether."
+      },
+      {
+        "id": "b1-reported-speech-4",
+        "prompt": "The manager asked where ___ the backup files.",
+        "promptRu": "Менеджер спросил, где хранятся резервные копии файлов.",
+        "options": [
+          "were",
+          "they were",
+          "are they"
+        ],
+        "correctIndex": 1,
+        "explanation": "Reported questions use statement word order (subject + verb).",
+        "explanationRu": "В косвенном вопросе — прямой порядок слов."
+      },
+      {
+        "id": "b1-reported-speech-5",
+        "prompt": "Sarah said, 'I ___ going to miss the first lecture.'",
+        "promptRu": "Сара сказала: «Я пропущу первую лекцию».",
+        "options": [
+          "am",
+          "was",
+          "will"
+        ],
+        "correctIndex": 0,
+        "explanation": "Direct quote inside quotation marks keeps original tense.",
+        "explanationRu": "В прямой речи в кавычках сдвига нет."
+      },
+      {
+        "id": "b1-reported-speech-6",
+        "prompt": "Mark told me he ___ never visited Prague before that trip.",
+        "promptRu": "Марк сказал мне, что никогда раньше не был в Праге до той поездки.",
+        "options": [
+          "has",
+          "had",
+          "was"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past experience before past reporting → Past Perfect ('had').",
+        "explanationRu": "Сдвиг в Past Perfect → had."
+      },
+      {
+        "id": "b1-reported-speech-7",
+        "prompt": "She asked me if I ___ any questions about the syllabus.",
+        "promptRu": "Она спросила меня, есть ли у меня вопросы по программе курса.",
+        "options": [
+          "have",
+          "had",
+          "did"
+        ],
+        "correctIndex": 1,
+        "explanation": "Backshift of 'do you have' → 'if I had'.",
+        "explanationRu": "Сдвиг настоящего в прошедшее → had."
+      },
+      {
+        "id": "b1-reported-speech-8",
+        "prompt": "They promised they ___ share the recording after the webinar.",
+        "promptRu": "Они пообещали, что поделятся записью после вебинара.",
+        "options": [
+          "would",
+          "will",
+          "are"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past reporting verb 'promised' → 'would'.",
+        "explanationRu": "После прошедшего promised → would."
+      },
+      {
+        "id": "b1-reported-speech-9",
+        "prompt": "He said that he ___ like to reschedule our call for Tuesday.",
+        "promptRu": "Он сказал, что хотел бы перенести звонок на вторник.",
+        "options": [
+          "would",
+          "will",
+          "can"
+        ],
+        "correctIndex": 0,
+        "explanation": "'Would like' stays 'would like'.",
+        "explanationRu": "Would like не меняется."
+      },
+      {
+        "id": "b1-reported-speech-10",
+        "prompt": "The guide told the group not ___ behind near the cliffs.",
+        "promptRu": "Гид велел группе не отставать рядом с обрывами.",
+        "options": [
+          "to fall",
+          "falling",
+          "fall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Reported negative command: 'not to + V1'.",
+        "explanationRu": "Косвенный запрет: not to + V1."
+      }
+    ]
+  },
+  {
+    "id": "b1-relative-clauses",
+    "level": "B1",
+    "title": "Relative Clauses (who / which / that / where / whose)",
+    "titleRu": "Относительные придаточные (who / which / that / where)",
+    "formula": "defining (no commas) · non-defining (commas, no 'that')",
+    "formulaRu": "определяющие (без запятых) · пояснительные (с запятыми, без 'that')",
+    "summary": "Relative clauses attach extra information to a noun without starting a new sentence. Use 'who' for people, 'which' for things, 'where' for places, and 'whose' for possession. Defining clauses identify WHICH specific person or thing you mean (no commas; 'that' is common). Non-defining clauses add bonus info about something already clear (always set off by commas, and never use 'that').",
+    "summaryRu": "Относительные придаточные добавляют информацию к существительному без нового предложения. Используй 'who' для людей, 'which' для предметов, 'where' для мест и 'whose' для принадлежности. Определяющие уточняют, о ком/чём речь (без запятых, часто с 'that'). Пояснительные дают доп. факт об уже понятном объекте (всегда в запятых, без 'that').",
+    "notes": [
+      {
+        "en": "You can omit who/which/that when it is the OBJECT of a defining clause ('the book I bought').",
+        "ru": "Союзное слово можно опустить, если оно — дополнение ('the book I bought')."
+      },
+      {
+        "en": "Never omit it when it is the SUBJECT ('the person who called').",
+        "ru": "Нельзя опускать, если оно — подлежащее ('the person who called')."
+      },
+      {
+        "en": "In non-defining clauses after commas, use 'which' (not 'that').",
+        "ru": "После запятых в пояснительных придаточных ставится 'which', а не 'that'."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The colleague who fixed our deployment script is joining the call today.",
+        "ru": "Коллега, который починил наш скрипт деплоя, сегодня подключится к звонку.",
+        "highlight": "who fixed",
+        "highlightRu": "who fixed",
+        "note": "defining + person",
+        "noteRu": "определяющее + человек"
+      },
+      {
+        "en": "My laptop, which I bought refurbished last year, still runs quietly.",
+        "ru": "Мой ноутбук, который я в прошлом году взял восстановленным, до сих пор работает тихо.",
+        "highlight": ", which I bought,",
+        "highlightRu": ", which I bought,",
+        "note": "non-defining",
+        "noteRu": "пояснительное"
+      },
+      {
+        "en": "That is the coworking space where we met our first clients.",
+        "ru": "Это тот коворкинг, где мы встретили первых клиентов.",
+        "highlight": "where we met",
+        "highlightRu": "where we met",
+        "note": "place clause",
+        "noteRu": "место"
+      },
+      {
+        "en": "We interviewed a designer whose portfolio stood out immediately.",
+        "ru": "Мы провели интервью с дизайнером, чьё портфолио сразу выделилось.",
+        "highlight": "whose portfolio",
+        "highlightRu": "whose portfolio",
+        "note": "possession",
+        "noteRu": "принадлежность"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-relative-clauses-1",
+        "prompt": "The article ___ you shared in the chat explains the migration clearly.",
+        "promptRu": "Статья, которой ты поделился в чате, понятно объясняет миграцию.",
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
+        "correctIndex": 1,
+        "explanation": "Things/objects take 'which' or 'that'.",
+        "explanationRu": "Для предметов — which или that."
+      },
+      {
+        "id": "b1-relative-clauses-2",
+        "prompt": "Is that the developer ___ wrote the authentication module?",
+        "promptRu": "Это тот разработчик, который написал модуль авторизации?",
+        "options": [
+          "which",
+          "who",
+          "whose"
+        ],
+        "correctIndex": 1,
+        "explanation": "People take 'who' (or 'that').",
+        "explanationRu": "Для людей — who."
+      },
+      {
+        "id": "b1-relative-clauses-3",
+        "prompt": "Stockholm, ___ is built on fourteen islands, is great for cycling.",
+        "promptRu": "Стокгольм, который построен на четырнадцати островах, отлично подходит для велосипеда.",
+        "options": [
+          "that",
+          "which",
+          "where"
+        ],
+        "correctIndex": 1,
+        "explanation": "After a comma in a non-defining clause, use 'which'.",
+        "explanationRu": "После запятой в пояснительном придаточном — which."
+      },
+      {
+        "id": "b1-relative-clauses-4",
+        "prompt": "We visited a quiet cafe ___ we could actually hear each other.",
+        "promptRu": "Мы зашли в тихое кафе, где мы действительно слышали друг друга.",
+        "options": [
+          "which",
+          "where",
+          "who"
+        ],
+        "correctIndex": 1,
+        "explanation": "Location/place → 'where'.",
+        "explanationRu": "Место → where."
+      },
+      {
+        "id": "b1-relative-clauses-5",
+        "prompt": "I spoke with a founder ___ startup raised seed funding last month.",
+        "promptRu": "Я поговорил с основателем, чей стартап в прошлом месяце привлёк посевной раунд.",
+        "options": [
+          "who",
+          "whose",
+          "which"
+        ],
+        "correctIndex": 1,
+        "explanation": "Possession ('whose startup') → 'whose'.",
+        "explanationRu": "Принадлежность → whose."
+      },
+      {
+        "id": "b1-relative-clauses-6",
+        "prompt": "The book ___ I started on the train is harder than I expected.",
+        "promptRu": "Книга, которую я начал в поезде, сложнее, чем я ожидал.",
+        "options": [
+          "who",
+          "where",
+          "that"
+        ],
+        "correctIndex": 2,
+        "explanation": "Defining clause about a thing → 'that' or 'which'.",
+        "explanationRu": "Определяющее придаточное о предмете → that/which."
+      },
+      {
+        "id": "b1-relative-clauses-7",
+        "prompt": "Anyone ___ submits the form after midnight will be waitlisted.",
+        "promptRu": "Любой, кто отправит форму после полуночи, попадёт в лист ожидания.",
+        "options": [
+          "which",
+          "who",
+          "where"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Anyone' refers to people → 'who'.",
+        "explanationRu": "Anyone относится к людям → who."
+      },
+      {
+        "id": "b1-relative-clauses-8",
+        "prompt": "The hotel ___ we stayed at had a rooftop terrace.",
+        "promptRu": "Отель, в котором мы останавливались, имел террасу на крыше.",
+        "options": [
+          "where",
+          "which",
+          "who"
+        ],
+        "correctIndex": 1,
+        "explanation": "Followed by preposition 'at', use 'which/that' (or omit).",
+        "explanationRu": "Перед предлогом at — which/that."
+      },
+      {
+        "id": "b1-relative-clauses-9",
+        "prompt": "My sister, ___ lives in Lisbon, works as a product manager.",
+        "promptRu": "Моя сестра, которая живёт в Лиссабоне, работает продакт-менеджером.",
+        "options": [
+          "that",
+          "who",
+          "whom"
+        ],
+        "correctIndex": 1,
+        "explanation": "Non-defining clause about a person → 'who'.",
+        "explanationRu": "Пояснительное о человеке → who."
+      },
+      {
+        "id": "b1-relative-clauses-10",
+        "prompt": "That's the exact moment ___ the server stopped responding.",
+        "promptRu": "Это тот самый момент, когда сервер перестал отвечать.",
+        "options": [
+          "when",
+          "where",
+          "which"
+        ],
+        "correctIndex": 0,
+        "explanation": "Time noun 'moment' → 'when'.",
+        "explanationRu": "После слова moment — when."
+      }
+    ]
+  },
+  {
+    "id": "b1-modals-deduction",
+    "level": "B1",
+    "title": "Modals of deduction: must / might / can't",
+    "titleRu": "Модальные глаголы предположения: must / might / can't",
+    "formula": "[+] must + V1 (almost sure)  |  [~] might/may/could + V1 (possible)  |  [-] can't + V1 (impossible)",
+    "formulaRu": "[+] must + V1 (почти уверен)  |  [~] might/may/could + V1 (возможно)  |  [-] can't + V1 (невозможно)",
+    "summary": "At B1, modal verbs also express how sure you are about a present situation based on clues. Use 'must' when logic strongly points to one conclusion (almost 90–100% sure). Use 'can't' (NOT 'mustn't') when something seems logically impossible. Use 'might', 'may', or 'could' when two or more explanations are still open.",
+    "summaryRu": "На уровне B1 модальные глаголы показывают степень уверенности в настоящем по косвенным признакам. 'Must' ставь, когда вывод почти очевиден. Для логической невозможности используй 'can't' (НЕ 'mustn't' — это запрет). Для открытых вариантов бери 'might', 'may' или 'could'.",
+    "notes": [
+      {
+        "en": "Deduction negative is 'can't', never 'mustn't' ('That can't be true').",
+        "ru": "Отрицательный вывод — 'can't', а не 'mustn't'."
+      },
+      {
+        "en": "For past deductions, use 'must/might/can't + have + V3'.",
+        "ru": "Для выводов о прошлом: 'must/might/can't + have + V3'."
+      },
+      {
+        "en": "'Could' in deduction means possibility, not past ability.",
+        "ru": "'Could' в предположении — возможность, а не прошлое умение."
+      }
+    ],
+    "examples": [
+      {
+        "en": "She has been coding for ten hours straight — she must be exhausted.",
+        "ru": "Она кодит уже десять часов подряд — наверняка она вымотана.",
+        "highlight": "must be",
+        "highlightRu": "must be",
+        "note": "strong deduction",
+        "noteRu": "сильный вывод"
+      },
+      {
+        "en": "That story can't be accurate; the dates don't match the official archive.",
+        "ru": "Эта история не может быть точной; даты не сходятся с официальным архивом.",
+        "highlight": "can't be",
+        "highlightRu": "can't be",
+        "note": "logical impossibility",
+        "noteRu": "невозможность"
+      },
+      {
+        "en": "We might delay the launch by a day if the final QA check fails.",
+        "ru": "Мы, возможно, отложим релиз на день, если финальная проверка QA провалится.",
+        "highlight": "might delay",
+        "highlightRu": "might delay",
+        "note": "uncertain possibility",
+        "noteRu": "вероятность"
+      },
+      {
+        "en": "He isn't picking up his phone — he could be in a tunnel.",
+        "ru": "Он не берёт трубку — возможно, он в тоннеле.",
+        "highlight": "could be",
+        "highlightRu": "could be",
+        "note": "open option",
+        "noteRu": "открытый вариант"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-modals-deduction-1",
+        "prompt": "The lights are off and no one is answering — they ___ be out for dinner.",
+        "promptRu": "Свет выключен и никто не отвечает — они, должно быть, ушли на ужин.",
+        "options": [
+          "must",
+          "can't",
+          "shouldn't"
+        ],
+        "correctIndex": 0,
+        "explanation": "Clues point strongly to a positive deduction → 'must'.",
+        "explanationRu": "Признаки указывают на уверенный вывод → must."
+      },
+      {
+        "id": "b1-modals-deduction-2",
+        "prompt": "He just ate a huge lunch ten minutes ago, so he ___ be hungry already.",
+        "promptRu": "Он только что плотно пообедал десять минут назад, так что не может быть уже голоден.",
+        "options": [
+          "mustn't",
+          "can't",
+          "might not"
+        ],
+        "correctIndex": 1,
+        "explanation": "Logical impossibility in deduction → 'can't'.",
+        "explanationRu": "Логическая невозможность → can't."
+      },
+      {
+        "id": "b1-modals-deduction-3",
+        "prompt": "I'm not sure where Maya is; she ___ be stuck in traffic on the bridge.",
+        "promptRu": "Не уверен, где Майя; она, возможно, застряла в пробке на мосту.",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uncertain possibility → 'might'.",
+        "explanationRu": "Неуверенное предположение → might."
+      },
+      {
+        "id": "b1-modals-deduction-4",
+        "prompt": "You've been running this campaign for an hour — the metrics ___ be updating.",
+        "promptRu": "Ты гоняешь кампанию уже час — метрики, вероятно, обновляются.",
+        "options": [
+          "must",
+          "can't",
+          "mustn't"
+        ],
+        "correctIndex": 0,
+        "explanation": "Strong deduction about an ongoing state → 'must be'.",
+        "explanationRu": "Сильный вывод о процессе → must be."
+      },
+      {
+        "id": "b1-modals-deduction-5",
+        "prompt": "That ___ be Sarah's signature; she never writes her 'S' like that.",
+        "promptRu": "Это не может быть подпись Сары; она никогда так не пишет букву S.",
+        "options": [
+          "can't",
+          "must",
+          "may"
+        ],
+        "correctIndex": 0,
+        "explanation": "Strong negative deduction → 'can't'.",
+        "explanationRu": "Отрицательный вывод → can't."
+      },
+      {
+        "id": "b1-modals-deduction-6",
+        "prompt": "Take an umbrella just in case — it ___ rain later this evening.",
+        "promptRu": "Возьми зонт на всякий случай — позже вечером может пойти дождь.",
+        "options": [
+          "could",
+          "must",
+          "can't"
+        ],
+        "correctIndex": 0,
+        "explanation": "Open possibility → 'could'.",
+        "explanationRu": "Открытая возможность → could."
+      },
+      {
+        "id": "b1-modals-deduction-7",
+        "prompt": "Their office looks empty, so they ___ be working remotely today.",
+        "promptRu": "Их офис выглядит пустым, значит, они, вероятно, работают сегодня удалённо.",
+        "options": [
+          "must",
+          "can't",
+          "should"
+        ],
+        "correctIndex": 0,
+        "explanation": "Logical inference from evidence → 'must'.",
+        "explanationRu": "Вывод по признакам → must."
+      },
+      {
+        "id": "b1-modals-deduction-8",
+        "prompt": "This invoice ___ be right; it charges us twice for the same license.",
+        "promptRu": "Этот счёт не может быть правильным; с нас дважды берут за одну лицензию.",
+        "options": [
+          "mustn't",
+          "can't",
+          "might"
+        ],
+        "correctIndex": 1,
+        "explanation": "Contradiction with evidence → 'can't'.",
+        "explanationRu": "Противоречие фактам → can't."
+      },
+      {
+        "id": "b1-modals-deduction-9",
+        "prompt": "We ___ arrive a few minutes late if the bus misses the green light.",
+        "promptRu": "Мы можем приехать на пару минут позже, если автобус не успеет на зелёный.",
+        "options": [
+          "may",
+          "must",
+          "can't"
+        ],
+        "correctIndex": 0,
+        "explanation": "Possible outcome → 'may'.",
+        "explanationRu": "Возможный исход → may."
+      },
+      {
+        "id": "b1-modals-deduction-10",
+        "prompt": "The server is responding slowly — there ___ be a spike in traffic.",
+        "promptRu": "Сервер отвечает медленно — возможно, скачок трафика.",
+        "options": [
+          "could",
+          "mustn't",
+          "can't"
+        ],
+        "correctIndex": 0,
+        "explanation": "Possible explanation → 'could'.",
+        "explanationRu": "Возможная причина → could."
+      }
+    ]
+  },
+  {
+    "id": "b1-used-to-gerund-infinitive-change",
+    "level": "B1",
+    "title": "Verbs with meaning change (stop / remember / try)",
+    "titleRu": "Глаголы со сменой смысла (stop / remember / try)",
+    "formula": "verb + to V1 (future task/purpose)  |  verb + V-ing (ongoing/past action)",
+    "formulaRu": "глагол + to V1 (цель/задача впереди)  |  глагол + V-ing (процесс/прошлый факт)",
+    "summary": "A small group of B1 verbs changes meaning sharply depending on whether you use 'to + V1' or 'V-ing'. 'Stop doing' means quit a habit; 'stop to do' means pause one activity in order to do another. 'Remember doing' recalls a past memory, whereas 'remember to do' means don't forget a task. 'Try doing' experiments with a method; 'try to do' means make an effort.",
+    "summaryRu": "Небольшая группа глаголов на B1 резко меняет смысл в зависимости от формы. 'Stop doing' — бросить привычку; 'stop to do' — остановиться, чтобы сделать другое. 'Remember doing' — вспомнить прошлое; 'remember to do' — не забыть задачу. 'Try doing' — протестировать способ; 'try to do' — приложить усилие.",
+    "notes": [
+      {
+        "en": "Forget to do = fail to perform a task; forget doing = lose the memory of it.",
+        "ru": "Forget to do — забыть сделать; forget doing — забыть сам факт."
+      },
+      {
+        "en": "Regret to say/inform is polite bad news; regret doing = feel sorry about the past.",
+        "ru": "Regret to inform — вежливое сожаление; regret doing — сожаление о прошлом."
+      },
+      {
+        "en": "In most cases, check the time direction: 'to V1' points ahead, 'V-ing' looks back.",
+        "ru": "Чаще всего выручает направление: 'to V1' — вперёд, 'V-ing' — назад."
+      }
+    ],
+    "examples": [
+      {
+        "en": "He stopped smoking two years ago and immediately noticed better stamina.",
+        "ru": "Он бросил курить два года назад и сразу заметил, что выносливость выросла.",
+        "highlight": "stopped smoking",
+        "highlightRu": "stopped smoking",
+        "note": "quit habit",
+        "noteRu": "бросил привычку"
+      },
+      {
+        "en": "We stopped to grab espresso at a kiosk before heading to the station.",
+        "ru": "Мы остановились взять эспрессо в киоске, прежде чем пойти на вокзал.",
+        "highlight": "stopped to grab",
+        "highlightRu": "stopped to grab",
+        "note": "paused for purpose",
+        "noteRu": "остановились ради цели"
+      },
+      {
+        "en": "I clearly remember locking the balcony door before we left.",
+        "ru": "Я ясно помню, как закрыл балконную дверь перед уходом.",
+        "highlight": "remember locking",
+        "highlightRu": "remember locking",
+        "note": "past memory",
+        "noteRu": "воспоминание"
+      },
+      {
+        "en": "Please remember to attach the signed PDF before sending the email.",
+        "ru": "Пожалуйста, не забудь прикрепить подписанный PDF перед отправкой письма.",
+        "highlight": "remember to attach",
+        "highlightRu": "remember to attach",
+        "note": "future reminder",
+        "noteRu": "напоминание"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-used-to-gerund-infinitive-change-1",
+        "prompt": "If the app still freezes, try ___ the cache in your browser settings.",
+        "promptRu": "Если приложение всё ещё зависает, попробуй очистить кэш в настройках браузера.",
+        "options": [
+          "to clear",
+          "clearing",
+          "clear"
+        ],
+        "correctIndex": 1,
+        "explanation": "Experimenting with a solution → 'try + V-ing'.",
+        "explanationRu": "Тестирование способа → try + V-ing."
+      },
+      {
+        "id": "b1-used-to-gerund-infinitive-change-2",
+        "prompt": "I'll never forget ___ the northern lights for the first time in Norway.",
+        "promptRu": "Я никогда не забуду, как впервые увидел северное сияние в Норвегии.",
+        "options": [
+          "to see",
+          "seeing",
+          "see"
+        ],
+        "correctIndex": 1,
+        "explanation": "Memory of a past experience → 'forget + V-ing'.",
+        "explanationRu": "Воспоминание о прошлом → forget + V-ing."
+      },
+      {
+        "id": "b1-used-to-gerund-infinitive-change-3",
+        "prompt": "Did you remember ___ the gas stove before we walked out?",
+        "promptRu": "Ты не забыл выключить газовую плиту перед выходом?",
+        "options": [
+          "turning off",
+          "to turn off",
+          "turn off"
+        ],
+        "correctIndex": 1,
+        "explanation": "Checking a task/duty → 'remember to + V1'.",
+        "explanationRu": "Проверка задачи → remember to + V1."
+      },
+      {
+        "id": "b1-used-to-gerund-infinitive-change-4",
+        "prompt": "We stopped ___ for ten minutes because the GPS needed recalculating.",
+        "promptRu": "Мы остановились, чтобы отдохнуть десять минут, пока навигатор перестраивал маршрут.",
+        "options": [
+          "resting",
+          "to rest",
+          "rest"
+        ],
+        "correctIndex": 1,
+        "explanation": "Purpose of stopping → 'stop to + V1'.",
+        "explanationRu": "Цель остановки → stop to + V1."
+      },
+      {
+        "id": "b1-used-to-gerund-infinitive-change-5",
+        "prompt": "She regrets ___ that email in anger without sleeping on it first.",
+        "promptRu": "Она жалеет, что написала то письмо сгоряча, не переждав до утра.",
+        "options": [
+          "to send",
+          "sending",
+          "send"
+        ],
+        "correctIndex": 1,
+        "explanation": "Regretting a past action → 'regret + V-ing'.",
+        "explanationRu": "Сожаление о прошлом поступке → regret + V-ing."
+      },
+      {
+        "id": "b1-used-to-gerund-infinitive-change-6",
+        "prompt": "We regret ___ you that your application was not selected this round.",
+        "promptRu": "Сожалеем, но сообщаем, что ваша заявка не прошла в этом раунде.",
+        "options": [
+          "informing",
+          "to inform",
+          "inform"
+        ],
+        "correctIndex": 1,
+        "explanation": "Formal announcement of bad news → 'regret to inform'.",
+        "explanationRu": "Вежливое известие → regret to inform."
+      },
+      {
+        "id": "b1-used-to-gerund-infinitive-change-7",
+        "prompt": "I tried ___ the heavy wardrobe by myself, but it wouldn't budge.",
+        "promptRu": "Я пытался сдвинуть тяжёлый шкаф сам, но он не сдвинулся с места.",
+        "options": [
+          "moving",
+          "to move",
+          "move"
+        ],
+        "correctIndex": 1,
+        "explanation": "Making an effort → 'try to + V1'.",
+        "explanationRu": "Приложить усилие → try to + V1."
+      },
+      {
+        "id": "b1-used-to-gerund-infinitive-change-8",
+        "prompt": "He stopped ___ excuses and finally fixed the broken test suite.",
+        "promptRu": "Он перестал придумывать отговорки и наконец починил набор тестов.",
+        "options": [
+          "to make",
+          "making",
+          "make"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ceasing an activity → 'stop + V-ing'.",
+        "explanationRu": "Прекратить действие → stop + V-ing."
+      },
+      {
+        "id": "b1-used-to-gerund-infinitive-change-9",
+        "prompt": "I forgot ___ milk on the way home, so we'll have black coffee.",
+        "promptRu": "Я забыл купить молоко по дороге домой, так что будем пить чёрный кофе.",
+        "options": [
+          "buying",
+          "to buy",
+          "buy"
+        ],
+        "correctIndex": 1,
+        "explanation": "Failed to do a planned task → 'forget to + V1'.",
+        "explanationRu": "Не выполнил задачу → forget to + V1."
+      },
+      {
+        "id": "b1-used-to-gerund-infinitive-change-10",
+        "prompt": "Do you remember ___ her at the conference last autumn?",
+        "promptRu": "Ты помнишь, как встречал её на конференции прошлой осенью?",
+        "options": [
+          "to meet",
+          "meeting",
+          "meet"
+        ],
+        "correctIndex": 1,
+        "explanation": "Recalling a past event → 'remember + V-ing'.",
+        "explanationRu": "Вспоминать прошлое → remember + V-ing."
+      }
+    ]
+  },
+  {
+    "id": "b1-so-such",
+    "level": "B1",
+    "title": "so / such ... that (emphasis & result)",
+    "titleRu": "Конструкции so и such ... that",
+    "formula": "so + adj/adv + that  |  such + (a/an) + adj + noun + that",
+    "formulaRu": "so + прилагательное/наречие + that  |  such + (a/an) + прилагательное + существительное + that",
+    "summary": "Use 'so' and 'such' with 'that' to emphasize an extreme quality and show its result. 'So' goes directly before an adjective or adverb (so tired, so quickly). 'Such' goes before a noun phrase, keeping 'a/an' for singular countable nouns (such a long flight, such helpful advice). You can omit 'that' in informal speech.",
+    "summaryRu": "Используй 'so' и 'such' с 'that', чтобы усилить признак и показать следствие. 'So' ставится прямо перед прилагательным или наречием (so tired, so quickly). 'Such' — перед именной группой, сохраняя 'a/an' для ед. числа (such a long flight, such helpful advice). В разговорной речи 'that' часто опускают.",
+    "notes": [
+      {
+        "en": "With uncountable nouns, use 'such + adj + noun' without 'a/an': 'such good weather'.",
+        "ru": "С неисчисляемыми без артикля: 'such good weather'."
+      },
+      {
+        "en": "With 'many/much/few/little' + noun, use 'so': 'so many emails', 'so little time'.",
+        "ru": "Перед many/much/few/little ставится 'so': 'so many emails'."
+      },
+      {
+        "en": "Don't confuse 'so' (degree) with 'so' (therefore, linking two clauses).",
+        "ru": "Не путай усилительное 'so' и союз 'so' (поэтому)."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The lecture was so clear that even first-year students followed every slide.",
+        "ru": "Лекция была настолько понятной, что даже первокурсники следили за каждым слайдом.",
+        "highlight": "so clear that",
+        "highlightRu": "so clear that",
+        "note": "so + adj",
+        "noteRu": "so + прилагательное"
+      },
+      {
+        "en": "It was such a bumpy flight that nobody slept for more than ten minutes.",
+        "ru": "Полёт был таким тряским, что никто не спал дольше десяти минут.",
+        "highlight": "such a bumpy flight",
+        "highlightRu": "such a bumpy flight",
+        "note": "such + a + adj + noun",
+        "noteRu": "such + a + сущ."
+      },
+      {
+        "en": "We received so many support tickets that we had to pause new sign-ups.",
+        "ru": "Мы получили так много обращений в поддержку, что пришлось приостановить регистрации.",
+        "highlight": "so many support tickets",
+        "highlightRu": "so many support tickets",
+        "note": "so + many",
+        "noteRu": "so + many"
+      },
+      {
+        "en": "They gave us such practical advice that we reorganized the whole sprint.",
+        "ru": "Они дали нам настолько практичный совет, что мы пересобрали весь спринт.",
+        "highlight": "such practical advice",
+        "highlightRu": "such practical advice",
+        "note": "uncountable noun",
+        "noteRu": "неисчисляемое"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-so-such-1",
+        "prompt": "The coffee was ___ strong that I stayed awake until three in the morning.",
+        "promptRu": "Кофе был настолько крепким, что я не спал до трёх утра.",
+        "options": [
+          "such",
+          "so",
+          "such a"
+        ],
+        "correctIndex": 1,
+        "explanation": "Before adjective 'strong', use 'so'.",
+        "explanationRu": "Перед прилагательным — so."
+      },
+      {
+        "id": "b1-so-such-2",
+        "prompt": "It was ___ cold evening that we decided to stay indoors.",
+        "promptRu": "Это был такой холодный вечер, что мы решили остаться дома.",
+        "options": [
+          "so",
+          "such a",
+          "such"
+        ],
+        "correctIndex": 1,
+        "explanation": "Singular countable noun phrase → 'such a'.",
+        "explanationRu": "Ед. число с прилагательным → such a."
+      },
+      {
+        "id": "b1-so-such-3",
+        "prompt": "She speaks ___ fluently that clients assume she's a native speaker.",
+        "promptRu": "Она говорит настолько бегло, что клиенты считают её носителем языка.",
+        "options": [
+          "such",
+          "so",
+          "such an"
+        ],
+        "correctIndex": 1,
+        "explanation": "Before adverb 'fluently', use 'so'.",
+        "explanationRu": "Перед наречием — so."
+      },
+      {
+        "id": "b1-so-such-4",
+        "prompt": "We had ___ terrible traffic on the ring road that we missed the train.",
+        "promptRu": "На кольцевой была такая ужасная пробка, что мы опоздали на поезд.",
+        "options": [
+          "so",
+          "such",
+          "such a"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Traffic' is uncountable → 'such' without 'a'.",
+        "explanationRu": "Traffic — неисчисляемое → such."
+      },
+      {
+        "id": "b1-so-such-5",
+        "prompt": "There were ___ few seats left that we sat on the balcony steps.",
+        "promptRu": "Оставалось так мало мест, что мы сели на ступеньки балкона.",
+        "options": [
+          "such",
+          "so",
+          "such a"
+        ],
+        "correctIndex": 1,
+        "explanation": "Before 'few', use 'so'.",
+        "explanationRu": "Перед few ставится so."
+      },
+      {
+        "id": "b1-so-such-6",
+        "prompt": "He is ___ reliable colleague that everyone trusts his estimates.",
+        "promptRu": "Он настолько надёжный коллега, что все доверяют его оценкам.",
+        "options": [
+          "so",
+          "such a",
+          "such"
+        ],
+        "correctIndex": 1,
+        "explanation": "Singular countable noun → 'such a'.",
+        "explanationRu": "Ед. число → such a."
+      },
+      {
+        "id": "b1-so-such-7",
+        "prompt": "They made ___ much noise upstairs that the neighbors knocked.",
+        "promptRu": "Наверху шумели так сильно, что соседи постучали.",
+        "options": [
+          "such",
+          "so",
+          "such a"
+        ],
+        "correctIndex": 1,
+        "explanation": "Before 'much', use 'so'.",
+        "explanationRu": "Перед much — so."
+      },
+      {
+        "id": "b1-so-such-8",
+        "prompt": "It was ___ useful workshops that I bookmarked all the slides.",
+        "promptRu": "Это были такие полезные воркшопы, что я сохранил все слайды в закладки.",
+        "options": [
+          "so",
+          "such",
+          "such a"
+        ],
+        "correctIndex": 1,
+        "explanation": "Plural countable noun → 'such'.",
+        "explanationRu": "Мн. число → such."
+      },
+      {
+        "id": "b1-so-such-9",
+        "prompt": "The deadline arrived ___ quickly that we barely had time to proofread.",
+        "promptRu": "Дедлайн наступил так быстро, что мы едва успели вычитать текст.",
+        "options": [
+          "such",
+          "so",
+          "such an"
+        ],
+        "correctIndex": 1,
+        "explanation": "Before adverb 'quickly', use 'so'.",
+        "explanationRu": "Перед наречием — so."
+      },
+      {
+        "id": "b1-so-such-10",
+        "prompt": "I've never seen ___ crowded terminal at six in the morning.",
+        "promptRu": "Я никогда не видел такого переполненного терминала в шесть утра.",
+        "options": [
+          "so",
+          "such a",
+          "such"
+        ],
+        "correctIndex": 1,
+        "explanation": "Singular countable noun → 'such a'.",
+        "explanationRu": "Ед. число → such a."
+      }
+    ]
+  },
+  {
+    "id": "b1-used-to-linking-contrast",
+    "level": "B1",
+    "title": "Contrast linkers: although / though / despite / in spite of",
+    "titleRu": "Союзы уступки: although / despite / in spite of",
+    "formula": "although/even though + S + V  |  despite/in spite of + noun / V-ing",
+    "formulaRu": "although/even though + подлежащее + глагол  |  despite/in spite of + существительное / V-ing",
+    "summary": "Contrast linkers connect two surprising or opposite ideas, but they require different grammar after them. 'Although', 'though', and 'even though' introduce a full clause with a subject and verb. 'Despite' and 'in spite of' are prepositions, so they must be followed by a noun phrase, a pronoun, or V-ing (never a full subject + verb clause directly).",
+    "summaryRu": "Союзы уступки связывают две противоположные мысли, но требуют разной грамматики дальше. После 'although', 'though' и 'even though' идёт полноценное предложение (подлежащее + глагол). 'Despite' и 'in spite of' — предлоги, поэтому после них ставится существительное, местоимение или V-ing.",
+    "notes": [
+      {
+        "en": "Never write 'despite of' — 'despite' already stands alone without 'of'.",
+        "ru": "Никогда не пиши 'despite of' — предлог 'despite' идёт без of."
+      },
+      {
+        "en": "'In spite of the fact that + clause' is a formal workaround if you need a full clause.",
+        "ru": "Для полного предложения в книжном стиле есть 'in spite of the fact that'."
+      },
+      {
+        "en": "'Though' can sit at the end of a spoken sentence ('It's a bit pricey, though.').",
+        "ru": "'Though' в разговорной речи часто ставят в конец фразы."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Although the hotel was far from the center, the quiet view made up for it.",
+        "ru": "Хотя отель находился далеко от центра, тихий вид это компенсировал.",
+        "highlight": "Although the hotel was",
+        "highlightRu": "Although the hotel was",
+        "note": "clause after although",
+        "noteRu": "предложение после although"
+      },
+      {
+        "en": "Despite feeling exhausted after the flight, she joined the evening dinner.",
+        "ru": "Несмотря на усталость после перелёта, она присоединилась к вечернему ужину.",
+        "highlight": "Despite feeling",
+        "highlightRu": "Despite feeling",
+        "note": "despite + V-ing",
+        "noteRu": "despite + V-ing"
+      },
+      {
+        "en": "In spite of the heavy rain, the outdoor market stayed open until nine.",
+        "ru": "Несмотря на сильный дождь, уличный рынок работал до девяти.",
+        "highlight": "In spite of the heavy rain",
+        "highlightRu": "In spite of the heavy rain",
+        "note": "in spite of + noun",
+        "noteRu": "in spite of + сущ."
+      },
+      {
+        "en": "The interface looks clean. It's missing keyboard shortcuts, though.",
+        "ru": "Интерфейс выглядит чисто. Правда, горячих клавиш не хватает.",
+        "highlight": "though",
+        "highlightRu": "though",
+        "note": "sentence-final though",
+        "noteRu": "though в конце"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-used-to-linking-contrast-1",
+        "prompt": "___ it was raining heavily, we decided to walk back to the apartment.",
+        "promptRu": "Хотя шёл сильный дождь, мы решили дойти до квартиры пешком.",
+        "options": [
+          "Despite",
+          "Although",
+          "In spite of"
+        ],
+        "correctIndex": 1,
+        "explanation": "Full clause ('it was raining') requires 'Although'.",
+        "explanationRu": "Полное предложение → Although."
+      },
+      {
+        "id": "b1-used-to-linking-contrast-2",
+        "prompt": "___ the delayed train, we still arrived ten minutes before the kickoff.",
+        "promptRu": "Несмотря на задержку поезда, мы всё равно приехали за десять минут до начала.",
+        "options": [
+          "Although",
+          "Even though",
+          "Despite"
+        ],
+        "correctIndex": 2,
+        "explanation": "Noun phrase ('the delayed train') takes 'Despite'.",
+        "explanationRu": "Именная группа → Despite."
+      },
+      {
+        "id": "b1-used-to-linking-contrast-3",
+        "prompt": "She accepted the role in spite of ___ to relocate to another time zone.",
+        "promptRu": "Она приняла предложение, несмотря на необходимость переехать в другой часовой пояс.",
+        "options": [
+          "have",
+          "having",
+          "she had"
+        ],
+        "correctIndex": 1,
+        "explanation": "After 'in spite of', use V-ing ('having').",
+        "explanationRu": "После in spite of — V-ing."
+      },
+      {
+        "id": "b1-used-to-linking-contrast-4",
+        "prompt": "Even though he ___ the documentation twice, one edge case still slipped through.",
+        "promptRu": "Хотя он дважды прочитал документацию, один крайний случай всё же проскочил.",
+        "options": [
+          "read",
+          "reading",
+          "the reading"
+        ],
+        "correctIndex": 0,
+        "explanation": "Clause with subject 'he' needs a verb.",
+        "explanationRu": "Предложение с подлежащим → глагол."
+      },
+      {
+        "id": "b1-used-to-linking-contrast-5",
+        "prompt": "Despite ___ a small budget, the team shipped the MVP on schedule.",
+        "promptRu": "Несмотря на небольшой бюджет, команда выпустила MVP в срок.",
+        "options": [
+          "of having",
+          "having",
+          "they had"
+        ],
+        "correctIndex": 1,
+        "explanation": "No 'of' after 'despite'; use V-ing.",
+        "explanationRu": "Без of после despite; ставим V-ing."
+      },
+      {
+        "id": "b1-used-to-linking-contrast-6",
+        "prompt": "___ the warnings, several users clicked the phishing link.",
+        "promptRu": "Несмотря на предупреждения, несколько пользователей нажали на фишинговую ссылку.",
+        "options": [
+          "Although",
+          "In spite of",
+          "Even though"
+        ],
+        "correctIndex": 1,
+        "explanation": "Noun 'the warnings' → 'In spite of'.",
+        "explanationRu": "Существительное → In spite of."
+      },
+      {
+        "id": "b1-used-to-linking-contrast-7",
+        "prompt": "The prices are fair; the support response is slow, ___.",
+        "promptRu": "Цены честные; правда, поддержка отвечает медленно.",
+        "options": [
+          "although",
+          "despite",
+          "though"
+        ],
+        "correctIndex": 2,
+        "explanation": "Final position in spoken English takes 'though'.",
+        "explanationRu": "В конце фразы — though."
+      },
+      {
+        "id": "b1-used-to-linking-contrast-8",
+        "prompt": "Although they ___ agree on the architecture, they both want a fast launch.",
+        "promptRu": "Хотя они не сходятся в архитектуре, оба хотят быстрого запуска.",
+        "options": [
+          "don't",
+          "not",
+          "despite"
+        ],
+        "correctIndex": 0,
+        "explanation": "Negative clause uses 'don't'.",
+        "explanationRu": "Отрицание в придаточном → don't."
+      },
+      {
+        "id": "b1-used-to-linking-contrast-9",
+        "prompt": "In spite of ___ the error logs, nobody could reproduce the crash.",
+        "promptRu": "Несмотря на изучение логов ошибок, никто не смог воспроизвести сбой.",
+        "options": [
+          "check",
+          "checking",
+          "checked"
+        ],
+        "correctIndex": 1,
+        "explanation": "Preposition + V-ing.",
+        "explanationRu": "Предлог + V-ing."
+      },
+      {
+        "id": "b1-used-to-linking-contrast-10",
+        "prompt": "___ it sounds complicated, the setup only takes five minutes.",
+        "promptRu": "Хотя это звучит сложно, настройка занимает всего пять минут.",
+        "options": [
+          "Despite",
+          "In spite of",
+          "Even though"
+        ],
+        "correctIndex": 2,
+        "explanation": "Full clause ('it sounds') → 'Even though'.",
+        "explanationRu": "Полное предложение → Even though."
+      }
+    ]
+  },
+  {
+    "id": "b1-used-to-question-tags",
+    "level": "B1",
+    "title": "Question Tags (confirming & checking)",
+    "titleRu": "Разделительные вопросы (Question tags)",
+    "formula": "positive statement + negative tag  |  negative statement + positive tag",
+    "formulaRu": "утверждение + отрицательный хвост  |  отрицание + положительный хвост",
+    "summary": "Question tags turn a statement into a quick check for agreement or confirmation. Match the auxiliary verb (or 'to be') and flip the polarity: a positive sentence gets a negative tag, and a negative sentence gets a positive tag. With 'I am', the tag is 'aren't I?'. With imperatives, 'will you?' or 'won't you?' softens the request.",
+    "summaryRu": "Разделительные вопросы превращают утверждение в быструю проверку согласия. Сохраняй тот же вспомогательный глагол (или to be) и меняй знак: плюс → минус, минус → плюс. Для 'I am' хвост — 'aren't I?'. Для повелительного наклонения — 'will you?' или 'won't you?'.",
+    "notes": [
+      {
+        "en": "For Present/Past Simple without an auxiliary, use do/does/did: 'You drove, didn't you?'.",
+        "ru": "Для Simple без вспомогательного бери do/does/did: 'You drove, didn't you?'."
+      },
+      {
+        "en": "Words like 'never', 'hardly', 'nobody' count as negative, so the tag is positive.",
+        "ru": "Слова 'never', 'hardly', 'nobody' дают отрицание → хвост положительный."
+      },
+      {
+        "en": "Let's always takes 'shall we?': 'Let's start, shall we?'.",
+        "ru": "Для 'Let's' стандартный хвост — 'shall we?'."
+      }
+    ],
+    "examples": [
+      {
+        "en": "You have already exported the CSV file, haven't you?",
+        "ru": "Ты уже выгрузил CSV-файл, не так ли?",
+        "highlight": "haven't you",
+        "highlightRu": "haven't you",
+        "note": "positive → negative",
+        "noteRu": "плюс → минус"
+      },
+      {
+        "en": "She doesn't manage the London office anymore, does she?",
+        "ru": "Она больше не управляет лондонским офисом, верно?",
+        "highlight": "does she",
+        "highlightRu": "does she",
+        "note": "negative → positive",
+        "noteRu": "минус → плюс"
+      },
+      {
+        "en": "I'm right on schedule for the demo, aren't I?",
+        "ru": "Я ведь иду точно по графику к демо, правда?",
+        "highlight": "aren't I",
+        "highlightRu": "aren't I",
+        "note": "I am exception",
+        "noteRu": "исключение I am"
+      },
+      {
+        "en": "Let's wrap up the retrospective now, shall we?",
+        "ru": "Давай на этом завершим ретроспективу, хорошо?",
+        "highlight": "shall we",
+        "highlightRu": "shall we",
+        "note": "imperative let's",
+        "noteRu": "после let's"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-used-to-question-tags-1",
+        "prompt": "They arrived on the early morning train, ___?",
+        "promptRu": "Они приехали утренним поездом, не так ли?",
+        "options": [
+          "didn't they",
+          "don't they",
+          "weren't they"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past Simple affirmative → 'didn't they?'.",
+        "explanationRu": "Past Simple утверждение → didn't they?."
+      },
+      {
+        "id": "b1-used-to-question-tags-2",
+        "prompt": "He can't join the stand-up from the airport, ___?",
+        "promptRu": "Он не сможет подключиться к дейли из аэропорта, да?",
+        "options": [
+          "can he",
+          "can't he",
+          "does he"
+        ],
+        "correctIndex": 0,
+        "explanation": "Negative modal 'can't' → positive 'can he?'.",
+        "explanationRu": "Отрицание can't → can he?."
+      },
+      {
+        "id": "b1-used-to-question-tags-3",
+        "prompt": "We've met at last year's conference, ___?",
+        "promptRu": "Мы встречались на прошлогодней конференции, верно?",
+        "options": [
+          "haven't we",
+          "didn't we",
+          "aren't we"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present Perfect 'We've' → 'haven't we?'.",
+        "explanationRu": "Present Perfect → haven't we?."
+      },
+      {
+        "id": "b1-used-to-question-tags-4",
+        "prompt": "Nobody left feedback on the pull request, ___?",
+        "promptRu": "Никто не оставил отзыв на пул-реквест, так?",
+        "options": [
+          "did they",
+          "didn't they",
+          "do they"
+        ],
+        "correctIndex": 0,
+        "explanation": "'Nobody' is negative → positive tag 'did they?'.",
+        "explanationRu": "Nobody даёт плюс → did they?."
+      },
+      {
+        "id": "b1-used-to-question-tags-5",
+        "prompt": "You're not leaving before the Q&A ends, ___?",
+        "promptRu": "Ты ведь не уйдёшь до конца сессии вопросов и ответов?",
+        "options": [
+          "are you",
+          "aren't you",
+          "do you"
+        ],
+        "correctIndex": 0,
+        "explanation": "Negative 'aren't' → positive 'are you?'.",
+        "explanationRu": "Минус → are you?."
+      },
+      {
+        "id": "b1-used-to-question-tags-6",
+        "prompt": "The release notes look clear enough, ___?",
+        "promptRu": "Заметки о релизе выглядят достаточно понятно, не так ли?",
+        "options": [
+          "don't they",
+          "aren't they",
+          "do they"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present Simple verb 'look' → 'don't they?'.",
+        "explanationRu": "Глагол look → don't they?."
+      },
+      {
+        "id": "b1-used-to-question-tags-7",
+        "prompt": "I'm allowed to edit this shared document, ___?",
+        "promptRu": "Мне ведь разрешено редактировать этот общий документ?",
+        "options": [
+          "am I",
+          "aren't I",
+          "don't I"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fixed tag for 'I am' is 'aren't I?'.",
+        "explanationRu": "Исключение для I am — aren't I?."
+      },
+      {
+        "id": "b1-used-to-question-tags-8",
+        "prompt": "Let's review the pricing page together, ___?",
+        "promptRu": "Давай вместе посмотрим страницу тарифов, ладно?",
+        "options": [
+          "shall we",
+          "will we",
+          "do we"
+        ],
+        "correctIndex": 0,
+        "explanation": "Let's → 'shall we?'.",
+        "explanationRu": "Let's → shall we?."
+      },
+      {
+        "id": "b1-used-to-question-tags-9",
+        "prompt": "She rarely misses a deadline, ___?",
+        "promptRu": "Она редко срывает дедлайны, правда?",
+        "options": [
+          "does she",
+          "doesn't she",
+          "is she"
+        ],
+        "correctIndex": 0,
+        "explanation": "'Rarely' acts as negative → 'does she?'.",
+        "explanationRu": "Rarely даёт плюс → does she?."
+      },
+      {
+        "id": "b1-used-to-question-tags-10",
+        "prompt": "Those headphones were on sale last week, ___?",
+        "promptRu": "Эти наушники были на скидке на прошлой неделе, да?",
+        "options": [
+          "weren't they",
+          "didn't they",
+          "aren't they"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past 'were' → 'weren't they?'.",
+        "explanationRu": "Прошедшее were → weren't they?."
+      }
+    ]
+  },
+  {
+    "id": "b1-used-to-wish-regrets",
+    "level": "B1",
+    "title": "I wish / If only (present wishes & regrets)",
+    "titleRu": "Конструкции I wish / If only",
+    "formula": "I wish + S + Past Simple (present wish)  |  I wish + S + would + V1 (annoyance/change)",
+    "formulaRu": "I wish + подлежащее + Past Simple (желание в настоящем)  |  would + V1 (раздражение/перемены)",
+    "summary": "Use 'I wish' or 'If only' to express wishes that are different from reality. Use Past Simple (or 'were') to wish for a different present situation ('I wish I lived closer'). Use 'would + V1' to complain about someone else's habit or ask for a situation to change, though you normally don't use 'I wish I would' for yourself. 'If only' sounds stronger and more emotional.",
+    "summaryRu": "Используй 'I wish' или 'If only' для желаний, которые расходятся с реальностью. Past Simple (или 'were') описывает недовольство текущим положением ('I wish I lived closer'). 'Would + V1' выражает раздражение чужой привычкой или просьбу об изменении, но про себя так обычно не говорят. 'If only' звучит эмоциональнее.",
+    "notes": [
+      {
+        "en": "Use 'were' for all subjects in formal English: 'I wish she were here'.",
+        "ru": "В нормативном английском — 'were': 'I wish she were here'."
+      },
+      {
+        "en": "For a past regret, use Past Perfect: 'I wish I had saved that draft'.",
+        "ru": "Для сожаления о прошлом — Past Perfect: 'I wish I had saved...'."
+      },
+      {
+        "en": "Cannot use 'would' for a static situation you can't control with willpower.",
+        "ru": "Не используется для статичных фактов, не зависящих от воли."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I wish I spoke Spanish fluently enough to negotiate without an interpreter.",
+        "ru": "Жаль, что я не говорю по-испански достаточно бегло, чтобы вести переговоры без переводчика.",
+        "highlight": "wish I spoke",
+        "highlightRu": "wish I spoke",
+        "note": "present wish",
+        "noteRu": "желание в настоящем"
+      },
+      {
+        "en": "If only the delivery courier would ring the intercom instead of leaving parcels outside.",
+        "ru": "Если бы курьер звонил в домофон, а не оставлял посылки снаружи.",
+        "highlight": "would ring",
+        "highlightRu": "would ring",
+        "note": "annoyance / change",
+        "noteRu": "раздражение / просьба"
+      },
+      {
+        "en": "I wish I hadn't ignored that warning light on the dashboard yesterday.",
+        "ru": "Жаль, что я вчера проигнорировал тот предупреждающий значок на приборной панели.",
+        "highlight": "hadn't ignored",
+        "highlightRu": "hadn't ignored",
+        "note": "past regret",
+        "noteRu": "сожаление о прошлом"
+      },
+      {
+        "en": "She wishes her apartment were a bit quieter on Saturday nights.",
+        "ru": "Она хотела бы, чтобы по субботам в её квартире было потише.",
+        "highlight": "were a bit quieter",
+        "highlightRu": "were a bit quieter",
+        "note": "subjunctive were",
+        "noteRu": "форма were"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-used-to-wish-regrets-1",
+        "prompt": "I wish I ___ closer to the office so I could walk in twenty minutes.",
+        "promptRu": "Жаль, что я живу не ближе к офису, чтобы доходить пешком за двадцать минут.",
+        "options": [
+          "live",
+          "lived",
+          "would live"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present wish about a situation → Past Simple ('lived').",
+        "explanationRu": "Желание о текущем положении → Past Simple."
+      },
+      {
+        "id": "b1-used-to-wish-regrets-2",
+        "prompt": "I wish my roommate ___ stop leaving dirty pans in the sink overnight.",
+        "promptRu": "Хотелось бы, чтобы мой сосед перестал оставлять грязные сковороды в раковине на ночь.",
+        "options": [
+          "would",
+          "did",
+          "had"
+        ],
+        "correctIndex": 0,
+        "explanation": "Complaining about another person's habit → 'would'.",
+        "explanationRu": "Раздражение чужой привычкой → would."
+      },
+      {
+        "id": "b1-used-to-wish-regrets-3",
+        "prompt": "If only we ___ booked the hotel with free cancellation.",
+        "promptRu": "Если бы мы забронировали отель с бесплатной отменой!",
+        "options": [
+          "had",
+          "have",
+          "would"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past regret → Past Perfect ('had booked').",
+        "explanationRu": "Сожаление о прошлом → had booked."
+      },
+      {
+        "id": "b1-used-to-wish-regrets-4",
+        "prompt": "He wishes he ___ more time to read non-fiction books.",
+        "promptRu": "Он хотел бы, чтобы у него было больше времени на нон-фикшн.",
+        "options": [
+          "has",
+          "had",
+          "will have"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present wish → 'had'.",
+        "explanationRu": "Желание в настоящем → had."
+      },
+      {
+        "id": "b1-used-to-wish-regrets-5",
+        "prompt": "I wish the Wi-Fi ___ so unreliable during video calls.",
+        "promptRu": "Жаль, что Wi-Fi такой ненадёжный во время видеозвонков.",
+        "options": [
+          "isn't",
+          "weren't",
+          "won't be"
+        ],
+        "correctIndex": 1,
+        "explanation": "Unreal present state → 'weren't'.",
+        "explanationRu": "Нереальное состояние → weren't."
+      },
+      {
+        "id": "b1-used-to-wish-regrets-6",
+        "prompt": "If only I ___ remembered to charge my laptop before the train left.",
+        "promptRu": "Если бы я вспомнил зарядить ноутбук до отхода поезда!",
+        "options": [
+          "have",
+          "had",
+          "would"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past regret → 'had remembered'.",
+        "explanationRu": "Сожаление о прошлом → had remembered."
+      },
+      {
+        "id": "b1-used-to-wish-regrets-7",
+        "prompt": "They wish they ___ afford a larger studio in this district.",
+        "promptRu": "Они хотели бы, чтобы могли позволить себе студию побольше в этом районе.",
+        "options": [
+          "can",
+          "could",
+          "will"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ability wish → 'could'.",
+        "explanationRu": "Желание о возможности → could."
+      },
+      {
+        "id": "b1-used-to-wish-regrets-8",
+        "prompt": "I wish the neighbors ___ play drums after ten in the evening.",
+        "promptRu": "Хотелось бы, чтобы соседи не играли на барабанах после десяти вечера.",
+        "options": [
+          "wouldn't",
+          "didn't",
+          "don't"
+        ],
+        "correctIndex": 0,
+        "explanation": "Annoyance at someone else's action → 'wouldn't'.",
+        "explanationRu": "Недовольство действием → wouldn't."
+      },
+      {
+        "id": "b1-used-to-wish-regrets-9",
+        "prompt": "She wishes she ___ accepted that remote offer two years ago.",
+        "promptRu": "Она жалеет, что не приняла то предложение об удалёнке два года назад.",
+        "options": [
+          "hasn't",
+          "hadn't",
+          "didn't"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past regret → 'hadn't accepted'.",
+        "explanationRu": "Сожаление о прошлом → hadn't."
+      },
+      {
+        "id": "b1-used-to-wish-regrets-10",
+        "prompt": "If only it ___ snowing so hard right before the morning commute.",
+        "promptRu": "Если бы снег не шёл так сильно прямо перед утренней поездкой!",
+        "options": [
+          "wasn't",
+          "weren't",
+          "isn't"
+        ],
+        "correctIndex": 0,
+        "explanation": "Informal/spoken wish about current weather.",
+        "explanationRu": "Состояние в настоящем."
+      }
+    ]
+  },
+  {
+    "id": "b1-used-to-used-by-prepositions-clauses",
+    "level": "B1",
+    "title": "Prepositions in Relative Clauses & Questions",
+    "titleRu": "Предлоги в вопросах и придаточных",
+    "formula": "informal: verb + prep at the end  |  formal: prep + whom/which",
+    "formulaRu": "разговорно: предлог в конце  |  формально: предлог + whom/which",
+    "summary": "In everyday English, prepositions usually stay at the end of questions and relative clauses ('Who are you waiting for?', 'the team I work with'). In formal writing, you can move the preposition before 'whom' or 'which' ('for whom', 'in which'), though you can never put a preposition before 'that' or 'who'.",
+    "summaryRu": "В разговорном английском предлоги обычно остаются в конце вопросов и придаточных ('Who are you waiting for?', 'the team I work with'). В формальном письме предлог можно вынести перед 'whom' или 'which' ('for whom', 'in which'), но перед 'that' и 'who' его ставить нельзя.",
+    "notes": [
+      {
+        "en": "Never say 'the project about that we talked' — use 'which' after a preposition.",
+        "ru": "Нельзя ставить предлог перед 'that' — только перед 'which' или 'whom'."
+      },
+      {
+        "en": "In informal speech, ending with a preposition is completely natural.",
+        "ru": "В разговорной речи предлог в конце — норма, а не ошибка."
+      },
+      {
+        "en": "Notice the verb + preposition pair stays intact in your head (look for, rely on).",
+        "ru": "Держи в голове связку глагол + предлог (look for, rely on)."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Who are you waiting for outside the coffee shop?",
+        "ru": "Кого ты ждёшь у кофейни?",
+        "highlight": "waiting for",
+        "highlightRu": "waiting for",
+        "note": "question with end prep",
+        "noteRu": "предлог в конце"
+      },
+      {
+        "en": "The conference room we met in has a great projector.",
+        "ru": "Переговорная, в которой мы встречались, с отличным проектором.",
+        "highlight": "met in",
+        "highlightRu": "met in",
+        "note": "omitted pronoun",
+        "noteRu": "опущенное местоимение"
+      },
+      {
+        "en": "That is the mentor from whom I learned system design.",
+        "ru": "Это наставник, у которого я научился системному дизайну.",
+        "highlight": "from whom",
+        "highlightRu": "from whom",
+        "note": "formal fronting",
+        "noteRu": "формальный вариант"
+      },
+      {
+        "en": "What topic are you planning to focus on in your talk?",
+        "ru": "На какой теме ты планируешь сфокусироваться в выступлении?",
+        "highlight": "focus on",
+        "highlightRu": "focus on",
+        "note": "verb + preposition",
+        "noteRu": "глагол + предлог"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-used-to-used-by-prepositions-clauses-1",
+        "prompt": "Who did you send the revised proposal ___?",
+        "promptRu": "Кому ты отправил пересмотренное предложение?",
+        "options": [
+          "to",
+          "for",
+          "at"
+        ],
+        "correctIndex": 0,
+        "explanation": "Send something to someone → 'to'.",
+        "explanationRu": "Send to someone → to."
+      },
+      {
+        "id": "b1-used-to-used-by-prepositions-clauses-2",
+        "prompt": "The company ___ she works for builds medical software.",
+        "promptRu": "Компания, на которую она работает, делает медицинский софт.",
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
+        "correctIndex": 1,
+        "explanation": "Preposition 'for' at the end takes 'which/that'.",
+        "explanationRu": "Предлог for в конце → which/that."
+      },
+      {
+        "id": "b1-used-to-used-by-prepositions-clauses-3",
+        "prompt": "To ___ should I address the formal invoice?",
+        "promptRu": "На чьё имя мне выставить официальный счёт?",
+        "options": [
+          "who",
+          "whom",
+          "which"
+        ],
+        "correctIndex": 1,
+        "explanation": "After a preposition in formal style, use 'whom'.",
+        "explanationRu": "После предлога в формальном стиле — whom."
+      },
+      {
+        "id": "b1-used-to-used-by-prepositions-clauses-4",
+        "prompt": "What are you so excited ___?",
+        "promptRu": "Чему ты так радуешься?",
+        "options": [
+          "about",
+          "in",
+          "to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Excited about something → 'about'.",
+        "explanationRu": "Excited about → about."
+      },
+      {
+        "id": "b1-used-to-used-by-prepositions-clauses-5",
+        "prompt": "The chair ___ I was sitting was surprisingly comfortable.",
+        "promptRu": "Стул, на котором я сидел, оказался неожиданно удобным.",
+        "options": [
+          "which",
+          "on which",
+          "where"
+        ],
+        "correctIndex": 1,
+        "explanation": "Needs 'on' to express sitting on a chair.",
+        "explanationRu": "Нужен предлог on (сидеть на стуле)."
+      },
+      {
+        "id": "b1-used-to-used-by-prepositions-clauses-6",
+        "prompt": "Which podcast are you currently listening ___?",
+        "promptRu": "Какой подкаст ты сейчас слушаешь?",
+        "options": [
+          "to",
+          "at",
+          "for"
+        ],
+        "correctIndex": 0,
+        "explanation": "Listen to → 'to'.",
+        "explanationRu": "Listen to → to."
+      },
+      {
+        "id": "b1-used-to-used-by-prepositions-clauses-7",
+        "prompt": "That's the article ___ they referred during the panel.",
+        "promptRu": "Это та статья, на которую они ссылались во время дискуссии.",
+        "options": [
+          "to which",
+          "to that",
+          "who to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Refer to + formal 'which'.",
+        "explanationRu": "Refer to + which."
+      },
+      {
+        "id": "b1-used-to-used-by-prepositions-clauses-8",
+        "prompt": "What time zone do your teammates live ___?",
+        "promptRu": "В каком часовом поясе живут твои коллеги по команде?",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "correctIndex": 0,
+        "explanation": "Live in a time zone → 'in'.",
+        "explanationRu": "Live in → in."
+      },
+      {
+        "id": "b1-used-to-used-by-prepositions-clauses-9",
+        "prompt": "I couldn't remember the name of the tool I was thinking ___.",
+        "promptRu": "Я не мог вспомнить название инструмента, о котором думал.",
+        "options": [
+          "of",
+          "to",
+          "with"
+        ],
+        "correctIndex": 0,
+        "explanation": "Think of/about → 'of'.",
+        "explanationRu": "Think of/about → of."
+      },
+      {
+        "id": "b1-used-to-used-by-prepositions-clauses-10",
+        "prompt": "Is there anyone here you can rely ___ in an emergency?",
+        "promptRu": "Есть здесь кто-то, на кого можно положиться в экстренной ситуации?",
+        "options": [
+          "on",
+          "to",
+          "in"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rely on → 'on'.",
+        "explanationRu": "Rely on → on."
+      }
+    ]
+  },
+  {
+    "id": "b1-used-to-either-neither-both",
+    "level": "B1",
+    "title": "both / either / neither",
+    "titleRu": "Конструкции both, either и neither",
+    "formula": "both A and B  |  either A or B  |  neither A nor B",
+    "formulaRu": "both A и B (оба)  |  either A или B (любой из двух)  |  neither A ни B (ни один из двух)",
+    "summary": "Use 'both', 'either', and 'neither' to talk about two people or things. 'Both ... and' means both together (plural verb). 'Either ... or' gives two choices. 'Neither ... nor' excludes both (no double negative in English!). Used alone before a singular noun, 'either' and 'neither' take a singular verb, though plural verbs appear in informal speech with 'neither of'.",
+    "summaryRu": "Используй 'both', 'either' и 'neither' для двух объектов. 'Both ... and' — оба вместе (глагол во мн. числе). 'Either ... or' — выбор из двух. 'Neither ... nor' — ни тот ни другой (без двойного отрицания!). С 'either/neither + ед. число' ставится глагол в ед. числе.",
+    "notes": [
+      {
+        "en": "Never pair 'neither ... nor' with 'not' or 'don't'.",
+        "ru": "Никогда не добавляй 'not/don't' к 'neither ... nor'."
+      },
+      {
+        "en": "Before a pronoun or 'the/my', add 'of': 'neither of us', 'both of them'.",
+        "ru": "Перед местоимением или артиклем нужен 'of': 'neither of us'."
+      },
+      {
+        "en": "'Either' at the end of a negative sentence means 'тоже': 'I don't mind either.'",
+        "ru": "'Either' в конце отрицания означает «тоже»."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Both the frontend and the backend teams approved the release checklist.",
+        "ru": "И фронтенд-, и бэкенд-команда одобрили чек-лист релиза.",
+        "highlight": "Both ... and",
+        "highlightRu": "Both ... and",
+        "note": "both together",
+        "noteRu": "оба вместе"
+      },
+      {
+        "en": "We can either host the workshop online or book a small room downtown.",
+        "ru": "Мы можем либо провести воркшоп онлайн, либо снять небольшую комнату в центре.",
+        "highlight": "either ... or",
+        "highlightRu": "either ... or",
+        "note": "two options",
+        "noteRu": "альтернатива"
+      },
+      {
+        "en": "Neither the staging server nor the production database showed any errors.",
+        "ru": "Ни тестовый сервер, ни продакшен-база не показали ошибок.",
+        "highlight": "Neither ... nor",
+        "highlightRu": "Neither ... nor",
+        "note": "neither option",
+        "noteRu": "ни один из двух"
+      },
+      {
+        "en": "Neither of the two candidates had prior experience with Rust.",
+        "ru": "Ни у одного из двух кандидатов не было опыта работы с Rust.",
+        "highlight": "Neither of",
+        "highlightRu": "Neither of",
+        "note": "with plural noun",
+        "noteRu": "с 'of'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-used-to-either-neither-both-1",
+        "prompt": "___ design looks clean, so pick whichever color you prefer.",
+        "promptRu": "Оба дизайна выглядят аккуратно, так что выбирай любой цвет.",
+        "options": [
+          "Both",
+          "Either",
+          "Neither"
+        ],
+        "correctIndex": 1,
+        "explanation": "Choice of one of two → 'Either'.",
+        "explanationRu": "Любой из двух → Either."
+      },
+      {
+        "id": "b1-used-to-either-neither-both-2",
+        "prompt": "Neither Alex ___ Maya could attend the morning briefing.",
+        "promptRu": "Ни Алекс, ни Майя не смогли прийти на утренний брифинг.",
+        "options": [
+          "or",
+          "nor",
+          "and"
+        ],
+        "correctIndex": 1,
+        "explanation": "Correlative pair is 'neither ... nor'.",
+        "explanationRu": "Пара — neither ... nor."
+      },
+      {
+        "id": "b1-used-to-either-neither-both-3",
+        "prompt": "Both my brother ___ I work in renewable energy.",
+        "promptRu": "И мой брат, и я работаем в сфере возобновляемой энергетики.",
+        "options": [
+          "or",
+          "nor",
+          "and"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pair for both → 'both ... and'.",
+        "explanationRu": "Пара — both ... and."
+      },
+      {
+        "id": "b1-used-to-either-neither-both-4",
+        "prompt": "I don't like spicy food, and my partner doesn't like it ___.",
+        "promptRu": "Я не люблю острую еду, и мой партнёр тоже.",
+        "options": [
+          "too",
+          "either",
+          "neither"
+        ],
+        "correctIndex": 1,
+        "explanation": "End of negative sentence → 'either'.",
+        "explanationRu": "В конце отрицания → either."
+      },
+      {
+        "id": "b1-used-to-either-neither-both-5",
+        "prompt": "___ of the train tickets were refundable, so we bought travel insurance.",
+        "promptRu": "Ни один из билетов на поезд не возвращался, поэтому мы взяли страховку.",
+        "options": [
+          "Both",
+          "Neither",
+          "Either"
+        ],
+        "correctIndex": 1,
+        "explanation": "Negative meaning without double negative → 'Neither'.",
+        "explanationRu": "Отрицание без 'not' → Neither."
+      },
+      {
+        "id": "b1-used-to-either-neither-both-6",
+        "prompt": "You can pay by card ___ by Apple Pay at the checkout.",
+        "promptRu": "На кассе можно оплатить картой либо через Apple Pay.",
+        "options": [
+          "nor",
+          "or",
+          "and"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pair with 'either' is 'or'.",
+        "explanationRu": "Пара к either — or."
+      },
+      {
+        "id": "b1-used-to-either-neither-both-7",
+        "prompt": "___ options have clear trade-offs, so we should document both.",
+        "promptRu": "У обоих вариантов есть очевидные компромиссы, так что опишем оба.",
+        "options": [
+          "Both",
+          "Neither",
+          "Either"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plural 'options' with two positives → 'Both'.",
+        "explanationRu": "Оба варианта → Both."
+      },
+      {
+        "id": "b1-used-to-either-neither-both-8",
+        "prompt": "Neither solution ___ ideal, yet both are safe enough for v1.",
+        "promptRu": "Ни одно решение не идеально, но оба достаточно надёжны для v1.",
+        "options": [
+          "are",
+          "is",
+          "were"
+        ],
+        "correctIndex": 1,
+        "explanation": "Singular noun 'solution' with 'neither' → 'is'.",
+        "explanationRu": "Ед. число с neither → is."
+      },
+      {
+        "id": "b1-used-to-either-neither-both-9",
+        "prompt": "We have neither the time ___ the budget for a full redesign right now.",
+        "promptRu": "У нас сейчас нет ни времени, ни бюджета на полный редизайн.",
+        "options": [
+          "or",
+          "nor",
+          "but"
+        ],
+        "correctIndex": 1,
+        "explanation": "Neither ... nor.",
+        "explanationRu": "Neither ... nor."
+      },
+      {
+        "id": "b1-used-to-either-neither-both-10",
+        "prompt": "Both of ___ agreed to split the taxi fare evenly.",
+        "promptRu": "Мы оба согласились разделить стоимость такси поровну.",
+        "options": [
+          "we",
+          "us",
+          "they"
+        ],
+        "correctIndex": 1,
+        "explanation": "After preposition 'of', use object pronoun 'us'.",
+        "explanationRu": "После of — us."
+      }
+    ]
+  },
+  {
+    "id": "b1-used-to-used-to-future-continuous",
+    "level": "B1",
+    "title": "Future Continuous (in progress at a future time)",
+    "titleRu": "Future Continuous (процесс в будущем)",
+    "formula": "[+] S + will be + V-ing  |  [-] S + won't be + V-ing  |  [?] Will + S + be + V-ing?",
+    "formulaRu": "[+] Подлежащее + will be + V-ing  |  [-] won't be + V-ing  |  [?] Will + подлежащее + be + V-ing?",
+    "summary": "Use Future Continuous to describe an action that will already be in progress at a specific moment in the future ('This time tomorrow I will be flying to Rome'). It is also a polite, non-pushy way to ask about someone's plans without sounding like you are demanding a favor ('Will you be using the projector at four?').",
+    "summaryRu": "Используй Future Continuous для действия, которое будет идти в конкретный момент в будущем ('Завтра в это время я буду лететь в Рим'). Также это вежливый способ уточнить чужие планы без давления ('Will you be using the projector at four?').",
+    "notes": [
+      {
+        "en": "Time markers: this time tomorrow, at 9 a.m. next Monday, all evening.",
+        "ru": "Маркеры: this time tomorrow, at 9 a.m. next Monday, all evening."
+      },
+      {
+        "en": "Avoid stative verbs (know, believe, own) in Continuous.",
+        "ru": "Глаголы состояния в Continuous обычно не ставятся."
+      },
+      {
+        "en": "Can also describe a routine/expected future event.",
+        "ru": "Может обозначать ожидаемое событие по плану."
+      }
+    ],
+    "examples": [
+      {
+        "en": "This time next week, we will be hiking along the coastal trail in Madeira.",
+        "ru": "Ровно через неделю мы будем идти по прибрежной тропе на Мадейре.",
+        "highlight": "will be hiking",
+        "highlightRu": "will be hiking",
+        "note": "future snapshot",
+        "noteRu": "момент в будущем"
+      },
+      {
+        "en": "Don't call me at six; I will be driving through the tunnel.",
+        "ru": "Не звони мне в шесть; я буду ехать через тоннель.",
+        "highlight": "will be driving",
+        "highlightRu": "will be driving",
+        "note": "in progress",
+        "noteRu": "в процессе"
+      },
+      {
+        "en": "Will you be needing your laptop during the afternoon brainstorming session?",
+        "ru": "Тебе понадобится ноутбук на дневном мозговом штурме?",
+        "highlight": "Will you be needing",
+        "highlightRu": "Will you be needing",
+        "note": "polite inquiry",
+        "noteRu": "вежливый вопрос"
+      },
+      {
+        "en": "They won't be attending the conference in person this year.",
+        "ru": "Они не будут присутствовать на конференции очно в этом году.",
+        "highlight": "won't be attending",
+        "highlightRu": "won't be attending",
+        "note": "negative future",
+        "noteRu": "отрицание"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-used-to-used-to-future-continuous-1",
+        "prompt": "At 10 a.m. tomorrow, I ___ a technical interview with two engineers.",
+        "promptRu": "Завтра в 10 утра у меня будет идти техническое собеседование с двумя инженерами.",
+        "options": [
+          "will have",
+          "will be having",
+          "have"
+        ],
+        "correctIndex": 1,
+        "explanation": "Action in progress at a specific future time.",
+        "explanationRu": "Процесс в конкретный момент в будущем."
+      },
+      {
+        "id": "b1-used-to-used-to-future-continuous-2",
+        "prompt": "___ you be passing the post office on your way home?",
+        "promptRu": "Ты будешь проезжать мимо почты по дороге домой?",
+        "options": [
+          "Will",
+          "Do",
+          "Are"
+        ],
+        "correctIndex": 0,
+        "explanation": "Future Continuous question starts with 'Will'.",
+        "explanationRu": "Вопрос начинается с Will."
+      },
+      {
+        "id": "b1-used-to-used-to-future-continuous-3",
+        "prompt": "We ___ sleeping when your red-eye flight lands at four.",
+        "promptRu": "Мы не будем спать, когда твой ночной рейс приземлится в четыре.",
+        "options": [
+          "aren't",
+          "won't be",
+          "don't be"
+        ],
+        "correctIndex": 1,
+        "explanation": "Negative Future Continuous → 'won't be'.",
+        "explanationRu": "Отрицание — won't be."
+      },
+      {
+        "id": "b1-used-to-used-to-future-continuous-4",
+        "prompt": "In two hours, the team ___ the final test results.",
+        "promptRu": "Через два часа команда будет анализировать финальные результаты тестов.",
+        "options": [
+          "will analyze",
+          "will be analyzing",
+          "analyzes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ongoing future activity.",
+        "explanationRu": "Длительное действие в будущем."
+      },
+      {
+        "id": "b1-used-to-used-to-future-continuous-5",
+        "prompt": "Please don't knock before nine — the baby ___.",
+        "promptRu": "Пожалуйста, не стучи до девяти — малыш будет спать.",
+        "options": [
+          "will sleep",
+          "will be sleeping",
+          "sleeps"
+        ],
+        "correctIndex": 1,
+        "explanation": "Expected ongoing state at a future time.",
+        "explanationRu": "Ожидаемый процесс в будущем."
+      },
+      {
+        "id": "b1-used-to-used-to-future-continuous-6",
+        "prompt": "___ she be joining the sprint review from Lisbon?",
+        "promptRu": "Она подключится к обзору спринта из Лиссабона?",
+        "options": [
+          "Does",
+          "Will",
+          "Has"
+        ],
+        "correctIndex": 1,
+        "explanation": "Future Continuous question.",
+        "explanationRu": "Вопрос в Future Continuous."
+      },
+      {
+        "id": "b1-used-to-used-to-future-continuous-7",
+        "prompt": "By this evening, I won't ___ working on the migration script anymore.",
+        "promptRu": "К вечеру я уже не буду работать над скриптом миграции.",
+        "options": [
+          "be",
+          "have",
+          "been"
+        ],
+        "correctIndex": 0,
+        "explanation": "won't + be + V-ing.",
+        "explanationRu": "won't be + V-ing."
+      },
+      {
+        "id": "b1-used-to-used-to-future-continuous-8",
+        "prompt": "Next month at this point, they ___ into their new house.",
+        "promptRu": "В следующем месяце в это время они будут переезжать в новый дом.",
+        "options": [
+          "move",
+          "will be moving",
+          "moved"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ongoing future event.",
+        "explanationRu": "Процесс в будущем."
+      },
+      {
+        "id": "b1-used-to-used-to-future-continuous-9",
+        "prompt": "Will the cafeteria still ___ serving lunch at 2:30 p.m.?",
+        "promptRu": "Кафетерий ещё будет кормить обедами в 14:30?",
+        "options": [
+          "be",
+          "being",
+          "been"
+        ],
+        "correctIndex": 0,
+        "explanation": "Will + subject + be + V-ing.",
+        "explanationRu": "Will + подлежащее + be + V-ing."
+      },
+      {
+        "id": "b1-used-to-used-to-future-continuous-10",
+        "prompt": "I ___ waiting by the north exit when your train pulls in.",
+        "promptRu": "Я буду ждать у северного выхода, когда подойдёт твой поезд.",
+        "options": [
+          "will be",
+          "am",
+          "was"
+        ],
+        "correctIndex": 0,
+        "explanation": "Action in progress at arrival time.",
+        "explanationRu": "Действие в момент прибытия."
+      }
+    ]
+  },
+  {
+    "id": "b1-used-to-used-to-prepositions-adj",
+    "level": "B1",
+    "title": "Adjective + Preposition collocations",
+    "titleRu": "Устойчивые связки: прилагательное + предлог",
+    "formula": "interested in  |  good/bad at  |  afraid/ proud of  |  responsible for  |  different from",
+    "formulaRu": "interested in  |  good/bad at  |  afraid/proud of  |  responsible for  |  different from",
+    "summary": "Many English adjectives pair with specific prepositions that you cannot always guess from Russian. Memorizing these collocations as chunks makes your speech sound natural and prevents typical errors (for example, 'interested in', not 'on'; 'afraid of', not 'from'; 'responsible for', not 'of'). After the preposition, use a noun or V-ing.",
+    "summaryRu": "Многие прилагательные сочетаются только с определёнными предлогами, которые не всегда совпадают с русским. Запоминай их связками: 'interested in', 'afraid of', 'responsible for', 'different from'. После предлога идёт существительное или V-ing.",
+    "notes": [
+      {
+        "en": "Different from is standard in British/international English; 'different than' is common in US speech.",
+        "ru": "Different from — стандарт; в США часто говорят different than."
+      },
+      {
+        "en": "Keen on + V-ing is a frequent B1 way to say you enjoy something.",
+        "ru": "Keen on + V-ing — частая связка для «увлекаться»."
+      },
+      {
+        "en": "Accustomed to / capable of + V-ing always keep the preposition.",
+        "ru": "Capable of / accustomed to всегда сохраняют предлог."
+      }
+    ],
+    "examples": [
+      {
+        "en": "She is really interested in learning how database indexes work.",
+        "ru": "Ей правда интересно разобраться, как работают индексы в базах данных.",
+        "highlight": "interested in learning",
+        "highlightRu": "interested in learning",
+        "note": "interested in",
+        "noteRu": "interested in"
+      },
+      {
+        "en": "I've never been very good at estimating how long tasks take.",
+        "ru": "Я никогда не умел хорошо оценивать, сколько времени займут задачи.",
+        "highlight": "good at estimating",
+        "highlightRu": "good at estimating",
+        "note": "good at",
+        "noteRu": "good at"
+      },
+      {
+        "en": "Who is responsible for approving external vendor contracts?",
+        "ru": "Кто отвечает за согласование договоров с внешними подрядчиками?",
+        "highlight": "responsible for approving",
+        "highlightRu": "responsible for approving",
+        "note": "responsible for",
+        "noteRu": "responsible for"
+      },
+      {
+        "en": "This workflow is quite different from the one we used last year.",
+        "ru": "Этот процесс сильно отличается от того, что мы использовали в прошлом году.",
+        "highlight": "different from",
+        "highlightRu": "different from",
+        "note": "different from",
+        "noteRu": "different from"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b1-used-to-used-to-prepositions-adj-1",
+        "prompt": "Are you aware ___ the updated security policy?",
+        "promptRu": "Ты в курсе обновлённой политики безопасности?",
+        "options": [
+          "of",
+          "for",
+          "about"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aware of something → 'of'.",
+        "explanationRu": "Aware of → of."
+      },
+      {
+        "id": "b1-used-to-used-to-prepositions-adj-2",
+        "prompt": "He is very proud ___ his team's zero-downtime release.",
+        "promptRu": "Он очень гордится релизом команды без простоя.",
+        "options": [
+          "for",
+          "of",
+          "at"
+        ],
+        "correctIndex": 1,
+        "explanation": "Proud of → 'of'.",
+        "explanationRu": "Proud of → of."
+      },
+      {
+        "id": "b1-used-to-used-to-prepositions-adj-3",
+        "prompt": "I'm tired ___ explaining the same onboarding steps every week.",
+        "promptRu": "Я устал каждую неделю объяснять одни и те же шаги онбординга.",
+        "options": [
+          "from",
+          "of",
+          "with"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tired of (doing) → 'of'.",
+        "explanationRu": "Tired of → of."
+      },
+      {
+        "id": "b1-used-to-used-to-prepositions-adj-4",
+        "prompt": "They are keen ___ expanding into the Nordic market next year.",
+        "promptRu": "Они настроены выйти на рынок стран Северной Европы в следующем году.",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "correctIndex": 1,
+        "explanation": "Keen on → 'on'.",
+        "explanationRu": "Keen on → on."
+      },
+      {
+        "id": "b1-used-to-used-to-prepositions-adj-5",
+        "prompt": "She's capable ___ handling both client calls and QA reviews.",
+        "promptRu": "Она способна вести и звонки с клиентами, и ревью QA.",
+        "options": [
+          "to",
+          "of",
+          "for"
+        ],
+        "correctIndex": 1,
+        "explanation": "Capable of + V-ing → 'of'.",
+        "explanationRu": "Capable of → of."
+      },
+      {
+        "id": "b1-used-to-used-to-prepositions-adj-6",
+        "prompt": "This API response is slightly different ___ what the docs describe.",
+        "promptRu": "Ответ этого API немного отличается от того, что описано в доках.",
+        "options": [
+          "from",
+          "to",
+          "at"
+        ],
+        "correctIndex": 0,
+        "explanation": "Different from → 'from'.",
+        "explanationRu": "Different from → from."
+      },
+      {
+        "id": "b1-used-to-used-to-prepositions-adj-7",
+        "prompt": "We're nervous ___ presenting the prototype to the board.",
+        "promptRu": "Мы нервничаем из-за показа прототипа совету директоров.",
+        "options": [
+          "about",
+          "of",
+          "for"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nervous about → 'about'.",
+        "explanationRu": "Nervous about → about."
+      },
+      {
+        "id": "b1-used-to-used-to-prepositions-adj-8",
+        "prompt": "Is he familiar ___ the new billing dashboard?",
+        "promptRu": "Он знаком с новой панелью биллинга?",
+        "options": [
+          "with",
+          "on",
+          "to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Familiar with → 'with'.",
+        "explanationRu": "Familiar with → with."
+      },
+      {
+        "id": "b1-used-to-used-to-prepositions-adj-9",
+        "prompt": "I'm sorry ___ missing your call while I was in transit.",
+        "promptRu": "Извини, что пропустил твой звонок, пока был в дороге.",
+        "options": [
+          "of",
+          "for",
+          "at"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sorry for (doing) → 'for'.",
+        "explanationRu": "Sorry for → for."
+      },
+      {
+        "id": "b1-used-to-used-to-prepositions-adj-10",
+        "prompt": "She's famous ___ replying to emails within ten minutes.",
+        "promptRu": "Она известна тем, что отвечает на письма за десять минут.",
+        "options": [
+          "for",
+          "of",
+          "with"
+        ],
+        "correctIndex": 0,
+        "explanation": "Famous for → 'for'.",
+        "explanationRu": "Famous for → for."
+      }
+    ]
+  }
+]
