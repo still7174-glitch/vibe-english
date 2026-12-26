@@ -8,6 +8,7 @@ import SpeakingPage from './components/SpeakingPage';
 import ListeningPage from './components/ListeningPage';
 import PodcastPage from './components/PodcastPage';
 import ReadingPage from './components/ReadingPage';
+import GrammarPage from './components/GrammarPage';
 import MarathonPage from './components/MarathonPage';
 import KnowMorePage from './components/KnowMorePage';
 import TranslatorPage from './components/TranslatorPage';
@@ -110,7 +111,7 @@ function normalizeState(parsed, forcedProfileId = null) {
   const profileData = { ...rawProfileData };
   for (const p of safeProfiles) {
     if (!profileData[p.id] || typeof profileData[p.id] !== 'object') {
-      profileData[p.id] = EMPTY_PROFILE_DATA();
+      profileData[p.id] = { ...EMPTY_PROFILE_DATA(), completedGrammar: [] };
     } else {
       const d = profileData[p.id];
       profileData[p.id] = {
@@ -119,6 +120,7 @@ function normalizeState(parsed, forcedProfileId = null) {
         speakingNotes: Array.isArray(d.speakingNotes) ? d.speakingNotes : [],
         completedClips: Array.isArray(d.completedClips) ? d.completedClips : [],
         completedReadings: Array.isArray(d.completedReadings) ? d.completedReadings : [],
+        completedGrammar: Array.isArray(d.completedGrammar) ? d.completedGrammar : [],
         podcasts:
           Array.isArray(d.podcasts) && d.podcasts.length > 0 ? d.podcasts : DEFAULT_PODCASTS,
         activity: { ...EMPTY_PROFILE_DATA().activity, ...(d.activity || {}) },
@@ -170,6 +172,9 @@ function loadState() {
           ...base.profileData,
           [session.id]: {
             ...existingData,
+            completedGrammar: Array.isArray(existingData.completedGrammar)
+              ? existingData.completedGrammar
+              : [],
             words: dedupeWords(existingData.words, 'B1'),
           },
         },
@@ -244,7 +249,9 @@ export default function App() {
         EMPTY_PROFILE_DATA();
       const nextData = {
         ...EMPTY_PROFILE_DATA(),
+        completedGrammar: [],
         ...rawData,
+        completedGrammar: Array.isArray(rawData.completedGrammar) ? rawData.completedGrammar : [],
         words: dedupeWords(rawData.words, existingProfile.level),
       };
 
@@ -340,6 +347,7 @@ export default function App() {
         const rawData = state.profileData[prof.id] || EMPTY_PROFILE_DATA();
         const cleanData = {
           ...rawData,
+          completedGrammar: Array.isArray(rawData.completedGrammar) ? rawData.completedGrammar : [],
           words: dedupeWords(rawData.words, prof.level || 'B1'),
         };
         await saveRemotePayload({
@@ -367,8 +375,14 @@ export default function App() {
   }, [state, groupCode, hasSession, session?.id, session?.handle]);
 
   const activeProfile =
-    state.profiles.find((p) => p.id === (session?.id || state.activeProfileId)) || state.profiles[0];
-  const activeData = state.profileData[activeProfile.id] || EMPTY_PROFILE_DATA();
+    state.profiles.find((p) => p.id === (session?.id || state.activeProfileId)) ||
+    state.profiles[0] ||
+    DEFAULT_PROFILES[0];
+  const activeData = {
+    ...EMPTY_PROFILE_DATA(),
+    completedGrammar: [],
+    ...(state.profileData[activeProfile.id] || {}),
+  };
 
   const level = activeProfile?.level || 'B2';
   const uiLang = state.preferences.uiLang || 'ru';
@@ -418,6 +432,9 @@ export default function App() {
           ...prev.profileData,
           [pid]: {
             ...nextData,
+            completedGrammar: Array.isArray(nextData.completedGrammar)
+              ? nextData.completedGrammar
+              : [],
             words: dedupeWords(nextData.words, level),
           },
         },
@@ -599,6 +616,23 @@ export default function App() {
         ? d
         : { ...d, completedReadings: [...d.completedReadings, lvl], activity: bumpActivity(d.activity, prefs.dailyGoal || 8, 15) }
     );
+  const handleCompleteGrammar = (ruleId) =>
+    updateActiveData((d, prefs) => {
+      const current = Array.isArray(d.completedGrammar) ? d.completedGrammar : [];
+      if (current.includes(ruleId)) return d;
+      return {
+        ...d,
+        completedGrammar: [...current, ruleId],
+        activity: bumpActivity(d.activity, prefs.dailyGoal || 8, 10),
+      };
+    });
+  const handleResetGrammar = (ruleId) =>
+    updateActiveData((d) => ({
+      ...d,
+      completedGrammar: (Array.isArray(d.completedGrammar) ? d.completedGrammar : []).filter(
+        (id) => id !== ruleId
+      ),
+    }));
   const handleSprintXp = (xp) =>
     updateActiveData((d, prefs) => ({ ...d, activity: bumpActivity(d.activity, prefs.dailyGoal || 8, xp) }));
 
@@ -684,6 +718,18 @@ export default function App() {
     }
     if (route === 'ex:reading') {
       return <ReadingPage level={level} completedReadings={activeData.completedReadings} hideXp={hideXp} uiLang={uiLang} onCompleteReading={handleCompleteReading} onQuickAddWord={handleAddWord} />;
+    }
+    if (route === 'ex:grammar' || route === 'grammar') {
+      return (
+        <GrammarPage
+          level={level}
+          uiLang={uiLang}
+          hideXp={hideXp}
+          completedGrammar={activeData.completedGrammar}
+          onCompleteGrammar={handleCompleteGrammar}
+          onResetGrammar={handleResetGrammar}
+        />
+      );
     }
     if (route === 'ex:marathon') {
       return <MarathonPage level={level} words={dedupeWords(activeData.words, level)} hideXp={hideXp} uiLang={uiLang} onCompleteSprint={handleSprintXp} />;
