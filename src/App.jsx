@@ -301,7 +301,7 @@ export default function App() {
         EMPTY_PROFILE_DATA();
       const nextData = {
         ...EMPTY_PROFILE_DATA(),
-        completedGrammar: [],
+      
         ...rawData,
         completedGrammar: Array.isArray(rawData.completedGrammar) ? rawData.completedGrammar : [],
         words: dedupeWords(rawData.words, existingProfile.level),
