@@ -1,1 +1,1895 @@
-[]
+
+[
+  {
+    "id": "a2-past-simple",
+    "level": "A2",
+    "title": "Past Simple (regular & irregular)",
+    "titleRu": "Past Simple (прошедшее простое)",
+    "formula": "V-ed / V2 · didn't + V1 · Did + subject + V1?",
+    "formulaRu": "V-ed / V2 (утверждение) · didn't + V1 (отрицание) · Did + подлежащее + V1? (вопрос)",
+    "summary": "Use Past Simple for finished actions and events that happened at a specific time in the past (yesterday, last week, two days ago, in 2022). Regular verbs take -ed (worked, stopped, studied), while irregular verbs have a unique second form (go → went, buy → bought, see → saw) that you need to memorize. In negatives and questions, the auxiliary verb did/didn't already shows the past tense, so the main verb always returns to its base form (V1).",
+    "summaryRu": "Используй Past Simple для завершённых действий и событий, которые произошли в конкретный момент в прошлом (вчера, на прошлой неделе, два дня назад, в 2022 году). Правильные глаголы получают окончание -ed (worked, stopped, studied), а неправильные имеют особую вторую форму (go → went, buy → bought, see → saw), которую нужно запомнить. В отрицаниях и вопросах вспомогательный глагол did/didn't уже забирает на себя прошедшее время, поэтому основной глагол всегда возвращается в начальную форму (V1).",
+    "notes": [
+      {
+        "en": "Spelling for regular verbs: consonant + y → -ied (study → studied); short vowel + consonant → double consonant (stop → stopped).",
+        "ru": "Правописание правильных глаголов: согласная + y → -ied (study → studied); краткая гласная + согласная → удвоение (stop → stopped)."
+      },
+      {
+        "en": "Never say 'didn't went' or 'Did you saw?'. After did/didn't always use V1: 'didn't go', 'Did you see?'.",
+        "ru": "Никогда не говори 'didn't went' или 'Did you saw?'. После did/didn't всегда ставится V1: 'didn't go', 'Did you see?'."
+      },
+      {
+        "en": "With was/were (past of 'to be'), do NOT use did/didn't: 'Was she at home?', 'They weren't ready.'",
+        "ru": "С was/were (прошедшая форма to be) НЕ используй did/didn't: 'Was she at home?', 'They weren't ready.'"
+      }
+    ],
+    "examples": [
+      {
+        "en": "We stayed at a quiet guesthouse near the lake and rented bicycles every morning.",
+        "ru": "Мы остановились в тихом гостевом доме у озера и каждое утро брали напрокат велосипеды.",
+        "highlight": "stayed / rented",
+        "highlightRu": "stayed / rented",
+        "note": "regular verbs",
+        "noteRu": "правильные глаголы"
+      },
+      {
+        "en": "I didn't receive your confirmation email yesterday, so I called the front desk.",
+        "ru": "Вчера я не получил твоё письмо с подтверждением, поэтому позвонил на ресепшн.",
+        "highlight": "didn't receive / called",
+        "highlightRu": "didn't receive / called",
+        "note": "negative + affirmative",
+        "noteRu": "отрицание + утверждение"
+      },
+      {
+        "en": "Did you buy the concert tickets before they sold out on Friday?",
+        "ru": "Ты успел купить билеты на концерт до того, как их раскупили в пятницу?",
+        "highlight": "Did you buy / sold out",
+        "highlightRu": "Did you buy / sold out",
+        "note": "question + irregular",
+        "noteRu": "вопрос + неправильный"
+      },
+      {
+        "en": "She forgot her umbrella on the train, but luckily it stopped raining by noon.",
+        "ru": "Она забыла зонт в поезде, но к счастью к полудню дождь закончился.",
+        "highlight": "forgot / stopped",
+        "highlightRu": "forgot / stopped",
+        "note": "irregular + doubling",
+        "noteRu": "неправильный + удвоение"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-past-simple-1",
+        "prompt": "When we arrived at the airport, we ___ that our flight was delayed by two hours.",
+        "promptRu": "Когда мы приехали в аэропорт, мы узнали, что наш рейс задержали на два часа.",
+        "options": [
+          "find out",
+          "found out",
+          "did find out"
+        ],
+        "correctIndex": 1,
+        "explanation": "Finished past event: irregular verb find → found.",
+        "explanationRu": "Завершённое событие в прошлом: find → found."
+      },
+      {
+        "id": "a2-past-simple-2",
+        "prompt": "He ___ to the meeting last Monday because he had a terrible headache.",
+        "promptRu": "Он не пошёл на встречу в прошлый понедельник, потому что у него сильно болела голова.",
+        "options": [
+          "didn't go",
+          "didn't went",
+          "wasn't go"
+        ],
+        "correctIndex": 0,
+        "explanation": "After didn't, always use the base form 'go'.",
+        "explanationRu": "После didn't всегда используется начальная форма go."
+      },
+      {
+        "id": "a2-past-simple-3",
+        "prompt": "___ you remember to lock the back door before we left the house?",
+        "promptRu": "Ты не забыл запереть заднюю дверь перед тем, как мы вышли из дома?",
+        "options": [
+          "Were",
+          "Did",
+          "Do"
+        ],
+        "correctIndex": 1,
+        "explanation": "Use 'Did' to form a Past Simple question with a main verb.",
+        "explanationRu": "Для вопроса в Past Simple со смысловым глаголом нужен Did."
+      },
+      {
+        "id": "a2-past-simple-4",
+        "prompt": "They ___ a lot of great photos during their trip to Lisbon last autumn.",
+        "promptRu": "Они сделали много отличных фотографий во время поездки в Лиссабон прошлой осенью.",
+        "options": [
+          "take",
+          "taked",
+          "took"
+        ],
+        "correctIndex": 2,
+        "explanation": "Take is irregular: take → took.",
+        "explanationRu": "Take — неправильный глагол: take → took."
+      },
+      {
+        "id": "a2-past-simple-5",
+        "prompt": "Why ___ Anna leave the office so early yesterday afternoon?",
+        "promptRu": "Почему Анна вчера так рано ушла из офиса?",
+        "options": [
+          "did",
+          "was",
+          "does"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wh-question in Past Simple: Why + did + subject + V1.",
+        "explanationRu": "Специальный вопрос в Past Simple: Why + did + подлежащее + V1."
+      },
+      {
+        "id": "a2-past-simple-6",
+        "prompt": "We ___ dinner at home because the kitchen sink was broken.",
+        "promptRu": "Мы не ужинали дома, потому что на кухне сломалась раковина.",
+        "options": [
+          "didn't cooked",
+          "didn't cook",
+          "not cooked"
+        ],
+        "correctIndex": 1,
+        "explanation": "Negative takes didn't + V1 without -ed.",
+        "explanationRu": "Отрицание строится через didn't + V1 без -ed."
+      },
+      {
+        "id": "a2-past-simple-7",
+        "prompt": "The taxi suddenly ___ in front of the red traffic light.",
+        "promptRu": "Такси внезапно остановилось перед красным светофором.",
+        "options": [
+          "stoped",
+          "stopped",
+          "did stop"
+        ],
+        "correctIndex": 1,
+        "explanation": "One-syllable CVC verb doubles the final consonant: stop → stopped.",
+        "explanationRu": "Краткий глагол с согласной на конце удваивает её: stop → stopped."
+      },
+      {
+        "id": "a2-past-simple-8",
+        "prompt": "I ___ very nervous before my first job interview in English.",
+        "promptRu": "Я очень нервничал перед своим первым собеседованием на английском.",
+        "options": [
+          "was",
+          "did",
+          "were"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past of 'to be' with 'I' is 'was'.",
+        "explanationRu": "Прошедшая форма to be для I — was."
+      },
+      {
+        "id": "a2-past-simple-9",
+        "prompt": "She ___ her old laptop to a student for half the original price.",
+        "promptRu": "Она продала свой старый ноутбук студенту за полцены.",
+        "options": [
+          "selled",
+          "sold",
+          "did sell"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sell is irregular: sell → sold.",
+        "explanationRu": "Sell — неправильный глагол: sell → sold."
+      },
+      {
+        "id": "a2-past-simple-10",
+        "prompt": "___ your friends happy with the hotel you booked for the weekend?",
+        "promptRu": "Твои друзья остались довольны отелем, который ты забронировал на выходные?",
+        "options": [
+          "Did",
+          "Was",
+          "Were"
+        ],
+        "correctIndex": 2,
+        "explanation": "With adjective 'happy' and plural subject, use 'Were'.",
+        "explanationRu": "С прилагательным happy и мн. числом используется Were."
+      }
+    ]
+  },
+  {
+    "id": "a2-past-continuous",
+    "level": "A2",
+    "title": "Past Continuous vs Past Simple",
+    "titleRu": "Past Continuous против Past Simple",
+    "formula": "was/were + V-ing (in progress) · V2/-ed (interrupting event)",
+    "formulaRu": "was/were + V-ing (длительный процесс в прошлом) · V2/-ed (короткое прерывающее событие)",
+    "summary": "Use Past Continuous (was/were + verb-ing) to describe an action that was already in progress at a specific moment in the past or to set the background scene of a story. Often, a longer Past Continuous action is interrupted by a shorter Past Simple event introduced with 'when'. Use 'while' before the longer continuous action to show two actions happening at the same time.",
+    "summaryRu": "Используй Past Continuous (was/were + глагол с -ing), чтобы описать действие, которое длилось в конкретный момент в прошлом, или создать фон истории. Очень часто более длительное действие в Past Continuous прерывается коротким событием в Past Simple после слова 'when'. Слово 'while' ставится перед длительным процессом, чтобы показать одновременность действий.",
+    "notes": [
+      {
+        "en": "Time markers: while, as, all evening, at 8 p.m. yesterday.",
+        "ru": "Маркеры времени: while (пока), as, all evening, at 8 p.m. yesterday."
+      },
+      {
+        "en": "Use Past Simple for completed sequences (I woke up, brushed my teeth, and left).",
+        "ru": "Для цепочки завершённых действий используй Past Simple (проснулся, почистил зубы, вышел)."
+      },
+      {
+        "en": "Stative verbs (know, want, believe, like) usually stay in Past Simple, not Continuous.",
+        "ru": "Глаголы состояния (know, want, believe, like) обычно остаются в Past Simple."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I was cooking dinner when the lights suddenly went out across the whole street.",
+        "ru": "Я готовил ужин, когда на всей улице внезапно погас свет.",
+        "highlight": "was cooking / went out",
+        "highlightRu": "was cooking / went out",
+        "note": "interrupted action",
+        "noteRu": "прерванное действие"
+      },
+      {
+        "en": "While they were waiting for the train, they met an old friend from university.",
+        "ru": "Пока они ждали поезд, они встретили старого друга из университета.",
+        "highlight": "were waiting / met",
+        "highlightRu": "were waiting / met",
+        "note": "while + continuous",
+        "noteRu": "while + длительное"
+      },
+      {
+        "en": "At 10 p.m. last night, I was still finishing my presentation for the morning call.",
+        "ru": "Вчера в 10 вечера я всё ещё доделывал презентацию к утреннему созвону.",
+        "highlight": "was still finishing",
+        "highlightRu": "was still finishing",
+        "note": "specific past moment",
+        "noteRu": "конкретный момент"
+      },
+      {
+        "en": "She was listening to a podcast while her brother was washing the dishes.",
+        "ru": "Она слушала подкаст, пока её брат мыл посуду.",
+        "highlight": "was listening / was washing",
+        "highlightRu": "was listening / was washing",
+        "note": "two parallel actions",
+        "noteRu": "два параллельных действия"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-past-continuous-1",
+        "prompt": "What ___ you doing at midnight when I sent you that urgent message?",
+        "promptRu": "Что ты делал в полночь, когда я отправил тебе то срочное сообщение?",
+        "options": [
+          "did",
+          "were",
+          "was"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past Continuous question with 'you' takes 'were'.",
+        "explanationRu": "Вопрос в Past Continuous с you требует were."
+      },
+      {
+        "id": "a2-past-continuous-2",
+        "prompt": "I was walking through the park when it suddenly ___ to rain heavily.",
+        "promptRu": "Я шёл через парк, когда внезапно пошёл сильный дождь.",
+        "options": [
+          "was starting",
+          "started",
+          "starts"
+        ],
+        "correctIndex": 1,
+        "explanation": "A short interrupting event uses Past Simple.",
+        "explanationRu": "Короткое прерывающее событие ставится в Past Simple."
+      },
+      {
+        "id": "a2-past-continuous-3",
+        "prompt": "While we ___ the contract, the manager offered us a better discount.",
+        "promptRu": "Пока мы обсуждали контракт, менеджер предложил нам скидку получше.",
+        "options": [
+          "were discussing",
+          "discussed",
+          "are discussing"
+        ],
+        "correctIndex": 0,
+        "explanation": "After 'while', use Past Continuous for the ongoing background action.",
+        "explanationRu": "После while для фонового процесса используется Past Continuous."
+      },
+      {
+        "id": "a2-past-continuous-4",
+        "prompt": "She ___ her phone when she dropped it on the concrete floor.",
+        "promptRu": "Она печатала сообщение на телефоне, когда уронила его на бетонный пол.",
+        "options": [
+          "checked",
+          "was checking",
+          "is checking"
+        ],
+        "correctIndex": 1,
+        "explanation": "Action in progress interrupted by 'dropped'.",
+        "explanationRu": "Длительное действие, прерванное падением."
+      },
+      {
+        "id": "a2-past-continuous-5",
+        "prompt": "He ___ not driving fast, so he stopped easily before the crosswalk.",
+        "promptRu": "Он ехал не быстро, поэтому легко остановился перед переходом.",
+        "options": [
+          "did",
+          "was",
+          "were"
+        ],
+        "correctIndex": 1,
+        "explanation": "Singular subject 'he' takes 'was' in Past Continuous.",
+        "explanationRu": "Ед. число he требует was в Past Continuous."
+      },
+      {
+        "id": "a2-past-continuous-6",
+        "prompt": "The children ___ in the garden all afternoon yesterday.",
+        "promptRu": "Дети вчера весь день играли в саду.",
+        "options": [
+          "were playing",
+          "played",
+          "are playing"
+        ],
+        "correctIndex": 0,
+        "explanation": "'All afternoon yesterday' emphasizes duration → Past Continuous.",
+        "explanationRu": "all afternoon yesterday подчёркивает длительность → Past Continuous."
+      },
+      {
+        "id": "a2-past-continuous-7",
+        "prompt": "When I opened the door, my dog ___ excitedly on the sofa.",
+        "promptRu": "Когда я открыл дверь, моя собака взволнованно прыгала на диване.",
+        "options": [
+          "jumped",
+          "was jumping",
+          "jumps"
+        ],
+        "correctIndex": 1,
+        "explanation": "Action already in progress at the moment I opened the door.",
+        "explanationRu": "Действие уже происходило в момент открытия двери."
+      },
+      {
+        "id": "a2-past-continuous-8",
+        "prompt": "While I was making coffee, my roommate ___ the toaster.",
+        "promptRu": "Пока я делал кофе, мой сосед по комнате чинил тостер.",
+        "options": [
+          "was fixing",
+          "fix",
+          "fixes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Two parallel ongoing actions in the past.",
+        "explanationRu": "Два параллельных длительных действия в прошлом."
+      },
+      {
+        "id": "a2-past-continuous-9",
+        "prompt": "They ___ to find the station when a local woman showed them the way.",
+        "promptRu": "Они пытались найти вокзал, когда местная женщина показала им дорогу.",
+        "options": [
+          "tried",
+          "were trying",
+          "are trying"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ongoing effort interrupted by a single event.",
+        "explanationRu": "Процесс поиска, прерванный помощью."
+      },
+      {
+        "id": "a2-past-continuous-10",
+        "prompt": "I fell asleep while I ___ that boring documentary about bridges.",
+        "promptRu": "Я уснул, пока смотрел тот скучный документальный фильм про мосты.",
+        "options": [
+          "watched",
+          "was watching",
+          "am watching"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ongoing action after 'while'.",
+        "explanationRu": "Длительное действие после while."
+      }
+    ]
+  },
+  {
+    "id": "a2-going-to-will",
+    "level": "A2",
+    "title": "Future: be going to vs will",
+    "titleRu": "Будущее время: be going to и will",
+    "formula": "am/is/are + going to + V1 (plans) · will + V1 (spontaneous/promises)",
+    "formulaRu": "am/is/are + going to + V1 (планы и намерения) · will + V1 (спонтанные решения, обещания)",
+    "summary": "English has two main ways to talk about the future at A2 level. Use 'be going to' when you already decided something before speaking (a plan or intention) or when you see clear present evidence that something is about to happen (dark clouds → it's going to rain). Use 'will' for decisions made right at the moment of speaking, offers, promises, and general predictions based on your opinion.",
+    "summaryRu": "На уровне A2 есть два главных способа говорить о будущем. Используй 'be going to', когда ты уже принял решение заранее (план или намерение) или видишь очевидные признаки в настоящем (тёмные тучи → скоро пойдёт дождь). Используй 'will' для спонтанных решений прямо в момент речи, предложений помощи, обещаний и общих прогнозов (личного мнения).",
+    "notes": [
+      {
+        "en": "With 'I think / I hope / probably', English usually prefers 'will'.",
+        "ru": "После 'I think / I hope / probably' обычно выбирают 'will'."
+      },
+      {
+        "en": "Both 'going to' and 'will' are followed by the base verb (V1) without -s or -ing.",
+        "ru": "И после going to, и после will глагол стоит в начальной форме (V1)."
+      },
+      {
+        "en": "Negative of will is 'won't' (I won't forget). Never say 'willn't'.",
+        "ru": "Отрицание от will — 'won't' (I won't forget)."
+      }
+    ],
+    "examples": [
+      {
+        "en": "We're going to visit our grandparents in Spain this August; we already booked the flights.",
+        "ru": "Мы собираемся навестить бабушку с дедушкой в Испании в августе; мы уже купили билеты.",
+        "highlight": "going to visit",
+        "highlightRu": "going to visit",
+        "note": "prior plan",
+        "noteRu": "заранее принятый план"
+      },
+      {
+        "en": "Oh, your bag looks really heavy — I'll help you carry it up the stairs.",
+        "ru": "Ой, твоя сумка выглядит очень тяжёлой — я помогу занести её по лестнице.",
+        "highlight": "I'll help",
+        "highlightRu": "I'll help",
+        "note": "spontaneous offer",
+        "noteRu": "спонтанное предложение"
+      },
+      {
+        "en": "Look at those dark storm clouds! It's going to rain in a few minutes.",
+        "ru": "Посмотри на эти тёмные грозовые тучи! Через пару минут пойдёт дождь.",
+        "highlight": "going to rain",
+        "highlightRu": "going to rain",
+        "note": "present evidence",
+        "noteRu": "признаки в настоящем"
+      },
+      {
+        "en": "Don't worry, I won't tell anyone about your surprise birthday party.",
+        "ru": "Не переживай, я никому не расскажу про твою вечеринку-сюрприз.",
+        "highlight": "won't tell",
+        "highlightRu": "won't tell",
+        "note": "promise",
+        "noteRu": "обещание"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-going-to-will-1",
+        "prompt": "I've already bought the paint because I ___ redecorate my bedroom this weekend.",
+        "promptRu": "Я уже купил краску, потому что собираюсь перекрасить спальню на этих выходных.",
+        "options": [
+          "will",
+          "am going to",
+          "go to"
+        ],
+        "correctIndex": 1,
+        "explanation": "Prior decision with preparation → 'am going to'.",
+        "explanationRu": "Решение принято заранее (краска уже куплена) → am going to."
+      },
+      {
+        "id": "a2-going-to-will-2",
+        "prompt": "The phone is ringing! Don't get up, I ___ answer it.",
+        "promptRu": "Телефон звонит! Не вставай, я отвечу.",
+        "options": [
+          "'ll",
+          "'m going to",
+          "answer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Instant decision made at the moment of speaking → will.",
+        "explanationRu": "Спонтанное решение в момент речи → will."
+      },
+      {
+        "id": "a2-going-to-will-3",
+        "prompt": "Watch out! That glass is on the edge of the table — it ___ fall!",
+        "promptRu": "Осторожно! Стакан стоит на самом краю стола — он сейчас упадёт!",
+        "options": [
+          "will",
+          "is going to",
+          "falls"
+        ],
+        "correctIndex": 1,
+        "explanation": "Clear present evidence → 'is going to'.",
+        "explanationRu": "Очевидный признак прямо сейчас → is going to."
+      },
+      {
+        "id": "a2-going-to-will-4",
+        "prompt": "I promise I ___ send you the updated report before 5 p.m. today.",
+        "promptRu": "Обещаю, я отправлю тебе обновлённый отчёт сегодня до 17:00.",
+        "options": [
+          "will",
+          "am going to",
+          "do"
+        ],
+        "correctIndex": 0,
+        "explanation": "Promises use 'will'.",
+        "explanationRu": "Обещания выражаются через will."
+      },
+      {
+        "id": "a2-going-to-will-5",
+        "prompt": "I think people ___ work fewer hours per week in the future.",
+        "promptRu": "Я думаю, в будущем люди будут работать меньше часов в неделю.",
+        "options": [
+          "are going to",
+          "will",
+          "working"
+        ],
+        "correctIndex": 1,
+        "explanation": "Opinion/prediction after 'I think' → 'will'.",
+        "explanationRu": "Мнение после I think → will."
+      },
+      {
+        "id": "a2-going-to-will-6",
+        "prompt": "We ___ stay at home tonight and watch the new season together.",
+        "promptRu": "Мы собираемся остаться дома сегодня вечером и вместе посмотреть новый сезон.",
+        "options": [
+          "are going to",
+          "will to",
+          "going"
+        ],
+        "correctIndex": 0,
+        "explanation": "Planned evening intention → 'are going to'.",
+        "explanationRu": "Запланированное намерение → are going to."
+      },
+      {
+        "id": "a2-going-to-will-7",
+        "prompt": "Don't worry about the exam. I'm sure you ___ pass it easily.",
+        "promptRu": "Не переживай из-за экзамена. Уверен, ты сдашь его легко.",
+        "options": [
+          "will",
+          "are going",
+          "do"
+        ],
+        "correctIndex": 0,
+        "explanation": "Prediction after 'I'm sure' → 'will'.",
+        "explanationRu": "Прогноз после I'm sure → will."
+      },
+      {
+        "id": "a2-going-to-will-8",
+        "prompt": "He ___ tell her the truth because he doesn't want to make her upset.",
+        "promptRu": "Он не скажет ей правду, потому что не хочет её расстраивать.",
+        "options": [
+          "won't",
+          "don't will",
+          "isn't will"
+        ],
+        "correctIndex": 0,
+        "explanation": "Negative of will is 'won't'.",
+        "explanationRu": "Отрицание от will — won't."
+      },
+      {
+        "id": "a2-going-to-will-9",
+        "prompt": "What ___ you going to wear to your sister's wedding next month?",
+        "promptRu": "Что ты собираешься надеть на свадьбу сестры в следующем месяце?",
+        "options": [
+          "do",
+          "will",
+          "are"
+        ],
+        "correctIndex": 2,
+        "explanation": "Question with 'going to': What + are + you + going to + V1.",
+        "explanationRu": "Вопрос с going to требует глагола are."
+      },
+      {
+        "id": "a2-going-to-will-10",
+        "prompt": "Oh, we ran out of milk. I ___ quickly run to the corner store.",
+        "promptRu": "Ой, у нас закончилось молоко. Я быстро сбегаю в магазин за углом.",
+        "options": [
+          "'ll",
+          "'m going to",
+          "am"
+        ],
+        "correctIndex": 0,
+        "explanation": "Spontaneous reaction to new info → 'will'.",
+        "explanationRu": "Спонтанная реакция на новую ситуацию → will."
+      }
+    ]
+  },
+  {
+    "id": "a2-comparatives-superlatives",
+    "level": "A2",
+    "title": "Comparatives & Superlatives",
+    "titleRu": "Сравнительная и превосходная степени",
+    "formula": "adj-er / more adj + than · the adj-est / the most adj",
+    "formulaRu": "adj-er / more adj + than (сравнение двух) · the adj-est / the most adj (лучший из всех)",
+    "summary": "Use comparatives to compare two people, places, or things (adding 'than' when mentioning both). Short adjectives (1 syllable) take -er/-est (fast → faster → the fastest), while longer adjectives (2+ syllables) take more/most (expensive → more expensive → the most expensive). Always put 'the' before superlatives, and memorize the key irregulars: good → better → the best, bad → worse → the worst, far → farther/further → the farthest/furthest.",
+    "summaryRu": "Используй сравнительную степень для сравнения двух объектов (со словом 'than' — чем). Короткие прилагательные (1 слог) получают -er/-est (fast → faster → the fastest), а длинные (2+ слога) используют more/most (expensive → more expensive → the most expensive). Перед превосходной степенью всегда ставится артикль 'the'. Обязательно запомни исключения: good → better → the best, bad → worse → the worst, far → farther/further → the farthest/furthest.",
+    "notes": [
+      {
+        "en": "Never combine both forms: do NOT say 'more faster' or 'the most best'.",
+        "ru": "Не смешивай две формы сразу: НЕЛЬЗЯ говорить 'more faster' или 'the most best'."
+      },
+      {
+        "en": "Two-syllable adjectives ending in -y take -ier/-iest (happy → happier → the happiest).",
+        "ru": "Прилагательные на -y (2 слога) меняются на -ier/-iest (happy → happier → the happiest)."
+      },
+      {
+        "en": "Use 'as + adj + as' to say two things are equal: 'This laptop is as light as mine.'",
+        "ru": "Для равенства используй 'as + прилагательное + as': 'Этот ноутбук такой же лёгкий, как мой.'"
+      }
+    ],
+    "examples": [
+      {
+        "en": "Taking the train is usually much faster and more comfortable than driving in rush hour.",
+        "ru": "Ехать на поезде обычно намного быстрее и удобнее, чем стоять в пробке за рулём.",
+        "highlight": "faster / more comfortable",
+        "highlightRu": "faster / more comfortable",
+        "note": "comparatives",
+        "noteRu": "сравнительная степень"
+      },
+      {
+        "en": "That was the most interesting documentary I have watched all year.",
+        "ru": "Это был самый интересный документальный фильм, который я смотрел за весь год.",
+        "highlight": "the most interesting",
+        "highlightRu": "the most interesting",
+        "note": "superlative",
+        "noteRu": "превосходная степень"
+      },
+      {
+        "en": "The weather today is noticeably worse than it was yesterday morning.",
+        "ru": "Погода сегодня заметно хуже, чем была вчера утром.",
+        "highlight": "worse than",
+        "highlightRu": "worse than",
+        "note": "irregular",
+        "noteRu": "исключение"
+      },
+      {
+        "en": "My new apartment is not as big as the old one, but it is closer to the center.",
+        "ru": "Моя новая квартира не такая большая, как старая, но она ближе к центру.",
+        "highlight": "as big as / closer",
+        "highlightRu": "as big as / closer",
+        "note": "equality + comparative",
+        "noteRu": "равенство + сравнение"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-comparatives-superlatives-1",
+        "prompt": "This restaurant is a bit ___ than the cafe around the corner, but the food is amazing.",
+        "promptRu": "Этот ресторан немного дороже, чем кафе за углом, но еда потрясающая.",
+        "options": [
+          "expensiver",
+          "more expensive",
+          "most expensive"
+        ],
+        "correctIndex": 1,
+        "explanation": "Long adjective uses 'more + adj'.",
+        "explanationRu": "Длинное прилагательное требует more + adj."
+      },
+      {
+        "id": "a2-comparatives-superlatives-2",
+        "prompt": "What is ___ city you have ever visited in Europe?",
+        "promptRu": "Какой самый красивый город в Европе, в котором ты бывал?",
+        "options": [
+          "the most beautiful",
+          "more beautiful",
+          "the beautifullest"
+        ],
+        "correctIndex": 0,
+        "explanation": "Superlative of long adjective: 'the most beautiful'.",
+        "explanationRu": "Превосходная степень длинного слова — the most beautiful."
+      },
+      {
+        "id": "a2-comparatives-superlatives-3",
+        "prompt": "Her explanation was much ___ than the one in the textbook.",
+        "promptRu": "Её объяснение было намного понятнее, чем в учебнике.",
+        "options": [
+          "clear",
+          "clearer",
+          "the clearest"
+        ],
+        "correctIndex": 1,
+        "explanation": "Comparison of two things with 'than' → 'clearer'.",
+        "explanationRu": "Сравнение двух вещей с than → clearer."
+      },
+      {
+        "id": "a2-comparatives-superlatives-4",
+        "prompt": "That exam was ___ than I expected, so I finished twenty minutes early.",
+        "promptRu": "Экзамен оказался легче, чем я ожидал, поэтому я закончил на 20 минут раньше.",
+        "options": [
+          "easyer",
+          "easier",
+          "more easy"
+        ],
+        "correctIndex": 1,
+        "explanation": "Adjective ending in -y changes to -ier.",
+        "explanationRu": "Слово на -y меняется на -ier."
+      },
+      {
+        "id": "a2-comparatives-superlatives-5",
+        "prompt": "He is probably ___ player on our local football team.",
+        "promptRu": "Он, пожалуй, лучший игрок в нашей местной футбольной команде.",
+        "options": [
+          "goodest",
+          "the better",
+          "the best"
+        ],
+        "correctIndex": 2,
+        "explanation": "Irregular superlative of good is 'the best'.",
+        "explanationRu": "Исключение: good → the best."
+      },
+      {
+        "id": "a2-comparatives-superlatives-6",
+        "prompt": "The traffic is definitely ___ on Friday evenings than on Sunday mornings.",
+        "promptRu": "Движение в пятницу вечером определённо хуже, чем в воскресенье утром.",
+        "options": [
+          "badder",
+          "worse",
+          "the worst"
+        ],
+        "correctIndex": 1,
+        "explanation": "Irregular comparative of bad is 'worse'.",
+        "explanationRu": "Исключение: bad → worse."
+      },
+      {
+        "id": "a2-comparatives-superlatives-7",
+        "prompt": "Is your suitcase as ___ as mine, or did you pack fewer clothes?",
+        "promptRu": "Твой чемодан такой же тяжёлый, как мой, или ты взял меньше вещей?",
+        "options": [
+          "heavy",
+          "heavier",
+          "the heaviest"
+        ],
+        "correctIndex": 0,
+        "explanation": "In 'as ... as', use the base form of the adjective.",
+        "explanationRu": "В конструкции as ... as используется начальная форма."
+      },
+      {
+        "id": "a2-comparatives-superlatives-8",
+        "prompt": "July is usually ___ month of the whole year in this region.",
+        "promptRu": "Июль обычно самый жаркий месяц в году в этом регионе.",
+        "options": [
+          "hotter",
+          "the hottest",
+          "the most hot"
+        ],
+        "correctIndex": 1,
+        "explanation": "Superlative with CVC doubling: 'the hottest'.",
+        "explanationRu": "Превосходная степень с удвоением: the hottest."
+      },
+      {
+        "id": "a2-comparatives-superlatives-9",
+        "prompt": "Living in the suburbs is quieter, but living downtown is ___ for commuting.",
+        "promptRu": "Жить в пригороде тише, но в центре удобнее добираться на работу.",
+        "options": [
+          "more convenient",
+          "convenienter",
+          "the most convenient"
+        ],
+        "correctIndex": 0,
+        "explanation": "Long adjective comparative: 'more convenient'.",
+        "explanationRu": "Сравнение длинного слова: more convenient."
+      },
+      {
+        "id": "a2-comparatives-superlatives-10",
+        "prompt": "Which river is ___, the Nile or the Amazon?",
+        "promptRu": "Какая река длиннее: Нил или Амазонка?",
+        "options": [
+          "longer",
+          "longest",
+          "more long"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comparing two rivers → 'longer'.",
+        "explanationRu": "Сравнение двух объектов → longer."
+      }
+    ]
+  },
+  {
+    "id": "a2-present-perfect-intro",
+    "level": "A2",
+    "title": "Present Perfect (experience & result)",
+    "titleRu": "Present Perfect (опыт и результат)",
+    "formula": "have/has + V3 (past participle)",
+    "formulaRu": "have/has + V3 (3-я форма глагола / -ed для правильных)",
+    "summary": "Use Present Perfect to connect the past to the present. It is used for life experiences without saying exactly when they happened (often with 'ever', 'never', 'before') and for recent actions that have a visible result right now (with 'just', 'already', 'yet'). If you mention a specific finished past time like 'yesterday' or 'in 2019', switch back to Past Simple.",
+    "summaryRu": "Используй Present Perfect, чтобы связать прошлое с настоящим. Это время нужно для жизненного опыта без указания точного времени (часто со словами 'ever', 'never', 'before') и для недавних действий с результатом прямо сейчас (со словами 'just', 'already', 'yet'). Если ты называешь конкретный завершённый момент в прошлом (yesterday, in 2019), переходи обратно на Past Simple.",
+    "notes": [
+      {
+        "en": "'just' = a moment ago; 'already' = earlier than expected (affirmatives); 'yet' = negatives and questions at the end.",
+        "ru": "'just' — только что; 'already' — уже (в утверждениях); 'yet' — ещё не / уже (в конце отрицаний и вопросов)."
+      },
+      {
+        "en": "Never use Present Perfect with 'yesterday', 'last week', or 'two years ago'.",
+        "ru": "Не используй Present Perfect со словами 'yesterday', 'last week', 'two years ago'."
+      },
+      {
+        "en": "Been vs gone: 'She has been to Rome' (went and returned); 'She has gone to Rome' (still there).",
+        "ru": "Been vs gone: 'has been to' — съездила и вернулась; 'has gone to' — уехала и всё ещё там."
+      }
+    ],
+    "examples": [
+      {
+        "en": "I have already finished the draft, so you can review it right now.",
+        "ru": "Я уже закончил черновик, так что ты можешь проверить его прямо сейчас.",
+        "highlight": "have already finished",
+        "highlightRu": "have already finished",
+        "note": "result now",
+        "noteRu": "результат сейчас"
+      },
+      {
+        "en": "Have you ever tried cooking Thai food at home?",
+        "ru": "Ты когда-нибудь пробовал готовить тайскую еду дома?",
+        "highlight": "Have you ever tried",
+        "highlightRu": "Have you ever tried",
+        "note": "life experience",
+        "noteRu": "жизненный опыт"
+      },
+      {
+        "en": "She hasn't replied to my invitation yet, so I'm not sure if she's coming.",
+        "ru": "Она ещё не ответила на моё приглашение, поэтому я не уверен, придёт ли она.",
+        "highlight": "hasn't replied ... yet",
+        "highlightRu": "hasn't replied ... yet",
+        "note": "negative with yet",
+        "noteRu": "отрицание с yet"
+      },
+      {
+        "en": "We have just moved into a new office near the central station.",
+        "ru": "Мы только что переехали в новый офис рядом с центральным вокзалом.",
+        "highlight": "have just moved",
+        "highlightRu": "have just moved",
+        "note": "recent event",
+        "noteRu": "недавнее событие"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-present-perfect-intro-1",
+        "prompt": "I ___ never seen such a clear night sky in the city.",
+        "promptRu": "Я никогда в жизни не видел такого чистого ночного неба в городе.",
+        "options": [
+          "have",
+          "did",
+          "was"
+        ],
+        "correctIndex": 0,
+        "explanation": "Life experience with 'never' → Present Perfect.",
+        "explanationRu": "Жизненный опыт с never → Present Perfect."
+      },
+      {
+        "id": "a2-present-perfect-intro-2",
+        "prompt": "Have you paid the electricity bill ___?",
+        "promptRu": "Ты уже оплатил счёт за электричество?",
+        "options": [
+          "already",
+          "just",
+          "yet"
+        ],
+        "correctIndex": 2,
+        "explanation": "Use 'yet' at the end of Present Perfect questions.",
+        "explanationRu": "В конце вопроса в Present Perfect ставится yet."
+      },
+      {
+        "id": "a2-present-perfect-intro-3",
+        "prompt": "My brother ___ to London three times for work.",
+        "promptRu": "Мой брат трижды бывал в Лондоне по работе.",
+        "options": [
+          "has gone",
+          "has been",
+          "went to"
+        ],
+        "correctIndex": 1,
+        "explanation": "'has been to' means he visited and returned.",
+        "explanationRu": "has been to — был и вернулся."
+      },
+      {
+        "id": "a2-present-perfect-intro-4",
+        "prompt": "She has ___ finished her lunch, so she's ready to leave.",
+        "promptRu": "Она только что закончила обедать и готова выходить.",
+        "options": [
+          "yet",
+          "just",
+          "ever"
+        ],
+        "correctIndex": 1,
+        "explanation": "'just' goes between has and V3 for a moment ago.",
+        "explanationRu": "just ставится между has и V3 (только что)."
+      },
+      {
+        "id": "a2-present-perfect-intro-5",
+        "prompt": "We ___ that movie last weekend, so let's pick something else.",
+        "promptRu": "Мы смотрели этот фильм в прошлые выходные, давай выберем что-то другое.",
+        "options": [
+          "have watched",
+          "watched",
+          "watch"
+        ],
+        "correctIndex": 1,
+        "explanation": "Specific past time 'last weekend' requires Past Simple.",
+        "explanationRu": "Точное время last weekend требует Past Simple."
+      },
+      {
+        "id": "a2-present-perfect-intro-6",
+        "prompt": "___ your manager signed the vacation request yet?",
+        "promptRu": "Твой руководитель уже подписал заявление на отпуск?",
+        "options": [
+          "Did",
+          "Has",
+          "Is"
+        ],
+        "correctIndex": 1,
+        "explanation": "With 'yet' and V3 'signed', use 'Has'.",
+        "explanationRu": "С yet и V3 нужен Has."
+      },
+      {
+        "id": "a2-present-perfect-intro-7",
+        "prompt": "They ___ each other since they started primary school.",
+        "promptRu": "Они знают друг друга с тех пор, как пошли в начальную школу.",
+        "options": [
+          "know",
+          "have known",
+          "knew"
+        ],
+        "correctIndex": 1,
+        "explanation": "Action continuing from past to present → Present Perfect.",
+        "explanationRu": "Связь прошлого с настоящим → Present Perfect."
+      },
+      {
+        "id": "a2-present-perfect-intro-8",
+        "prompt": "I've ___ booked our train tickets for the conference.",
+        "promptRu": "Я уже забронировал нам билеты на поезд на конференцию.",
+        "options": [
+          "already",
+          "yet",
+          "ever"
+        ],
+        "correctIndex": 0,
+        "explanation": "'already' in affirmative sentence.",
+        "explanationRu": "already в утвердительном предложении."
+      },
+      {
+        "id": "a2-present-perfect-intro-9",
+        "prompt": "He ___ never flown on an airplane before.",
+        "promptRu": "Он раньше никогда не летал на самолёте.",
+        "options": [
+          "has",
+          "have",
+          "did"
+        ],
+        "correctIndex": 0,
+        "explanation": "Singular 'he' takes 'has'.",
+        "explanationRu": "Ед. число he требует has."
+      },
+      {
+        "id": "a2-present-perfect-intro-10",
+        "prompt": "We haven't decided where to go on holiday ___.",
+        "promptRu": "Мы ещё не решили, куда поедем в отпуск.",
+        "options": [
+          "just",
+          "already",
+          "yet"
+        ],
+        "correctIndex": 2,
+        "explanation": "Negative sentence ending with 'yet'.",
+        "explanationRu": "В конце отрицания — yet."
+      }
+    ]
+  },
+  {
+    "id": "a2-countable-quantifiers",
+    "level": "A2",
+    "title": "Quantifiers: much / many / a lot of / few / little",
+    "titleRu": "Количественные слова: much / many / a lot of",
+    "formula": "many/a few + plural countable · much/a little + uncountable · a lot of + both",
+    "formulaRu": "many/a few + исчисляемые мн. ч. · much/a little + неисчисляемые · a lot of + и те и другие",
+    "summary": "Quantifiers help you talk about amounts without giving an exact number. Use 'many' and '(a) few' with plural countable nouns (books, minutes, emails). Use 'much' and '(a) little' with uncountable nouns (time, money, water, information). 'A lot of' works cleanly in affirmative sentences with both types, and adding 'a' before few/little makes the meaning positive (enough / some).",
+    "summaryRu": "Количественные слова помогают говорить об объёме без точных цифр. Используй 'many' и '(a) few' с исчисляемыми существительными во мн. числе (books, minutes, emails). Используй 'much' и '(a) little' с неисчисляемыми (time, money, water, information). 'A lot of' универсально работает в утверждениях с обоими типами. Артикль 'a' перед few/little делает смысл позитивным («немного, но достаточно»).",
+    "notes": [
+      {
+        "en": "In everyday affirmative speech, 'a lot of' sounds more natural than 'much'.",
+        "ru": "В обычной утвердительной речи 'a lot of' звучит естественнее, чем 'much'."
+      },
+      {
+        "en": "Common uncountable traps: advice, news, information, furniture, luggage, work.",
+        "ru": "Частые ловушки (неисчисляемые): advice, news, information, furniture, luggage, work."
+      },
+      {
+        "en": "a few = some (positive); few = almost none (negative).",
+        "ru": "a few — немного (достаточно); few — мало (почти нет)."
+      }
+    ],
+    "examples": [
+      {
+        "en": "We don't have much time left before the boarding gate closes.",
+        "ru": "У нас осталось не так много времени до закрытия выхода на посадку.",
+        "highlight": "much time",
+        "highlightRu": "much time",
+        "note": "uncountable neg",
+        "noteRu": "неисчисляемое"
+      },
+      {
+        "en": "There are a few empty seats near the window if you want to sit together.",
+        "ru": "У окна есть несколько свободных мест, если вы хотите сесть вместе.",
+        "highlight": "a few empty seats",
+        "highlightRu": "a few empty seats",
+        "note": "countable positive",
+        "noteRu": "несколько"
+      },
+      {
+        "en": "She received a lot of useful advice before her relocation to Berlin.",
+        "ru": "Она получила много полезных советов перед переездом в Берлин.",
+        "highlight": "a lot of useful advice",
+        "highlightRu": "a lot of useful advice",
+        "note": "uncountable noun",
+        "noteRu": "неисчисляемое"
+      },
+      {
+        "en": "I only speak a little Italian, just enough to order food and ask for directions.",
+        "ru": "Я говорю лишь немного по-итальянски, ровно чтобы заказать еду и спросить дорогу.",
+        "highlight": "a little Italian",
+        "highlightRu": "a little Italian",
+        "note": "uncountable small amount",
+        "noteRu": "немного"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-countable-quantifiers-1",
+        "prompt": "How ___ luggage are you taking on the flight to Tokyo?",
+        "promptRu": "Сколько багажа ты берёшь с собой на рейс в Токио?",
+        "options": [
+          "many",
+          "much",
+          "few"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Luggage' is uncountable → 'much'.",
+        "explanationRu": "Luggage — неисчисляемое → much."
+      },
+      {
+        "id": "a2-countable-quantifiers-2",
+        "prompt": "How ___ emails do you usually answer before lunch?",
+        "promptRu": "На сколько писем ты обычно отвечаешь до обеда?",
+        "options": [
+          "much",
+          "many",
+          "little"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Emails' is plural countable → 'many'.",
+        "explanationRu": "Emails — исчисляемое мн. ч. → many."
+      },
+      {
+        "id": "a2-countable-quantifiers-3",
+        "prompt": "There is only ___ milk left in the carton, so we should buy more.",
+        "promptRu": "В пакете осталось совсем немного молока, так что стоит купить ещё.",
+        "options": [
+          "a few",
+          "a little",
+          "many"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Milk' is uncountable → 'a little'.",
+        "explanationRu": "Milk — неисчисляемое → a little."
+      },
+      {
+        "id": "a2-countable-quantifiers-4",
+        "prompt": "They have ___ friends in the neighborhood, so they never feel lonely.",
+        "promptRu": "У них много друзей в районе, поэтому они никогда не чувствуют себя одиноко.",
+        "options": [
+          "much",
+          "a lot of",
+          "a little"
+        ],
+        "correctIndex": 1,
+        "explanation": "'A lot of' works in affirmative sentences with plural nouns.",
+        "explanationRu": "a lot of отлично подходит в утверждениях со мн. числом."
+      },
+      {
+        "id": "a2-countable-quantifiers-5",
+        "prompt": "Could you give me ___ minutes to finish this paragraph?",
+        "promptRu": "Можешь дать мне несколько минут, чтобы дописать этот абзац?",
+        "options": [
+          "a few",
+          "a little",
+          "much"
+        ],
+        "correctIndex": 0,
+        "explanation": "'Minutes' is countable plural → 'a few'.",
+        "explanationRu": "Minutes — исчисляемое мн. ч. → a few."
+      },
+      {
+        "id": "a2-countable-quantifiers-6",
+        "prompt": "We don't get ___ snow in this city during winter.",
+        "promptRu": "В этом городе зимой выпадает не так много снега.",
+        "options": [
+          "many",
+          "much",
+          "a few"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Snow' is uncountable → 'much'.",
+        "explanationRu": "Snow — неисчисляемое → much."
+      },
+      {
+        "id": "a2-countable-quantifiers-7",
+        "prompt": "She brought ___ useful books for the long train journey.",
+        "promptRu": "Она взяла несколько полезных книг в долгую поездку на поезде.",
+        "options": [
+          "a little",
+          "a few",
+          "much"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Books' is countable plural → 'a few'.",
+        "explanationRu": "Books — исчисляемое → a few."
+      },
+      {
+        "id": "a2-countable-quantifiers-8",
+        "prompt": "I need ___ more information before I can confirm the order.",
+        "promptRu": "Мне нужно ещё немного информации, прежде чем я смогу подтвердить заказ.",
+        "options": [
+          "a few",
+          "a little",
+          "many"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Information' is uncountable → 'a little'.",
+        "explanationRu": "Information — неисчисляемое → a little."
+      },
+      {
+        "id": "a2-countable-quantifiers-9",
+        "prompt": "There aren't ___ parking spaces available near the stadium tonight.",
+        "promptRu": "Сегодня вечером рядом со стадионом не так много свободных парковочных мест.",
+        "options": [
+          "much",
+          "many",
+          "little"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Parking spaces' is countable plural → 'many'.",
+        "explanationRu": "Parking spaces — исчисляемое → many."
+      },
+      {
+        "id": "a2-countable-quantifiers-10",
+        "prompt": "He earns ___ money from his freelance design projects.",
+        "promptRu": "Он зарабатывает много денег на своих фриланс-проектах по дизайну.",
+        "options": [
+          "a lot of",
+          "many",
+          "a few"
+        ],
+        "correctIndex": 0,
+        "explanation": "'Money' is uncountable → 'a lot of'.",
+        "explanationRu": "Money — неисчисляемое → a lot of."
+      }
+    ]
+  },
+  {
+    "id": "a2-modals-obligation",
+    "level": "A2",
+    "title": "Modals: have to / must / should",
+    "titleRu": "Модальные глаголы: have to / must / should",
+    "formula": "have to / must + V1 (obligation) · don't have to (not needed) · mustn't (forbidden) · should (advice)",
+    "formulaRu": "have to / must (обязанность) · don't have to (не обязательно) · mustn't (запрещено) · should (совет)",
+    "summary": "Use 'have to' and 'must' to express strong rules and obligations. Be careful with the negatives, because their meanings split completely: 'mustn't' means something is strictly forbidden, while 'don't have to' means there is no obligation (it's optional). Use 'should' and 'shouldn't' to give friendly advice or recommendations.",
+    "summaryRu": "Используй 'have to' и 'must' для строгих правил и обязанностей. Будь особенно внимателен с отрицаниями — их смысл полностью расходится: 'mustn't' означает строгий запрет («нельзя»), а 'don't have to' — отсутствие необходимости («не обязательно, можешь не делать»). Для дружеских советов и рекомендаций используй 'should' и 'shouldn't'.",
+    "notes": [
+      {
+        "en": "After must, mustn't, should, and shouldn't, never add 'to' or '-s'.",
+        "ru": "После must, mustn't, should и shouldn't никогда не ставится 'to' или '-s'."
+      },
+      {
+        "en": "For past obligation, use 'had to' (must has no past form).",
+        "ru": "Для обязанности в прошлом используй 'had to'."
+      },
+      {
+        "en": "'Have to' changes to 'has to' for he/she/it.",
+        "ru": "'Have to' меняется на 'has to' для he/she/it."
+      }
+    ],
+    "examples": [
+      {
+        "en": "You mustn't take photos inside the gallery because the flash damages old paintings.",
+        "ru": "Внутри галереи нельзя фотографировать, потому что вспышка портит старые картины.",
+        "highlight": "mustn't take",
+        "highlightRu": "mustn't take",
+        "note": "prohibition",
+        "noteRu": "запрет"
+      },
+      {
+        "en": "Tomorrow is a public holiday, so we don't have to wake up early.",
+        "ru": "Завтра государственный праздник, так что нам не обязательно вставать рано.",
+        "highlight": "don't have to wake up",
+        "highlightRu": "don't have to wake up",
+        "note": "no obligation",
+        "noteRu": "не обязательно"
+      },
+      {
+        "en": "You really should back up your photos before updating your phone.",
+        "ru": "Тебе действительно стоит сделать резервную копию фото перед обновлением телефона.",
+        "highlight": "should back up",
+        "highlightRu": "should back up",
+        "note": "advice",
+        "noteRu": "совет"
+      },
+      {
+        "en": "She has to wear a badge at all times when she enters the laboratory.",
+        "ru": "Она обязана всегда носить бейдж, когда заходит в лабораторию.",
+        "highlight": "has to wear",
+        "highlightRu": "has to wear",
+        "note": "external rule",
+        "noteRu": "внешнее правило"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-modals-obligation-1",
+        "prompt": "You ___ forget to bring your passport to the airport tomorrow morning.",
+        "promptRu": "Тебе ни в коем случае нельзя забыть паспорт завтра утром в аэропорт.",
+        "options": [
+          "don't have to",
+          "mustn't",
+          "should"
+        ],
+        "correctIndex": 1,
+        "explanation": "Strong warning / forbidden → 'mustn't'.",
+        "explanationRu": "Строгое предупреждение/запрет → mustn't."
+      },
+      {
+        "id": "a2-modals-obligation-2",
+        "prompt": "Entrance to the museum is free on Sundays, so you ___ buy a ticket.",
+        "promptRu": "Вход в музей бесплатный по воскресеньям, так что покупать билет не обязательно.",
+        "options": [
+          "mustn't",
+          "don't have to",
+          "shouldn't"
+        ],
+        "correctIndex": 1,
+        "explanation": "Not necessary / optional → 'don't have to'.",
+        "explanationRu": "Не обязательно → don't have to."
+      },
+      {
+        "id": "a2-modals-obligation-3",
+        "prompt": "If you have a sore throat, you ___ drink warm tea and rest your voice.",
+        "promptRu": "Если у тебя болит горло, тебе стоит пить тёплый чай и поберечь голос.",
+        "options": [
+          "should",
+          "have",
+          "must to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Friendly advice → 'should'.",
+        "explanationRu": "Дружеский совет → should."
+      },
+      {
+        "id": "a2-modals-obligation-4",
+        "prompt": "We ___ finish this project before Friday, otherwise the client will cancel it.",
+        "promptRu": "Мы обязаны закончить проект до пятницы, иначе клиент его отменит.",
+        "options": [
+          "have to",
+          "should to",
+          "must to"
+        ],
+        "correctIndex": 0,
+        "explanation": "External deadline/obligation → 'have to'.",
+        "explanationRu": "Внешний дедлайн → have to."
+      },
+      {
+        "id": "a2-modals-obligation-5",
+        "prompt": "Passengers ___ smoke inside the train under any circumstances.",
+        "promptRu": "Пассажирам запрещено курить в поезде при любых обстоятельствах.",
+        "options": [
+          "don't have to",
+          "mustn't",
+          "should"
+        ],
+        "correctIndex": 1,
+        "explanation": "Strictly prohibited → 'mustn't'.",
+        "explanationRu": "Строго запрещено → mustn't."
+      },
+      {
+        "id": "a2-modals-obligation-6",
+        "prompt": "He ___ wear a suit to work because the office dress code is casual.",
+        "promptRu": "Ему не обязательно носить костюм на работу, потому что дресс-код свободный.",
+        "options": [
+          "mustn't",
+          "doesn't have to",
+          "shouldn't"
+        ],
+        "correctIndex": 1,
+        "explanation": "Optional for 'he' → 'doesn't have to'.",
+        "explanationRu": "Не обязательно для he → doesn't have to."
+      },
+      {
+        "id": "a2-modals-obligation-7",
+        "prompt": "Yesterday I ___ stay late at the office to fix a server issue.",
+        "promptRu": "Вчера мне пришлось задержаться в офисе, чтобы починить сбой на сервере.",
+        "options": [
+          "must",
+          "had to",
+          "should"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past obligation uses 'had to'.",
+        "explanationRu": "Обязанность в прошлом — had to."
+      },
+      {
+        "id": "a2-modals-obligation-8",
+        "prompt": "You ___ drink so much coffee late in the evening if you can't sleep.",
+        "promptRu": "Тебе не стоит пить столько кофе поздно вечером, если ты не можешь уснуть.",
+        "options": [
+          "shouldn't",
+          "don't have to",
+          "must"
+        ],
+        "correctIndex": 0,
+        "explanation": "Negative advice → 'shouldn't'.",
+        "explanationRu": "Отрицательный совет → shouldn't."
+      },
+      {
+        "id": "a2-modals-obligation-9",
+        "prompt": "Do we ___ print the boarding pass, or is the QR code enough?",
+        "promptRu": "Нам нужно распечатывать посадочный талон, или достаточно QR-кода?",
+        "options": [
+          "must",
+          "have to",
+          "should to"
+        ],
+        "correctIndex": 1,
+        "explanation": "Question with 'do' uses 'have to'.",
+        "explanationRu": "Вопрос с do строится с have to."
+      },
+      {
+        "id": "a2-modals-obligation-10",
+        "prompt": "She ___ take her driving test again because she failed the first attempt.",
+        "promptRu": "Ей придётся снова сдавать экзамен по вождению, потому что первую попытку она провалила.",
+        "options": [
+          "has to",
+          "must to",
+          "should to"
+        ],
+        "correctIndex": 0,
+        "explanation": "With 'she', use 'has to'.",
+        "explanationRu": "С she используется has to."
+      }
+    ]
+  },
+  {
+    "id": "a2-first-conditional",
+    "level": "A2",
+    "title": "First Conditional (real future)",
+    "titleRu": "Первое условное наклонение (First Conditional)",
+    "formula": "If + Present Simple, will + V1",
+    "formulaRu": "If + Present Simple (условие), will + V1 (результат в будущем)",
+    "summary": "Use the First Conditional to talk about real, possible situations in the future and their likely results. The 'if' clause always uses Present Simple (even though we are talking about the future!), and the main result clause uses 'will' (or can/might/imperative). You can flip the order of the clauses without changing the meaning — just omit the comma when 'if' comes second.",
+    "summaryRu": "Используй First Conditional, чтобы говорить о реальных, возможных ситуациях в будущем и их вероятных последствиях. В части с 'if' всегда ставится Present Simple (даже несмотря на то, что речь о будущем!), а в основной части с результатом — 'will' (либо can/might/повелительное наклонение). Части можно менять местами без потери смысла: если 'if' стоит в середине, запятая не нужна.",
+    "notes": [
+      {
+        "en": "NEVER put 'will' right after 'if' in a conditional clause ('If it will rain' is wrong).",
+        "ru": "НИКОГДА не ставь 'will' сразу после 'if' ('If it will rain' — ошибка)."
+      },
+      {
+        "en": "Works the same way with 'when', 'as soon as', 'until', and 'unless' (= if not).",
+        "ru": "То же правило работает с 'when', 'as soon as', 'until' и 'unless' (= если не)."
+      }
+    ],
+    "examples": [
+      {
+        "en": "If you leave before 7 a.m., you will avoid the worst morning traffic.",
+        "ru": "Если выйдешь до 7 утра, избежишь самых сильных утренних пробок.",
+        "highlight": "If you leave / will avoid",
+        "highlightRu": "If you leave / will avoid",
+        "note": "standard order",
+        "noteRu": "обычный порядок"
+      },
+      {
+        "en": "We will miss the ferry unless we walk a little faster right now.",
+        "ru": "Мы опоздаем на паром, если прямо сейчас не пойдём немного быстрее.",
+        "highlight": "will miss / unless we walk",
+        "highlightRu": "will miss / unless we walk",
+        "note": "unless = if not",
+        "noteRu": "unless = если не"
+      },
+      {
+        "en": "I will call you as soon as I land in Frankfurt and pick up my bag.",
+        "ru": "Я позвоню тебе, как только приземлюсь во Франкфурте и заберу чемодан.",
+        "highlight": "as soon as I land",
+        "highlightRu": "as soon as I land",
+        "note": "as soon as + Present",
+        "noteRu": "as soon as + Present"
+      },
+      {
+        "en": "If he doesn't check the address carefully, he won't find the entrance.",
+        "ru": "Если он внимательно не проверит адрес, он не найдёт вход.",
+        "highlight": "doesn't check / won't find",
+        "highlightRu": "doesn't check / won't find",
+        "note": "negative condition",
+        "noteRu": "отрицательное условие"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-first-conditional-1",
+        "prompt": "If it ___ tomorrow afternoon, we will move the picnic indoors.",
+        "promptRu": "Если завтра днём пойдёт дождь, мы перенесём пикник в помещение.",
+        "options": [
+          "will rain",
+          "rains",
+          "rained"
+        ],
+        "correctIndex": 1,
+        "explanation": "After 'if', use Present Simple ('rains').",
+        "explanationRu": "После if нужен Present Simple (rains)."
+      },
+      {
+        "id": "a2-first-conditional-2",
+        "prompt": "You ___ better on the test if you get a full night's sleep.",
+        "promptRu": "Ты лучше справишься с тестом, если хорошо выспишься.",
+        "options": [
+          "do",
+          "will do",
+          "did"
+        ],
+        "correctIndex": 1,
+        "explanation": "Result clause uses 'will + V1'.",
+        "explanationRu": "Основная часть с результатом — will + V1."
+      },
+      {
+        "id": "a2-first-conditional-3",
+        "prompt": "If she ___ her flight, she will have to wait four hours for the next one.",
+        "promptRu": "Если она опоздает на рейс, ей придётся ждать следующего четыре часа.",
+        "options": [
+          "misses",
+          "will miss",
+          "missed"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present Simple after 'if' for 3rd person singular.",
+        "explanationRu": "Present Simple после if для 3-го лица."
+      },
+      {
+        "id": "a2-first-conditional-4",
+        "prompt": "We won't start the presentation until everyone ___ the conference room.",
+        "promptRu": "Мы не начнём презентацию, пока все не войдут в конференц-зал.",
+        "options": [
+          "will enter",
+          "enters",
+          "entered"
+        ],
+        "correctIndex": 1,
+        "explanation": "Time clause after 'until' uses Present Simple.",
+        "explanationRu": "После until используется Present Simple."
+      },
+      {
+        "id": "a2-first-conditional-5",
+        "prompt": "If you ___ me the file tonight, I will finish editing it before noon.",
+        "promptRu": "Если пришлёшь мне файл сегодня вечером, я закончу правки до полудня.",
+        "options": [
+          "send",
+          "will send",
+          "sent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Condition clause takes Present Simple.",
+        "explanationRu": "В условии ставится Present Simple."
+      },
+      {
+        "id": "a2-first-conditional-6",
+        "prompt": "What will you do if the store ___ out of your size?",
+        "promptRu": "Что будешь делать, если в магазине закончится твой размер?",
+        "options": [
+          "is",
+          "will be",
+          "was"
+        ],
+        "correctIndex": 0,
+        "explanation": "After 'if', use Present Simple 'is'.",
+        "explanationRu": "После if используется Present Simple."
+      },
+      {
+        "id": "a2-first-conditional-7",
+        "prompt": "As soon as he ___ home, he will start cooking dinner.",
+        "promptRu": "Как только он придёт домой, он начнёт готовить ужин.",
+        "options": [
+          "will get",
+          "gets",
+          "got"
+        ],
+        "correctIndex": 1,
+        "explanation": "Use Present Simple after 'as soon as'.",
+        "explanationRu": "После as soon as нужен Present Simple."
+      },
+      {
+        "id": "a2-first-conditional-8",
+        "prompt": "If they ___ leave soon, they will miss the last metro train.",
+        "promptRu": "Если они не выйдут скоро, они опоздают на последний поезд метро.",
+        "options": [
+          "don't",
+          "won't",
+          "didn't"
+        ],
+        "correctIndex": 0,
+        "explanation": "Negative condition uses 'don't + V1'.",
+        "explanationRu": "Отрицание в условии — don't + V1."
+      },
+      {
+        "id": "a2-first-conditional-9",
+        "prompt": "I ___ you know immediately if anything changes in the schedule.",
+        "promptRu": "Я сразу дам тебе знать, если что-то изменится в расписании.",
+        "options": [
+          "let",
+          "will let",
+          "letting"
+        ],
+        "correctIndex": 1,
+        "explanation": "Result clause uses 'will let'.",
+        "explanationRu": "Результат — will let."
+      },
+      {
+        "id": "a2-first-conditional-10",
+        "prompt": "Unless you ___ the confirmation button, the booking won't be saved.",
+        "promptRu": "Если не нажмёшь кнопку подтверждения, бронь не сохранится.",
+        "options": [
+          "press",
+          "will press",
+          "pressed"
+        ],
+        "correctIndex": 0,
+        "explanation": "Use Present Simple after 'unless'.",
+        "explanationRu": "После unless — Present Simple."
+      }
+    ]
+  },
+  {
+    "id": "a2-verb-patterns",
+    "level": "A2",
+    "title": "Verb patterns: to + V1 vs V-ing",
+    "titleRu": "Модели глаголов: to + V1 или V-ing",
+    "formula": "want/decide/plan + to V1 · enjoy/avoid/mind + V-ing",
+    "formulaRu": "want/decide/plan + to V1 · enjoy/avoid/mind + V-ing (после предлогов всегда V-ing)",
+    "summary": "When two verbs appear together in English, the first verb controls the form of the second. Verbs of planning, wanting, and promising take the infinitive with 'to' (decide to go, hope to see). Verbs of liking, disliking, finishing, and avoiding take the -ing form (enjoy reading, avoid driving). Also, after ANY preposition (in, on, at, for, about, without), always use the -ing form.",
+    "summaryRu": "Когда в английском два глагола идут подряд, первый диктует форму второго. Глаголы желания, планов и обещаний требуют инфинитив с 'to' (decide to go, hope to see). Глаголы удовольствия, избегания и завершения требуют форму с -ing (enjoy reading, avoid driving). Кроме того, после ЛЮБОГО предлога (in, on, at, for, about, without) всегда ставится -ing.",
+    "notes": [
+      {
+        "en": "Key to + V1 verbs: want, need, decide, hope, plan, promise, learn, agree.",
+        "ru": "Основные глаголы с to + V1: want, need, decide, hope, plan, promise, learn, agree."
+      },
+      {
+        "en": "Key V-ing verbs: enjoy, finish, mind, avoid, suggest, keep, give up.",
+        "ru": "Основные глаголы с V-ing: enjoy, finish, mind, avoid, suggest, keep, give up."
+      },
+      {
+        "en": "Preposition rule: 'interested in learning', 'good at cooking', 'thank you for helping'.",
+        "ru": "Правило предлогов: 'interested in learning', 'good at cooking', 'thank you for helping'."
+      }
+    ],
+    "examples": [
+      {
+        "en": "They decided to postpone the outdoor concert because of the strong wind.",
+        "ru": "Они решили перенести концерт под открытым небом из-за сильного ветра.",
+        "highlight": "decided to postpone",
+        "highlightRu": "decided to postpone",
+        "note": "decide + to V1",
+        "noteRu": "decide + to V1"
+      },
+      {
+        "en": "I really enjoy working from a quiet cafe on Friday mornings.",
+        "ru": "Мне правда нравится работать из тихого кафе по пятницам утром.",
+        "highlight": "enjoy working",
+        "highlightRu": "enjoy working",
+        "note": "enjoy + V-ing",
+        "noteRu": "enjoy + V-ing"
+      },
+      {
+        "en": "Thank you for sending the slides so quickly before our meeting.",
+        "ru": "Спасибо, что так быстро отправил слайды перед нашей встречей.",
+        "highlight": "for sending",
+        "highlightRu": "for sending",
+        "note": "preposition + V-ing",
+        "noteRu": "предлог + V-ing"
+      },
+      {
+        "en": "She promised to call us as soon as she arrived at the hotel.",
+        "ru": "Она обещала позвонить нам, как только доберётся до отеля.",
+        "highlight": "promised to call",
+        "highlightRu": "promised to call",
+        "note": "promise + to V1",
+        "noteRu": "promise + to V1"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-verb-patterns-1",
+        "prompt": "Do you mind ___ the window? It's getting a bit warm in here.",
+        "promptRu": "Ты не против открыть окно? Здесь становится немного жарко.",
+        "options": [
+          "open",
+          "to open",
+          "opening"
+        ],
+        "correctIndex": 2,
+        "explanation": "The verb 'mind' is always followed by V-ing.",
+        "explanationRu": "После глагола mind всегда идёт V-ing."
+      },
+      {
+        "id": "a2-verb-patterns-2",
+        "prompt": "We plan ___ a small car and drive along the coast next summer.",
+        "promptRu": "Мы планируем арендовать небольшую машину и проехать вдоль побережья следующим летом.",
+        "options": [
+          "renting",
+          "to rent",
+          "rent"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Plan' takes the infinitive with 'to'.",
+        "explanationRu": "Глагол plan требует to + V1."
+      },
+      {
+        "id": "a2-verb-patterns-3",
+        "prompt": "He is thinking about ___ a new language course in September.",
+        "promptRu": "Он подумывает о том, чтобы записаться на новые языковые курсы в сентябре.",
+        "options": [
+          "start",
+          "to start",
+          "starting"
+        ],
+        "correctIndex": 2,
+        "explanation": "After preposition 'about', use V-ing.",
+        "explanationRu": "После предлога about всегда ставится V-ing."
+      },
+      {
+        "id": "a2-verb-patterns-4",
+        "prompt": "She finally finished ___ all the emails from her vacation.",
+        "promptRu": "Она наконец закончила разбирать все письма, накопившиеся за отпуск.",
+        "options": [
+          "to answer",
+          "answering",
+          "answer"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Finish' is always followed by V-ing.",
+        "explanationRu": "После finish всегда используется V-ing."
+      },
+      {
+        "id": "a2-verb-patterns-5",
+        "prompt": "I hope ___ you again before you move to another country.",
+        "promptRu": "Надеюсь ещё раз увидеть тебя до того, как ты переедешь в другую страну.",
+        "options": [
+          "seeing",
+          "to see",
+          "see"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Hope' takes 'to + V1'.",
+        "explanationRu": "После hope идёт to + V1."
+      },
+      {
+        "id": "a2-verb-patterns-6",
+        "prompt": "They avoid ___ on the highway during peak evening hours.",
+        "promptRu": "Они стараются избегать поездок по шоссе в вечерний час пик.",
+        "options": [
+          "to drive",
+          "driving",
+          "drive"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Avoid' is always followed by V-ing.",
+        "explanationRu": "После avoid используется V-ing."
+      },
+      {
+        "id": "a2-verb-patterns-7",
+        "prompt": "Don't forget ___ your laptop charger before you leave for the airport.",
+        "promptRu": "Не забудь взять зарядку для ноутбука перед выездом в аэропорт.",
+        "options": [
+          "to pack",
+          "packing",
+          "pack"
+        ],
+        "correctIndex": 0,
+        "explanation": "For a future reminder, use 'forget to + V1'.",
+        "explanationRu": "Для напоминания о действии — forget to + V1."
+      },
+      {
+        "id": "a2-verb-patterns-8",
+        "prompt": "She is very good at ___ complex ideas in simple words.",
+        "promptRu": "Она отлично умеет объяснять сложные идеи простыми словами.",
+        "options": [
+          "explain",
+          "to explain",
+          "explaining"
+        ],
+        "correctIndex": 2,
+        "explanation": "After preposition 'at', use V-ing.",
+        "explanationRu": "После предлога at ставится V-ing."
+      },
+      {
+        "id": "a2-verb-patterns-9",
+        "prompt": "My parents agreed ___ us with moving the furniture this Saturday.",
+        "promptRu": "Родители согласились помочь нам перенести мебель в эту субботу.",
+        "options": [
+          "helping",
+          "to help",
+          "help"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Agree' takes 'to + V1'.",
+        "explanationRu": "После agree идёт to + V1."
+      },
+      {
+        "id": "a2-verb-patterns-10",
+        "prompt": "He keeps ___ the same small spelling mistake in his reports.",
+        "promptRu": "Он продолжает делать одну и ту же мелкую орфографическую ошибку в отчётах.",
+        "options": [
+          "making",
+          "to make",
+          "make"
+        ],
+        "correctIndex": 0,
+        "explanation": "'Keep' (meaning continue) takes V-ing.",
+        "explanationRu": "После keep (продолжать) используется V-ing."
+      }
+    ]
+  },
+  {
+    "id": "a2-too-enough",
+    "level": "A2",
+    "title": "too / enough",
+    "titleRu": "Слова too и enough",
+    "formula": "too + adj · adj + enough · enough + noun",
+    "formulaRu": "too + прилагательное (слишком) · прилагательное + enough · enough + существительное",
+    "summary": "Use 'too' to show something is more than you want or need (always negative/problematic meaning). Use 'enough' to show the right, sufficient amount. Watch the word order carefully: 'enough' goes AFTER an adjective or adverb (warm enough, fast enough), but BEFORE a noun (enough time, enough money).",
+    "summaryRu": "Используй 'too', чтобы сказать, что чего-то слишком много (больше, чем нужно — всегда с оттенком проблемы). Используй 'enough', чтобы сказать, что чего-то достаточно. Внимательно следи за порядком слов: 'enough' ставится ПОСЛЕ прилагательного или наречия (warm enough, fast enough), но ПЕРЕД существительным (enough time, enough money).",
+    "notes": [
+      {
+        "en": "'too + adj' is different from 'very + adj': 'very big' is neutral, 'too big' means it won't fit.",
+        "ru": "'too' отличается от 'very': 'very big' — просто очень большой, 'too big' — слишком большой (проблема)."
+      },
+      {
+        "en": "Common structure: 'too + adj + to V1' (too tired to cook).",
+        "ru": "Частая связка: 'too + adj + to V1' (слишком устал, чтобы готовить)."
+      }
+    ],
+    "examples": [
+      {
+        "en": "This coffee is too hot to drink right now, so let's wait a few minutes.",
+        "ru": "Этот кофе сейчас слишком горячий, чтобы его пить, давай подождём пару минут.",
+        "highlight": "too hot to drink",
+        "highlightRu": "too hot to drink",
+        "note": "too + adj",
+        "noteRu": "too + прилагательное"
+      },
+      {
+        "en": "Do we have enough chairs for everyone coming to the workshop?",
+        "ru": "У нас достаточно стульев для всех, кто придёт на воркшоп?",
+        "highlight": "enough chairs",
+        "highlightRu": "enough chairs",
+        "note": "enough + noun",
+        "noteRu": "enough + существительное"
+      },
+      {
+        "en": "The room wasn't bright enough for taking clear product photos.",
+        "ru": "В комнате было недостаточно светло для чётких фотографий товара.",
+        "highlight": "bright enough",
+        "highlightRu": "bright enough",
+        "note": "adj + enough",
+        "noteRu": "прилагательное + enough"
+      },
+      {
+        "en": "She spoke slowly enough that every beginner in the class understood her.",
+        "ru": "Она говорила достаточно медленно, чтобы каждый новичок в классе её понял.",
+        "highlight": "slowly enough",
+        "highlightRu": "slowly enough",
+        "note": "adv + enough",
+        "noteRu": "наречие + enough"
+      }
+    ],
+    "practice": [
+      {
+        "id": "a2-too-enough-1",
+        "prompt": "I'm ___ tired to drive home safely, so I'll take a taxi instead.",
+        "promptRu": "Я слишком устал, чтобы безопасно вести машину, поэтому поеду на такси.",
+        "options": [
+          "too",
+          "enough",
+          "very much"
+        ],
+        "correctIndex": 0,
+        "explanation": "Negative consequence ('to drive') → 'too + adj'.",
+        "explanationRu": "Слишком для действия → too + adj."
+      },
+      {
+        "id": "a2-too-enough-2",
+        "prompt": "Is your suitcase ___ to fit inside the overhead cabin?",
+        "promptRu": "Твой чемодан достаточно маленький, чтобы поместиться на верхнюю полку?",
+        "options": [
+          "enough small",
+          "small enough",
+          "too small"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Enough' goes after the adjective.",
+        "explanationRu": "enough ставится после прилагательного."
+      },
+      {
+        "id": "a2-too-enough-3",
+        "prompt": "We didn't have ___ to stop for lunch between the two meetings.",
+        "promptRu": "У нас не было достаточно времени, чтобы зайти на обед между встречами.",
+        "options": [
+          "time enough",
+          "enough time",
+          "too time"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Enough' goes before the noun 'time'.",
+        "explanationRu": "enough ставится перед существительным."
+      },
+      {
+        "id": "a2-too-enough-4",
+        "prompt": "The music in this bar is ___ loud; I can barely hear what you're saying.",
+        "promptRu": "Музыка в этом баре слишком громкая; я едва слышу, что ты говоришь.",
+        "options": [
+          "enough",
+          "too",
+          "many"
+        ],
+        "correctIndex": 1,
+        "explanation": "More than wanted → 'too loud'.",
+        "explanationRu": "Больше, чем комфортно → too loud."
+      },
+      {
+        "id": "a2-too-enough-5",
+        "prompt": "He isn't ___ to reach the top shelf without a small step ladder.",
+        "promptRu": "Он недостаточно высокий, чтобы дотянуться до верхней полки без стремянки.",
+        "options": [
+          "tall enough",
+          "enough tall",
+          "too tall"
+        ],
+        "correctIndex": 0,
+        "explanation": "Adjective + enough.",
+        "explanationRu": "Прилагательное + enough."
+      },
+      {
+        "id": "a2-too-enough-6",
+        "prompt": "There aren't ___ in this apartment for a family of four.",
+        "promptRu": "В этой квартире недостаточно комнат для семьи из четырёх человек.",
+        "options": [
+          "rooms enough",
+          "enough rooms",
+          "too rooms"
+        ],
+        "correctIndex": 1,
+        "explanation": "enough + plural noun.",
+        "explanationRu": "enough + существительное."
+      },
+      {
+        "id": "a2-too-enough-7",
+        "prompt": "These shoes are ___ tight, so they hurt my feet after ten minutes.",
+        "promptRu": "Эти туфли слишком тесные, поэтому через десять минут начинают болеть ноги.",
+        "options": [
+          "too",
+          "enough",
+          "very enough"
+        ],
+        "correctIndex": 0,
+        "explanation": "Problem/excess → 'too'.",
+        "explanationRu": "Избыток/проблема → too."
+      },
+      {
+        "id": "a2-too-enough-8",
+        "prompt": "She didn't feel ___ to attend the afternoon conference session.",
+        "promptRu": "Она чувствовала себя недостаточно хорошо, чтобы пойти на дневную сессию конференции.",
+        "options": [
+          "enough well",
+          "well enough",
+          "too well"
+        ],
+        "correctIndex": 1,
+        "explanation": "adj/adv + enough.",
+        "explanationRu": "well enough."
+      },
+      {
+        "id": "a2-too-enough-9",
+        "prompt": "I think we have ___ to bake two cakes for the party.",
+        "promptRu": "Думаю, у нас достаточно сахара, чтобы испечь два торта к вечеринке.",
+        "options": [
+          "sugar enough",
+          "enough sugar",
+          "too sugar"
+        ],
+        "correctIndex": 1,
+        "explanation": "enough + uncountable noun.",
+        "explanationRu": "enough + существительное."
+      },
+      {
+        "id": "a2-too-enough-10",
+        "prompt": "The test was ___ for most students to finish in thirty minutes.",
+        "promptRu": "Тест был слишком сложным, чтобы большинство студентов успели за полчаса.",
+        "options": [
+          "too difficult",
+          "difficult enough",
+          "enough difficult"
+        ],
+        "correctIndex": 0,
+        "explanation": "too + adj + for someone + to V1.",
+        "explanationRu": "too + adj."
+      }
+    ]
+  }
+]
