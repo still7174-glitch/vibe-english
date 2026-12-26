@@ -1,364 +1,585 @@
 [
   {
-    "id": "a1-to-be",
+    "id": "a1-be",
     "level": "A1",
     "title": "am / is / are (to be)",
-    "titleRu": "Формы глагола to be в настоящем времени",
+    "titleRu": "Формы глагола to be",
     "formula": "I am · he/she/it is · we/you/they are",
-    "summary": "Used for identity, states, professions, ages, and locations.",
-    "summaryRu": "Используется для состояния, профессии, возраста, характеристик и места.",
+    "formulaRu": "I am · he/she/it is · we/you/they are (отрицание: + not, вопрос: глагол перед подлежащим)",
+    "summary": "Use am, is, and are to describe identity, states, roles, age, and location.",
+    "summaryRu": "Используй am, is, are для описания состояния, профессии, возраста, принадлежности и места.",
     "notes": [
-      "В отрицании добавляется not: am not, is not (isn't), are not (aren't).",
-      "В вопросе глагол выходит перед подлежащим: Are you ready?",
-      "В разговорной речи часто используются краткие формы: I'm, she's, we're, they're."
+      {
+        "en": "Do not add do/does in questions or negatives with to be.",
+        "ru": "В вопросах и отрицаниях с to be не используются do/does."
+      },
+      {
+        "en": "Contractions are standard in speech: I'm, he's, isn't, aren't.",
+        "ru": "В речи обычно используются сокращения: I'm, he's, isn't, aren't."
+      }
     ],
     "examples": [
       {
-        "en": "I am a designer.",
-        "ru": "Я дизайнер.",
+        "en": "I am ready for the call.",
+        "ru": "Я готов к созвону.",
         "highlight": "I am",
-        "note": "профессия"
+        "highlightRu": "I am",
+        "note": "affirmative",
+        "noteRu": "утверждение"
       },
       {
-        "en": "She is at the station.",
-        "ru": "Она на вокзале.",
-        "highlight": "She is",
-        "note": "место"
+        "en": "She is not at the office today.",
+        "ru": "Её сегодня нет в офисе.",
+        "highlight": "is not",
+        "highlightRu": "is not",
+        "note": "negative",
+        "noteRu": "отрицание"
       },
       {
-        "en": "We are ready to start.",
-        "ru": "Мы готовы начать.",
+        "en": "Are they from Berlin?",
+        "ru": "Они из Берлина?",
+        "highlight": "Are they",
+        "highlightRu": "Are they",
+        "note": "yes/no question",
+        "noteRu": "общий вопрос"
+      },
+      {
+        "en": "We are a small team.",
+        "ru": "Мы небольшая команда.",
         "highlight": "We are",
-        "note": "состояние"
-      },
-      {
-        "en": "It is cold outside today.",
-        "ru": "Сегодня на улице холодно.",
-        "highlight": "It is",
-        "note": "погода"
-      },
-      {
-        "en": "They are not on the call.",
-        "ru": "Их нет на созвоне.",
-        "highlight": "are not",
-        "note": "отрицание"
-      },
-      {
-        "en": "Is your coffee still hot?",
-        "ru": "Твой кофе ещё горячий?",
-        "highlight": "Is your coffee",
-        "note": "вопрос"
-      },
-      {
-        "en": "My notes are in this folder.",
-        "ru": "Мои заметки в этой папке.",
-        "highlight": "are",
-        "note": "множественное число"
-      },
-      {
-        "en": "He is twenty-eight years old.",
-        "ru": "Ему двадцать восемь лет.",
-        "highlight": "He is",
-        "note": "возраст"
-      },
-      {
-        "en": "You are very welcome.",
-        "ru": "Пожалуйста / не за что.",
-        "highlight": "You are",
-        "note": "устойчивая фраза"
-      },
-      {
-        "en": "Am I on the right train?",
-        "ru": "Я в правильном поезде?",
-        "highlight": "Am I",
-        "note": "вопрос с I"
+        "highlightRu": "We are",
+        "note": "plural subject",
+        "noteRu": "множественное число"
       }
     ],
     "practice": [
       {
-        "id": "a1-to-be-p1",
-        "prompt": "___ they coming to the meeting?",
-        "promptRu": "Они идут на встречу?",
-        "options": [
-          "Are",
-          "Is",
-          "Am"
-        ],
-        "correctIndex": 0,
-        "explanation": "С they используется форма are."
+        "id": "a1-be-1",
+        "prompt": "___ you new here?",
+        "promptRu": "Вы здесь новенький?",
+        "options": ["Am", "Is", "Are"],
+        "correctIndex": 2,
+        "explanation": "With 'you', use 'are'.",
+        "explanationRu": "С местоимением you используется форма are."
       },
       {
-        "id": "a1-to-be-p2",
-        "prompt": "My brother ___ at home right now.",
-        "promptRu": "Мой брат сейчас дома.",
-        "options": [
-          "am",
-          "is",
-          "are"
-        ],
+        "id": "a1-be-2",
+        "prompt": "My coffee ___ cold.",
+        "promptRu": "Мой кофе остыл.",
+        "options": ["am", "is", "are"],
         "correctIndex": 1,
-        "explanation": "My brother = he, поэтому форма is."
+        "explanation": "'My coffee' is singular, so use 'is'.",
+        "explanationRu": "My coffee — единственное число, поэтому is."
       },
       {
-        "id": "a1-to-be-p3",
-        "prompt": "I ___ sure about that file.",
-        "promptRu": "Я не уверен насчёт этого файла.",
-        "options": [
-          "am not",
-          "isn't",
-          "aren't"
-        ],
+        "id": "a1-be-3",
+        "prompt": "I ___ tired after work.",
+        "promptRu": "Я устал после работы.",
+        "options": ["am", "is", "are"],
         "correctIndex": 0,
-        "explanation": "Для I в отрицании используется am not."
+        "explanation": "'I' always takes 'am'.",
+        "explanationRu": "С I всегда используется am."
+      },
+      {
+        "id": "a1-be-4",
+        "prompt": "These notes ___ very clear.",
+        "promptRu": "Эти заметки очень понятные.",
+        "options": ["am", "is", "are"],
+        "correctIndex": 2,
+        "explanation": "'These notes' is plural.",
+        "explanationRu": "These notes — множественное число, значит are."
+      },
+      {
+        "id": "a1-be-5",
+        "prompt": "He ___ at home right now.",
+        "promptRu": "Он сейчас не дома.",
+        "options": ["aren't", "isn't", "amn't"],
+        "correctIndex": 1,
+        "explanation": "Singular negative is 'isn't'.",
+        "explanationRu": "Отрицание в ед. числе — isn't."
+      },
+      {
+        "id": "a1-be-6",
+        "prompt": "___ the train on time?",
+        "promptRu": "Поезд по расписанию?",
+        "options": ["Is", "Are", "Do"],
+        "correctIndex": 0,
+        "explanation": "To be moves before singular 'the train'.",
+        "explanationRu": "Для вопроса с to be ставим Is перед подлежащим."
+      },
+      {
+        "id": "a1-be-7",
+        "prompt": "We ___ not late.",
+        "promptRu": "Мы не опаздываем.",
+        "options": ["am", "is", "are"],
+        "correctIndex": 2,
+        "explanation": "Plural 'we' takes 'are'.",
+        "explanationRu": "С we используется are."
+      },
+      {
+        "id": "a1-be-8",
+        "prompt": "It ___ a sunny morning.",
+        "promptRu": "Солнечное утро.",
+        "options": ["am", "is", "are"],
+        "correctIndex": 1,
+        "explanation": "'It' takes 'is'.",
+        "explanationRu": "С it используется is."
+      },
+      {
+        "id": "a1-be-9",
+        "prompt": "___ Tom and Anna ready?",
+        "promptRu": "Том и Анна готовы?",
+        "options": ["Is", "Are", "Does"],
+        "correctIndex": 1,
+        "explanation": "Two people = plural 'are'.",
+        "explanationRu": "Два человека — множественное число, нужен Are."
+      },
+      {
+        "id": "a1-be-10",
+        "prompt": "They ___ my classmates.",
+        "promptRu": "Они мои однокурсники.",
+        "options": ["am", "is", "are"],
+        "correctIndex": 2,
+        "explanation": "Plural 'they' takes 'are'.",
+        "explanationRu": "С they используется are."
       }
     ]
   },
   {
-    "id": "a1-present-simple-do-does",
+    "id": "a1-do-does",
     "level": "A1",
     "title": "do / does (Present Simple)",
     "titleRu": "Вопросы и отрицания в Present Simple",
-    "formula": "do + I/you/we/they · does + he/she/it (глагол без -s)",
-    "summary": "Used for habits, routines, general facts, and questions/negatives with action verbs.",
-    "summaryRu": "Используется для привычек, рутины, фактов, а также вопросов и отрицаний с глаголами действия.",
+    "formula": "do + I/you/we/they + V1 · does + he/she/it + V1",
+    "formulaRu": "do + I/you/we/they + V1 · does + he/she/it + V1 (без -s у глагола)",
+    "summary": "Use do and does to form questions and negatives for habits and facts.",
+    "summaryRu": "Используй do и does для вопросов и отрицаний о привычках и регулярных действиях.",
     "notes": [
-      "После does / doesn't у основного глагола пропадает окончание -s: She doesn't work here.",
-      "С глаголом to be (am/is/are) вспомогательные do/does не используются."
+      {
+        "en": "After does or doesn't, drop -s from the main verb.",
+        "ru": "После does и doesn't окончание -s у основного глагола пропадает."
+      },
+      {
+        "en": "Do not use do/does with am, is, or are.",
+        "ru": "Не используй do/does вместе с am, is, are."
+      }
     ],
     "examples": [
       {
-        "en": "Do you drink coffee in the morning?",
-        "ru": "Ты пьёшь кофе по утрам?",
+        "en": "Do you drink tea in the morning?",
+        "ru": "Ты пьёшь чай по утрам?",
         "highlight": "Do you drink",
-        "note": "вопрос с you"
+        "highlightRu": "Do you drink",
+        "note": "question with you",
+        "noteRu": "вопрос с you"
       },
       {
-        "en": "Does she live near the park?",
-        "ru": "Она живёт рядом с парком?",
-        "highlight": "Does she live",
-        "note": "вопрос с she"
+        "en": "Does she work remotely?",
+        "ru": "Она работает удалённо?",
+        "highlight": "Does she work",
+        "highlightRu": "Does she work",
+        "note": "no -s on work",
+        "noteRu": "без -s у глагола"
       },
       {
-        "en": "I do not eat meat.",
-        "ru": "Я не ем мясо.",
-        "highlight": "do not eat",
-        "note": "отрицание"
-      },
-      {
-        "en": "He doesn't drive to work.",
-        "ru": "Он не ездит на работу на машине.",
-        "highlight": "doesn't drive",
-        "note": "без -s у глагола"
-      },
-      {
-        "en": "Where do they buy groceries?",
-        "ru": "Где они покупают продукты?",
-        "highlight": "do they buy",
-        "note": "специальный вопрос"
-      },
-      {
-        "en": "What time does the store open?",
-        "ru": "Во сколько открывается магазин?",
-        "highlight": "does the store open",
-        "note": "вопрос к 3-му лицу"
-      },
-      {
-        "en": "We don't check email on Sundays.",
-        "ru": "Мы не проверяем почту по воскресеньям.",
+        "en": "I don't check email at night.",
+        "ru": "Я не проверяю почту ночью.",
         "highlight": "don't check",
-        "note": "рутина"
+        "highlightRu": "don't check",
+        "note": "negative",
+        "noteRu": "отрицание"
       },
       {
-        "en": "Do your parents speak English?",
-        "ru": "Твои родители говорят по-английски?",
-        "highlight": "Do your parents",
-        "note": "множественное число"
-      },
-      {
-        "en": "Why does he always arrive late?",
-        "ru": "Почему он всегда приходит поздно?",
-        "highlight": "does he",
-        "note": "наречие частоты"
+        "en": "He doesn't eat meat.",
+        "ru": "Он не ест мясо.",
+        "highlight": "doesn't eat",
+        "highlightRu": "doesn't eat",
+        "note": "3rd person singular",
+        "noteRu": "3-е лицо ед. числа"
       }
     ],
     "practice": [
       {
-        "id": "a1-do-does-p1",
-        "prompt": "___ your sister play tennis?",
-        "promptRu": "Твоя сестра играет в теннис?",
-        "options": [
-          "Do",
-          "Does",
-          "Is"
-        ],
-        "correctIndex": 1,
-        "explanation": "Your sister = she, поэтому нужен вспомогательный глагол does."
+        "id": "a1-do-1",
+        "prompt": "___ you speak Spanish?",
+        "promptRu": "Ты говоришь по-испански?",
+        "options": ["Do", "Does", "Are"],
+        "correctIndex": 0,
+        "explanation": "Use 'Do' with 'you' and a verb.",
+        "explanationRu": "С you и смысловым глаголом нужен Do."
       },
       {
-        "id": "a1-do-does-p2",
-        "prompt": "They ___ know the password.",
-        "promptRu": "Они не знают пароль.",
-        "options": [
-          "don't",
-          "doesn't",
-          "aren't"
-        ],
+        "id": "a1-do-2",
+        "prompt": "___ he live near here?",
+        "promptRu": "Он живёт неподалёку?",
+        "options": ["Do", "Does", "Is"],
+        "correctIndex": 1,
+        "explanation": "Use 'Does' with 'he'.",
+        "explanationRu": "С he используется Does."
+      },
+      {
+        "id": "a1-do-3",
+        "prompt": "We ___ know the password.",
+        "promptRu": "Мы не знаем пароль.",
+        "options": ["don't", "doesn't", "aren't"],
         "correctIndex": 0,
-        "explanation": "С глаголом действия know и they используется don't."
+        "explanation": "Plural 'we' takes 'don't'.",
+        "explanationRu": "С we используется don't."
+      },
+      {
+        "id": "a1-do-4",
+        "prompt": "She ___ like loud music.",
+        "promptRu": "Ей не нравится громкая музыка.",
+        "options": ["don't", "doesn't", "isn't"],
+        "correctIndex": 1,
+        "explanation": "Singular 'she' takes 'doesn't'.",
+        "explanationRu": "С she используется doesn't."
+      },
+      {
+        "id": "a1-do-5",
+        "prompt": "Does Mark ___ coffee?",
+        "promptRu": "Марк пьёт кофе?",
+        "options": ["drinks", "drink", "drinking"],
+        "correctIndex": 1,
+        "explanation": "After 'does', keep base form 'drink'.",
+        "explanationRu": "После does глагол стоит в начальной форме drink."
+      },
+      {
+        "id": "a1-do-6",
+        "prompt": "___ they take the bus?",
+        "promptRu": "Они ездят на автобусе?",
+        "options": ["Do", "Does", "Are"],
+        "correctIndex": 0,
+        "explanation": "Plural 'they' uses 'Do'.",
+        "explanationRu": "С they используется Do."
+      },
+      {
+        "id": "a1-do-7",
+        "prompt": "I ___ watch TV on weekdays.",
+        "promptRu": "Я не смотрю ТВ по будням.",
+        "options": ["don't", "doesn't", "am not"],
+        "correctIndex": 0,
+        "explanation": "With 'I' and a verb, use 'don't'.",
+        "explanationRu": "С I и глаголом используется don't."
+      },
+      {
+        "id": "a1-do-8",
+        "prompt": "___ this app work offline?",
+        "promptRu": "Это приложение работает офлайн?",
+        "options": ["Do", "Does", "Is"],
+        "correctIndex": 1,
+        "explanation": "'This app' is singular, so 'Does'.",
+        "explanationRu": "This app — единственное число, нужен Does."
+      },
+      {
+        "id": "a1-do-9",
+        "prompt": "My parents ___ travel in winter.",
+        "promptRu": "Мои родители не путешествуют зимой.",
+        "options": ["don't", "doesn't", "aren't"],
+        "correctIndex": 0,
+        "explanation": "Plural 'my parents' takes 'don't'.",
+        "explanationRu": "My parents — множественное число, значит don't."
+      },
+      {
+        "id": "a1-do-10",
+        "prompt": "Where ___ you buy groceries?",
+        "promptRu": "Где ты покупаешь продукты?",
+        "options": ["do", "does", "are"],
+        "correctIndex": 0,
+        "explanation": "Wh-question + do + you + verb.",
+        "explanationRu": "После вопросительного слова с you идёт do."
       }
     ]
   },
   {
-    "id": "a1-articles-a-an-the",
+    "id": "a1-articles",
     "level": "A1",
     "title": "a / an / the (Articles)",
-    "titleRu": "Неопределённый и определённый артикли",
-    "formula": "a + согласный звук · an + гласный звук · the + конкретный предмет",
-    "summary": "Helps signal whether a noun is mentioned for the first time, is general, or is already known.",
-    "summaryRu": "Показывает, упоминается ли предмет впервые, в общем смысле или уже известен обоим собеседникам.",
+    "titleRu": "Артикли a, an и the",
+    "formula": "a + consonant sound · an + vowel sound · the + specific/shared",
+    "formulaRu": "a + согласный звук · an + гласный звук · the + конкретный/известный объект",
+    "summary": "Choose a/an for one non-specific countable noun and the for something already clear in context.",
+    "summaryRu": "Выбирай a/an для одного неизвестного исчисляемого предмета и the — для конкретного из контекста.",
     "notes": [
-      "Ориентируемся на звук, а не на букву: an hour, a university.",
-      "Перед неисчисляемыми и множественным числом в общем смысле артикль часто опускается."
+      {
+        "en": "Sound matters, not spelling (e.g., an hour, a university).",
+        "ru": "Важен звук, а не буква (например, an hour, a university)."
+      },
+      {
+        "en": "Do not use a/an before plural or uncountable nouns.",
+        "ru": "Не ставь a/an перед множественным числом и неисчисляемыми."
+      }
     ],
     "examples": [
       {
-        "en": "I need an umbrella.",
-        "ru": "Мне нужен зонт.",
+        "en": "I bought a notebook.",
+        "ru": "Я купил блокнот.",
+        "highlight": "a notebook",
+        "highlightRu": "a notebook",
+        "note": "first mention",
+        "noteRu": "первое упоминание"
+      },
+      {
+        "en": "She has an umbrella.",
+        "ru": "У неё есть зонт.",
         "highlight": "an umbrella",
-        "note": "гласный звук"
+        "highlightRu": "an umbrella",
+        "note": "vowel sound",
+        "noteRu": "гласный звук"
       },
       {
-        "en": "She bought a new laptop.",
-        "ru": "Она купила новый ноутбук.",
-        "highlight": "a new laptop",
-        "note": "впервые в речи"
+        "en": "The notebook is on my desk.",
+        "ru": "Тот блокнот лежит на столе.",
+        "highlight": "The notebook",
+        "highlightRu": "The notebook",
+        "note": "specific item",
+        "noteRu": "конкретный предмет"
       },
       {
-        "en": "The laptop is on my desk.",
-        "ru": "Ноутбук лежит на моём столе.",
-        "highlight": "The laptop",
-        "note": "уже известный предмет"
-      },
-      {
-        "en": "Can you close the window?",
-        "ru": "Можешь закрыть окно?",
-        "highlight": "the window",
-        "note": "конкретное окно в комнате"
-      },
-      {
-        "en": "He is an architect.",
-        "ru": "Он архитектор.",
-        "highlight": "an architect",
-        "note": "профессия в ед. числе"
-      },
-      {
-        "en": "We have a meeting at ten.",
-        "ru": "У нас встреча в десять.",
-        "highlight": "a meeting",
-        "note": "одно из событий"
-      },
-      {
-        "en": "The sun is bright today.",
-        "ru": "Сегодня яркое солнце.",
-        "highlight": "The sun",
-        "note": "единственный в своём роде"
-      },
-      {
-        "en": "I will be back in an hour.",
-        "ru": "Я вернусь через час.",
-        "highlight": "an hour",
-        "note": "h не произносится"
+        "en": "Please close the door.",
+        "ru": "Закрой, пожалуйста, дверь.",
+        "highlight": "the door",
+        "highlightRu": "the door",
+        "note": "shared context",
+        "noteRu": "понятно из контекста"
       }
     ],
     "practice": [
       {
-        "id": "a1-articles-p1",
-        "prompt": "She wants ___ apple and ___ cup of tea.",
-        "promptRu": "Она хочет яблоко и чашку чая.",
-        "options": [
-          "an / a",
-          "a / an",
-          "the / an"
-        ],
+        "id": "a1-art-1",
+        "prompt": "I need ___ apple.",
+        "promptRu": "Мне нужно яблоко.",
+        "options": ["a", "an", "the"],
+        "correctIndex": 1,
+        "explanation": "'Apple' starts with a vowel sound -> 'an'.",
+        "explanationRu": "Apple начинается с гласного звука, поэтому an."
+      },
+      {
+        "id": "a1-art-2",
+        "prompt": "He is ___ engineer.",
+        "promptRu": "Он инженер.",
+        "options": ["a", "an", "the"],
+        "correctIndex": 1,
+        "explanation": "Professions in singular take 'a/an'; 'engineer' -> 'an'.",
+        "explanationRu": "Профессии в ед. числе идут с a/an; перед гласным — an."
+      },
+      {
+        "id": "a1-art-3",
+        "prompt": "Can you pass me ___ salt?",
+        "promptRu": "Передай, пожалуйста, соль.",
+        "options": ["a", "an", "the"],
+        "correctIndex": 2,
+        "explanation": "Specific salt on the table -> 'the'.",
+        "explanationRu": "Конкретная соль на столе — нужен определённый артикль the."
+      },
+      {
+        "id": "a1-art-4",
+        "prompt": "We saw ___ movie last night.",
+        "promptRu": "Вчера вечером мы посмотрели фильм.",
+        "options": ["a", "an", "the"],
         "correctIndex": 0,
-        "explanation": "Apple начинается с гласного звука (an), cup — с согласного (a)."
+        "explanation": "First mention of one countable noun -> 'a'.",
+        "explanationRu": "Первое упоминание одного фильма — a."
+      },
+      {
+        "id": "a1-art-5",
+        "prompt": "I'll be back in ___ hour.",
+        "promptRu": "Я вернусь через час.",
+        "options": ["a", "an", "the"],
+        "correctIndex": 1,
+        "explanation": "'Hour' has a silent h -> vowel sound 'an'.",
+        "explanationRu": "В hour буква h не читается, звук гласный — an."
+      },
+      {
+        "id": "a1-art-6",
+        "prompt": "___ sun is bright today.",
+        "promptRu": "Сегодня солнце яркое.",
+        "options": ["A", "An", "The"],
+        "correctIndex": 2,
+        "explanation": "Unique object in our context -> 'The'.",
+        "explanationRu": "Уникальный объект — The sun."
+      },
+      {
+        "id": "a1-art-7",
+        "prompt": "She studies at ___ university.",
+        "promptRu": "Она учится в университете.",
+        "options": ["a", "an", "the"],
+        "correctIndex": 0,
+        "explanation": "'University' starts with /j/ sound -> 'a'.",
+        "explanationRu": "University начинается со звука /j/, поэтому a."
+      },
+      {
+        "id": "a1-art-8",
+        "prompt": "Where is ___ key?",
+        "promptRu": "Где ключ?",
+        "options": ["a", "an", "the"],
+        "correctIndex": 2,
+        "explanation": "Asking about a specific key -> 'the'.",
+        "explanationRu": "Речь о конкретном ключе — the."
+      },
+      {
+        "id": "a1-art-9",
+        "prompt": "This is ___ good idea.",
+        "promptRu": "Это хорошая идея.",
+        "options": ["a", "an", "the"],
+        "correctIndex": 0,
+        "explanation": "'Good' starts with a consonant sound -> 'a'.",
+        "explanationRu": "Good начинается с согласного — a."
+      },
+      {
+        "id": "a1-art-10",
+        "prompt": "I ordered ___ orange juice.",
+        "promptRu": "Я заказал апельсиновый сок.",
+        "options": ["a", "an", "the"],
+        "correctIndex": 1,
+        "explanation": "'Orange' starts with a vowel sound -> 'an'.",
+        "explanationRu": "Перед orange в значении порции/стакана — an."
       }
     ]
   },
   {
-    "id": "a1-there-is-there-are",
+    "id": "a1-there-is-are",
     "level": "A1",
     "title": "there is / there are",
-    "titleRu": "Конструкция наличия предмета в месте",
-    "formula": "There is + ед. число / неисчисляемое · There are + мн. число",
-    "summary": "Introduces the existence or location of something in a space.",
-    "summaryRu": "Сообщает о наличии или расположении чего-либо в каком-то месте.",
+    "titleRu": "Конструкция there is / there are",
+    "formula": "there is + singular/uncountable · there are + plural",
+    "formulaRu": "there is + ед. число / неисчисляемое · there are + мн. число",
+    "summary": "Introduce the existence or location of something in a space.",
+    "summaryRu": "Используй there is / there are, чтобы сказать, что что-то есть или находится в определённом месте.",
     "notes": [
-      "В отрицании: there isn't / there aren't (или there is no / there are no).",
-      "В вопросе порядок слов меняется: Is there...? / Are there...?"
+      {
+        "en": "Negatives: there isn't / there aren't (or there is no / there are no).",
+        "ru": "Отрицание: there isn't / there aren't (или there is no / there are no)."
+      },
+      {
+        "en": "Questions invert order: Is there...? / Are there...?",
+        "ru": "В вопросе порядок слов меняется: Is there...? / Are there...?"
+      }
     ],
     "examples": [
       {
         "en": "There is a cafe near my office.",
         "ru": "Рядом с моим офисом есть кафе.",
         "highlight": "There is",
-        "note": "единственное число"
+        "highlightRu": "There is",
+        "note": "singular",
+        "noteRu": "единственное число"
       },
       {
         "en": "There are three chairs in the room.",
         "ru": "В комнате три стула.",
         "highlight": "There are",
-        "note": "множественное число"
+        "highlightRu": "There are",
+        "note": "plural",
+        "noteRu": "множественное число"
       },
       {
-        "en": "There is some milk in the fridge.",
-        "ru": "В холодильнике есть немного молока.",
-        "highlight": "There is",
-        "note": "неисчисляемое"
-      },
-      {
-        "en": "There aren't any tickets left.",
-        "ru": "Билетов больше не осталось.",
-        "highlight": "There aren't",
-        "note": "отрицание"
-      },
-      {
-        "en": "Is there a pharmacy around here?",
-        "ru": "Здесь поблизости есть аптека?",
-        "highlight": "Is there",
-        "note": "вопрос"
+        "en": "There isn't any milk left.",
+        "ru": "Молока совсем не осталось.",
+        "highlight": "There isn't",
+        "highlightRu": "There isn't",
+        "note": "uncountable negative",
+        "noteRu": "отрицание с неисчисляемым"
       },
       {
         "en": "Are there good hotels nearby?",
-        "ru": "Рядом есть хорошие отели?",
+        "ru": "Поблизости есть хорошие отели?",
         "highlight": "Are there",
-        "note": "вопрос во мн. числе"
-      },
-      {
-        "en": "There is no Wi-Fi in the basement.",
-        "ru": "В подвале нет Wi-Fi.",
-        "highlight": "There is no",
-        "note": "отрицание с no"
-      },
-      {
-        "en": "There are many tasks on my list.",
-        "ru": "В моём списке много задач.",
-        "highlight": "There are",
-        "note": "перечисление"
+        "highlightRu": "Are there",
+        "note": "plural question",
+        "noteRu": "вопрос во мн. числе"
       }
     ],
     "practice": [
       {
-        "id": "a1-there-p1",
+        "id": "a1-there-1",
         "prompt": "___ two messages in your inbox.",
-        "promptRu": "В твоём входящем ящике два сообщения.",
-        "options": [
-          "There is",
-          "There are",
-          "It is"
-        ],
+        "promptRu": "Во входящих два сообщения.",
+        "options": ["There is", "There are", "It is"],
         "correctIndex": 1,
-        "explanation": "Two messages — множественное число, поэтому There are."
+        "explanation": "'Two messages' is plural -> 'There are'.",
+        "explanationRu": "Two messages — множественное число, поэтому There are."
+      },
+      {
+        "id": "a1-there-2",
+        "prompt": "___ a pharmacy around here?",
+        "promptRu": "Здесь поблизости есть аптека?",
+        "options": ["Is there", "Are there", "There is"],
+        "correctIndex": 0,
+        "explanation": "Singular question -> 'Is there'.",
+        "explanationRu": "Вопрос для единственного числа — Is there."
+      },
+      {
+        "id": "a1-there-3",
+        "prompt": "___ some water in the bottle.",
+        "promptRu": "В бутылке есть немного воды.",
+        "options": ["There is", "There are", "They are"],
+        "correctIndex": 0,
+        "explanation": "'Water' is uncountable -> 'There is'.",
+        "explanationRu": "Water — неисчисляемое существительное, значит There is."
+      },
+      {
+        "id": "a1-there-4",
+        "prompt": "There ___ any tickets left.",
+        "promptRu": "Билетов больше не осталось.",
+        "options": ["isn't", "aren't", "is"],
+        "correctIndex": 1,
+        "explanation": "'Tickets' is plural -> 'aren't'.",
+        "explanationRu": "Tickets — множественное число, поэтому aren't."
+      },
+      {
+        "id": "a1-there-5",
+        "prompt": "___ no Wi-Fi in the basement.",
+        "promptRu": "В подвале нет Wi-Fi.",
+        "options": ["There is", "There are", "Are there"],
+        "correctIndex": 0,
+        "explanation": "'No Wi-Fi' uses 'There is'.",
+        "explanationRu": "С отрицанием no + ед. число/неисчисляемое — There is."
+      },
+      {
+        "id": "a1-there-6",
+        "prompt": "___ many tasks on my list.",
+        "promptRu": "В моём списке много задач.",
+        "options": ["There is", "There are", "It has"],
+        "correctIndex": 1,
+        "explanation": "'Many tasks' is plural -> 'There are'.",
+        "explanationRu": "Many tasks — множественное число, значит There are."
+      },
+      {
+        "id": "a1-there-7",
+        "prompt": "___ a parking spot outside?",
+        "promptRu": "Снаружи есть парковочное место?",
+        "options": ["Is there", "Are there", "There are"],
+        "correctIndex": 0,
+        "explanation": "Singular 'a parking spot' -> 'Is there'.",
+        "explanationRu": "A parking spot — единственное число, нужен Is there."
+      },
+      {
+        "id": "a1-there-8",
+        "prompt": "There ___ a bug in the header.",
+        "promptRu": "В шапке есть баг.",
+        "options": ["is", "are", "were"],
+        "correctIndex": 0,
+        "explanation": "Singular 'a bug' -> 'is'.",
+        "explanationRu": "A bug — единственное число, форма is."
+      },
+      {
+        "id": "a1-there-9",
+        "prompt": "___ three reasons to wait.",
+        "promptRu": "Есть три причины подождать.",
+        "options": ["There is", "There are", "There be"],
+        "correctIndex": 1,
+        "explanation": "Plural 'three reasons' -> 'There are'.",
+        "explanationRu": "Three reasons — множественное число, значит There are."
+      },
+      {
+        "id": "a1-there-10",
+        "prompt": "There ___ any sugar on the table.",
+        "promptRu": "На столе нет сахара.",
+        "options": ["isn't", "aren't", "don't"],
+        "correctIndex": 0,
+        "explanation": "'Sugar' is uncountable -> 'isn't'.",
+        "explanationRu": "Sugar — неисчисляемое, поэтому isn't."
       }
     ]
   }
