@@ -734,6 +734,29 @@ export default function App() {
     if (route === 'ex:marathon') {
       return <MarathonPage level={level} words={dedupeWords(activeData.words, level)} hideXp={hideXp} uiLang={uiLang} onCompleteSprint={handleSprintXp} />;
     }
+    if (route === 'ex:reading') {
+      return <ReadingPage level={level} completedReadings={activeData.completedReadings} hideXp={hideXp} uiLang={uiLang} onCompleteReading={handleCompleteReading} onQuickAddWord={handleAddWord} />;
+    }
+  
+    if (route === 'know:grammar' || route === 'ex:grammar' || route === 'grammar') {
+      return (
+        <GrammarPage
+          level={level}
+          uiLang={uiLang}
+          hideXp={hideXp}
+          completedGrammar={activeData.completedGrammar}
+          onCompleteGrammar={handleCompleteGrammar}
+          onResetGrammar={handleResetGrammar}
+        />
+      );
+    }
+  
+    if (route === 'ex:marathon') {
+      return <MarathonPage level={level} words={dedupeWords(activeData.words, level)} hideXp={hideXp} uiLang={uiLang} onCompleteSprint={handleSprintXp} />;
+    }
+    if (route.startsWith('know:')) {
+      return <KnowMorePage level={level} sectionKey={route.replace('know:', '')} defaultStyle={state.preferences.defaultStyle} uiLang={uiLang} onSaveToVocab={handleAddWord} />;
+    }
     if (route.startsWith('know:')) {
       return <KnowMorePage level={level} sectionKey={route.replace('know:', '')} defaultStyle={state.preferences.defaultStyle} uiLang={uiLang} onSaveToVocab={handleAddWord} />;
     }
