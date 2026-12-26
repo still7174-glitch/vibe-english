@@ -1,1 +1,600 @@
-[]
+
+{
+ "level ":  "C1 ",
+ "title ":  "Advanced ",
+ "description ":  "Продвинутая грамматика, тонкие оттенки смысла, академический стиль и естественность речи на уровне носителей. ",
+ "topics ": [
+  {
+   "id ":  "c1-inversion-negative-adverbials ",
+   "title ":  "Inversion with Negative Adverbials (Инверсия с отрицательными наречиями) ",
+   "rule ":  "В английском языке для придания речи особой эмоциональности, драматизма или официального/книжного оттенка мы можем вынести отрицательное или ограничительное выражение в самое нача ло предложения. Как только это происходит, порядок слов в главной части предложения меняется на вопросительный: вспомогательный или модальный глагол ставится перед подлежащим.\n\nС труктура: Отрицательное выражение + вспомогательный/модальный глагол + подлежащее + смысловой глагол.\n\nОсновные маркеры:\n1. Never / Rarely / Seldom / Little (Никогда / Редко / М ало). С глаголами know, realise, suspect слово little означает «вообще не».\n2. Not only ... but also ... (Не только ... но и ...).\n3. Hardly / Scarcely ... when ... и No sooner . .. than ... (Едва ... как ...). Здесь почти всегда используется Past Perfect.\n4. Under no circumstances / On no account / In no way (Ни при каких обстоятельствах / Ни в коем случа е).\n\nТонкий момент (C1): Сочетания с Only (Only then, Only later, Only by..., Only when...) требуют инверсии не сразу после себя, а в главной части предложения. Неправильно: 'Onl y when did he arrive we started.' Правильно: 'Only when he arrived did we start.' ",
+   "examples ": [
+    {
+     "en ":  "Little did I know that this decision would change my entire life. ",
+     "ru ":  "Я и понятия не имел, что это решение изменит всю мою жизнь. "
+    },
+    {
+     "en ":  "Not only did he miss the train, but he also lost his phone. ",
+     "ru ":  "Он не только опоздал на поезд, но и потерял телефон. "
+    },
+    {
+     "en ":  "No sooner had I arrived at the station than it started pouring with rain. ",
+     "ru ":  "Едва я приехал на станцию, как хлынул проливной дождь. "
+    },
+    {
+     "en ":  "Under no circumstances should you press this red button. ",
+     "ru ":  "Ни при каких обстоятельствах вам не следует нажимать эту красную кнопку. "
+    },
+    {
+     "en ":  "Only when he arrived did we start the meeting. ",
+     "ru ":  "Только когда он приехал, мы начали встречу. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Перестройте предложение с инверсией: I had barely closed my eyes when the phone rang. ",
+     "answer ":  "Barely had I closed my eyes when the phone rang. ",
+     "explanation ":  "Выносим 'barely' в начало, используем вопросительный порядок слов для Past Perfect ('had I closed'). "
+    },
+    {
+     "question ":  "Исправьте ошибку: Only later I realised what a huge mistake I had made. ",
+     "answer ":  "Only later did I realise what a huge mistake I had made. ",
+     "explanation ":  "После ограничительного выражения 'Only later' в главной части обязательна инверсия ('did I realise'). "
+    },
+    {
+     "question ":  "Заполните пропуск: Seldom ________ (we / see) such a stunning performance. ",
+     "answer ":  "have we seen ",
+     "explanation ":  "После отрицательного наречия 'Seldom' в начале предложения ставим вспомогательный глагол перед подлежащим. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-cleft-sentences ",
+   "title ":  "Cleft Sentences (Расщеплённые предложения) ",
+   "rule ":  "Расщеплённые предложения — это способ искусственно «разрезать» обычное предложение на две части, чтобы направить прожектор внимания на конкретную деталь (кто именно, что именно, к огда именно, почему именно). Это главный инструмент для расстановки логических акцентов без использования восклицательных знаков или капслока.\n\nТип 1: It-clefts (It + is/was + ну жный элемент + who/that...). Например, в предложении 'Sarah broke the vase yesterday' можно выделить Сару ('It was Sarah who broke the vase'), вазу ('It was the vase that Sarah bro ke') или время ('It was yesterday that Sarah broke the vase'). Важно: глагол be почти всегда остаётся в единственном числе (It is/was), даже если дальше идёт множественное число (I t was my friends who helped me).\n\nТип 2: Wh-clefts / Pseudo-clefts (What + clause + is/was + нужный элемент). Используется, чтобы сначала создать интригу, а в конце дать ответ. М ожно также фокусироваться на действии с помощью do: 'What he did was (to) resign immediately.'\n\nВариации для C1: вместо What можно использовать All ('All I want is some peace'),  The reason why ('The reason why I called is that...'), The thing that ('The thing that annoys me most is...'). ",
+   "examples ": [
+    {
+     "en ":  "It was Sarah who broke the antique vase yesterday. ",
+     "ru ":  "Именно Сара разбила антикварную вазу вчера. "
+    },
+    {
+     "en ":  "It was yesterday that Sarah broke the antique vase. ",
+     "ru ":  "Именно вчера Сара разбила антикварную вазу. "
+    },
+    {
+     "en ":  "What I really need right now is a cup of strong coffee. ",
+     "ru ":  "Что мне сейчас действительно нужно, так это чашка крепкого кофе. "
+    },
+    {
+     "en ":  "What he did was resign immediately without saying a word. ",
+     "ru ":  "Что он сделал, так это немедленно уволился, не сказав ни слова. "
+    },
+    {
+     "en ":  "All I want is a bit of peace and quiet after this long week. ",
+     "ru ":  "Всё, чего я хочу, — это немного тишины и покоя после этой долгой недели. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Сделайте акцент на времени (It-cleft): They launched the new product in May. ",
+     "answer ":  "It was in May that they launched the new product. ",
+     "explanation ":  "Выделяемый элемент (in May) помещаем между 'It was' и 'that'. "
+    },
+    {
+     "question ":  "Перестройте в Pseudo-cleft (начните с What): I hate his constant complaining. ",
+     "answer ":  "What I hate is his constant complaining. ",
+     "explanation ":  "Структура: What + подлежащее и глагол + is + ключевой элемент. "
+    },
+    {
+     "question ":  "Выберите правильный вариант: It (was / were) my parents who supported me the most. ",
+     "answer ":  "was ",
+     "explanation ":  "В It-clefts глагол be согласуется с формальным подлежащим It и всегда стоит в единственном числе. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-mixed-conditionals ",
+   "title ":  "Mixed Conditionals (Смешанные условные предложения) ",
+   "rule ":  "В реальной жизни прошлое и настоящее постоянно переплетаются. Смешанные условные предложения позволяют связать причину в одном времени со следствием в другом.\n\nТип 1: Прошлая пр ичина -> Настоящий результат (If + Past Perfect, ... would + V1). Это смесь 3-го типа (условие) и 2-го типа (результат). Мы сожалеем о том, что случилось (или не случилось) в прошлом, пот ому что расхлёбываем это прямо сейчас.\n\nТип 2: Постоянный факт / Черта характера -> Прошлый результат (If + Past Simple, ... would have + V3). Это смесь 2-го типа (условие) и 3-го типа (результат). Здесь в условии стоит не действие в настоящем, а неизменное каче ство, привычка или ситуация, которая была правдой тогда и остаётся правдой сейчас.\n\nПродвинутый трюк (Inversion in Conditionals): На уровне C1 часто опускают 'if' и делают инверс ию с Had, Were или Should: 'Had I known...' (= If I had known...), 'Were I you...' (= If I were you...), 'Should you need any help...' (= If you need any help...). ",
+   "examples ": [
+    {
+     "en ":  "If I had studied medicine at university, I would be a doctor now. ",
+     "ru ":  "Если бы я изучал медицину в университете (в прошлом), сейчас я был бы врачом. "
+    },
+    {
+     "en ":  "If you hadn't forgotten the map, we wouldn't be lost right now. ",
+     "ru ":  "Если бы ты не забыл карту, мы бы сейчас не заблудились. "
+    },
+    {
+     "en ":  "If he weren't so stubborn, he would have taken my advice last week. ",
+     "ru ":  "Если бы он не был таким упрямым (вообще), он бы послушал моего совета на прошлой неделе. "
+    },
+    {
+     "en ":  "Had I known about the traffic, I would have left much earlier. ",
+     "ru ":  "Знай я о пробках, я бы выехал гораздо раньше. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Раскройте скобки: If she ________ (not / spend) all her money last month, she ________ (be) able to go on holiday now. ",
+     "answer ":  "hadn't spent / would be ",
+     "explanation ":  "Прошлая причина (Past Perfect) -> настоящий результат (would + V1). "
+    },
+    {
+     "question ":  "Раскройте скобки: If I ________ (speak) German, I ________ (get) that job in Berlin last year. ",
+     "answer ":  "spoke / would have got ",
+     "explanation ":  "Постоянный факт (не знаю немецкий вообще -> Past Simple) -> прошлый результат (would have + V3). "
+    },
+    {
+     "question ":  "Уберите 'if', используя инверсию: If I had seen him, I would have told him the truth. ",
+     "answer ":  "Had I seen him, I would have told him the truth. ",
+     "explanation ":  "В условных 3-го типа и смешанных с Past Perfect 'if' опускается, а 'Had' выносится в начало. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-subjunctive-mood ",
+   "title ":  "Subjunctive Mood (Сослагательное наклонение / Настоящий Subjunctive) ",
+   "rule ":  "В современном английском это формальная, преимущественно академическая и деловая конструкция. Она используется, когда мы выражаем требование, рекомендацию, срочность или необходим ость, чтобы кто-то что-то сделал.\n\nГлавная особенность: в придаточном предложении после 'that' глагол всегда стоит в чистом инфинитиве без 'to' (даже для he/she/it и даже если гл авное предложение в прошедшем времени!). Отрицание строится простым добавлением 'not' перед глаголом (без don't/doesn't).\n\nКогда используется: после глаголов и прилагательных, вы ражающих давление или важность (insist, demand, recommend, suggest, propose, require; essential, vital, crucial, imperative, important).\n\nБританский vs Американский вариант: в СШ А чистый Subjunctive ('that he go') звучит естественно в деловой речи. В Великобритании вместо него очень часто используют конструкцию с 'should' ('She insisted that he should take  the car'). На C1 важно узнавать и правильно использовать оба варианта. ",
+   "examples ": [
+    {
+     "en ":  "The committee demanded that the report be submitted immediately. ",
+     "ru ":  "Комитет потребовал, чтобы отчёт был подан немедленно. "
+    },
+    {
+     "en ":  "It is essential that he not miss the deadline. ",
+     "ru ":  "Крайне важно, чтобы он не пропустил дедлайн. "
+    },
+    {
+     "en ":  "She insisted that her brother take the car. ",
+     "ru ":  "Она настояла, чтобы её брат взял машину. "
+    },
+    {
+     "en ":  "The doctor recommended that she (should) get more rest. ",
+     "ru ":  "Врач порекомендовал, чтобы она больше отдыхала. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Раскройте скобки в Subjunctive: The manager requested that everyone ________ (be) present at the meeting. ",
+     "answer ":  "be ",
+     "explanation ":  "После 'requested that' глагол be остаётся в начальной форме без to. "
+    },
+    {
+     "question ":  "Раскройте скобки (отрицание): It is vital that the password ________ (not / share) with anyone. ",
+     "answer ":  "not be shared ",
+     "explanation ":  "Отрицание в Subjunctive строится с помощью 'not' перед чистым инфинитивом (в пассиве — 'not be shared'). "
+    },
+    {
+     "question ":  "Исправьте ошибку: They suggested that he goes to a specialist. ",
+     "answer ":  "They suggested that he go to a specialist. (или: should go) ",
+     "explanation ":  "В Subjunctive окончание -s у глагола для he/she/it не добавляется. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-participle-clauses ",
+   "title ":  "Participle Clauses (Причастные обороты) ",
+   "rule ":  "Причастные обороты — главный инструмент для того, чтобы сделать письменную и устную речь лаконичной, «плотной» и взрослой. Они позволяют заменить длинные придаточные предложения в ремени, причины или условия на компактный оборот.\n\n1. Present Participle (V-ing): используется для активных действий, которые происходят одновременно с главным действием, сразу о дно за другим, либо выражают причину.\n2. Past Participle (V3): используется для пассивных конструкций.\n3. Perfect Participle (Having + V3 / Having been + V3): подчёркивает, что о дно действие полностью завершилось до начала другого.\n\nЛовушка C1 (Dangling Participle — висячее причастие): подлежащее в причастном обороте и в главном предложении обязательно д олжно совпадать. Ошибка: 'Walking to the station, the rain started.' (получается, что дождь шёл на станцию). Правильно: 'Walking to the station, I got caught in the rain.' ",
+   "examples ": [
+    {
+     "en ":  "Feeling tired, he went to bed early. ",
+     "ru ":  "Почувствовав усталость, он лёг спать пораньше. "
+    },
+    {
+     "en ":  "Built in the 19th century, the bridge is still in use. ",
+     "ru ":  "Построенный в XIX веке, мост всё ещё используется. "
+    },
+    {
+     "en ":  "Having finished his degree, he moved to London. ",
+     "ru ":  "Закончив учёбу на степень, он переехал в Лондон. "
+    },
+    {
+     "en ":  "Having been warned about the storm, they stayed indoors. ",
+     "ru ":  "Будучи предупреждёнными о шторме, они остались дома. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Объедините предложения с помощью Participle Clause: She didn't know what to say, so she kept silent. ",
+     "answer ":  "Not knowing what to say, she kept silent. ",
+     "explanation ":  "Причину в активе передаём через Present Participle; отрицание ставим перед ним ('Not knowing'). "
+    },
+    {
+     "question ":  "Объедините с помощью Perfect Participle: After he had checked the lock twice, he left the house. ",
+     "answer ":  "Having checked the lock twice, he left the house. ",
+     "explanation ":  "Подчёркиваем, что первое действие завершилось до второго ('Having + V3'). "
+    },
+    {
+     "question ":  "Исправьте висячее причастие: Driving along the coast, the sunset looked amazing. ",
+     "answer ":  "Driving along the coast, we saw an amazing sunset. ",
+     "explanation ":  "Подлежащее обеих частей должно совпадать: машину вели мы (we), а не закат. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-causative-verbs ",
+   "title ":  "Causative Verbs (Каузативные конструкции: Have/Get/Make/Let) ",
+   "rule ":  "Каузативные глаголы используются, когда мы не делаем что-то сами, а побуждаем, просим или заставляем кого-то другого это сделать, либо организуем услугу. \n\n1. Have/Get something done (Have/Get + объект + V3): Используется, когда мы платим или просим профессионала/специалиста сделать что-то для нас (услуга). \n2. Have/Get someone to do something (Have/Get + объект + to + V1): Акцент на том, что мы убедили, попросили или наняли конкретного человека выполнить действие. \n3. Make someone do something (Make + объект + V1 без to): Заставить кого-то сделать что-то (часто против воли или по правилу). \n4. Let someone do something (Let + объект + V1 без to): Позволить кому-то сделать что-то. \n\nТонкий момент (C1): В британском английском 'get' часто требует частицу 'to' (get him to do), а 'have' в значении 'убедить' тоже может использоваться, но классическая академическая каузативная структура для услуг — это именно 'have something done'. ",
+   "examples ": [
+    {
+     "en ":  "I need to have my car serviced before the trip. ",
+     "ru ":  "Мне нужно обслужить машину (отдать в сервис) перед поездкой. "
+    },
+    {
+     "en ":  "She finally got her brother to lend her the money. ",
+     "ru ":  "Она наконец уговорила брата одолжить ей денег. "
+    },
+    {
+     "en ":  "The strict teacher made the students rewrite their essays. ",
+     "ru ":  "Строгий учитель заставил студентов переписать эссе. "
+    },
+    {
+     "en ":  "We should let the dough rise for at least an hour. ",
+     "ru ":  "Нам следует дать тесту подняться хотя бы на час. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Перестройте предложение с каузативным глаголом: I called a plumber and he fixed the leak. (Use 'have') ",
+     "answer ":  "I had the leak fixed. (или: I had a plumber fix the leak.) ",
+     "explanation ":  "Когда мы организуем услугу, используем 'have + объект + V3' (had the leak fixed). "
+    },
+    {
+     "question ":  "Заполните пропуск: The director made the entire team ________ (work) over the weekend. ",
+     "answer ":  "work ",
+     "explanation ":  "После 'make' в значении 'заставить' используется голый инфинитив без частицы 'to'. "
+    },
+    {
+     "question ":  "Исправьте ошибку: I got the mechanic to check my brakes, but I haven't got my oil changed yet. ",
+     "answer ":  "Предложение грамматически верное! (get + person + to do / get + thing + V3). ",
+     "explanation ":  "Ловушка C1: обе конструкции с 'get' абсолютно корректны, просто фокус на разных объектах (человек vs услуга). "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-past-modals-deduction ",
+   "title ":  "Past Modals of Deduction (Модальные глаголы для выводов о прошлом) ",
+   "rule ":  "Эта конструкция позволяет делать логические выводы, догадки или выражать уверенность относительно событий, которые уже произошли в прошлом. \n\nСтруктура: Модальный глагол + have + V3 (Past Participle).\n\n1. Must have + V3: Почти 100% уверенность (90-99%). 'Должно быть, это случилось'.\n2. Can't have / Couldn't have + V3: Почти 100% уверенность в обратном (невозможность). 'Да не может быть, чтобы это случилось'.\n3. May / Might / Could have + V3: Небольшая вероятность (30-50%). 'Возможно, это случилось'.\n4. Should / Ought to have + V3: Критика или сожаление о прошлом. 'Надо было сделать (но не сделали)'.\n5. Needn't have + V3: Действие было выполнено, но в нём не было необходимости. \n\nТонкий момент (C1): Не путайте 'must have done' (вывод о прошлом) и 'had to do' (факт вынужденного действия в прошлом). 'I must have left my keys at home' (я делаю вывод) vs 'I had to leave early' (меня заставили обстоятельства). ",
+   "examples ": [
+    {
+     "en ":  "The streets are completely wet. It must have rained last night. ",
+     "ru ":  "Улицы совершенно мокрые. Должно быть, ночью шел дождь. "
+    },
+    {
+     "en ":  "She can't have stolen the money; she was with me all day. ",
+     "ru ":  "Да не может быть, чтобы это украла деньги; она была со мной весь день. "
+    },
+    {
+     "en ":  "I feel terrible. I shouldn't have eaten that third slice of cake. ",
+     "ru ":  "Мне ужасно. Не стоило мне есть этот третий кусок торта. "
+    },
+    {
+     "en ":  "You needn't have bought so much food; we have plenty left over. ",
+     "ru ":  "Тебе не стоило покупать так много еды; у нас еще полно остатков. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Сделайте логический вывод (must/can't): He just ran a marathon. He ________ (be) exhausted. ",
+     "answer ":  "must be / must have been ",
+     "explanation ":  "Если вывод о настоящем состоянии — 'must be'. Если о самом факте в прошлом — 'must have been'. Оба варианта допустимы в контексте. "
+    },
+    {
+     "question ":  "Раскройте скобки (сожаление): I ________ (not / call) her back yesterday, and now she is furious. ",
+     "answer ":  "shouldn't have failed to call / shouldn't have ignored her call / should have called ",
+     "explanation ":  "Для выражения сожаления о прошлом используем 'should have + V3' (или отрицание 'shouldn't have + V3'). "
+    },
+    {
+     "question ":  "Выберите правильный вариант: She (must have left / had to leave) her phone at home, she never ignores my calls. ",
+     "answer ":  "must have left ",
+     "explanation ":  "Здесь мы делаем логический вывод о прошлом ('должно быть, оставила'), а не констатируем факт вынужденного действия. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-nominalisation ",
+   "title ":  "Nominalisation (Номинализация в академическом стиле) ",
+   "rule ":  "Номинализация — это процесс превращения глаголов или прилагательных в существительные (или целых предложений в именные группы). Это краеугольный камень академического, научного и официального стиля (C1/C2). Речь становится более плотной, объективной и формальной.\n\nКак это работает:\n1. Глагол -> Существительное: 'The government decided to implement...' -> 'The implementation of the policy by the government...'\n2. Прилагательное -> Существительное: 'The cells were highly active' -> 'The high activity of the cells...'\n\nЗачем это нужно (C1): Номинализация позволяет убрать личные местоимения (I, we, they), сделать текст более объективным и упаковать больше информации в одно предложение, что критически важно для эссе (IELTS, TOEFL, CAE) и научных статей. ",
+   "examples ": [
+    {
+     "en ":  "The scientists observed that the cells reacted quickly. -> The observation of the quick reaction of the cells... ",
+     "ru ":  "Ученые наблюдали, что клетки реагировали быстро. -> Наблюдение быстрой реакции клеток... "
+    },
+    {
+     "en ":  "We analysed the data and we discovered a trend. -> The analysis of the data revealed a trend. ",
+     "ru ":  "Мы проанализировали данные и обнаружили тенденцию. -> Анализ данных выявил тенденцию. "
+    },
+    {
+     "en ":  "The population grew rapidly in the 19th century. -> The rapid growth of the population occurred in the 19th century. ",
+     "ru ":  "Население быстро росло в 19 веке. -> Быстрый рост населения произошел в 19 веке. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Преобразуйте в академический стиль с помощью номинализации: The engine failed because it overheated. ",
+     "answer ":  "The failure of the engine was caused by overheating. (или: Engine failure resulted from overheating.) ",
+     "explanation ":  "Глаголы 'failed' и 'overheated' превращаем в существительные 'failure' и 'overheating'. "
+    },
+    {
+     "question ":  "Сделайте текст более формальным: The government decided to reduce taxes, which made people happy. ",
+     "answer ":  "The government's decision to reduce taxes resulted in public satisfaction. ",
+     "explanation ":  "Убираем разговорное 'made people happy', заменяя на именные группы 'decision' и 'public satisfaction'. "
+    },
+    {
+     "question ":  "Превратите прилагательное в существительное: The chemical is highly volatile. ",
+     "answer ":  "The chemical has high volatility. (или: The high volatility of the chemical...) ",
+     "explanation ":  "Прилагательное 'volatile' переходит в существительное 'volatility'. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-wishes-regrets ",
+   "title ":  "Advanced Wishes and Regrets (Продвинутые конструкции желаний и сожалений) ",
+   "rule ":  "На уровне C1 мы выходим за рамки базового 'I want'. Мы используем 'Wish' и 'If only' для выражения сожалений, а также конструкции 'Would rather' и 'It's time' для выражения предпочтений и нетерпения.\n\n1. Wish / If only + Past Simple: Желание, чтобы настоящее было другим.\n2. Wish / If only + Past Perfect: Сожаление о прошлом (ошибка C1 — использовать Past Simple для прошлого).\n3. Wish / If only + Would + V1: Раздражение по поводу чьего-то поведения или нежелание что-то менять (только для других людей/ситуаций, НЕ для себя: нельзя сказать 'I wish I would').\n4. Would rather + Past Simple: Предпочтение в настоящем/будущем ('Я бы предпочел, чтобы ты...').\n5. Would rather + Past Perfect: Сожаление о прошлом ('Я бы предпочел, чтобы я тогда сделал...').\n6. It's (high) time + Past Simple: 'Пора бы уже' (выражает нетерпение, что это не сделано). ",
+   "examples ": [
+    {
+     "en ":  "If only I had listened to your advice! ",
+     "ru ":  "Если бы я только послушал твоего совета! (Сожаление о прошлом) "
+    },
+    {
+     "en ":  "I wish you wouldn't interrupt me all the time. ",
+     "ru ":  "Хотелось бы, чтобы ты перестал меня постоянно перебивать. (Раздражение) "
+    },
+    {
+     "en ":  "I'd rather you didn't tell anyone about this. ",
+     "ru ":  "Я бы предпочел, чтобы ты никому об этом не рассказывал. "
+    },
+    {
+     "en ":  "It's high time we started looking for a new apartment. ",
+     "ru ":  "Давно пора бы нам начать искать новую квартиру. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Раскройте скобки: I wish I ________ (know) how to play the piano. ",
+     "answer ":  "knew ",
+     "explanation ":  "Желание, чтобы настоящее было другим, требует Past Simple (Subjunctive II). "
+    },
+    {
+     "question ":  "Исправьте ошибку: I wish I would have studied harder for the exam. ",
+     "answer ":  "I wish I had studied harder for the exam. ",
+     "explanation ":  "Для сожалений о прошлом после 'wish' используется Past Perfect, а не 'would have'. 'Would' используется только для раздражения чьим-то поведением. "
+    },
+    {
+     "question ":  "Заполните пропуск: It's time the government ________ (do) something about inflation. ",
+     "answer ":  "did ",
+     "explanation ":  "После 'It's time' для выражения 'пора бы уже' используется Past Simple. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-advanced-reporting-verbs ",
+   "title ":  "Advanced Reporting Verbs (Продвинутые глаголы речи и их паттерны) ",
+   "rule ":  "На уровне C1 мы перестаем использовать 'said' и 'told' для каждого предложения. Мы используем продвинутые глаголы речи (reporting verbs), которые точно передают интонацию и намерение говорящего. Главное — знать их грамматические паттерны!\n\n1. Verb + object + to + infinitive: advise, urge, encourage, remind, invite, force.\n2. Verb + (that) + clause: suggest, recommend, insist, demand, propose (часто с Subjunctive!).\n3. Verb + -ing: deny, admit, regret, suggest, recommend.\n4. Verb + object + of + -ing: accuse, suspect, congratulate.\n5. Verb + preposition + -ing: apologise for, insist on, object to.\n\nТонкий момент (C1): Глаголы 'suggest' и 'recommend' НИКОГДА не используются с паттерном 'object + to + infinitive'. Нельзя сказать 'He suggested me to go'. Правильно: 'He suggested that I go' или 'He suggested going'. ",
+   "examples ": [
+    {
+     "en ":  "The lawyer urged the witness to tell the truth. ",
+     "ru ":  "Адвокат настоятельно призвал свидетеля сказать правду. "
+    },
+    {
+     "en ":  "She denied having stolen the documents. ",
+     "ru ":  "Она отрицала, что крала документы. "
+    },
+    {
+     "en ":  "He accused me of lying to the police. ",
+     "ru ":  "Он обвинил меня во лжи полиции. "
+    },
+    {
+     "en ":  "The manager suggested postponing the meeting. ",
+     "ru ":  "Менеджер предложил отложить встречу. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Перестройте с глаголом 'accuse': 'You stole my idea!' he said. ",
+     "answer ":  "He accused me of stealing his idea. ",
+     "explanation ":  "Паттерн: accuse + object + of + V-ing. "
+    },
+    {
+     "question ":  "Исправьте ошибку: The doctor suggested me to take a break. ",
+     "answer ":  "The doctor suggested that I take a break. (или: suggested taking a break) ",
+     "explanation ":  "Глагол 'suggest' не используется с прямым объектом + to infinitive. "
+    },
+    {
+     "question ":  "Заполните пропуск: She apologised ________ (be) late to the interview. ",
+     "answer ":  "for being ",
+     "explanation ":  "Паттерн: apologise + for + V-ing. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-reduced-relative-clauses ",
+   "title ":  "Reduced Relative Clauses (Редуцированные определительные придаточные) ",
+   "rule ":  "Редуцированные (сокращенные) относительные придаточные — это способ сделать речь более лаконичной и продвинутой, убрав относительное местоимение (who, which, that) и вспомогательный глагол 'be'. Это особенно часто встречается в письменном английском, новостях и академических текстах.\n\n1. Active (Present Participle): Опускаем 'who/which + is/are/was/were', оставляем V-ing. \nПример: 'The man who is standing there' -> 'The man standing there'.\n\n2. Passive (Past Participle): Опускаем 'who/which + is/are/was/were + being', оставляем V3. \nПример: 'The email which was sent yesterday' -> 'The email sent yesterday'.\n\n3. Perfect Participle (Having + V3): Для подчеркивания завершенности действия до главного.\n\nЛовушка C1: Редуцировать можно только определяющие (defining) придаточные. Неопределяющие (с запятыми) редуцировать нельзя! ",
+   "examples ": [
+    {
+     "en ":  "Anyone touching the wire will be electrocuted. ",
+     "ru ":  "Любой, кто коснется провода, будет поражен током. "
+    },
+    {
+     "en ":  "The proposals submitted by the committee were rejected. ",
+     "ru ":  "Предложения, поданные комитетом, были отклонены. "
+    },
+    {
+     "en ":  "The experiments conducted last year proved the theory. ",
+     "ru ":  "Эксперименты, проведенные в прошлом году, доказали теорию. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Редуцируйте придаточное: The girls who are playing in the garden are my sisters. ",
+     "answer ":  "The girls playing in the garden are my sisters. ",
+     "explanation ":  "Активное действие в настоящем: убираем 'who are', оставляем 'playing'. "
+    },
+    {
+     "question ":  "Редуцируйте придаточное: The car which was parked outside has been towed. ",
+     "answer ":  "The car parked outside has been towed. ",
+     "explanation ":  "Пассивная конструкция: убираем 'which was', оставляем 'parked' (V3). "
+    },
+    {
+     "question ":  "Можно ли редуцировать это предложение? 'My brother, who lives in London, is a doctor.' ",
+     "answer ":  "Нет, нельзя. ",
+     "explanation ":  "Это неопределяющее придаточное (есть запятые, дает доп. информацию, а не выделяет объект). Редуцируются только определяющие. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-alternatives-to-if ",
+   "title ":  "Alternatives to 'If' (Альтернативы условному 'If') ",
+   "rule ":  "Чтобы избежать повторения 'if' и звучать более разнообразно и точно, на уровне C1 мы используем множество альтернативных союзов для условных предложений. Каждый из них имеет свой тонкий оттенок смысла.\n\n1. Provided (that) / Providing (that) / As long as: 'При условии, что' (строгое условие, часто в договорах или обещаниях).\n2. On condition (that): 'При условии, что' (еще более формально, юридический оттенок).\n3. In case: 'На случай, если' (делаем что-то заранее, чтобы подготовиться к возможности, а не как реакцию на факт).\n4. Suppose / Supposing (that): 'Предположим, что' (используется для выдвижения гипотез, часто в вопросах).\n5. Unless: 'Если только не' (= if... not). Внимание: после 'unless' не используем отрицание!\n6. Even if: 'Даже если' (условие не изменит результат). ",
+   "examples ": [
+    {
+     "en ":  "You can borrow my car provided that you drive carefully. ",
+     "ru ":  "Ты можешь одолжить мою машину при условии, что будешь водить осторожно. "
+    },
+    {
+     "en ":  "Take an umbrella in case it rains. ",
+     "ru ":  "Возьми зонт на случай, если пойдет дождь. "
+    },
+    {
+     "en ":  "Suppose you lost your job, what would you do? ",
+     "ru ":  "Предположим, ты потерял работу, что бы ты делал? "
+    },
+    {
+     "en ":  "I won't forgive him even if he apologises. ",
+     "ru ":  "Я не прощу его, даже если он извинится. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Замените 'if' на 'provided': If you finish the report by Friday, you will get a bonus. ",
+     "answer ":  "Provided you finish the report by Friday, you will get a bonus. ",
+     "explanation ":  "'Provided' подчеркивает строгое условие для получения бонуса. "
+    },
+    {
+     "question ":  "Исправьте ошибку: I don't want to go unless you don't come with me. ",
+     "answer ":  "I don't want to go unless you come with me. ",
+     "explanation ":  "'Unless' уже содержит отрицание ('if... not'). Двойное отрицание — грубая ошибка. "
+    },
+    {
+     "question ":  "Выберите правильный вариант: I'll leave the key under the mat (in case / if) you arrive late. ",
+     "answer ":  "in case ",
+     "explanation ":  "Мы делаем действие заранее (оставляем ключ) на случай возможности (ты опоздаешь), а не как реакцию на факт. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-ellipsis-substitution ",
+   "title ":  "Ellipsis and Substitution (Эллипсис и подстановка для связности речи) ",
+   "rule ":  "Эллипсис (пропуск слов) и подстановка (использование слов-заменителей) — это ключевые инструменты когезии (связности). Они позволяют избежать скучных повторов и сделать речь естественной, как у носителя языка.\n\n1. Эллипсис: Пропуск понятных из контекста слов. \n- В ответах: 'Are you coming?' - 'I might.' (вместо 'I might come').\n- После вспомогательных глаголов: 'She didn't want to, but she had to.'\n- В сравнениях: 'He is taller than I am' -> 'He is taller than me/I'.\n\n2. Подстановка (Substitution): Использование слов, заменяющих целые фразы, чтобы не повторяться.\n- So / Nor / Neither + aux + subject: 'She loves coffee.' - 'So do I.' / 'Neither do I.'\n- Do / Does / Did: 'I didn't lock the door, but I should have done.'\n- One / Ones: 'I prefer the red shoes to the blue ones.'\n- It / That / Those: 'The climate of Spain is milder than that of Russia.' ",
+   "examples ": [
+    {
+     "en ":  "I didn't want to leave early, but I had to. ",
+     "ru ":  "Я не хотел уходить рано, но мне пришлось. "
+    },
+    {
+     "en ":  "The design of the new model is much better than that of the old one. ",
+     "ru ":  "Дизайн новой модели намного лучше, чем у старой. "
+    },
+    {
+     "en ":  "She can speak three languages, and so can her brother. ",
+     "ru ":  "Она может говорить на трех языках, и ее брат тоже. "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Используйте подстановку (so/neither): 'I have never been to Asia.' - '________ ________.' (Отрицание) ",
+     "answer ":  "Neither have I. (или: Nor have I.) ",
+     "explanation ":  "Для согласия с отрицательным утверждением используем 'Neither/Nor + вспомогательный глагол + подлежащее'. "
+    },
+    {
+     "question ":  "Завершите предложение с эллипсисом: You don't have to explain, but you can if you want ________. ",
+     "answer ":  "to ",
+     "explanation ":  "После модальных глаголов (can, will, have to) в эллипсисе оставляем частицу 'to' или сам глагол. "
+    },
+    {
+     "question ":  "Замените повторяющееся слово на 'that/those': The prices in this shop are higher than the prices in that shop. ",
+     "answer ":  "The prices in this shop are higher than those in that shop. ",
+     "explanation ":  "Для замены множественного числа (prices) используем 'those'. Для единственного — 'that'. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-articles-generic-reference ",
+   "title ":  "Articles: Generic Reference (Артикли при обобщениях и абстрактных понятиях) ",
+   "rule ":  "На уровне C1 важно понимать разницу между тем, как мы говорим о вещах в общем (Generic Reference) и об абстрактных понятиях. Это частая ловушка в продвинутом письме.\n\n1. Обобщения (Generic Reference):\n- The + исчисляемое в единственном числе: 'The tiger is an endangered species.' (Научный, формальный стиль, акцент на вид в целом).\n- Нулевой артикль + исчисляемое во множественном числе: 'Tigers are endangered.' (Более естественно для повседневной речи).\n- Нулевой артикль + неисчисляемое: 'Water is essential for life.'\n\n2. Абстрактные понятия в общем смысле:\n- Обычно используются БЕЗ артикля: 'Love conquers all.', 'Knowledge is power.', 'Happiness is important.'\n- АРТИКЛЬ 'The' ставится, если мы говорим о КОНКРЕТНОМ проявлении или ограничиваем понятие: 'The love I feel for you...', 'The happiness of the nation.'\n\nТонкий момент (C1): В устойчивых выражениях и идиомах артикли часто нарушают общие правила: 'in hospital' (лечится) vs 'in the hospital' (в здании больницы). ",
+   "examples ": [
+    {
+     "en ":  "The computer has revolutionised the way we work. ",
+     "ru ":  "Компьютер (как класс предметов) революционизировал то, как мы работаем. "
+    },
+    {
+     "en ":  "Life is full of surprises. ",
+     "ru ":  "Жизнь полна сюрпризов. (Абстрактное понятие в общем смысле, без артикля) "
+    },
+    {
+     "en ":  "The life of a sailor is not easy. ",
+     "ru ":  "Жизнь моряка нелегка. (Конкретное проявление, поэтому 'The') "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Выберите правильный вариант для научного стиля: (The child / Children / Child) needs affection to develop properly. ",
+     "answer ":  "The child ",
+     "explanation ":  "В формальном/научном стиле для обобщения всего класса предметов используется 'The + singular'. "
+    },
+    {
+     "question ":  "Вставьте артикль или прочерк (нулевой артикль): ________ history teaches us many lessons. ",
+     "answer ":  "(-) History teaches us many lessons. ",
+     "explanation ":  "Абстрактное понятие 'history' в общем смысле используется без артикля. "
+    },
+    {
+     "question ":  "Исправьте ошибку: The happiness that she felt was overwhelming. (Считаете ли вы ошибку ошибкой?) ",
+     "answer ":  "Ошибки нет. ",
+     "explanation ":  "Хотя 'happiness' абстрактное, наличие определительного придаточного 'that she felt' делает его конкретным, поэтому 'the' абсолютно верно. "
+    }
+   ]
+  },
+  {
+   "id ":  "c1-verb-patterns-meaning-change ",
+   "title ":  "Verb Patterns: Change in Meaning (Паттерны глаголов с изменением смысла) ",
+   "rule ":  "Некоторые глаголы на уровне C1 могут использоваться как с герундием (V-ing), так и с инфинитивом (to + V1), но при этом их смысл кардинально меняется. Это классическая тема для Use of English.\n\n1. Stop: \n- Stop + V-ing: Прекратить делать что-то (бросить привычку). \n- Stop + to + V1: Остановиться, ЧТОБЫ сделать что-то (цель).\n\n2. Remember / Forget / Regret:\n- + V-ing: Помнить/забывать/сожалеть о том, что УЖЕ произошло в прошлом.\n- + to + V1: Помнить/забывать о том, что НУЖНО сделать (часто о долге).\n\n3. Try:\n- Try + V-ing: Пробовать что-то в качестве эксперимента (попробовать этот метод).\n- Try + to + V1: Пытаться, прилагать усилия (стараться сделать сложное).\n\n4. Mean:\n- Mean + V-ing: Означать, влечь за собой.\n- Mean + to + V1: Иметь намерение, планировать. ",
+   "examples ": [
+    {
+     "en ":  "We stopped to buy some groceries on the way home. ",
+     "ru ":  "Мы остановились (по пути), чтобы купить продуктов. (Цель остановки) "
+    },
+    {
+     "en ":  "I'll never forget meeting the Queen. ",
+     "ru ":  "Я никогда не забуду, как встречал королеву. (Воспоминание о прошлом) "
+    },
+    {
+     "en ":  "Please, try pressing the red button. ",
+     "ru ":  "Пожалуйста, попробуй нажать красную кнопку. (Эксперимент) "
+    },
+    {
+     "en ":  "Taking this job means moving to another city. ",
+     "ru ":  "Согласие на эту работу означает переезд в другой город. (Следствие) "
+    }
+   ],
+   "practice ": [
+    {
+     "question ":  "Раскройте скобки: He stopped ________ (smoke) three years ago. ",
+     "answer ":  "smoking ",
+     "explanation ":  "Он бросил привычку (прекратил делать), поэтому используем герундий. "
+    },
+    {
+     "question ":  "Выберите правильный вариант: Don't forget to lock / locking the door when you leave. ",
+     "answer ":  "to lock ",
+     "explanation ":  "Речь о действии, которое нужно выполнить в будущем (не забудь сделать), поэтому инфинитив. "
+    },
+    {
+     "question ":  "Раскройте скобки: I didn't mean ________ (offend) you, I was just joking. ",
+     "answer ":  "to offend ",
+     "explanation ":  "Глагол 'mean' в значении 'намереваться' требует инфинитива ('to offend'). "
+    }
+   ]
+  }
+ ]
+}
