@@ -610,6 +610,24 @@ export default function App() {
         ? d
         : { ...d, completedClips: [...d.completedClips, clipId], activity: bumpActivity(d.activity, prefs.dailyGoal || 8, 10) }
     );
+  const handleCompleteGrammar = (ruleId) =>
+    updateActiveData((d, prefs) => {
+      const current = Array.isArray(d.completedGrammar) ? d.completedGrammar : [];
+      if (current.includes(ruleId)) return d;
+      return {
+        ...d,
+        completedGrammar: [...current, ruleId],
+        activity: bumpActivity(d.activity, prefs.dailyGoal || 8, 10),
+      };
+    });
+
+  const handleResetGrammar = (ruleId) =>
+    updateActiveData((d) => ({
+      ...d,
+      completedGrammar: (Array.isArray(d.completedGrammar) ? d.completedGrammar : []).filter(
+        (id) => id !== ruleId
+      ),
+    }));
   const handleCompleteReading = (lvl) =>
     updateActiveData((d, prefs) =>
       d.completedReadings.includes(lvl)
@@ -731,9 +749,7 @@ export default function App() {
         />
       );
     }
-    if (route === 'ex:marathon') {
-      return <MarathonPage level={level} words={dedupeWords(activeData.words, level)} hideXp={hideXp} uiLang={uiLang} onCompleteSprint={handleSprintXp} />;
-    }
+   
     if (route === 'ex:reading') {
       return <ReadingPage level={level} completedReadings={activeData.completedReadings} hideXp={hideXp} uiLang={uiLang} onCompleteReading={handleCompleteReading} onQuickAddWord={handleAddWord} />;
     }
