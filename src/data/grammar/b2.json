@@ -1,1 +1,4337 @@
-[]
+[
+  {
+    "id": "b2-third-conditional",
+    "level": "B2",
+    "title": "Third Conditional (unreal past)",
+    "titleRu": "Третье условное наклонение (Third Conditional)",
+    "formula": "[+] If + S + had + V3, S + would/could/might + have + V3  |  [-] hadn't + V3, wouldn't have + V3",
+    "formulaRu": "[+] If + подлежащее + had + V3, would/could/might + have + V3  |  [-] нереальное прошлое",
+    "summary": "Use the Third Conditional to talk about unreal past situations — things that did not happen — and their imaginary past consequences. It is the classic grammar for regrets, hindsight, and alternative histories. Both clauses look back at the past: the condition uses Past Perfect (had + V3), and the result uses 'would/could/might + have + V3'. Never put 'would have' inside the 'if' clause.",
+    "summaryRu": "Используй Third Conditional для нереальных ситуаций в прошлом — того, чего на самом деле не произошло, и их воображаемых последствий. Это главный инструмент для сожалений, анализа ошибок и альтернативных сценариев. В условии с 'if' ставится Past Perfect (had + V3), а в результате — 'would/could/might + have + V3'. Никогда не ставь 'would have' внутрь части с 'if'.",
+    "notes": [
+      {
+        "en": "Use 'could have + V3' for past ability/opportunity and 'might have + V3' for uncertain past results.",
+        "ru": "Используй 'could have + V3' для упущенной возможности, а 'might have + V3' — для менее уверенного исхода."
+      },
+      {
+        "en": "In spoken English, 'If I had known' can invert to 'Had I known' in formal writing.",
+        "ru": "В формальном стиле возможна инверсия без if: 'Had I known...'."
+      },
+      {
+        "en": "Contracted forms 'would've' and 'had' both look like 'd — check the verb after it to tell them apart.",
+        "ru": "Сокращения would've и had легко спутать; смотри на следующий глагол (have + V3 vs V3)."
+      }
+    ],
+    "examples": [
+      {
+        "en": "If we had backed up the database before the migration, we wouldn't have lost a single record.",
+        "ru": "Если бы мы сделали бэкап базы до миграции, мы бы не потеряли ни одной записи.",
+        "highlight": "had backed up / wouldn't have lost",
+        "highlightRu": "had backed up / wouldn't have lost",
+        "note": "regret / prevention",
+        "noteRu": "сожаление / исход"
+      },
+      {
+        "en": "She could have joined the conference in Berlin if her visa had arrived two days earlier.",
+        "ru": "Она могла бы поехать на конференцию в Берлине, если бы виза пришла на два дня раньше.",
+        "highlight": "could have joined / had arrived",
+        "highlightRu": "could have joined / had arrived",
+        "note": "could for opportunity",
+        "noteRu": "упущенная возможность"
+      },
+      {
+        "en": "We might not have noticed the memory leak if the load test hadn't run overnight.",
+        "ru": "Мы могли бы и не заметить утечку памяти, если бы нагрузочный тест не шёл всю ночь.",
+        "highlight": "might not have noticed / hadn't run",
+        "highlightRu": "might not have noticed / hadn't run",
+        "note": "uncertain result",
+        "noteRu": "вероятный исход"
+      },
+      {
+        "en": "Had they read the SLA carefully, they would have spotted the penalty clause.",
+        "ru": "Если бы они внимательно прочитали SLA, то заметили бы пункт о штрафах.",
+        "highlight": "Had they read / would have spotted",
+        "highlightRu": "Had they read / would have spotted",
+        "note": "formal inversion",
+        "noteRu": "формальная инверсия"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-third-conditional-1",
+        "prompt": "If I ___ the warning email earlier, I would have canceled the automatic renewal.",
+        "promptRu": "Если бы я заметил предупреждение раньше, я бы отменил автопродление.",
+        "options": [
+          "saw",
+          "had seen",
+          "would have seen"
+        ],
+        "correctIndex": 1,
+        "explanation": "Third conditional if-clause uses Past Perfect ('had seen').",
+        "explanationRu": "В части с if ставится Past Perfect (had seen)."
+      },
+      {
+        "id": "b2-third-conditional-2",
+        "prompt": "They ___ the contract on time if the legal review hadn't stalled.",
+        "promptRu": "Они бы подписали контракт вовремя, если бы юридическая проверка не затянулась.",
+        "options": [
+          "would sign",
+          "would have signed",
+          "had signed"
+        ],
+        "correctIndex": 1,
+        "explanation": "Unreal past result uses 'would have + V3'.",
+        "explanationRu": "Нереальный результат в прошлом — would have signed."
+      },
+      {
+        "id": "b2-third-conditional-3",
+        "prompt": "If she hadn't missed the last train, she ___ at the opening keynote.",
+        "promptRu": "Если бы она не опоздала на последний поезд, то была бы на открытии.",
+        "options": [
+          "would be",
+          "would have been",
+          "were"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past result clause requires 'would have been'.",
+        "explanationRu": "Результат в прошлом — would have been."
+      },
+      {
+        "id": "b2-third-conditional-4",
+        "prompt": "We could have saved thousands of euros if we ___ a fixed-price quote.",
+        "promptRu": "Мы могли бы сэкономить тысячи евро, если бы запросили фиксированную смету.",
+        "options": [
+          "requested",
+          "had requested",
+          "would request"
+        ],
+        "correctIndex": 1,
+        "explanation": "Condition in Third Conditional uses 'had + V3'.",
+        "explanationRu": "Условие — had requested."
+      },
+      {
+        "id": "b2-third-conditional-5",
+        "prompt": "If the server ___ overloaded, the checkout page wouldn't have timed out.",
+        "promptRu": "Если бы сервер не был перегружен, страница оплаты не упала бы по таймауту.",
+        "options": [
+          "wasn't",
+          "hadn't been",
+          "wouldn't have been"
+        ],
+        "correctIndex": 1,
+        "explanation": "Negative Past Perfect in the if-clause.",
+        "explanationRu": "Отрицание в Past Perfect — hadn't been."
+      },
+      {
+        "id": "b2-third-conditional-6",
+        "prompt": "He might have accepted the offer if the equity terms ___ clearer.",
+        "promptRu": "Он, возможно, принял бы предложение, если бы условия по долям были яснее.",
+        "options": [
+          "were",
+          "had been",
+          "would be"
+        ],
+        "correctIndex": 1,
+        "explanation": "Third conditional uses 'had been'.",
+        "explanationRu": "В условии — had been."
+      },
+      {
+        "id": "b2-third-conditional-7",
+        "prompt": "If you had told me about the delay, I ___ the restaurant booking.",
+        "promptRu": "Если бы ты сказал о задержке, я бы перенёс бронь ресторана.",
+        "options": [
+          "rescheduled",
+          "would reschedule",
+          "would have rescheduled"
+        ],
+        "correctIndex": 2,
+        "explanation": "Result clause → 'would have rescheduled'.",
+        "explanationRu": "Результат → would have rescheduled."
+      },
+      {
+        "id": "b2-third-conditional-8",
+        "prompt": "___ you known about the road closure, would you have taken the ferry?",
+        "promptRu": "Если бы ты знал о перекрытии дороги, поплыл бы на пароме?",
+        "options": [
+          "Did",
+          "Had",
+          "Were"
+        ],
+        "correctIndex": 1,
+        "explanation": "Inverted Third Conditional starts with 'Had'.",
+        "explanationRu": "Инверсия в Third Conditional начинается с Had."
+      },
+      {
+        "id": "b2-third-conditional-9",
+        "prompt": "I wouldn't have bought that refurb laptop if I ___ the battery health report.",
+        "promptRu": "Я бы не купил тот восстановленный ноутбук, если бы видел отчёт о батарее.",
+        "options": [
+          "checked",
+          "had checked",
+          "would have checked"
+        ],
+        "correctIndex": 1,
+        "explanation": "If-clause requires 'had checked'.",
+        "explanationRu": "В условии — had checked."
+      },
+      {
+        "id": "b2-third-conditional-10",
+        "prompt": "If the team had tested on mobile earlier, they ___ the layout bug.",
+        "promptRu": "Если бы команда протестировала на мобильных раньше, они бы поймали баг вёрстки.",
+        "options": [
+          "caught",
+          "would catch",
+          "would have caught"
+        ],
+        "correctIndex": 2,
+        "explanation": "Unreal past result → 'would have caught'.",
+        "explanationRu": "Результат в прошлом → would have caught."
+      },
+      {
+        "id": "b2-third-conditional-11",
+        "prompt": "She ___ finished the thesis on schedule if she hadn't caught the flu.",
+        "promptRu": "Она бы закончила диссертацию в срок, если бы не заболела гриппом.",
+        "options": [
+          "would have",
+          "had",
+          "would be"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elliptical result with 'would have'.",
+        "explanationRu": "Сокращённый результат — would have."
+      },
+      {
+        "id": "b2-third-conditional-12",
+        "prompt": "If we hadn't taken that detour, we ___ stuck behind the accident.",
+        "promptRu": "Если бы мы не сделали крюк, то застряли бы за аварией.",
+        "options": [
+          "wouldn't get",
+          "wouldn't have gotten",
+          "didn't get"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past result → 'wouldn't have gotten'.",
+        "explanationRu": "Результат → wouldn't have gotten."
+      },
+      {
+        "id": "b2-third-conditional-13",
+        "prompt": "He could have avoided the fine if he ___ the speed limit sign.",
+        "promptRu": "Он мог бы избежать штрафа, если бы заметил знак ограничения скорости.",
+        "options": [
+          "noticed",
+          "had noticed",
+          "would notice"
+        ],
+        "correctIndex": 1,
+        "explanation": "Condition → 'had noticed'.",
+        "explanationRu": "Условие → had noticed."
+      },
+      {
+        "id": "b2-third-conditional-14",
+        "prompt": "If they had launched in October, they ___ the holiday shopping rush.",
+        "promptRu": "Если бы они запустились в октябре, то успели бы к предпраздничному сезону.",
+        "options": [
+          "missed",
+          "would have missed",
+          "had missed"
+        ],
+        "correctIndex": 1,
+        "explanation": "Result → 'would have missed'.",
+        "explanationRu": "Результат → would have missed."
+      },
+      {
+        "id": "b2-third-conditional-15",
+        "prompt": "Had I ___ your voice note, I wouldn't have sent the duplicate invoice.",
+        "promptRu": "Если бы я прослушал твоё голосовое, я бы не отправил дубликат счёта.",
+        "options": [
+          "heard",
+          "hear",
+          "hearing"
+        ],
+        "correctIndex": 0,
+        "explanation": "Inverted form uses V3 ('heard').",
+        "explanationRu": "После инверсии Had + подлежащее + V3 (heard)."
+      }
+    ]
+  },
+  {
+    "id": "b2-mixed-conditionals",
+    "level": "B2",
+    "title": "Mixed Conditionals (past ↔ present)",
+    "titleRu": "Смешанные условные наклонения (Mixed Conditionals)",
+    "formula": "past condition → present result: If + had + V3, would + V1  |  present trait → past result: If + V2/were, would have + V3",
+    "formulaRu": "прошлое → настоящее: If + had + V3, would + V1  |  качество сейчас → прошлое: If + V2/were, would have + V3",
+    "summary": "Mixed Conditionals connect two different time frames in one sentence. The most common pattern is a past action causing a present result ('If I had invested earlier, I would be debt-free now'). The reverse pattern uses a present/permanent trait to explain why something happened in the past ('If I were more organized, I wouldn't have missed the deadline').",
+    "summaryRu": "Смешанные условные связывают разные временные планы в одной фразе. Частый вариант: прошлое действие даёт результат сейчас ('If I had invested earlier, I would be debt-free now'). Обратный вариант: постоянное качество сейчас объясняет прошлый исход ('If I were more organized, I wouldn't have missed the deadline').",
+    "notes": [
+      {
+        "en": "Look for time markers like 'now', 'today', or 'still' in the result clause.",
+        "ru": "Ищи маркеры 'now', 'today', 'still' в части с результатом."
+      },
+      {
+        "en": "Use 'would + V1' (not 'would have + V3') when the consequence is true right now.",
+        "ru": "Если следствие актуально сейчас, ставь 'would + V1', а не 'would have + V3'."
+      },
+      {
+        "en": "In the second type, 'were' works naturally for hypothetical traits.",
+        "ru": "Во втором типе для черт характера естественно звучит 'were'."
+      }
+    ],
+    "examples": [
+      {
+        "en": "If we had fixed the architecture in v1, we wouldn't be firefighting outages every week now.",
+        "ru": "Если бы мы исправили архитектуру в v1, сейчас бы каждую неделю не тушили сбои.",
+        "highlight": "had fixed / wouldn't be firefighting",
+        "highlightRu": "had fixed / wouldn't be firefighting",
+        "note": "past → present",
+        "noteRu": "прошлое → настоящее"
+      },
+      {
+        "en": "If she were less cautious, she would have signed that risky exclusivity deal last month.",
+        "ru": "Если бы она была менее осторожной, то подписала бы тот рискованный эксклюзив в прошлом месяце.",
+        "highlight": "were / would have signed",
+        "highlightRu": "were / would have signed",
+        "note": "present trait → past",
+        "noteRu": "качество → прошлое"
+      },
+      {
+        "en": "If I had learned German before moving, finding an apartment here would be much easier.",
+        "ru": "Если бы я выучил немецкий до переезда, найти здесь квартиру было бы намного проще.",
+        "highlight": "had learned / would be",
+        "highlightRu": "had learned / would be",
+        "note": "past → present",
+        "noteRu": "прошлое → настоящее"
+      },
+      {
+        "en": "If he weren't so forgetful, he wouldn't have left his badge on the train yesterday.",
+        "ru": "Если бы он не был таким забывчивым, то не оставил бы вчера пропуск в поезде.",
+        "highlight": "weren't / wouldn't have left",
+        "highlightRu": "weren't / wouldn't have left",
+        "note": "present → past",
+        "noteRu": "настоящее → прошлое"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-mixed-conditionals-1",
+        "prompt": "If I had taken that job in Zurich five years ago, I ___ there right now.",
+        "promptRu": "Если бы я принял то предложение в Цюрихе пять лет назад, я бы жил там прямо сейчас.",
+        "options": [
+          "would have lived",
+          "would be living",
+          "had lived"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past action with present result ('right now') → 'would be living'.",
+        "explanationRu": "Прошлое условие, результат сейчас → would be living."
+      },
+      {
+        "id": "b2-mixed-conditionals-2",
+        "prompt": "If she ___ more fluent in SQL, she would have solved the query yesterday.",
+        "promptRu": "Если бы она лучше знала SQL, то решила бы запрос ещё вчера.",
+        "options": [
+          "had been",
+          "were",
+          "would be"
+        ],
+        "correctIndex": 1,
+        "explanation": "General present ability affecting a past event → 'were'.",
+        "explanationRu": "Текущее качество влияет на прошлое → were."
+      },
+      {
+        "id": "b2-mixed-conditionals-3",
+        "prompt": "We wouldn't be so far behind schedule if we ___ the scope last month.",
+        "promptRu": "Мы бы не так сильно отставали от графика, если бы сократили объём в прошлом месяце.",
+        "options": [
+          "cut",
+          "had cut",
+          "would cut"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past condition ('last month') → 'had cut'.",
+        "explanationRu": "Прошлое условие → had cut."
+      },
+      {
+        "id": "b2-mixed-conditionals-4",
+        "prompt": "If he weren't such a perfectionist, he ___ the draft three days ago.",
+        "promptRu": "Если бы он не был таким перфекционистом, то сдал бы черновик три дня назад.",
+        "options": [
+          "published",
+          "would have published",
+          "would publish"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present trait explaining a past outcome → 'would have published'.",
+        "explanationRu": "Качество сейчас → результат в прошлом."
+      },
+      {
+        "id": "b2-mixed-conditionals-5",
+        "prompt": "If they had invested in automation earlier, their margins ___ higher today.",
+        "promptRu": "Если бы они раньше вложились в автоматизацию, маржа сегодня была бы выше.",
+        "options": [
+          "would have been",
+          "would be",
+          "were"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present result ('today') → 'would be'.",
+        "explanationRu": "Результат сегодня → would be."
+      },
+      {
+        "id": "b2-mixed-conditionals-6",
+        "prompt": "If I ___ that train ticket in advance, I wouldn't be paying triple now.",
+        "promptRu": "Если бы я купил билет заранее, сейчас бы не платил втридорога.",
+        "options": [
+          "booked",
+          "had booked",
+          "would book"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past decision → 'had booked'.",
+        "explanationRu": "Прошлое решение → had booked."
+      },
+      {
+        "id": "b2-mixed-conditionals-7",
+        "prompt": "If you had more patience, you ___ at your intern during the code review.",
+        "promptRu": "Если бы у тебя было больше терпения, ты бы не сорвался на стажёра на ревью.",
+        "options": [
+          "wouldn't snap",
+          "wouldn't have snapped",
+          "didn't snap"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present trait + past action → 'wouldn't have snapped'.",
+        "explanationRu": "Качество + прошлое действие → wouldn't have snapped."
+      },
+      {
+        "id": "b2-mixed-conditionals-8",
+        "prompt": "She ___ still working at the agency if she hadn't burned out in 2024.",
+        "promptRu": "Она бы всё ещё работала в агентстве, если бы не выгорела в 2024-м.",
+        "options": [
+          "would have been",
+          "would be",
+          "had been"
+        ],
+        "correctIndex": 1,
+        "explanation": "Continuing present situation ('still') → 'would be'.",
+        "explanationRu": "Текущее состояние ('still') → would be."
+      },
+      {
+        "id": "b2-mixed-conditionals-9",
+        "prompt": "If we had negotiated a longer runway, we ___ rushing to raise now.",
+        "promptRu": "Если бы мы договорились о более длинном раунде, то не спешили бы с привлечением сейчас.",
+        "options": [
+          "wouldn't have been",
+          "wouldn't be",
+          "weren't"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present result ('now') → 'wouldn't be'.",
+        "explanationRu": "Результат сейчас → wouldn't be."
+      },
+      {
+        "id": "b2-mixed-conditionals-10",
+        "prompt": "If he ___ better with deadlines, he wouldn't have lost the retainer.",
+        "promptRu": "Если бы он лучше дружил с дедлайнами, то не потерял бы ретейнер.",
+        "options": [
+          "were",
+          "had been",
+          "would be"
+        ],
+        "correctIndex": 0,
+        "explanation": "General characteristic → 'were'.",
+        "explanationRu": "Общее свойство → were."
+      },
+      {
+        "id": "b2-mixed-conditionals-11",
+        "prompt": "If I hadn't ignored the dentist's advice, I ___ in pain this week.",
+        "promptRu": "Если бы я не проигнорировал совет стоматолога, то не мучился бы от боли на этой неделе.",
+        "options": [
+          "wouldn't have been",
+          "wouldn't be",
+          "hadn't been"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present/current week result → 'wouldn't be'.",
+        "explanationRu": "Результат на этой неделе → wouldn't be."
+      },
+      {
+        "id": "b2-mixed-conditionals-12",
+        "prompt": "If they spoke Spanish, they ___ the local contract without delays last year.",
+        "promptRu": "Если бы они говорили по-испански, то закрыли бы контракт без задержек в прошлом году.",
+        "options": [
+          "signed",
+          "would have signed",
+          "would sign"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present skill + past event → 'would have signed'.",
+        "explanationRu": "Навык сейчас + событие в прошлом → would have signed."
+      },
+      {
+        "id": "b2-mixed-conditionals-13",
+        "prompt": "If the team had documented the API, onboarding ___ effortless today.",
+        "promptRu": "Если бы команда задокументировала API, онбординг сегодня был бы лёгким.",
+        "options": [
+          "would have been",
+          "would be",
+          "was"
+        ],
+        "correctIndex": 1,
+        "explanation": "Result 'today' → 'would be'.",
+        "explanationRu": "Результат сегодня → would be."
+      },
+      {
+        "id": "b2-mixed-conditionals-14",
+        "prompt": "If I weren't afraid of flying, I ___ the direct route to Seattle last month.",
+        "promptRu": "Если бы я не боялся летать, то полетел бы прямым рейсом в Сиэтл в прошлом месяце.",
+        "options": [
+          "took",
+          "would have taken",
+          "would take"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present fear + past trip → 'would have taken'.",
+        "explanationRu": "Страх сейчас + поездка в прошлом → would have taken."
+      },
+      {
+        "id": "b2-mixed-conditionals-15",
+        "prompt": "If you had followed the checklist, the release ___ live right now.",
+        "promptRu": "Если бы ты следовал чек-листу, релиз уже был бы в продакшене.",
+        "options": [
+          "would have been",
+          "would be",
+          "were"
+        ],
+        "correctIndex": 1,
+        "explanation": "Current state → 'would be'.",
+        "explanationRu": "Текущее состояние → would be."
+      }
+    ]
+  },
+  {
+    "id": "b2-passive-advanced",
+    "level": "B2",
+    "title": "Advanced Passive (continuous, perfect, modals)",
+    "titleRu": "Продвинутый пассив (Continuous, Perfect, модальные)",
+    "formula": "be being + V3 (ongoing)  |  have been + V3 (completed/result)  |  modal + be/have been + V3",
+    "formulaRu": "be being + V3 (процесс)  |  have been + V3 (результат)  |  модальный + be/have been + V3",
+    "summary": "Beyond simple tenses, B2 Passive lets you describe ongoing processes ('is being updated'), completed results connected to now ('has been fixed'), and obligations or past deductions ('must be approved', 'should have been tested'). Keep the tense and modality on 'be/have', and put the main verb in V3.",
+    "summaryRu": "На уровне B2 пассив передаёт процессы ('is being updated'), результаты к настоящему моменту ('has been fixed') и оценки/обязанности ('must be approved', 'should have been tested'). Время и модальность задают вспомогательные формы, а смысловой глагол остаётся в V3.",
+    "notes": [
+      {
+        "en": "Present Continuous Passive: am/is/are + being + V3.",
+        "ru": "Present Continuous Passive: am/is/are + being + V3."
+      },
+      {
+        "en": "Modal past passive: should/could/might + have been + V3.",
+        "ru": "Прошедший модальный пассив: should/could/might + have been + V3."
+      },
+      {
+        "en": "Avoid 'will being' — future passive is 'will be + V3' or 'will have been + V3'.",
+        "ru": "Не бывает 'will being' — только will be/have been + V3."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The legacy billing system is currently being migrated to a new cluster.",
+        "ru": "Старая система биллинга сейчас переносится на новый кластер.",
+        "highlight": "is currently being migrated",
+        "highlightRu": "is currently being migrated",
+        "note": "ongoing passive",
+        "noteRu": "процесс в пассиве"
+      },
+      {
+        "en": "All critical vulnerabilities have already been patched before the audit.",
+        "ru": "Все критические уязвимости уже закрыли до аудита.",
+        "highlight": "have already been patched",
+        "highlightRu": "have already been patched",
+        "note": "Present Perfect Passive",
+        "noteRu": "результат в пассиве"
+      },
+      {
+        "en": "That edge case should have been caught during automated integration tests.",
+        "ru": "Этот крайний случай должны были отловить ещё на автотестах.",
+        "highlight": "should have been caught",
+        "highlightRu": "should have been caught",
+        "note": "missed past duty",
+        "noteRu": "упущенная проверка"
+      },
+      {
+        "en": "Access tokens must be rotated every thirty days under company policy.",
+        "ru": "Токены доступа должны обновляться каждые 30 дней по политике компании.",
+        "highlight": "must be rotated",
+        "highlightRu": "must be rotated",
+        "note": "modal passive",
+        "noteRu": "модальный пассив"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-passive-advanced-1",
+        "prompt": "Look outside — the main avenue ___ repaved right now.",
+        "promptRu": "Посмотри на улицу — главный проспект прямо сейчас перекладывают.",
+        "options": [
+          "is repaving",
+          "is being repaved",
+          "has repaved"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ongoing action right now → 'is being repaved'.",
+        "explanationRu": "Процесс прямо сейчас → is being repaved."
+      },
+      {
+        "id": "b2-passive-advanced-2",
+        "prompt": "By next Friday, all migration scripts ___ tested by QA.",
+        "promptRu": "К следующей пятнице все скрипты миграции будут протестированы QA.",
+        "options": [
+          "will be",
+          "will have been",
+          "are being"
+        ],
+        "correctIndex": 1,
+        "explanation": "Completed by a future deadline → 'will have been'.",
+        "explanationRu": "Завершится к сроку → will have been."
+      },
+      {
+        "id": "b2-passive-advanced-3",
+        "prompt": "The incident report ___ submitted earlier, or we'd already have an answer.",
+        "promptRu": "Отчёт об инциденте должны были отправить раньше, иначе у нас уже был бы ответ.",
+        "options": [
+          "must be",
+          "should have been",
+          "is being"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past criticism/expectation → 'should have been'.",
+        "explanationRu": "Упрёк по прошлому → should have been."
+      },
+      {
+        "id": "b2-passive-advanced-4",
+        "prompt": "Several pull requests ___ merged since this morning's stand-up.",
+        "promptRu": "С утреннего дейли уже влили несколько пул-реквестов.",
+        "options": [
+          "are being",
+          "have been",
+          "were being"
+        ],
+        "correctIndex": 1,
+        "explanation": "Result since morning → 'have been'.",
+        "explanationRu": "Результат с утра → have been."
+      },
+      {
+        "id": "b2-passive-advanced-5",
+        "prompt": "Sensitive credentials can't ___ stored in plain text inside the repo.",
+        "promptRu": "Чувствительные ключи не могут храниться в открытом виде в репозитории.",
+        "options": [
+          "be",
+          "been",
+          "being"
+        ],
+        "correctIndex": 0,
+        "explanation": "Modal + passive infinitive → 'can't be stored'.",
+        "explanationRu": "Модальный глагол + be + V3."
+      },
+      {
+        "id": "b2-passive-advanced-6",
+        "prompt": "When I walked into the lab, the servers ___ rebooted.",
+        "promptRu": "Когда я зашёл в лабораторию, серверы перезагружали.",
+        "options": [
+          "were rebooting",
+          "were being rebooted",
+          "have been rebooted"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past Continuous Passive → 'were being rebooted'.",
+        "explanationRu": "Past Continuous Passive → were being rebooted."
+      },
+      {
+        "id": "b2-passive-advanced-7",
+        "prompt": "The proposal might ___ approved if we'd included a clear ROI table.",
+        "promptRu": "Предложение могли бы одобрить, если бы добавили таблицу ROI.",
+        "options": [
+          "be",
+          "have been",
+          "being"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hypothetical past passive → 'might have been'.",
+        "explanationRu": "Гипотетический пассив в прошлом → might have been."
+      },
+      {
+        "id": "b2-passive-advanced-8",
+        "prompt": "Every invoice must ___ verified by two managers before payout.",
+        "promptRu": "Каждый счёт должен проверяться двумя менеджерами перед выплатой.",
+        "options": [
+          "be",
+          "being",
+          "been"
+        ],
+        "correctIndex": 0,
+        "explanation": "must + be + V3.",
+        "explanationRu": "must + be + V3."
+      },
+      {
+        "id": "b2-passive-advanced-9",
+        "prompt": "The damaged cables ___ replaced by the time the broadcast starts.",
+        "promptRu": "Повреждённые кабели заменят к началу трансляции.",
+        "options": [
+          "are being",
+          "will have been",
+          "were"
+        ],
+        "correctIndex": 1,
+        "explanation": "Future Perfect Passive → 'will have been replaced'.",
+        "explanationRu": "Future Perfect Passive → will have been replaced."
+      },
+      {
+        "id": "b2-passive-advanced-10",
+        "prompt": "No changes ___ made to the production branch without a review.",
+        "promptRu": "В ветку продакшена не вносятся изменения без ревью.",
+        "options": [
+          "are",
+          "have",
+          "do"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present passive → 'are made'.",
+        "explanationRu": "Настоящий пассив → are made."
+      },
+      {
+        "id": "b2-passive-advanced-11",
+        "prompt": "The refund could ___ processed faster if the order ID had been included.",
+        "promptRu": "Возврат могли бы провести быстрее, если бы указали ID заказа.",
+        "options": [
+          "be",
+          "have been",
+          "being"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past possibility in passive → 'could have been'.",
+        "explanationRu": "Прошлая возможность → could have been."
+      },
+      {
+        "id": "b2-passive-advanced-12",
+        "prompt": "While the walls ___ painted, we worked from a temporary desk.",
+        "promptRu": "Пока стены красили, мы работали за временным столом.",
+        "options": [
+          "were",
+          "were being",
+          "had been"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ongoing background passive → 'were being painted'.",
+        "explanationRu": "Фоновый процесс в пассиве → were being painted."
+      },
+      {
+        "id": "b2-passive-advanced-13",
+        "prompt": "Has the dataset ___ cleaned for outliers yet?",
+        "promptRu": "Датасет уже очистили от выбросов?",
+        "options": [
+          "be",
+          "being",
+          "been"
+        ],
+        "correctIndex": 2,
+        "explanation": "Present Perfect Passive question → 'been'.",
+        "explanationRu": "Вопрос в Present Perfect Passive → been."
+      },
+      {
+        "id": "b2-passive-advanced-14",
+        "prompt": "Confidential files ought not ___ shared on public channels.",
+        "promptRu": "Конфиденциальные файлы не следует выкладывать в публичные каналы.",
+        "options": [
+          "to be",
+          "be",
+          "being"
+        ],
+        "correctIndex": 0,
+        "explanation": "ought not to be + V3.",
+        "explanationRu": "ought not to be + V3."
+      },
+      {
+        "id": "b2-passive-advanced-15",
+        "prompt": "The outage ___ caused by a misconfigured DNS record, analysts say.",
+        "promptRu": "Сбой был вызван ошибкой в настройке DNS, говорят аналитики.",
+        "options": [
+          "was",
+          "is being",
+          "has being"
+        ],
+        "correctIndex": 0,
+        "explanation": "Completed past cause → 'was caused'.",
+        "explanationRu": "Причина в прошлом → was caused."
+      }
+    ]
+  },
+  {
+    "id": "b2-causative-have-get",
+    "level": "B2",
+    "title": "Causative: have / get something done",
+    "titleRu": "Каузатив: have / get something done",
+    "formula": "have/get + object + V3 (service done for you)  |  get + person + to V1 (persuade)",
+    "formulaRu": "have/get + объект + V3 (услуга/действие для вас)  |  get + человек + to V1 (уговорить)",
+    "summary": "Use the causative 'have/get + object + V3' when someone else performs a service or action for you (often by arrangement or payment), or for an unpleasant event happening to your property. 'Get' is slightly more informal than 'have'. Notice the word order: the object goes BETWEEN have/get and V3, not after V3.",
+    "summaryRu": "Используй каузатив 'have/get + объект + V3', когда действие или услугу выполняет кто-то другой для тебя (часто за деньги/по договорённости) либо когда неприятность случается с твоими вещами. 'Get' чуть разговорнее. Объект всегда стоит МЕЖДУ have/get и V3.",
+    "notes": [
+      {
+        "en": "Compare: 'I dyed my hair' (I did it) vs 'I had my hair dyed' (a hairdresser did it).",
+        "ru": "Сравни: 'I dyed my hair' (сам) и 'I had my hair dyed' (в салоне)."
+      },
+      {
+        "en": "Active persuasion: 'get someone to do' vs 'have someone do' (no 'to').",
+        "ru": "Активно: 'get someone to do' и 'have someone do' (без to)."
+      },
+      {
+        "en": "Works in all tenses: 'getting it fixed', 'will have it audited'.",
+        "ru": "Работает во всех временах: 'getting it fixed', 'will have it audited'."
+      }
+    ],
+    "examples": [
+      {
+        "en": "We are having our apartment repainted before the new tenants move in.",
+        "ru": "Мы сейчас перекрашиваем квартиру (силами мастеров) до въезда новых жильцов.",
+        "highlight": "having our apartment repainted",
+        "highlightRu": "having our apartment repainted",
+        "note": "service in progress",
+        "noteRu": "услуга в процессе"
+      },
+      {
+        "en": "I need to get my car battery tested before the winter road trip.",
+        "ru": "Мне нужно проверить аккумулятор машины перед зимней поездкой.",
+        "highlight": "get my car battery tested",
+        "highlightRu": "get my car battery tested",
+        "note": "planned service",
+        "noteRu": "запланированный сервис"
+      },
+      {
+        "en": "Unfortunately, they had their luggage stolen at the crowded station.",
+        "ru": "К сожалению, у них украли багаж на переполненном вокзале.",
+        "highlight": "had their luggage stolen",
+        "highlightRu": "had their luggage stolen",
+        "note": "unpleasant event",
+        "noteRu": "неприятное событие"
+      },
+      {
+        "en": "Can you get the designer to export the icons as SVG files?",
+        "ru": "Можешь попросить дизайнера выгрузить иконки в SVG?",
+        "highlight": "get the designer to export",
+        "highlightRu": "get the designer to export",
+        "note": "active causative",
+        "noteRu": "активный каузатив"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-causative-have-get-1",
+        "prompt": "I didn't install the AC unit myself; I ___ by a licensed technician.",
+        "promptRu": "Я не ставил кондиционер сам; мне его установил лицензированный мастер.",
+        "options": [
+          "installed it",
+          "had it installed",
+          "had installed it"
+        ],
+        "correctIndex": 1,
+        "explanation": "Object + V3 between 'had' and the participle.",
+        "explanationRu": "Объект + V3 после had."
+      },
+      {
+        "id": "b2-causative-have-get-2",
+        "prompt": "We need to get the contract ___ by a lawyer before signing.",
+        "promptRu": "Нам нужно, чтобы договор проверил юрист перед подписанием.",
+        "options": [
+          "review",
+          "reviewed",
+          "reviewing"
+        ],
+        "correctIndex": 1,
+        "explanation": "get + object + V3.",
+        "explanationRu": "get + объект + V3."
+      },
+      {
+        "id": "b2-causative-have-get-3",
+        "prompt": "She ___ her passport renewed last week because it was expiring.",
+        "promptRu": "Она обновила паспорт на прошлой неделе, так как срок заканчивался.",
+        "options": [
+          "has",
+          "had",
+          "is having"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past service → 'had'.",
+        "explanationRu": "Прошедшее время → had."
+      },
+      {
+        "id": "b2-causative-have-get-4",
+        "prompt": "How often do you ___ your eyesight checked?",
+        "promptRu": "Как часто ты проверяешь зрение (у врача)?",
+        "options": [
+          "have",
+          "make",
+          "do"
+        ],
+        "correctIndex": 0,
+        "explanation": "have + object + V3.",
+        "explanationRu": "have + объект + V3."
+      },
+      {
+        "id": "b2-causative-have-get-5",
+        "prompt": "I finally got the contractor ___ the invoice details.",
+        "promptRu": "Я наконец добился, чтобы подрядчик уточнил детали счёта.",
+        "options": [
+          "fix",
+          "to fix",
+          "fixed"
+        ],
+        "correctIndex": 1,
+        "explanation": "get + person + to + V1.",
+        "explanationRu": "get + человек + to + V1."
+      },
+      {
+        "id": "b2-causative-have-get-6",
+        "prompt": "He had his bike ___ outside the gym on Tuesday evening.",
+        "promptRu": "Во вторник вечером у него угнали велосипед у спортзала.",
+        "options": [
+          "steal",
+          "stolen",
+          "stealing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passive/unpleasant experience → 'stolen'.",
+        "explanationRu": "Неприятное событие → stolen."
+      },
+      {
+        "id": "b2-causative-have-get-7",
+        "prompt": "They are going to ___ the roof inspected after the storm.",
+        "promptRu": "Они собираются проверить крышу (вызвать мастера) после шторма.",
+        "options": [
+          "have",
+          "make",
+          "let"
+        ],
+        "correctIndex": 0,
+        "explanation": "going to have + object + V3.",
+        "explanationRu": "going to have + объект + V3."
+      },
+      {
+        "id": "b2-causative-have-get-8",
+        "prompt": "We should have our security ___ before opening public beta.",
+        "promptRu": "Нам стоит провести аудит безопасности до запуска публичной беты.",
+        "options": [
+          "audit",
+          "audited",
+          "auditing"
+        ],
+        "correctIndex": 1,
+        "explanation": "should have + object + V3.",
+        "explanationRu": "should have + объект + V3."
+      },
+      {
+        "id": "b2-causative-have-get-9",
+        "prompt": "Did you ___ the slides translated into Japanese?",
+        "promptRu": "Вы переводили слайды на японский (через переводчиков)?",
+        "options": [
+          "get",
+          "make",
+          "do"
+        ],
+        "correctIndex": 0,
+        "explanation": "get + object + V3.",
+        "explanationRu": "get + объект + V3."
+      },
+      {
+        "id": "b2-causative-have-get-10",
+        "prompt": "I had the mechanic ___ the brake pads during the service.",
+        "promptRu": "Я попросил механика заменить тормозные колодки во время ТО.",
+        "options": [
+          "replace",
+          "to replace",
+          "replaced"
+        ],
+        "correctIndex": 0,
+        "explanation": "have + person + V1 (without 'to').",
+        "explanationRu": "have + человек + V1 (без to)."
+      },
+      {
+        "id": "b2-causative-have-get-11",
+        "prompt": "She's getting her teeth ___ before the wedding photos.",
+        "promptRu": "Она делает чистку зубов перед свадебной съёмкой.",
+        "options": [
+          "cleaned",
+          "clean",
+          "cleaning"
+        ],
+        "correctIndex": 0,
+        "explanation": "getting + object + V3.",
+        "explanationRu": "getting + объект + V3."
+      },
+      {
+        "id": "b2-causative-have-get-12",
+        "prompt": "We've never ___ our carpets professionally cleaned.",
+        "promptRu": "Мы никогда не отдавали ковры в профессиональную чистку.",
+        "options": [
+          "had",
+          "made",
+          "did"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present Perfect causative → 'had'.",
+        "explanationRu": "Present Perfect каузатив → had."
+      },
+      {
+        "id": "b2-causative-have-get-13",
+        "prompt": "He won't have the report ___ until noon.",
+        "promptRu": "Он не успеет подготовить отчёт (силами команды) до полудня.",
+        "options": [
+          "finish",
+          "finished",
+          "finishing"
+        ],
+        "correctIndex": 1,
+        "explanation": "won't have + object + V3.",
+        "explanationRu": "won't have + объект + V3."
+      },
+      {
+        "id": "b2-causative-have-get-14",
+        "prompt": "Can you have someone ___ the staging logs?",
+        "promptRu": "Можешь попросить кого-нибудь проверить логи на стейджинге?",
+        "options": [
+          "check",
+          "to check",
+          "checked"
+        ],
+        "correctIndex": 0,
+        "explanation": "have someone + V1.",
+        "explanationRu": "have someone + V1."
+      },
+      {
+        "id": "b2-causative-have-get-15",
+        "prompt": "They had their domain ___ to a new registrar last month.",
+        "promptRu": "В прошлом месяце они перенесли домен к новому регистратору.",
+        "options": [
+          "transfer",
+          "transferred",
+          "transferring"
+        ],
+        "correctIndex": 1,
+        "explanation": "had + object + V3.",
+        "explanationRu": "had + объект + V3."
+      }
+    ]
+  },
+  {
+    "id": "b2-narrative-tenses",
+    "level": "B2",
+    "title": "Narrative Tenses (Past Simple, Cont., Perfect)",
+    "titleRu": "Повествовательные времена (Past Simple, Cont., Perfect)",
+    "formula": "background: was/were + V-ing  |  earlier: had + V3  |  main plot: V2/-ed",
+    "formulaRu": "фон: was/were + V-ing  |  раньше: had + V3  |  сюжет: V2/-ed",
+    "summary": "Narrative tenses work together when you tell a story or incident report. Past Continuous sets the ongoing scene, Past Simple moves the main plot forward step by step, and Past Perfect (or Past Perfect Continuous) steps back to explain what happened earlier or how long something had been going on.",
+    "summaryRu": "Повествовательные времена работают в связке. Past Continuous задаёт фон, Past Simple двигает сюжет по шагам, а Past Perfect (или Continuous) откатывает назад, чтобы показать причину или длительность до момента истории.",
+    "notes": [
+      {
+        "en": "Keep main chronological actions in Past Simple so the story stays crisp.",
+        "ru": "Основную цепочку событий веди через Past Simple."
+      },
+      {
+        "en": "Use Past Perfect Continuous for duration before a past point ('had been waiting for hours').",
+        "ru": "Для длительности до прошлого момента бери Past Perfect Continuous."
+      },
+      {
+        "en": "Don't switch randomly to Present tenses inside a past incident report.",
+        "ru": "Не скачи в Present внутри отчёта о прошлом."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The train had been crawling for forty minutes when the conductor announced a signal fault.",
+        "ru": "Поезд полз уже сорок минут, когда машинист объявил о неисправности светофора.",
+        "highlight": "had been crawling / announced",
+        "highlightRu": "had been crawling / announced",
+        "note": "duration + plot",
+        "noteRu": "длительность + событие"
+      },
+      {
+        "en": "By the time we arrived, everyone had eaten, though a few guests were still chatting.",
+        "ru": "К нашему приезду все уже поели, хотя несколько гостей всё ещё болтали.",
+        "highlight": "had eaten / were still chatting",
+        "highlightRu": "had eaten / were still chatting",
+        "note": "earlier + background",
+        "noteRu": "раньше + фон"
+      },
+      {
+        "en": "She closed the laptop, grabbed her coat, and walked out into the freezing drizzle.",
+        "ru": "Она закрыла ноутбук, схватила пальто и вышла в ледяную морось.",
+        "highlight": "closed / grabbed / walked out",
+        "highlightRu": "closed / grabbed / walked out",
+        "note": "plot sequence",
+        "noteRu": "цепочка действий"
+      },
+      {
+        "en": "He didn't realize the payment had failed until the client emailed the next morning.",
+        "ru": "Он не понял, что платёж не прошёл, пока клиент не написал утром.",
+        "highlight": "didn't realize / had failed",
+        "highlightRu": "didn't realize / had failed",
+        "note": "backshift in story",
+        "noteRu": "откат назад"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-narrative-tenses-1",
+        "prompt": "We ___ for two hours when the ferry finally docked.",
+        "promptRu": "Мы ждали уже два часа, когда паром наконец причалил.",
+        "options": [
+          "waited",
+          "had been waiting",
+          "were waiting"
+        ],
+        "correctIndex": 1,
+        "explanation": "Duration before a past event → Past Perfect Continuous.",
+        "explanationRu": "Длительность до события → had been waiting."
+      },
+      {
+        "id": "b2-narrative-tenses-2",
+        "prompt": "While I ___ the release notes, I noticed a broken link in the footer.",
+        "promptRu": "Пока я вычитывал заметки о релизе, заметил битую ссылку в футере.",
+        "options": [
+          "proofread",
+          "was proofreading",
+          "had proofread"
+        ],
+        "correctIndex": 1,
+        "explanation": "Background action interrupted by 'noticed'.",
+        "explanationRu": "Фоновый процесс → was proofreading."
+      },
+      {
+        "id": "b2-narrative-tenses-3",
+        "prompt": "She discovered that someone ___ her SSH key earlier that week.",
+        "promptRu": "Она обнаружила, что кто-то удалил её SSH-ключ ранее на той неделе.",
+        "options": [
+          "removed",
+          "had removed",
+          "was removing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Earlier event before 'discovered'.",
+        "explanationRu": "Более раннее действие → had removed."
+      },
+      {
+        "id": "b2-narrative-tenses-4",
+        "prompt": "He ___ the door, switched off the lamps, and headed to the station.",
+        "promptRu": "Он запер дверь, выключил лампы и направился к вокзалу.",
+        "options": [
+          "had locked",
+          "locked",
+          "was locking"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sequential actions in the main plot → Past Simple.",
+        "explanationRu": "Последовательность действий → locked."
+      },
+      {
+        "id": "b2-narrative-tenses-5",
+        "prompt": "At 7 a.m., the engineers ___ still investigating the root cause.",
+        "promptRu": "В 7 утра инженеры всё ещё искали первопричину.",
+        "options": [
+          "were",
+          "had been",
+          "did"
+        ],
+        "correctIndex": 0,
+        "explanation": "Snapshot in progress at a past time → 'were still investigating'.",
+        "explanationRu": "Момент в прошлом → were."
+      },
+      {
+        "id": "b2-narrative-tenses-6",
+        "prompt": "They ___ never collaborated across three time zones before that project.",
+        "promptRu": "До того проекта они никогда не работали в трёх часовых поясах.",
+        "options": [
+          "did",
+          "had",
+          "were"
+        ],
+        "correctIndex": 1,
+        "explanation": "Experience prior to a past project → 'had'.",
+        "explanationRu": "Опыт до момента в прошлом → had."
+      },
+      {
+        "id": "b2-narrative-tenses-7",
+        "prompt": "The power went out while we ___ the final export.",
+        "promptRu": "Свет отключили, пока мы делали финальный экспорт.",
+        "options": [
+          "rendered",
+          "were rendering",
+          "had rendered"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ongoing action when the outage hit.",
+        "explanationRu": "Процесс во время сбоя → were rendering."
+      },
+      {
+        "id": "b2-narrative-tenses-8",
+        "prompt": "I was exhausted because I ___ for nearly twenty hours straight.",
+        "promptRu": "Я был вымотан, потому что не спал почти двадцать часов подряд.",
+        "options": [
+          "didn't sleep",
+          "hadn't slept",
+          "wasn't sleeping"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cause prior to past exhaustion → 'hadn't slept'.",
+        "explanationRu": "Причина до усталости → hadn't slept."
+      },
+      {
+        "id": "b2-narrative-tenses-9",
+        "prompt": "When the alarm rang, everyone ___ the building calmly.",
+        "promptRu": "Когда прозвенела тревога, все спокойно покинули здание.",
+        "options": [
+          "evacuated",
+          "had evacuated",
+          "was evacuating"
+        ],
+        "correctIndex": 0,
+        "explanation": "Main event in sequence → 'evacuated'.",
+        "explanationRu": "Событие в цепочке → evacuated."
+      },
+      {
+        "id": "b2-narrative-tenses-10",
+        "prompt": "The flight ___ already been delayed twice before we even left home.",
+        "promptRu": "Рейс уже задержали дважды ещё до того, как мы вышли из дома.",
+        "options": [
+          "has",
+          "had",
+          "was"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past before past → 'had'.",
+        "explanationRu": "Предпрошедшее → had."
+      },
+      {
+        "id": "b2-narrative-tenses-11",
+        "prompt": "She smiled as she ___ the old photos from her first internship.",
+        "promptRu": "Она улыбнулась, пересматривая старые фото с первой стажировки.",
+        "options": [
+          "looked through",
+          "was looking through",
+          "had looked"
+        ],
+        "correctIndex": 1,
+        "explanation": "Simultaneous background action.",
+        "explanationRu": "Одновременный фон → was looking through."
+      },
+      {
+        "id": "b2-narrative-tenses-12",
+        "prompt": "By midnight, the rain ___ completely, so we walked home.",
+        "promptRu": "К полуночи дождь полностью прекратился, так что мы пошли домой пешком.",
+        "options": [
+          "stopped",
+          "had stopped",
+          "was stopping"
+        ],
+        "correctIndex": 1,
+        "explanation": "Completed before midnight → 'had stopped'.",
+        "explanationRu": "Завершилось к полуночи → had stopped."
+      },
+      {
+        "id": "b2-narrative-tenses-13",
+        "prompt": "He ___ his phone on silent, so he missed three urgent calls.",
+        "promptRu": "Он поставил телефон на беззвучный, поэтому пропустил три срочных звонка.",
+        "options": [
+          "had left",
+          "was leaving",
+          "leaves"
+        ],
+        "correctIndex": 0,
+        "explanation": "Earlier past action explaining the missed calls.",
+        "explanationRu": "Более раннее действие → had left."
+      },
+      {
+        "id": "b2-narrative-tenses-14",
+        "prompt": "They ___ negotiating for six hours before reaching a compromise.",
+        "promptRu": "Они вели переговоры шесть часов, прежде чем пришли к компромиссу.",
+        "options": [
+          "were",
+          "had been",
+          "have been"
+        ],
+        "correctIndex": 1,
+        "explanation": "Duration prior to 'before reaching'.",
+        "explanationRu": "Длительность до момента → had been."
+      },
+      {
+        "id": "b2-narrative-tenses-15",
+        "prompt": "The streets were slick because it ___ snowing all night.",
+        "promptRu": "Улицы были скользкими, потому что всю ночь шёл снег.",
+        "options": [
+          "was",
+          "had been",
+          "has been"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past cause with duration → 'had been snowing'.",
+        "explanationRu": "Причина с длительностью → had been."
+      }
+    ]
+  },
+  {
+    "id": "b2-modals-past-criticism",
+    "level": "B2",
+    "title": "Modals in the Past (should / could / needn't have)",
+    "titleRu": "Модальные глаголы в прошлом (should / could / needn't have)",
+    "formula": "should(n't) have + V3 (criticism)  |  needn't have + V3 (unnecessary)  |  didn't need to + V1 (not required)",
+    "formulaRu": "should(n't) have + V3 (упрёк)  |  needn't have + V3 (сделал зря)  |  didn't need to + V1 (не требовалось)",
+    "summary": "Past modal forms separate regret, missed opportunity, and unnecessary effort. 'Should have + V3' means something was advisable in the past but didn't happen. 'Needn't have + V3' means you did it, but it turned out unnecessary. 'Didn't need to + V1' simply means there was no obligation (we don't even know if it happened).",
+    "summaryRu": "Прошедшие модальные формы разделяют сожаление, упущенный шанс и лишние усилия. 'Should have + V3' — стоило сделать, но не сделали. 'Needn't have + V3' — сделал, но зря. 'Didn't need to + V1' — необходимости не было (факт действия не обязателен).",
+    "notes": [
+      {
+        "en": "Needn't have + V3 implies the action actually happened.",
+        "ru": "Needn't have + V3 означает, что действие всё-таки совершили."
+      },
+      {
+        "en": "Could have + V3 can also express annoyance ('You could have told me!').",
+        "ru": "Could have + V3 часто звучит как упрёк ('Мог бы и сказать!')."
+      },
+      {
+        "en": "In American English, 'didn't need to' is even more common than 'needn't have'.",
+        "ru": "В американском английском чаще звучит 'didn't need to'."
+      }
+    ],
+    "examples": [
+      {
+        "en": "You shouldn't have rushed the deployment without running regression tests.",
+        "ru": "Не стоило торопить деплой без прогона регрессионных тестов.",
+        "highlight": "shouldn't have rushed",
+        "highlightRu": "shouldn't have rushed",
+        "note": "criticism",
+        "noteRu": "критика / упрёк"
+      },
+      {
+        "en": "We needn't have printed forty handouts — everyone scanned the QR code.",
+        "ru": "Нам не нужно было печатать сорок раздаток — все отсканировали QR-код.",
+        "highlight": "needn't have printed",
+        "highlightRu": "needn't have printed",
+        "note": "unnecessary action",
+        "noteRu": "лишнее действие"
+      },
+      {
+        "en": "You could have warned us that the venue charges for parking.",
+        "ru": "Ты мог бы предупредить нас, что площадка берёт деньги за парковку.",
+        "highlight": "could have warned",
+        "highlightRu": "could have warned",
+        "note": "missed heads-up",
+        "noteRu": "упущенное предупреждение"
+      },
+      {
+        "en": "We didn't need to book a taxi because the hotel shuttle was free.",
+        "ru": "Нам не требовалось заказывать такси, так как трансфер отеля был бесплатным.",
+        "highlight": "didn't need to book",
+        "highlightRu": "didn't need to book",
+        "note": "no obligation",
+        "noteRu": "не было нужды"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-modals-past-criticism-1",
+        "prompt": "I ___ brought a heavy coat; the conference hall was boiling.",
+        "promptRu": "Зря я взял тяжёлое пальто — в зале конференции было жарко.",
+        "options": [
+          "didn't need to",
+          "needn't have",
+          "shouldn't"
+        ],
+        "correctIndex": 1,
+        "explanation": "Did it unnecessarily → 'needn't have brought'.",
+        "explanationRu": "Сделал зря → needn't have."
+      },
+      {
+        "id": "b2-modals-past-criticism-2",
+        "prompt": "You ___ backed up the config before editing it — now we're stuck.",
+        "promptRu": "Тебе стоило сделать бэкап конфига до правки — теперь мы в тупике.",
+        "options": [
+          "should have",
+          "needn't have",
+          "must have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past advice/criticism → 'should have'.",
+        "explanationRu": "Совет/упрёк по прошлому → should have."
+      },
+      {
+        "id": "b2-modals-past-criticism-3",
+        "prompt": "They ___ left earlier, because the flight was delayed by three hours.",
+        "promptRu": "Им не нужно было выезжать раньше, так как рейс задержали на три часа.",
+        "options": [
+          "needn't have",
+          "should have",
+          "must have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Unnecessary past effort → 'needn't have'.",
+        "explanationRu": "Лишние усилия → needn't have."
+      },
+      {
+        "id": "b2-modals-past-criticism-4",
+        "prompt": "She ___ told me about the budget cut instead of letting me guess.",
+        "promptRu": "Она могла бы сказать мне о сокращении бюджета, а не заставлять гадать.",
+        "options": [
+          "could have",
+          "needn't have",
+          "wouldn't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Reproach for missed communication → 'could have'.",
+        "explanationRu": "Упрёк → could have."
+      },
+      {
+        "id": "b2-modals-past-criticism-5",
+        "prompt": "We ___ worry about tickets in advance — there were plenty at the door.",
+        "promptRu": "Нам не нужно было переживать о билетах заранее.",
+        "options": [
+          "didn't need to",
+          "shouldn't have",
+          "could have"
+        ],
+        "correctIndex": 0,
+        "explanation": "No prior obligation → 'didn't need to'.",
+        "explanationRu": "Необходимости не было → didn't need to."
+      },
+      {
+        "id": "b2-modals-past-criticism-6",
+        "prompt": "He ___ ignored the client's message for two whole days.",
+        "promptRu": "Ему не следовало игнорировать сообщение клиента целых два дня.",
+        "options": [
+          "shouldn't have",
+          "needn't have",
+          "couldn't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Negative past judgment → 'shouldn't have'.",
+        "explanationRu": "Осуждение в прошлом → shouldn't have."
+      },
+      {
+        "id": "b2-modals-past-criticism-7",
+        "prompt": "You ___ bought milk — I picked up two cartons on my way back.",
+        "promptRu": "Зря ты купил молоко — я взял два пакета по дороге.",
+        "options": [
+          "needn't have",
+          "should have",
+          "might have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Action done unnecessarily → 'needn't have'.",
+        "explanationRu": "Сделал зря → needn't have."
+      },
+      {
+        "id": "b2-modals-past-criticism-8",
+        "prompt": "They ___ asked for clarification before rewriting the module.",
+        "promptRu": "Им стоило запросить уточнение до переписывания модуля.",
+        "options": [
+          "should have",
+          "needn't have",
+          "mustn't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Missed prudent step → 'should have'.",
+        "explanationRu": "Стоило сделать → should have."
+      },
+      {
+        "id": "b2-modals-past-criticism-9",
+        "prompt": "I ___ taken the express train, though the local one was cheaper.",
+        "promptRu": "Я мог бы поехать экспрессом, хотя электричка была дешевле.",
+        "options": [
+          "could have",
+          "needn't have",
+          "shouldn't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Available option in the past → 'could have'.",
+        "explanationRu": "Доступный вариант → could have."
+      },
+      {
+        "id": "b2-modals-past-criticism-10",
+        "prompt": "We ___ stayed up until 2 a.m. — the demo was moved to next week.",
+        "promptRu": "Зря мы сидели до двух ночи — демо перенесли на следующую неделю.",
+        "options": [
+          "needn't have",
+          "should have",
+          "could have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wasted effort → 'needn't have'.",
+        "explanationRu": "Напрасные усилия → needn't have."
+      },
+      {
+        "id": "b2-modals-past-criticism-11",
+        "prompt": "She ___ spoken so bluntly during the stakeholder meeting.",
+        "promptRu": "Ей не стоило говорить так резко на встрече со стейкхолдерами.",
+        "options": [
+          "shouldn't have",
+          "needn't have",
+          "didn't need to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Criticism → 'shouldn't have'.",
+        "explanationRu": "Критика → shouldn't have."
+      },
+      {
+        "id": "b2-modals-past-criticism-12",
+        "prompt": "He ___ brought his own charger; every desk had USB-C cables.",
+        "promptRu": "Ему не нужно было брать свою зарядку.",
+        "options": [
+          "needn't have",
+          "should have",
+          "must have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Unnecessary item brought → 'needn't have'.",
+        "explanationRu": "Лишняя вещь → needn't have."
+      },
+      {
+        "id": "b2-modals-past-criticism-13",
+        "prompt": "You ___ checked the time zone before scheduling the call.",
+        "promptRu": "Тебе стоило проверить часовой пояс перед назначением звонка.",
+        "options": [
+          "should have",
+          "needn't have",
+          "couldn't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Missed check → 'should have'.",
+        "explanationRu": "Стоило проверить → should have."
+      },
+      {
+        "id": "b2-modals-past-criticism-14",
+        "prompt": "We ___ invited forty people to such a tiny rooftop.",
+        "promptRu": "Нам не стоило звать сорок человек на такую крошечную крышу.",
+        "options": [
+          "shouldn't have",
+          "needn't have",
+          "must have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Poor decision in hindsight → 'shouldn't have'.",
+        "explanationRu": "Неудачное решение → shouldn't have."
+      },
+      {
+        "id": "b2-modals-past-criticism-15",
+        "prompt": "They ___ paid for express shipping; standard arrived in two days.",
+        "promptRu": "Зря они оплатили экспресс-доставку.",
+        "options": [
+          "needn't have",
+          "should have",
+          "would have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Unnecessary expense → 'needn't have'.",
+        "explanationRu": "Лишние траты → needn't have."
+      }
+    ]
+  },
+  {
+    "id": "b2-gerund-participle-clauses",
+    "level": "B2",
+    "title": "Participle Clauses (reducing & condensing)",
+    "titleRu": "Причастные обороты (Participle Clauses)",
+    "formula": "active: V-ing + clause  |  passive: V3 + clause  |  after + V-ing / having + V3",
+    "formulaRu": "актив: V-ing + фраза  |  пассив: V3 + фраза  |  после: having + V3",
+    "summary": "Participle clauses make B2 writing tighter and more natural by condensing reasons, time sequences, or extra facts. Use a present participle (V-ing) when the subject actively performs the action, a past participle (V3) for passive meaning, and 'having + V3' to show a completed action before the main clause. The subject of the participle clause MUST match the main clause.",
+    "summaryRu": "Причастные обороты делают речь плотнее и естественнее, сжимая причины, последовательность и пояснения. V-ing ставь для активного действия, V3 — для пассивного, а 'having + V3' — для завершённого шага до основного действия. Подлежащее в обеих частях ДОЛЖНО совпадать.",
+    "notes": [
+      {
+        "en": "Dangling participle trap: 'Walking down the street, the rain started' is wrong (rain wasn't walking).",
+        "ru": "Ловушка висячего причастия: подлежащее должно совпадать с обеих сторон."
+      },
+      {
+        "en": "Negatives go before the participle: 'Not knowing the code, I waited.'",
+        "ru": "Отрицание стоит перед причастием: 'Not knowing...'."
+      },
+      {
+        "en": "Preposition + V-ing often replaces 'when/while + clause'.",
+        "ru": "Предлог + V-ing часто заменяет придаточное времени."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Having finished the QA checklist, the team pushed the release to production.",
+        "ru": "Завершив чек-лист QA, команда выкатила релиз в продакшен.",
+        "highlight": "Having finished",
+        "highlightRu": "Having finished",
+        "note": "completed prior action",
+        "noteRu": "предшествующее действие"
+      },
+      {
+        "en": "Exhausted by the twelve-hour flight, he went straight to bed.",
+        "ru": "Измотанный двенадцатичасовым перелётом, он сразу лёг спать.",
+        "highlight": "Exhausted by",
+        "highlightRu": "Exhausted by",
+        "note": "passive participle",
+        "noteRu": "страдательное причастие"
+      },
+      {
+        "en": "Not wanting to interrupt the call, she typed her question in the chat.",
+        "ru": "Не желая прерывать звонок, она написала вопрос в чат.",
+        "highlight": "Not wanting",
+        "highlightRu": "Not wanting",
+        "note": "negative reason",
+        "noteRu": "причина с отрицанием"
+      },
+      {
+        "en": "Facing a tight deadline, we cut two low-priority features.",
+        "ru": "Столкнувшись с жёстким дедлайном, мы убрали две второстепенные фичи.",
+        "highlight": "Facing",
+        "highlightRu": "Facing",
+        "note": "active participle",
+        "noteRu": "действительное причастие"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-gerund-participle-clauses-1",
+        "prompt": "___ the error logs for ten minutes, she spotted the exact bug.",
+        "promptRu": "Изучив логи ошибок за десять минут, она нашла точный баг.",
+        "options": [
+          "Analyze",
+          "Having analyzed",
+          "Analyzed"
+        ],
+        "correctIndex": 1,
+        "explanation": "Completed action before spotting → 'Having analyzed'.",
+        "explanationRu": "Завершённое действие → Having analyzed."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-2",
+        "prompt": "___ in recycled aluminum, the chassis feels solid and light.",
+        "promptRu": "Сделанный из переработанного алюминия, корпус ощущается прочным и лёгким.",
+        "options": [
+          "Making",
+          "Made",
+          "Having made"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passive meaning ('chassis is made') → 'Made'.",
+        "explanationRu": "Пассивный смысл → Made."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-3",
+        "prompt": "___ how to use Git branches, the intern asked for a quick walkthrough.",
+        "promptRu": "Не зная, как работать с ветками Git, стажёр попросил короткий разбор.",
+        "options": [
+          "Not knowing",
+          "Not known",
+          "Don't know"
+        ],
+        "correctIndex": 0,
+        "explanation": "Active negative reason → 'Not knowing'.",
+        "explanationRu": "Активное отрицание → Not knowing."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-4",
+        "prompt": "___ by three independent reviewers, the paper was accepted.",
+        "promptRu": "Одобренная тремя независимыми рецензентами, статья была принята.",
+        "options": [
+          "Reviewing",
+          "Reviewed",
+          "Having review"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passive participle → 'Reviewed'.",
+        "explanationRu": "Пассив → Reviewed."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-5",
+        "prompt": "___ the contract, they noticed an unexpected auto-renewal clause.",
+        "promptRu": "Перечитывая договор, они заметили неожиданный пункт автопродления.",
+        "options": [
+          "Rereading",
+          "Reread",
+          "Been rereading"
+        ],
+        "correctIndex": 0,
+        "explanation": "Simultaneous active action → 'Rereading'.",
+        "explanationRu": "Одновременное действие → Rereading."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-6",
+        "prompt": "Having ___ the API limits, we queued the remaining exports.",
+        "promptRu": "Превысив лимиты API, мы поставили оставшиеся выгрузки в очередь.",
+        "options": [
+          "hit",
+          "hitting",
+          "be hit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Having + V3 ('hit').",
+        "explanationRu": "Having + V3 (hit)."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-7",
+        "prompt": "___ with conflicting requirements, the PM scheduled a scope call.",
+        "promptRu": "Столкнувшись с противоречивыми требованиями, PM назначил звонок.",
+        "options": [
+          "Confronting",
+          "Confronted",
+          "Confront"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passive participle 'Confronted with'.",
+        "explanationRu": "Confronted with + сущ."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-8",
+        "prompt": "___ the onboarding video, users complete setup twice as fast.",
+        "promptRu": "Посмотрев видео онбординга, пользователи проходят настройку вдвое быстрее.",
+        "options": [
+          "Watched",
+          "Having watched",
+          "Watch"
+        ],
+        "correctIndex": 1,
+        "explanation": "Prior completed action → 'Having watched'.",
+        "explanationRu": "Предшествующее действие → Having watched."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-9",
+        "prompt": "___ of the risk, he still approved the emergency patch.",
+        "promptRu": "Будучи предупреждённым о риске, он всё же одобрил экстренный патч.",
+        "options": [
+          "Warning",
+          "Warned",
+          "Warn"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passive meaning → 'Warned'.",
+        "explanationRu": "Пассив → Warned."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-10",
+        "prompt": "___ no reply from support, we opened a priority ticket.",
+        "promptRu": "Не получив ответа от поддержки, мы открыли приоритетный тикет.",
+        "options": [
+          "Not receiving",
+          "Not received",
+          "Haven't received"
+        ],
+        "correctIndex": 0,
+        "explanation": "Active negative participle → 'Not receiving'.",
+        "explanationRu": "Отрицательный оборот → Not receiving."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-11",
+        "prompt": "___ along the river, we discussed the Q3 roadmap.",
+        "promptRu": "Гуляя вдоль реки, мы обсуждали дорожную карту на Q3.",
+        "options": [
+          "Walked",
+          "Walking",
+          "Having walk"
+        ],
+        "correctIndex": 1,
+        "explanation": "Active simultaneous action → 'Walking'.",
+        "explanationRu": "Параллельное действие → Walking."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-12",
+        "prompt": "___ in 1998, the library still hosts weekly coding clubs.",
+        "promptRu": "Основанная в 1998 году, библиотека до сих пор проводит клубы разработки.",
+        "options": [
+          "Founding",
+          "Founded",
+          "Having found"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passive participle → 'Founded'.",
+        "explanationRu": "Пассив → Founded."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-13",
+        "prompt": "Having ___ all the slides, she felt ready for the Q&A.",
+        "promptRu": "Отрепетировав все слайды, она чувствовала себя готовой к вопросам.",
+        "options": [
+          "rehearsed",
+          "rehearsing",
+          "rehearse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Having + V3 → 'rehearsed'.",
+        "explanationRu": "Having + V3 → rehearsed."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-14",
+        "prompt": "___ to meet the deadline, the team worked in shifts.",
+        "promptRu": "Пытаясь уложиться в срок, команда работала посменно.",
+        "options": [
+          "Trying",
+          "Tried",
+          "Try"
+        ],
+        "correctIndex": 0,
+        "explanation": "Active participle → 'Trying'.",
+        "explanationRu": "Активное причастие → Trying."
+      },
+      {
+        "id": "b2-gerund-participle-clauses-15",
+        "prompt": "___ by unexpected traffic, they missed the opening panel.",
+        "promptRu": "Задержанные неожиданными пробками, они пропустили первую панель.",
+        "options": [
+          "Delaying",
+          "Delayed",
+          "Having delay"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passive participle → 'Delayed'.",
+        "explanationRu": "Пассив → Delayed."
+      }
+    ]
+  },
+  {
+    "id": "b2-inversion-negative-adverbs",
+    "level": "B2",
+    "title": "Inversion with Negative Adverbs",
+    "titleRu": "Инверсия после отрицательных наречий",
+    "formula": "Not only / Never / Seldom / Rarely + aux + S + V1/V3",
+    "formulaRu": "Not only / Never / Seldom / Rarely + вспомогательный + подлежащее + глагол",
+    "summary": "In formal English or emphatic speeches, moving a negative or limiting adverb (Never, Rarely, Seldom, Not only, Hardly) to the front of the sentence triggers question-like word order: auxiliary verb before the subject. If the original clause has no auxiliary, add 'do/does/did'.",
+    "summaryRu": "В формальном стиле или для усиления акцента вынесение отрицательного/ограничительного наречия (Never, Rarely, Seldom, Not only, Hardly) в начало вызывает обратный порядок слов (как в вопросе). Если вспомогательного глагола нет, добавь do/does/did.",
+    "notes": [
+      {
+        "en": "Not only ... but also: 'Not only did she fix it, but she also documented it.'",
+        "ru": "Not only ... but also: вспомогательный ставится в первой части."
+      },
+      {
+        "en": "Hardly ... when / No sooner ... than express immediate sequence.",
+        "ru": "Hardly ... when / No sooner ... than — едва..., как..."
+      },
+      {
+        "en": "No inversion if the adverb stays in its normal mid-sentence position.",
+        "ru": "В обычной позиции внутри фразы инверсии нет."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Never have I seen such a rapid drop in server latency after a refactor.",
+        "ru": "Я ещё никогда не видел такого резкого падения задержки сервера после рефакторинга.",
+        "highlight": "Never have I seen",
+        "highlightRu": "Never have I seen",
+        "note": "inverted Present Perf.",
+        "noteRu": "инверсия в Perf."
+      },
+      {
+        "en": "Not only did they cut costs, but they also improved response times.",
+        "ru": "Они не только сократили расходы, но и улучшили время ответа.",
+        "highlight": "Not only did they cut",
+        "highlightRu": "Not only did they cut",
+        "note": "did + subject + V1",
+        "noteRu": "did + подлежащее + V1"
+      },
+      {
+        "en": "Seldom do we get unanimous agreement on a pricing change.",
+        "ru": "Мы редко получаем единогласное согласие по изменению тарифов.",
+        "highlight": "Seldom do we get",
+        "highlightRu": "Seldom do we get",
+        "note": "Present Simple inversion",
+        "noteRu": "инверсия в Simple"
+      },
+      {
+        "en": "Hardly had we pushed the hotfix when another alert fired.",
+        "ru": "Едва мы выкатили хотфикс, как сработал новый алерт.",
+        "highlight": "Hardly had we pushed",
+        "highlightRu": "Hardly had we pushed",
+        "note": "Past Perfect inversion",
+        "noteRu": "инверсия в Past Perf."
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-inversion-negative-adverbs-1",
+        "prompt": "Never ___ such an organized product launch.",
+        "promptRu": "Я ещё никогда не видел такого организованного запуска продукта.",
+        "options": [
+          "I have seen",
+          "have I seen",
+          "I saw"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fronted 'Never' requires auxiliary before subject.",
+        "explanationRu": "После Never в начале — have I seen."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-2",
+        "prompt": "Not only ___ the bug, she also added regression tests.",
+        "promptRu": "Она не только исправила баг, но и добавила регрессионные тесты.",
+        "options": [
+          "she fixed",
+          "did she fix",
+          "fixed she"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past Simple inversion uses 'did she fix'.",
+        "explanationRu": "Инверсия Past Simple → did she fix."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-3",
+        "prompt": "Rarely ___ such honest feedback during a retrospective.",
+        "promptRu": "Редко удаётся услышать такой честный фидбэк на ретроспективе.",
+        "options": [
+          "we hear",
+          "do we hear",
+          "we do hear"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present Simple inversion → 'do we hear'.",
+        "explanationRu": "Инверсия Present Simple → do we hear."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-4",
+        "prompt": "Hardly ___ the meeting started when the fire alarm went off.",
+        "promptRu": "Едва началась встреча, как сработала пожарная тревога.",
+        "options": [
+          "had",
+          "did",
+          "was"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hardly + had + subject + V3.",
+        "explanationRu": "Hardly + had + подлежащее + V3."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-5",
+        "prompt": "Under no circumstances ___ share your API keys in public chats.",
+        "promptRu": "Ни при каких обстоятельствах нельзя выкладывать API-ключи в публичных чатах.",
+        "options": [
+          "you should",
+          "should you",
+          "do you"
+        ],
+        "correctIndex": 1,
+        "explanation": "Modal inversion → 'should you share'.",
+        "explanationRu": "Инверсия с модальным → should you."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-6",
+        "prompt": "No sooner ___ the deploy finished than users reported 502 errors.",
+        "promptRu": "Не успел завершиться деплой, как пользователи сообщили об ошибках 502.",
+        "options": [
+          "had",
+          "has",
+          "did"
+        ],
+        "correctIndex": 0,
+        "explanation": "No sooner + had + subject + V3.",
+        "explanationRu": "No sooner + had + подлежащее + V3."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-7",
+        "prompt": "Seldom ___ a team ship three major releases in one quarter.",
+        "promptRu": "Редко команда выпускает три крупных релиза за квартал.",
+        "options": [
+          "does",
+          "is",
+          "has"
+        ],
+        "correctIndex": 0,
+        "explanation": "Seldom + does + singular subject + V1.",
+        "explanationRu": "Seldom + does + ед. число + V1."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-8",
+        "prompt": "Not only was the UI slower, ___ it also broke on mobile.",
+        "promptRu": "Интерфейс стал не только медленнее, но и сломался на мобильных.",
+        "options": [
+          "and",
+          "but",
+          "so"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pair is 'Not only ..., but ...'.",
+        "explanationRu": "Пара — but."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-9",
+        "prompt": "At no time ___ the service store raw credit card numbers.",
+        "promptRu": "Ни в какой момент сервис не хранит номера карт в сыром виде.",
+        "options": [
+          "does",
+          "is",
+          "has"
+        ],
+        "correctIndex": 0,
+        "explanation": "At no time + does + subject + V1.",
+        "explanationRu": "At no time + does + подлежащее + V1."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-10",
+        "prompt": "Little ___ they know how much work the migration would require.",
+        "promptRu": "Они и не подозревали, сколько работы потребует миграция.",
+        "options": [
+          "did",
+          "had",
+          "were"
+        ],
+        "correctIndex": 0,
+        "explanation": "Little + did + subject + V1.",
+        "explanationRu": "Little + did + подлежащее + V1."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-11",
+        "prompt": "Only after reviewing the logs ___ we find the race condition.",
+        "promptRu": "Только изучив логи, мы нашли состояние гонки.",
+        "options": [
+          "we did",
+          "did we",
+          "had we"
+        ],
+        "correctIndex": 1,
+        "explanation": "Inversion in main clause → 'did we find'.",
+        "explanationRu": "Инверсия в главной части → did we find."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-12",
+        "prompt": "Never before ___ so many contributors joined the repository.",
+        "promptRu": "Раньше никогда столько контрибьюторов не приходило в репозиторий.",
+        "options": [
+          "have",
+          "had",
+          "did"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present experience → 'have'.",
+        "explanationRu": "Опыт к настоящему → have."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-13",
+        "prompt": "Not only ___ we miss the train, we also forgot our umbrellas.",
+        "promptRu": "Мы не только опоздали на поезд, но и забыли зонты.",
+        "options": [
+          "did",
+          "were",
+          "had"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past Simple inversion → 'did we miss'.",
+        "explanationRu": "Past Simple инверсия → did we miss."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-14",
+        "prompt": "Hardly ever ___ he arrive late to morning stand-ups.",
+        "promptRu": "Он почти никогда не опаздывает на утренние дейли.",
+        "options": [
+          "does",
+          "is",
+          "has"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present habit inversion → 'does he'.",
+        "explanationRu": "Инверсия в Present → does he."
+      },
+      {
+        "id": "b2-inversion-negative-adverbs-15",
+        "prompt": "No sooner had I closed the ticket ___ another one arrived.",
+        "promptRu": "Едва я закрыл тикет, как пришёл следующий.",
+        "options": [
+          "when",
+          "than",
+          "that"
+        ],
+        "correctIndex": 1,
+        "explanation": "Correlative word with 'No sooner' is 'than'.",
+        "explanationRu": "Пара к No sooner — than."
+      }
+    ]
+  },
+  {
+    "id": "b2-future-perfect-continuous",
+    "level": "B2",
+    "title": "Future Perfect & Future Perfect Continuous",
+    "titleRu": "Future Perfect и Future Perfect Continuous",
+    "formula": "will have + V3 (completed by time)  |  will have been + V-ing (duration by time)",
+    "formulaRu": "will have + V3 (завершится к сроку)  |  will have been + V-ing (длительность к сроку)",
+    "summary": "Use Future Perfect to say an action will be finished BEFORE a specific future deadline ('By June, we will have launched v2'). Use Future Perfect Continuous to emphasize how long an activity will have been going on up to that future point ('By 6 p.m., I will have been coding for nine hours'). Both usually require a clear future anchor with 'by' or 'in'.",
+    "summaryRu": "Future Perfect показывает, что действие завершится ДО будущего дедлайна ('By June, we will have launched v2'). Future Perfect Continuous подчёркивает длительность к этому моменту ('By 6 p.m., I will have been coding for nine hours'). Оба обычно требуют якоря с 'by' или 'in'.",
+    "notes": [
+      {
+        "en": "Anchor phrases: by 2027, by the time you arrive, by the end of the sprint.",
+        "ru": "Якоря: by 2027, by the time you arrive, by the end of the sprint."
+      },
+      {
+        "en": "Avoid Continuous with stative verbs even in the future.",
+        "ru": "Глаголы состояния не ставь в Continuous."
+      },
+      {
+        "en": "Compare: 'will finish at 5' (exact time) vs 'will have finished by 5' (deadline).",
+        "ru": "Сравни: 'will finish at 5' и 'will have finished by 5'."
+      }
+    ],
+    "examples": [
+      {
+        "en": "By next December, we will have repaid sixty percent of the loan.",
+        "ru": "К следующему декабрю мы выплатим шестьдесят процентов кредита.",
+        "highlight": "will have repaid",
+        "highlightRu": "will have repaid",
+        "note": "completed by anchor",
+        "noteRu": "завершится к сроку"
+      },
+      {
+        "en": "By five o'clock, she will have been teaching for six hours straight.",
+        "ru": "К пяти часам она будет преподавать уже шесть часов подряд.",
+        "highlight": "will have been teaching",
+        "highlightRu": "will have been teaching",
+        "note": "duration by anchor",
+        "noteRu": "длительность к сроку"
+      },
+      {
+        "en": "They won't have finished the audit before the board meeting starts.",
+        "ru": "Они не успеют закончить аудит до начала заседания совета.",
+        "highlight": "won't have finished",
+        "highlightRu": "won't have finished",
+        "note": "negative deadline",
+        "noteRu": "отрицание к сроку"
+      },
+      {
+        "en": "Will you have graduated by the time the autumn intake opens?",
+        "ru": "Ты уже окончишь университет к началу осеннего набора?",
+        "highlight": "Will you have graduated",
+        "highlightRu": "Will you have graduated",
+        "note": "question form",
+        "noteRu": "вопросительная форма"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-future-perfect-continuous-1",
+        "prompt": "By the end of this month, I ___ four books on product strategy.",
+        "promptRu": "К концу этого месяца я прочитаю четыре книги по продуктовой стратегии.",
+        "options": [
+          "will read",
+          "will have read",
+          "will be reading"
+        ],
+        "correctIndex": 1,
+        "explanation": "Completed count by deadline → 'will have read'.",
+        "explanationRu": "Результат к сроку → will have read."
+      },
+      {
+        "id": "b2-future-perfect-continuous-2",
+        "prompt": "By next year, they ___ in Lisbon for a full decade.",
+        "promptRu": "К следующему году они будут жить в Лиссабоне ровно десять лет.",
+        "options": [
+          "will live",
+          "will have been living",
+          "live"
+        ],
+        "correctIndex": 1,
+        "explanation": "Duration up to a future point → 'will have been living'.",
+        "explanationRu": "Длительность к моменту → will have been living."
+      },
+      {
+        "id": "b2-future-perfect-continuous-3",
+        "prompt": "___ the team have resolved the blocker before Friday's demo?",
+        "promptRu": "Команда успеет решить блокер до пятничного демо?",
+        "options": [
+          "Will",
+          "Do",
+          "Have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Future Perfect question starts with 'Will'.",
+        "explanationRu": "Вопрос начинается с Will."
+      },
+      {
+        "id": "b2-future-perfect-continuous-4",
+        "prompt": "In two hours, we ___ driving for over five hundred kilometers.",
+        "promptRu": "Через два часа мы будем ехать уже больше пятисот километров.",
+        "options": [
+          "will have driven",
+          "will have been driving",
+          "drive"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ongoing duration → 'will have been driving'.",
+        "explanationRu": "Длительность → will have been driving."
+      },
+      {
+        "id": "b2-future-perfect-continuous-5",
+        "prompt": "She ___ not have returned from Rome before noon.",
+        "promptRu": "Она не вернётся из Рима до полудня.",
+        "options": [
+          "will",
+          "would",
+          "has"
+        ],
+        "correctIndex": 0,
+        "explanation": "Negative Future Perfect → 'will not have'.",
+        "explanationRu": "Отрицание → will not have."
+      },
+      {
+        "id": "b2-future-perfect-continuous-6",
+        "prompt": "By the time you wake up, I ___ the morning emails.",
+        "promptRu": "К тому как ты проснёшься, я уже разберу утреннюю почту.",
+        "options": [
+          "will answer",
+          "will have answered",
+          "am answering"
+        ],
+        "correctIndex": 1,
+        "explanation": "Finished prior to future anchor → 'will have answered'.",
+        "explanationRu": "Завершится до момента → will have answered."
+      },
+      {
+        "id": "b2-future-perfect-continuous-7",
+        "prompt": "Next April, he ___ working at the studio for five years.",
+        "promptRu": "Следующим апрелем он будет работать в студии уже пять лет.",
+        "options": [
+          "will have been",
+          "will be",
+          "has been"
+        ],
+        "correctIndex": 0,
+        "explanation": "Duration with 'for five years' → 'will have been'.",
+        "explanationRu": "Длительность → will have been."
+      },
+      {
+        "id": "b2-future-perfect-continuous-8",
+        "prompt": "Will they ___ completed the migration by midnight?",
+        "promptRu": "Они завершат миграцию к полуночи?",
+        "options": [
+          "be",
+          "have",
+          "been"
+        ],
+        "correctIndex": 1,
+        "explanation": "Will + subject + have + V3.",
+        "explanationRu": "Will + подлежащее + have + V3."
+      },
+      {
+        "id": "b2-future-perfect-continuous-9",
+        "prompt": "By 8 p.m., the batteries ___ charging for twelve hours.",
+        "promptRu": "К восьми вечера батареи будут заряжаться уже двенадцать часов.",
+        "options": [
+          "will have been",
+          "will be",
+          "are"
+        ],
+        "correctIndex": 0,
+        "explanation": "Future Perfect Continuous → 'will have been charging'.",
+        "explanationRu": "Длительность к сроку → will have been."
+      },
+      {
+        "id": "b2-future-perfect-continuous-10",
+        "prompt": "I won't ___ saved enough for the deposit until next autumn.",
+        "promptRu": "Я не накоплю достаточно на депозит до следующей осени.",
+        "options": [
+          "be",
+          "have",
+          "been"
+        ],
+        "correctIndex": 1,
+        "explanation": "won't have + V3.",
+        "explanationRu": "won't have + V3."
+      },
+      {
+        "id": "b2-future-perfect-continuous-11",
+        "prompt": "By the time the guests arrive, we ___ dinner.",
+        "promptRu": "К приезду гостей мы уже приготовим ужин.",
+        "options": [
+          "will cook",
+          "will have cooked",
+          "cook"
+        ],
+        "correctIndex": 1,
+        "explanation": "Completed before arrival → 'will have cooked'.",
+        "explanationRu": "Готово к приезду → will have cooked."
+      },
+      {
+        "id": "b2-future-perfect-continuous-12",
+        "prompt": "How long ___ you have been studying English by December?",
+        "promptRu": "Сколько лет ты будешь учить английский к декабрю?",
+        "options": [
+          "will",
+          "do",
+          "did"
+        ],
+        "correctIndex": 0,
+        "explanation": "Question anchor in future → 'will'.",
+        "explanationRu": "Вопрос к будущему сроку → will."
+      },
+      {
+        "id": "b2-future-perfect-continuous-13",
+        "prompt": "The builders ___ finished the roof before the rainy season.",
+        "promptRu": "Строители закончат крышу до сезона дождей.",
+        "options": [
+          "will have",
+          "will be",
+          "are"
+        ],
+        "correctIndex": 0,
+        "explanation": "Future Perfect → 'will have finished'.",
+        "explanationRu": "Future Perfect → will have."
+      },
+      {
+        "id": "b2-future-perfect-continuous-14",
+        "prompt": "By Friday, I ___ reviewing all forty portfolios.",
+        "promptRu": "К пятнице я закончу проверять все сорок портфолио.",
+        "options": [
+          "will have finished",
+          "will finish",
+          "finish"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deadline with 'By Friday' → 'will have finished'.",
+        "explanationRu": "Дедлайн → will have finished."
+      },
+      {
+        "id": "b2-future-perfect-continuous-15",
+        "prompt": "They ___ waiting for us for an hour if we're late.",
+        "promptRu": "Они будут ждать нас уже час, если мы опоздаем.",
+        "options": [
+          "will have been",
+          "will be",
+          "were"
+        ],
+        "correctIndex": 0,
+        "explanation": "Duration by arrival → 'will have been waiting'.",
+        "explanationRu": "Длительность к моменту → will have been."
+      }
+    ]
+  },
+  {
+    "id": "b2-used-to-cleft-sentences",
+    "level": "B2",
+    "title": "Cleft Sentences (it-clefts & what-clauses)",
+    "titleRu": "Расщеплённые предложения (It-clefts и What-clauses)",
+    "formula": "It is/was + focus + who/that + clause  |  What + S + V + is/was + focus",
+    "formulaRu": "It is/was + акцент + who/that  |  What + подлежащее + глагол + is/was + акцент",
+    "summary": "Cleft sentences spotlight one piece of information so the listener catches your main point immediately. An it-cleft highlights a noun or phrase ('It was Alex who spotted the leak, not QA'). A wh-cleft (often starting with 'What') frames a whole action or idea ('What we need right now is a clear rollback plan').",
+    "summaryRu": "Расщеплённые предложения выделяют главный акцент фразы. It-cleft фокусируется на объекте/лице ('It was Alex who spotted the leak'), а wh-cleft (часто с 'What') — на действии или идее ('What we need right now is a clear rollback plan').",
+    "notes": [
+      {
+        "en": "Use 'who' or 'that' for people in it-clefts; 'which' or 'that' for things.",
+        "ru": "Для людей в it-cleft — who/that; для вещей — which/that."
+      },
+      {
+        "en": "After a 'What'-clause, use 'is/was' (singular) before the highlighted focus.",
+        "ru": "После What-части перед акцентом ставится is/was."
+      },
+      {
+        "en": "Great for diplomatic corrections in meetings and emails.",
+        "ru": "Отлично подходят для мягких уточнений на встречах."
+      }
+    ],
+    "examples": [
+      {
+        "en": "It was the onboarding flow that caused most of the drop-offs, not the pricing.",
+        "ru": "Именно онбординг вызвал большую часть отвалов, а не тарифы.",
+        "highlight": "It was the onboarding flow that",
+        "highlightRu": "It was the onboarding flow that",
+        "note": "it-cleft emphasis",
+        "noteRu": "акцент на причине"
+      },
+      {
+        "en": "What surprised everyone was how quickly the community adopted the plugin.",
+        "ru": "Всех удивило то, как быстро сообщество приняло плагин.",
+        "highlight": "What surprised everyone was",
+        "highlightRu": "What surprised everyone was",
+        "note": "wh-cleft",
+        "noteRu": "what-конструкция"
+      },
+      {
+        "en": "It wasn't until Tuesday that we received the final legal sign-off.",
+        "ru": "Только во вторник мы получили финальное согласование от юристов.",
+        "highlight": "It wasn't until Tuesday that",
+        "highlightRu": "It wasn't until Tuesday that",
+        "note": "time focus",
+        "noteRu": "акцент на времени"
+      },
+      {
+        "en": "What I really appreciate is your willingness to debug late at night.",
+        "ru": "Что я правда ценю, так это готовность дебажить поздно вечером.",
+        "highlight": "What I really appreciate is",
+        "highlightRu": "What I really appreciate is",
+        "note": "clause focus",
+        "noteRu": "акцент на факте"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-used-to-cleft-sentences-1",
+        "prompt": "It was Maya ___ caught the typo on the pricing page.",
+        "promptRu": "Именно Майя заметила опечатку на странице тарифов.",
+        "options": [
+          "which",
+          "who",
+          "what"
+        ],
+        "correctIndex": 1,
+        "explanation": "Person focus in it-cleft → 'who'.",
+        "explanationRu": "Человек в it-cleft → who."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-2",
+        "prompt": "___ we need most right now is a calm, prioritized backlog.",
+        "promptRu": "Больше всего сейчас нам нужен спокойный бэклог с приоритетами.",
+        "options": [
+          "It",
+          "What",
+          "That"
+        ],
+        "correctIndex": 1,
+        "explanation": "Wh-cleft starts with 'What'.",
+        "explanationRu": "What-конструкция начинается с What."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-3",
+        "prompt": "It was in 2021 ___ they opened their first European office.",
+        "promptRu": "Именно в 2021 году они открыли свой первый европейский офис.",
+        "options": [
+          "where",
+          "that",
+          "who"
+        ],
+        "correctIndex": 1,
+        "explanation": "Time focus → 'that'.",
+        "explanationRu": "Акцент на времени → that."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-4",
+        "prompt": "What annoyed the team ___ the sudden change of requirements.",
+        "promptRu": "Команду разозлила внезапная смена требований.",
+        "options": [
+          "were",
+          "was",
+          "are"
+        ],
+        "correctIndex": 1,
+        "explanation": "Singular wh-cleft subject → 'was'.",
+        "explanationRu": "Ед. число → was."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-5",
+        "prompt": "It wasn't the database ___ crashed; it was the worker queue.",
+        "promptRu": "Упала не база данных, а очередь воркеров.",
+        "options": [
+          "who",
+          "that",
+          "what"
+        ],
+        "correctIndex": 1,
+        "explanation": "Thing focus → 'that'.",
+        "explanationRu": "Предмет → that."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-6",
+        "prompt": "What I don't understand ___ why nobody mentioned the risk earlier.",
+        "promptRu": "Чего я не понимаю, так это почему никто не упомянул риск раньше.",
+        "options": [
+          "is",
+          "are",
+          "were"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present wh-cleft → 'is'.",
+        "explanationRu": "Настоящее время → is."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-7",
+        "prompt": "It was you ___ recommended that coffee shop, wasn't it?",
+        "promptRu": "Ведь именно ты посоветовал ту кофейню, правда?",
+        "options": [
+          "which",
+          "who",
+          "what"
+        ],
+        "correctIndex": 1,
+        "explanation": "Person focus → 'who'.",
+        "explanationRu": "Человек → who."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-8",
+        "prompt": "___ bothers me is having to re-enter the same data twice.",
+        "promptRu": "Меня раздражает необходимость вводить одни и те же данные дважды.",
+        "options": [
+          "What",
+          "It",
+          "Which"
+        ],
+        "correctIndex": 0,
+        "explanation": "What-clause subject.",
+        "explanationRu": "Подлежащее с What."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-9",
+        "prompt": "It was last Friday ___ the contract finally went through.",
+        "promptRu": "Именно в прошлую пятницу контракт наконец прошёл.",
+        "options": [
+          "when",
+          "that",
+          "which"
+        ],
+        "correctIndex": 1,
+        "explanation": "It-cleft time focus → 'that' (or 'when').",
+        "explanationRu": "Акцент на дате → that."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-10",
+        "prompt": "What they proposed ___ a phased rollout over three weeks.",
+        "promptRu": "Они предложили поэтапный запуск за три недели.",
+        "options": [
+          "was",
+          "were",
+          "have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Singular focus → 'was'.",
+        "explanationRu": "Ед. число → was."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-11",
+        "prompt": "It's the documentation ___ needs the most attention this sprint.",
+        "promptRu": "Именно документация требует больше всего внимания в этом спринте.",
+        "options": [
+          "who",
+          "that",
+          "what"
+        ],
+        "correctIndex": 1,
+        "explanation": "Thing focus → 'that'.",
+        "explanationRu": "Вещь → that."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-12",
+        "prompt": "What we forgot to check ___ the mobile redirect headers.",
+        "promptRu": "Мы забыли проверить заголовки редиректа на мобильных.",
+        "options": [
+          "was",
+          "were",
+          "is"
+        ],
+        "correctIndex": 0,
+        "explanation": "Singular noun phrase focus → 'was'.",
+        "explanationRu": "Ед. число → was."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-13",
+        "prompt": "It was only after the demo ___ investors asked about margins.",
+        "promptRu": "Только после демо инвесторы спросили о марже.",
+        "options": [
+          "that",
+          "who",
+          "whom"
+        ],
+        "correctIndex": 0,
+        "explanation": "Time clause focus → 'that'.",
+        "explanationRu": "После 'only after' → that."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-14",
+        "prompt": "What makes this tool useful ___ its offline sync.",
+        "promptRu": "Этот инструмент полезен благодаря офлайн-синхронизации.",
+        "options": [
+          "is",
+          "are",
+          "were"
+        ],
+        "correctIndex": 0,
+        "explanation": "Singular focus → 'is'.",
+        "explanationRu": "Ед. число → is."
+      },
+      {
+        "id": "b2-used-to-cleft-sentences-15",
+        "prompt": "It wasn't Daniel ___ approved the refund; it was the billing bot.",
+        "promptRu": "Возврат одобрил не Дэниел, а биллинговый бот.",
+        "options": [
+          "which",
+          "who",
+          "whose"
+        ],
+        "correctIndex": 1,
+        "explanation": "Person → 'who'.",
+        "explanationRu": "Человек → who."
+      }
+    ]
+  },
+  {
+    "id": "b2-used-to-modal-verbs-speculation-past",
+    "level": "B2",
+    "title": "Past Deduction: must / might / can't have + V3",
+    "titleRu": "Выводы о прошлом: must / might / can't have + V3",
+    "formula": "must have + V3 (almost certain)  |  might/may/could have + V3 (possible)  |  can't have + V3 (impossible)",
+    "formulaRu": "must have + V3 (почти наверняка)  |  might/may/could have + V3 (возможно)  |  can't have + V3 (не могло быть)",
+    "summary": "Use past modal deduction to analyze completed events using present clues. 'Must have + V3' signals a strong logical conclusion about the past. 'Can't have + V3' (and 'couldn't have + V3') rules out a past possibility. 'Might/may/could have + V3' keeps the explanation open.",
+    "summaryRu": "Используй модальные выводы о прошлом, когда судишь о случившемся по текущим фактам. 'Must have + V3' — почти уверенный вывод. 'Can't have + V3' — логически невозможно. 'Might/may/could have + V3' — открытая гипотеза.",
+    "notes": [
+      {
+        "en": "Never use 'mustn't have + V3' for deduction — use 'can't have + V3'.",
+        "ru": "Для вывода о прошлом не бывает 'mustn't have' — только 'can't have'."
+      },
+      {
+        "en": "For ongoing past deduction: 'must have been + V-ing'.",
+        "ru": "Для процесса в прошлом: 'must have been + V-ing'."
+      },
+      {
+        "en": "Don't confuse 'could have + V3' (possibility/criticism) with 'was able to'.",
+        "ru": "Не путай с 'was able to' (реально смог)."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The deploy logs are clean, so the rollback must have worked.",
+        "ru": "Логи деплоя чистые, значит, откат наверняка сработал.",
+        "highlight": "must have worked",
+        "highlightRu": "must have worked",
+        "note": "strong past deduction",
+        "noteRu": "сильный вывод"
+      },
+      {
+        "en": "She can't have seen the Slack thread — she was offline all morning.",
+        "ru": "Она не могла видеть тред в Slack — всё утро была офлайн.",
+        "highlight": "can't have seen",
+        "highlightRu": "can't have seen",
+        "note": "impossible past",
+        "noteRu": "невозможное прошлое"
+      },
+      {
+        "en": "He might have missed the calendar invite because of the time zone.",
+        "ru": "Он, возможно, пропустил приглашение в календаре из-за часового пояса.",
+        "highlight": "might have missed",
+        "highlightRu": "might have missed",
+        "note": "uncertain past",
+        "noteRu": "вероятное прошлое"
+      },
+      {
+        "en": "The package could have been delivered to the neighbors by mistake.",
+        "ru": "Посылку могли по ошибке доставить соседям.",
+        "highlight": "could have been delivered",
+        "highlightRu": "could have been delivered",
+        "note": "passive deduction",
+        "noteRu": "пассивный вывод"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-1",
+        "prompt": "The streets are completely wet — it ___ rained heavily overnight.",
+        "promptRu": "Улицы насквозь мокрые — ночью, должно быть, шёл сильный дождь.",
+        "options": [
+          "must have",
+          "can't have",
+          "shouldn't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Strong evidence → 'must have'.",
+        "explanationRu": "Сильный вывод → must have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-2",
+        "prompt": "He ___ written that commit; he was on vacation in Iceland.",
+        "promptRu": "Он не мог написать этот коммит — был в отпуске в Исландии.",
+        "options": [
+          "must have",
+          "can't have",
+          "might have"
+        ],
+        "correctIndex": 1,
+        "explanation": "Contradiction with facts → 'can't have'.",
+        "explanationRu": "Противоречие фактам → can't have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-3",
+        "prompt": "I'm not sure why the build failed; a dependency ___ changed.",
+        "promptRu": "Не уверен, почему упала сборка; возможно, изменилась зависимость.",
+        "options": [
+          "must have",
+          "might have",
+          "can't have"
+        ],
+        "correctIndex": 1,
+        "explanation": "Open hypothesis → 'might have'.",
+        "explanationRu": "Гипотеза → might have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-4",
+        "prompt": "They ___ left already — their coats are still on the rack.",
+        "promptRu": "Они не могли уже уйти — их пальто всё ещё на вешалке.",
+        "options": [
+          "mustn't have",
+          "can't have",
+          "might have"
+        ],
+        "correctIndex": 1,
+        "explanation": "Logical impossibility → 'can't have'.",
+        "explanationRu": "Невозможность → can't have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-5",
+        "prompt": "She looks thrilled — she ___ gotten the promotion.",
+        "promptRu": "Она выглядит счастливой — должно быть, получила повышение.",
+        "options": [
+          "must have",
+          "can't have",
+          "couldn't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Inference from mood → 'must have'.",
+        "explanationRu": "Вывод по эмоциям → must have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-6",
+        "prompt": "The invoice ___ been sent twice by accident.",
+        "promptRu": "Счёт могли случайно отправить дважды.",
+        "options": [
+          "could have",
+          "mustn't have",
+          "can't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Possible past event → 'could have'.",
+        "explanationRu": "Возможный факт → could have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-7",
+        "prompt": "You ___ heard me — I was whispering from the next room.",
+        "promptRu": "Ты не мог меня слышать — я шептал из соседней комнаты.",
+        "options": [
+          "can't have",
+          "must have",
+          "may have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Impossibility → 'can't have'.",
+        "explanationRu": "Невозможность → can't have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-8",
+        "prompt": "The server ___ been rebooting when the webhook arrived.",
+        "promptRu": "Сервер, вероятно, перезагружался, когда пришёл вебхук.",
+        "options": [
+          "must have",
+          "can't have",
+          "shouldn't"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past continuous deduction → 'must have been'.",
+        "explanationRu": "Вывод о процессе → must have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-9",
+        "prompt": "He ___ forgotten the password; he logs in every day.",
+        "promptRu": "Он не мог забыть пароль — он заходит каждый день.",
+        "options": [
+          "can't have",
+          "must have",
+          "might have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Impossibility → 'can't have'.",
+        "explanationRu": "Невозможность → can't have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-10",
+        "prompt": "We ___ taken the wrong exit at the roundabout.",
+        "promptRu": "Мы, возможно, свернули не на тот съезд на кольце.",
+        "options": [
+          "may have",
+          "can't have",
+          "mustn't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uncertain past → 'may have'.",
+        "explanationRu": "Неуверенный вывод → may have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-11",
+        "prompt": "The file ___ been deleted before the sync finished.",
+        "promptRu": "Файл могли удалить до завершения синхронизации.",
+        "options": [
+          "might have",
+          "mustn't have",
+          "can't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Possibility → 'might have'.",
+        "explanationRu": "Возможность → might have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-12",
+        "prompt": "She ___ known about the delay; she's still at the cafe.",
+        "promptRu": "Она не могла знать о задержке — всё ещё в кафе.",
+        "options": [
+          "can't have",
+          "must have",
+          "would have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Impossibility → 'can't have'.",
+        "explanationRu": "Невозможность → can't have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-13",
+        "prompt": "They ___ spent hours preparing those slides.",
+        "promptRu": "Они, должно быть, потратили часы на подготовку этих слайдов.",
+        "options": [
+          "must have",
+          "can't have",
+          "needn't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Strong deduction → 'must have'.",
+        "explanationRu": "Сильный вывод → must have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-14",
+        "prompt": "The keys ___ fallen behind the sofa cushion.",
+        "promptRu": "Ключи могли упасть за подушку дивана.",
+        "options": [
+          "could have",
+          "can't have",
+          "mustn't have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Possible explanation → 'could have'.",
+        "explanationRu": "Возможная причина → could have."
+      },
+      {
+        "id": "b2-used-to-modal-verbs-speculation-past-15",
+        "prompt": "He ___ arrived yet — his flight only landed ten minutes ago.",
+        "promptRu": "Он ещё не мог приехать — рейс сел только десять минут назад.",
+        "options": [
+          "can't have",
+          "must have",
+          "should have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Impossibility → 'can't have'.",
+        "explanationRu": "Невозможность → can't have."
+      }
+    ]
+  },
+  {
+    "id": "b2-used-to-articles-advanced",
+    "level": "B2",
+    "title": "Advanced Articles (generic, zero, proper names)",
+    "titleRu": "Продвинутые артикли (обобщения, нулевой, имена)",
+    "formula": "generic: a/the/zero noun  |  zero: abstract/plural general  |  the: rivers/ranges/institutions",
+    "formulaRu": "обобщения: a/the/нулевой  |  нулевой: абстрактное/мн. ч. в целом  |  the: реки/хребты/учреждения",
+    "summary": "At B2, article errors usually come from generalizations and geography. Use zero article for uncountable or plural nouns speaking in general ('Data drives decisions', 'Remote workers value autonomy'). Use 'the' for specific instances, rivers, seas, mountain ranges, and plural countries (the Alps, the Netherlands), while keeping zero article for single mountains, lakes, and most countries.",
+    "summaryRu": "На уровне B2 ошибки с артиклями чаще всего касаются обобщений и географии. Нулевой артикль ставь перед неисчисляемыми и мн. числом в общем смысле ('Data drives decisions'). Артикль 'the' нужен для конкретных объектов, рек, морей, горных хребтов и стран во мн. числе (the Alps, the Netherlands).",
+    "notes": [
+      {
+        "en": "Compare: 'Go to prison/hospital' (purpose) vs 'Visit the prison/hospital' (building).",
+        "ru": "Сравни: 'go to hospital' (лечиться) и 'go to the hospital' (в здание)."
+      },
+      {
+        "en": "Zero article with meals/sports/languages in general ('play chess', 'speak Spanish').",
+        "ru": "Без артикля: виды спорта, приёмы пищи, языки в общем смысле."
+      },
+      {
+        "en": "Unique/specific modifiers often trigger 'the' ('the data we collected').",
+        "ru": "Уточнение часто требует 'the' ('the data we collected')."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Clean documentation saves hours of debugging across every sprint.",
+        "ru": "Чистая документация экономит часы дебага в каждом спринте.",
+        "highlight": "Clean documentation",
+        "highlightRu": "Clean documentation",
+        "note": "zero article generic",
+        "noteRu": "нулевой артикль"
+      },
+      {
+        "en": "The documentation we wrote for v1 is already outdated.",
+        "ru": "Документация, которую мы написали для v1, уже устарела.",
+        "highlight": "The documentation",
+        "highlightRu": "The documentation",
+        "note": "specific reference",
+        "noteRu": "конкретный объект"
+      },
+      {
+        "en": "They crossed the Rhine by ferry before driving south toward the Alps.",
+        "ru": "Они переправились через Рейн на пароме, прежде чем ехать на юг к Альпам.",
+        "highlight": "the Rhine / the Alps",
+        "highlightRu": "the Rhine / the Alps",
+        "note": "river & range",
+        "noteRu": "река и хребет"
+      },
+      {
+        "en": "She spent two weeks in hospital after the cycling accident.",
+        "ru": "Она провела две недели в больнице после аварии на велосипеде.",
+        "highlight": "in hospital",
+        "highlightRu": "in hospital",
+        "note": "purpose without article",
+        "noteRu": "по назначению"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-used-to-articles-advanced-1",
+        "prompt": "___ information in this spreadsheet needs to be verified.",
+        "promptRu": "Информация в этой таблице требует проверки.",
+        "options": [
+          "A",
+          "The",
+          "—"
+        ],
+        "correctIndex": 1,
+        "explanation": "Specific information ('in this spreadsheet') → 'The'.",
+        "explanationRu": "Конкретная информация → The."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-2",
+        "prompt": "___ innovation rarely happens inside rigid silos.",
+        "promptRu": "Инновации редко рождаются внутри жёстких изолированных отделов.",
+        "options": [
+          "The",
+          "An",
+          "—"
+        ],
+        "correctIndex": 2,
+        "explanation": "General uncountable concept → zero article.",
+        "explanationRu": "Абстрактное понятие в целом → без артикля."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-3",
+        "prompt": "We hiked around ___ Lake Constance last weekend.",
+        "promptRu": "В прошлые выходные мы гуляли вокруг Боденского озера.",
+        "options": [
+          "the",
+          "a",
+          "—"
+        ],
+        "correctIndex": 2,
+        "explanation": "Single lakes take zero article.",
+        "explanationRu": "Одиночные озёра — без артикля."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-4",
+        "prompt": "He plays ___ tennis three times a week to stay active.",
+        "promptRu": "Он играет в теннис трижды в неделю.",
+        "options": [
+          "the",
+          "a",
+          "—"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sports take zero article.",
+        "explanationRu": "Виды спорта — без артикля."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-5",
+        "prompt": "___ Netherlands has an extensive network of bike lanes.",
+        "promptRu": "В Нидерландах развитая сеть велодорожек.",
+        "options": [
+          "The",
+          "A",
+          "—"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plural country name takes 'the'.",
+        "explanationRu": "Страна во мн. числе → The."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-6",
+        "prompt": "___ patience is essential when mentoring junior engineers.",
+        "promptRu": "Терпение критично при менторстве джуниоров.",
+        "options": [
+          "A",
+          "The",
+          "—"
+        ],
+        "correctIndex": 2,
+        "explanation": "General uncountable noun → zero article.",
+        "explanationRu": "Общее понятие → без артикля."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-7",
+        "prompt": "Did you read ___ article I pinned in the design channel?",
+        "promptRu": "Ты читал статью, которую я закрепил в канале дизайна?",
+        "options": [
+          "an",
+          "the",
+          "—"
+        ],
+        "correctIndex": 1,
+        "explanation": "Defined by relative clause → 'the'.",
+        "explanationRu": "Уточнённый объект → the."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-8",
+        "prompt": "They flew over ___ Andes on their way to Santiago.",
+        "promptRu": "Они пролетели над Андами по пути в Сантьяго.",
+        "options": [
+          "the",
+          "a",
+          "—"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mountain ranges take 'the'.",
+        "explanationRu": "Горные хребты → the."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-9",
+        "prompt": "My cousin is in ___ prison for tax fraud; we're visiting ___ prison tomorrow.",
+        "promptRu": "Мой кузен в тюрьме за налоговое мошенничество; завтра навестим здание тюрьмы.",
+        "options": [
+          "—, the",
+          "the, —",
+          "a, the"
+        ],
+        "correctIndex": 0,
+        "explanation": "Purpose (—) vs physical building (the).",
+        "explanationRu": "Назначение (—) vs здание (the)."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-10",
+        "prompt": "___ coffee keeps half our engineering team awake.",
+        "promptRu": "Кофе держит в тонусе половину нашей команды разработки.",
+        "options": [
+          "The",
+          "A",
+          "—"
+        ],
+        "correctIndex": 2,
+        "explanation": "Generic uncountable noun → zero article.",
+        "explanationRu": "Общее неисчисляемое → без артикля."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-11",
+        "prompt": "___ Danube flows through several European capitals.",
+        "promptRu": "Дунай течёт через несколько европейских столиц.",
+        "options": [
+          "The",
+          "A",
+          "—"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rivers take 'the'.",
+        "explanationRu": "Реки → the."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-12",
+        "prompt": "She has ___ deep understanding of distributed systems.",
+        "promptRu": "У неё глубокое понимание распределённых систем.",
+        "options": [
+          "a",
+          "the",
+          "—"
+        ],
+        "correctIndex": 0,
+        "explanation": "Modified abstract noun with 'a' for a specific type.",
+        "explanationRu": "Уточнённое абстрактное → a."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-13",
+        "prompt": "___ Mount Fuji is visible from the train on clear mornings.",
+        "promptRu": "Гора Фудзи видна из поезда в ясное утро.",
+        "options": [
+          "The",
+          "A",
+          "—"
+        ],
+        "correctIndex": 2,
+        "explanation": "Single peaks take zero article.",
+        "explanationRu": "Отдельные вершины → без артикля."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-14",
+        "prompt": "We usually have ___ lunch at our desks during crunch weeks.",
+        "promptRu": "В недели аврала мы обычно обедаем за столом.",
+        "options": [
+          "the",
+          "a",
+          "—"
+        ],
+        "correctIndex": 2,
+        "explanation": "Meals in general → zero article.",
+        "explanationRu": "Приёмы пищи → без артикля."
+      },
+      {
+        "id": "b2-used-to-articles-advanced-15",
+        "prompt": "___ prices for cloud GPUs dropped noticeably this quarter.",
+        "promptRu": "Цены на облачные GPU заметно упали в этом квартале.",
+        "options": [
+          "The",
+          "—",
+          "A"
+        ],
+        "correctIndex": 0,
+        "explanation": "Specific prices ('for cloud GPUs') → 'The'.",
+        "explanationRu": "Конкретные цены → The."
+      }
+    ]
+  },
+  {
+    "id": "b2-used-to-connectors-purpose-result",
+    "level": "B2",
+    "title": "Purpose & Result Linkers (so that / in order to / consequently)",
+    "titleRu": "Связки цели и следствия (so that / in order to / consequently)",
+    "formula": "purpose: in order to + V1 / so that + clause  |  result: consequently / therefore / as a result",
+    "formulaRu": "цель: in order to + V1 / so that + фраза  |  следствие: consequently / therefore / as a result",
+    "summary": "Use purpose linkers to explain WHY an action is taken: 'in order to' or 'so as to' precede a base verb, while 'so that' introduces a full clause (often with can/could/would). Use result linkers like 'consequently', 'therefore', or 'as a result' to link a cause to its effect across sentences.",
+    "summaryRu": "Связки цели объясняют ЗАЧЕМ: 'in order to' и 'so as to' ведут к глаголу, а 'so that' — к полноценному предложению (часто с can/could/would). Связки следствия ('consequently', 'therefore', 'as a result') соединяют причину и результат.",
+    "notes": [
+      {
+        "en": "Use 'in order not to' (not 'not in order to') for negative purpose.",
+        "ru": "Отрицание цели: 'in order not to', а не 'not in order to'."
+      },
+      {
+        "en": "Sentence adverbs like 'Therefore' usually take punctuation around them.",
+        "ru": "Наречия-связки вроде 'Therefore' обычно выделяются пунктуацией."
+      },
+      {
+        "en": "Don't confuse 'so that' (purpose) with 'so ... that' (degree + result).",
+        "ru": "Не путай 'so that' (цель) и 'so ... that' (степень + следствие)."
+      }
+    ],
+    "examples": [
+      {
+        "en": "We enabled rate limiting so that bots couldn't exhaust the API quota.",
+        "ru": "Мы включили ограничение запросов, чтобы боты не исчерпали квоту API.",
+        "highlight": "so that bots couldn't",
+        "highlightRu": "so that bots couldn't",
+        "note": "clause of purpose",
+        "noteRu": "цель с предложением"
+      },
+      {
+        "en": "She wrote a short RFC in order to align stakeholders before coding.",
+        "ru": "Она написала короткий RFC, чтобы синхронизировать стейкхолдеров до кода.",
+        "highlight": "in order to align",
+        "highlightRu": "in order to align",
+        "note": "infinitive of purpose",
+        "noteRu": "цель с инфинитивом"
+      },
+      {
+        "en": "The cache hit rate dropped; consequently, database CPU spiked.",
+        "ru": "Доля попаданий в кэш упала; как следствие, подскочила нагрузка на CPU БД.",
+        "highlight": "consequently",
+        "highlightRu": "consequently",
+        "note": "result linker",
+        "noteRu": "следствие"
+      },
+      {
+        "en": "He muted notifications so as not to lose focus during the draft.",
+        "ru": "Он отключил уведомления, чтобы не терять фокус во время черновика.",
+        "highlight": "so as not to lose",
+        "highlightRu": "so as not to lose",
+        "note": "negative purpose",
+        "noteRu": "отрицательная цель"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-used-to-connectors-purpose-result-1",
+        "prompt": "We mirrored the repository ___ the team could keep working offline.",
+        "promptRu": "Мы сделали зеркало репозитория, чтобы команда могла работать офлайн.",
+        "options": [
+          "in order to",
+          "so that",
+          "as a result"
+        ],
+        "correctIndex": 1,
+        "explanation": "Full clause with subject + modal → 'so that'.",
+        "explanationRu": "Полное предложение → so that."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-2",
+        "prompt": "He left ten minutes early ___ avoid the school-run traffic.",
+        "promptRu": "Он вышел на десять минут раньше, чтобы избежать пробок.",
+        "options": [
+          "so that",
+          "in order to",
+          "therefore"
+        ],
+        "correctIndex": 1,
+        "explanation": "Base verb 'avoid' → 'in order to'.",
+        "explanationRu": "Глагол → in order to."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-3",
+        "prompt": "The vendor raised prices by 40%; ___, we started evaluating alternatives.",
+        "promptRu": "Поставщик поднял цены на 40%; в результате мы начали искать альтернативы.",
+        "options": [
+          "so that",
+          "consequently",
+          "in order not to"
+        ],
+        "correctIndex": 1,
+        "explanation": "Result transition → 'consequently'.",
+        "explanationRu": "Следствие → consequently."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-4",
+        "prompt": "They lowered the volume ___ wake the sleeping neighbors.",
+        "promptRu": "Они убавили громкость, чтобы не разбудить спящих соседей.",
+        "options": [
+          "in order not to",
+          "not in order to",
+          "so that"
+        ],
+        "correctIndex": 0,
+        "explanation": "Negative infinitive purpose → 'in order not to'.",
+        "explanationRu": "Отрицательная цель → in order not to."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-5",
+        "prompt": "I bookmarked the docs ___ I can refer back to them later.",
+        "promptRu": "Я сохранил доку в закладки, чтобы возвращаться к ней позже.",
+        "options": [
+          "so as to",
+          "so that",
+          "thus"
+        ],
+        "correctIndex": 1,
+        "explanation": "Clause with 'I can' → 'so that'.",
+        "explanationRu": "Предложение с can → so that."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-6",
+        "prompt": "Latency doubled after the update; ___, we rolled back within five minutes.",
+        "promptRu": "Задержка удвоилась после обновления; поэтому мы откатились за пять минут.",
+        "options": [
+          "therefore",
+          "so that",
+          "in order to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Logical result → 'therefore'.",
+        "explanationRu": "Логический вывод → therefore."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-7",
+        "prompt": "We compressed the images ___ speed up mobile page loads.",
+        "promptRu": "Мы сжали картинки, чтобы ускорить загрузку на мобильных.",
+        "options": [
+          "so that",
+          "so as to",
+          "as a result"
+        ],
+        "correctIndex": 1,
+        "explanation": "Verb phrase → 'so as to'.",
+        "explanationRu": "Глагольная фраза → so as to."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-8",
+        "prompt": "She kept a changelog ___ everyone knew what had changed.",
+        "promptRu": "Она вела changelog, чтобы все знали об изменениях.",
+        "options": [
+          "in order to",
+          "so that",
+          "hence"
+        ],
+        "correctIndex": 1,
+        "explanation": "Clause → 'so that'.",
+        "explanationRu": "Предложение → so that."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-9",
+        "prompt": "The test suite was too slow; ___, developers skipped it locally.",
+        "promptRu": "Набор тестов был слишком медленным; в итоге разработчики пропускали его локально.",
+        "options": [
+          "as a result",
+          "so that",
+          "in order to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Result adverbial → 'as a result'.",
+        "explanationRu": "Следствие → as a result."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-10",
+        "prompt": "He added two-factor auth ___ protect user accounts.",
+        "promptRu": "Он добавил 2FA, чтобы защитить аккаунты пользователей.",
+        "options": [
+          "so that",
+          "in order to",
+          "therefore"
+        ],
+        "correctIndex": 1,
+        "explanation": "Infinitive purpose → 'in order to'.",
+        "explanationRu": "Цель → in order to."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-11",
+        "prompt": "They documented every edge case ___ onboarding wouldn't stall.",
+        "promptRu": "Они описали каждый крайний случай, чтобы онбординг не тормозил.",
+        "options": [
+          "so as to",
+          "so that",
+          "consequently"
+        ],
+        "correctIndex": 1,
+        "explanation": "Clause with 'wouldn't' → 'so that'.",
+        "explanationRu": "Предложение с wouldn't → so that."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-12",
+        "prompt": "Traffic tripled overnight; ___, we scaled out the workers.",
+        "promptRu": "Трафик утроился за ночь; следовательно, мы масштабировали воркеры.",
+        "options": [
+          "thus",
+          "so that",
+          "in order not to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Formal result → 'thus'.",
+        "explanationRu": "Результат → thus."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-13",
+        "prompt": "Speak slowly ___ the non-native listeners catch every detail.",
+        "promptRu": "Говори медленнее, чтобы слушатели не-носители уловили детали.",
+        "options": [
+          "in order to",
+          "so that",
+          "as a result"
+        ],
+        "correctIndex": 1,
+        "explanation": "Clause → 'so that'.",
+        "explanationRu": "Предложение → so that."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-14",
+        "prompt": "We paused paid ads ___ fix the landing-page conversion bug.",
+        "promptRu": "Мы поставили платную рекламу на паузу, чтобы исправить баг конверсии.",
+        "options": [
+          "so that",
+          "in order to",
+          "therefore"
+        ],
+        "correctIndex": 1,
+        "explanation": "Infinitive → 'in order to'.",
+        "explanationRu": "Инфинитив → in order to."
+      },
+      {
+        "id": "b2-used-to-connectors-purpose-result-15",
+        "prompt": "The API lacked pagination; ___, mobile clients crashed.",
+        "promptRu": "В API не было пагинации; как следствие, мобильные клиенты падали.",
+        "options": [
+          "consequently",
+          "so that",
+          "so as to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Result → 'consequently'.",
+        "explanationRu": "Следствие → consequently."
+      }
+    ]
+  },
+  {
+    "id": "b2-used-to-verb-patterns-reporting",
+    "level": "B2",
+    "title": "Reporting Verbs & Patterns (advise / deny / admit)",
+    "titleRu": "Глаголы передачи речи и их модели (advise / deny / admit)",
+    "formula": "verb + V-ing (deny, admit, suggest)  |  verb + obj + to V1 (advise, warn)  |  verb + (that) + clause",
+    "formulaRu": "глагол + V-ing (deny, admit)  |  глагол + объект + to V1 (advise, warn)  |  + (that) + фраза",
+    "summary": "At B2, reporting verbs carry nuance and follow specific grammar patterns instead of always using 'say/tell'. Verbs like deny, admit, and recommend often take V-ing or a 'that'-clause. Verbs like advise, remind, and warn usually take an object + 'to + V1'. Verbs like promise, agree, and refuse take 'to + V1' directly.",
+    "summaryRu": "На уровне B2 глаголы передачи речи передают оттенок и требуют точной модели. Deny, admit и recommend берут V-ing или that-clause. Advise, remind и warn обычно требуют дополнение + to + V1. Promise, agree и refuse идут сразу с to + V1.",
+    "notes": [
+      {
+        "en": "Never use 'suggest someone to do' — use 'suggest + V-ing' or 'suggest that + clause'.",
+        "ru": "Нельзя сказать 'suggest someone to do' — только V-ing или that."
+      },
+      {
+        "en": "Accuse takes 'of + V-ing'; blame takes 'for + V-ing' or 'on'.",
+        "ru": "Accuse of + V-ing; blame for + V-ing / on."
+      },
+      {
+        "en": "Apologize takes 'for + V-ing' (or 'to someone for').",
+        "ru": "Apologize for + V-ing."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The vendor denied introducing the regression during the night patch.",
+        "ru": "Поставщик отрицал, что занёс регрессию во время ночного патча.",
+        "highlight": "denied introducing",
+        "highlightRu": "denied introducing",
+        "note": "deny + V-ing",
+        "noteRu": "deny + V-ing"
+      },
+      {
+        "en": "Security advised us to rotate all keys before opening the portal.",
+        "ru": "Безопасность посоветовала нам сменить все ключи до открытия портала.",
+        "highlight": "advised us to rotate",
+        "highlightRu": "advised us to rotate",
+        "note": "advise + obj + to V1",
+        "noteRu": "advise + объект + to V1"
+      },
+      {
+        "en": "He admitted overlooking the edge case in the first draft.",
+        "ru": "Он признал, что упустил крайний случай в первом черновике.",
+        "highlight": "admitted overlooking",
+        "highlightRu": "admitted overlooking",
+        "note": "admit + V-ing",
+        "noteRu": "admit + V-ing"
+      },
+      {
+        "en": "They apologized for delaying the invoice by forty-eight hours.",
+        "ru": "Они извинились за задержку счёта на сорок восемь часов.",
+        "highlight": "apologized for delaying",
+        "highlightRu": "apologized for delaying",
+        "note": "apologize for + V-ing",
+        "noteRu": "apologize for + V-ing"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-used-to-verb-patterns-reporting-1",
+        "prompt": "She ___ leaking the roadmap before the embargo ended.",
+        "promptRu": "Она отрицала, что слила дорожную карту до окончания эмбарго.",
+        "options": [
+          "denied",
+          "refused",
+          "advised"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deny + V-ing.",
+        "explanationRu": "Deny + V-ing."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-2",
+        "prompt": "The consultant advised us ___ the legacy database first.",
+        "promptRu": "Консультант посоветовал нам сначала перенести старую базу.",
+        "options": [
+          "migrating",
+          "to migrate",
+          "migrate"
+        ],
+        "correctIndex": 1,
+        "explanation": "advise + object + to + V1.",
+        "explanationRu": "advise + объект + to V1."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-3",
+        "prompt": "He refused ___ the NDA without legal review.",
+        "promptRu": "Он отказался подписывать NDA без проверки юристов.",
+        "options": [
+          "signing",
+          "to sign",
+          "sign"
+        ],
+        "correctIndex": 1,
+        "explanation": "refuse + to + V1.",
+        "explanationRu": "refuse + to + V1."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-4",
+        "prompt": "They accused the contractor ___ cutting corners on QA.",
+        "promptRu": "Они обвинили подрядчика в экономии на QA.",
+        "options": [
+          "for",
+          "of",
+          "with"
+        ],
+        "correctIndex": 1,
+        "explanation": "accuse someone of + V-ing.",
+        "explanationRu": "accuse of + V-ing."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-5",
+        "prompt": "I strongly recommend ___ a staging backup before running scripts.",
+        "promptRu": "Настоятельно рекомендую сделать бэкап на стейджинге перед запуском скриптов.",
+        "options": [
+          "to take",
+          "taking",
+          "take"
+        ],
+        "correctIndex": 1,
+        "explanation": "recommend + V-ing.",
+        "explanationRu": "recommend + V-ing."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-6",
+        "prompt": "She reminded everyone ___ their timesheets by 6 p.m.",
+        "promptRu": "Она напомнила всем заполнить таймшиты до 18:00.",
+        "options": [
+          "submitting",
+          "to submit",
+          "submit"
+        ],
+        "correctIndex": 1,
+        "explanation": "remind + object + to + V1.",
+        "explanationRu": "remind + объект + to V1."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-7",
+        "prompt": "The intern admitted ___ the test fixture by mistake.",
+        "promptRu": "Стажёр признался, что случайно удалил тестовую фикстуру.",
+        "options": [
+          "deleting",
+          "to delete",
+          "delete"
+        ],
+        "correctIndex": 0,
+        "explanation": "admit + V-ing.",
+        "explanationRu": "admit + V-ing."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-8",
+        "prompt": "He blamed the outage ___ a third-party DNS provider.",
+        "promptRu": "Он свалил сбой на стороннего DNS-провайдера.",
+        "options": [
+          "for",
+          "on",
+          "of"
+        ],
+        "correctIndex": 1,
+        "explanation": "blame something on + noun.",
+        "explanationRu": "blame on + сущ."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-9",
+        "prompt": "They agreed ___ the scope for the next two sprints.",
+        "promptRu": "Они согласились заморозить объём работ на следующие два спринта.",
+        "options": [
+          "freezing",
+          "to freeze",
+          "freeze"
+        ],
+        "correctIndex": 1,
+        "explanation": "agree + to + V1.",
+        "explanationRu": "agree + to + V1."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-10",
+        "prompt": "The PM warned us not ___ promises we couldn't keep.",
+        "promptRu": "PM предупредил нас не давать обещаний, которые мы не сдержим.",
+        "options": [
+          "making",
+          "to make",
+          "make"
+        ],
+        "correctIndex": 1,
+        "explanation": "warn + object + not to + V1.",
+        "explanationRu": "warn + объект + not to V1."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-11",
+        "prompt": "She apologized ___ missing the architecture review.",
+        "promptRu": "Она извинилась за то, что пропустила ревью архитектуры.",
+        "options": [
+          "to",
+          "for",
+          "of"
+        ],
+        "correctIndex": 1,
+        "explanation": "apologize for + V-ing.",
+        "explanationRu": "apologize for + V-ing."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-12",
+        "prompt": "He insisted ___ paying for the team dinner himself.",
+        "promptRu": "Он настоял на том, чтобы самому оплатить ужин команды.",
+        "options": [
+          "to",
+          "on",
+          "for"
+        ],
+        "correctIndex": 1,
+        "explanation": "insist on + V-ing.",
+        "explanationRu": "insist on + V-ing."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-13",
+        "prompt": "We encouraged candidates ___ live coding in their preferred language.",
+        "promptRu": "Мы поощряли кандидатов писать лайв-код на удобном языке.",
+        "options": [
+          "doing",
+          "to do",
+          "do"
+        ],
+        "correctIndex": 1,
+        "explanation": "encourage + object + to + V1.",
+        "explanationRu": "encourage + объект + to V1."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-14",
+        "prompt": "The author confessed ___ skipping the final proofreading pass.",
+        "promptRu": "Автор признался, что пропустил финальную вычитку.",
+        "options": [
+          "skipping",
+          "to skip",
+          "skip"
+        ],
+        "correctIndex": 0,
+        "explanation": "confess + V-ing.",
+        "explanationRu": "confess + V-ing."
+      },
+      {
+        "id": "b2-used-to-verb-patterns-reporting-15",
+        "prompt": "They promised ___ the API docs by Thursday evening.",
+        "promptRu": "Они пообещали обновить документацию API к вечеру четверга.",
+        "options": [
+          "updating",
+          "to update",
+          "update"
+        ],
+        "correctIndex": 1,
+        "explanation": "promise + to + V1.",
+        "explanationRu": "promise + to + V1."
+      }
+    ]
+  },
+  {
+    "id": "b2-used-to-distancing-passive-reporting",
+    "level": "B2",
+    "title": "Distancing Structures (it is said / to be)",
+    "titleRu": "Дистанцирование (It is said / to be)",
+    "formula": "It + be + V3 + that-clause  |  S + be + V3 + to V1 / to have + V3",
+    "formulaRu": "It + be + V3 + that-фраза  |  Подлежащее + be + V3 + to V1 / to have + V3",
+    "summary": "Distancing structures let journalists, analysts, and writers report claims neutrally without taking personal responsibility. You can start with 'It is said/believed/reported that + clause', or put the subject first with 'to + V1' (present/future) or 'to have + V3' (past).",
+    "summaryRu": "Конструкции дистанцирования позволяют нейтрально передавать оценки и слухи. Вариант 1: 'It is said/believed/reported that + фраза'. Вариант 2: подлежащее в начале + 'to + V1' (настоящее/будущее) или 'to have + V3' (прошлое).",
+    "notes": [
+      {
+        "en": "Use 'to have + V3' when the rumored/reported action happened earlier.",
+        "ru": "Для прошлого действия используй 'to have + V3'."
+      },
+      {
+        "en": "Common verbs: say, believe, claim, report, expect, allege.",
+        "ru": "Частые глаголы: say, believe, claim, report, expect, allege."
+      },
+      {
+        "en": "Works well in essays, summaries, and status updates.",
+        "ru": "Уместно в эссе, обзорах и отчётах."
+      }
+    ],
+    "examples": [
+      {
+        "en": "The startup is rumored to have raised a Series A round in Zurich.",
+        "ru": "По слухам, стартап закрыл раунд серии A в Цюрихе.",
+        "highlight": "is rumored to have raised",
+        "highlightRu": "is rumored to have raised",
+        "note": "past infinitive",
+        "noteRu": "инфинитив прошлого"
+      },
+      {
+        "en": "It is widely believed that async work improves deep focus.",
+        "ru": "Считается, что асинхронная работа улучшает глубокий фокус.",
+        "highlight": "It is widely believed that",
+        "highlightRu": "It is widely believed that",
+        "note": "impersonal it-form",
+        "noteRu": "безличная форма"
+      },
+      {
+        "en": "The new release is expected to ship before the end of Q4.",
+        "ru": "Ожидается, что новый релиз выйдет до конца Q4.",
+        "highlight": "is expected to ship",
+        "highlightRu": "is expected to ship",
+        "note": "future expectation",
+        "noteRu": "ожидание в будущем"
+      },
+      {
+        "en": "Several vendors are reported to be testing the protocol.",
+        "ru": "Сообщается, что несколько поставщиков тестируют протокол.",
+        "highlight": "are reported to be testing",
+        "highlightRu": "are reported to be testing",
+        "note": "continuous infinitive",
+        "noteRu": "длительный инфинитив"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-used-to-distancing-passive-reporting-1",
+        "prompt": "The company is believed ___ over two million active users.",
+        "promptRu": "Считается, что у компании более двух миллионов активных пользователей.",
+        "options": [
+          "having",
+          "to have",
+          "have"
+        ],
+        "correctIndex": 1,
+        "explanation": "Present state after reporting passive → 'to have'.",
+        "explanationRu": "Текущее состояние → to have."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-2",
+        "prompt": "It is ___ that the merger will close next quarter.",
+        "promptRu": "Сообщается, что слияние закроется в следующем квартале.",
+        "options": [
+          "report",
+          "reported",
+          "reporting"
+        ],
+        "correctIndex": 1,
+        "explanation": "It + be + V3 + that.",
+        "explanationRu": "It + be + V3 + that."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-3",
+        "prompt": "He is alleged ___ the funds through a shell account.",
+        "promptRu": "Его обвиняют в том, что он провёл средства через подставной счёт.",
+        "options": [
+          "to move",
+          "to have moved",
+          "moving"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past alleged action → 'to have moved'.",
+        "explanationRu": "Прошлое действие → to have moved."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-4",
+        "prompt": "___ is generally accepted that testing saves time later.",
+        "promptRu": "Общепризнано, что тестирование экономит время позже.",
+        "options": [
+          "There",
+          "It",
+          "That"
+        ],
+        "correctIndex": 1,
+        "explanation": "Impersonal 'It is accepted that...'.",
+        "explanationRu": "Безличное It is accepted that."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-5",
+        "prompt": "The rollout is expected ___ delayed by roughly ten days.",
+        "promptRu": "Ожидается, что запуск задержат примерно на десять дней.",
+        "options": [
+          "to be",
+          "being",
+          "been"
+        ],
+        "correctIndex": 0,
+        "explanation": "Passive infinitive → 'to be delayed'.",
+        "explanationRu": "Пассивный инфинитив → to be."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-6",
+        "prompt": "They are known ___ strict privacy standards in the EU.",
+        "promptRu": "Известно, что они соблюдают строгие стандарты приватности в ЕС.",
+        "options": [
+          "to follow",
+          "following",
+          "follow"
+        ],
+        "correctIndex": 0,
+        "explanation": "be known + to + V1.",
+        "explanationRu": "be known + to + V1."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-7",
+        "prompt": "It was ___ that the outage affected European nodes first.",
+        "promptRu": "Считалось, что сбой первым затронул европейские узлы.",
+        "options": [
+          "thought",
+          "think",
+          "thinking"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past impersonal reporting → 'was thought'.",
+        "explanationRu": "Прошедшее → was thought."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-8",
+        "prompt": "The founder is claimed ___ turned down two buyout offers.",
+        "promptRu": "Утверждается, что основатель отклонил два предложения о выкупе.",
+        "options": [
+          "to have",
+          "having",
+          "have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past completed claim → 'to have turned down'.",
+        "explanationRu": "Прошлое → to have."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-9",
+        "prompt": "Electric trucks are forecast ___ twenty percent of fleet sales by 2030.",
+        "promptRu": "Прогнозируется, что электрогрузовики займут 20% продаж к 2030 году.",
+        "options": [
+          "reaching",
+          "to reach",
+          "reach"
+        ],
+        "correctIndex": 1,
+        "explanation": "are forecast + to + V1.",
+        "explanationRu": "are forecast + to + V1."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-10",
+        "prompt": "It is understood ___ no customer data was exposed.",
+        "promptRu": "По имеющимся данным, данные клиентов не пострадали.",
+        "options": [
+          "which",
+          "that",
+          "what"
+        ],
+        "correctIndex": 1,
+        "explanation": "It is understood + that.",
+        "explanationRu": "It is understood + that."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-11",
+        "prompt": "The app is said ___ struggling with memory leaks on older devices.",
+        "promptRu": "Говорят, что приложение испытывает проблемы с утечками памяти на старых устройствах.",
+        "options": [
+          "to be",
+          "be",
+          "being"
+        ],
+        "correctIndex": 0,
+        "explanation": "Continuous reporting infinitive → 'to be struggling'.",
+        "explanationRu": "Процесс → to be struggling."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-12",
+        "prompt": "Several firms are thought ___ affected by the tariff shift.",
+        "promptRu": "Считается, что несколько фирм затронуло изменение тарифов.",
+        "options": [
+          "to have been",
+          "to being",
+          "been"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past passive infinitive → 'to have been'.",
+        "explanationRu": "Пассив в прошлом → to have been."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-13",
+        "prompt": "It has been ___ that remote teams retain talent longer.",
+        "promptRu": "Отмечалось, что удалённые команды дольше удерживают сотрудников.",
+        "options": [
+          "noted",
+          "note",
+          "noting"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present Perfect reporting → 'has been noted'.",
+        "explanationRu": "Present Perfect → has been noted."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-14",
+        "prompt": "The patch is expected ___ out later this afternoon.",
+        "promptRu": "Ожидается, что патч выйдет позже сегодня днём.",
+        "options": [
+          "to roll",
+          "rolling",
+          "roll"
+        ],
+        "correctIndex": 0,
+        "explanation": "to roll out.",
+        "explanationRu": "to roll out."
+      },
+      {
+        "id": "b2-used-to-distancing-passive-reporting-15",
+        "prompt": "She is rumored ___ joining the AI safety board.",
+        "promptRu": "По слухам, она войдёт в совет по безопасности ИИ.",
+        "options": [
+          "to be",
+          "be",
+          "being"
+        ],
+        "correctIndex": 0,
+        "explanation": "to be joining.",
+        "explanationRu": "to be joining."
+      }
+    ]
+  },
+  {
+    "id": "b2-used-to-emphatic-do-auxiliaries",
+    "level": "B2",
+    "title": "Emphatic 'do/does/did' & Contrastive Stress",
+    "titleRu": "Усилительное do/does/did и контраст",
+    "formula": "affirmative: S + do/does/did + V1  |  imperative: Do + V1",
+    "formulaRu": "утверждение: подлежащее + do/does/did + V1  |  повелительное: Do + V1",
+    "summary": "Placing 'do', 'does', or 'did' before the base verb in an affirmative sentence adds strong emphasis, corrects a misconception, or shows sincerity. In imperatives ('Do check the logs'), it makes a request more urgent or polite. Remember that the main verb stays in V1 without -s or -ed.",
+    "summaryRu": "Постановка 'do', 'does' или 'did' перед начальной формой глагола в утверждении усиливает смысл, опровергает сомнение или подчёркивает искренность. В повелительном наклонении ('Do check the logs') усиливает просьбу. Основной глагол остаётся в V1.",
+    "notes": [
+      {
+        "en": "Works in Present Simple (do/does) and Past Simple (did).",
+        "ru": "Работает в Present Simple (do/does) и Past Simple (did)."
+      },
+      {
+        "en": "Never pair emphatic 'do' with 'to be' or modals ('do can' is wrong).",
+        "ru": "Не ставь перед 'to be' или модальными глаголами."
+      },
+      {
+        "en": "Great for polite disagreements in discussions.",
+        "ru": "Удобно для вежливого опровержения в споре."
+      }
+    ],
+    "examples": [
+      {
+        "en": "You think we ignored the security audit, but we did run a full pen-test.",
+        "ru": "Ты думаешь, мы проигнорировали аудит безопасности, но мы правда провели полный пентест.",
+        "highlight": "did run",
+        "highlightRu": "did run",
+        "note": "correcting misconception",
+        "noteRu": "опровержение"
+      },
+      {
+        "en": "I do appreciate how quickly you responded to the escalation.",
+        "ru": "Я правда ценю, как быстро ты отреагировал на эскалацию.",
+        "highlight": "do appreciate",
+        "highlightRu": "do appreciate",
+        "note": "sincere emphasis",
+        "noteRu": "искренний акцент"
+      },
+      {
+        "en": "Do double-check the currency code before sending the wire transfer.",
+        "ru": "Обязательно перепроверь код валюты перед отправкой перевода.",
+        "highlight": "Do double-check",
+        "highlightRu": "Do double-check",
+        "note": "emphatic imperative",
+        "noteRu": "усиленная просьба"
+      },
+      {
+        "en": "She does know the codebase inside out, even if she stays quiet in meetings.",
+        "ru": "Она действительно знает кодовую базу насквозь, даже если молчит на встречах.",
+        "highlight": "does know",
+        "highlightRu": "does know",
+        "note": "contrastive emphasis",
+        "noteRu": "контраст"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-1",
+        "prompt": "I ___ understand your concern about scope creep, even if we keep the date.",
+        "promptRu": "Я правда понимаю твоё беспокойство из-за разрастания скоупа.",
+        "options": [
+          "am",
+          "do",
+          "have"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emphatic Present Simple with 'I' → 'do'.",
+        "explanationRu": "Усиление в Present Simple → do."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-2",
+        "prompt": "He didn't seem interested at first, but he ___ end up joining the project.",
+        "promptRu": "Сначала он не казался заинтересованным, но всё же присоединился к проекту.",
+        "options": [
+          "was",
+          "did",
+          "had"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past emphasis → 'did end up'.",
+        "explanationRu": "Усиление в прошлом → did."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-3",
+        "prompt": "___ send me the link when you're back at your desk.",
+        "promptRu": "Обязательно скинь мне ссылку, когда вернёшься за стол.",
+        "options": [
+          "Do",
+          "Does",
+          "Did"
+        ],
+        "correctIndex": 0,
+        "explanation": "Emphatic imperative → 'Do'.",
+        "explanationRu": "Повелительное → Do."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-4",
+        "prompt": "She ___ have a point about caching stale responses.",
+        "promptRu": "В её словах о кэшировании устаревших ответов действительно есть смысл.",
+        "options": [
+          "is",
+          "does",
+          "has"
+        ],
+        "correctIndex": 1,
+        "explanation": "3rd person singular emphasis → 'does have'.",
+        "explanationRu": "3-е лицо → does have."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-5",
+        "prompt": "We ___ test the fallback flow last night, and it worked.",
+        "promptRu": "Мы действительно протестировали резервный сценарий прошлой ночью.",
+        "options": [
+          "did",
+          "were",
+          "had"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past emphasis → 'did test'.",
+        "explanationRu": "Прошлое → did test."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-6",
+        "prompt": "They ___ care about latency — their churn doubled last month.",
+        "promptRu": "Им действительно важна задержка — отток удвоился в прошлом месяце.",
+        "options": [
+          "do",
+          "are",
+          "have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plural emphasis → 'do care'.",
+        "explanationRu": "Мн. число → do care."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-7",
+        "prompt": "___ be careful with migrations on Friday afternoon.",
+        "promptRu": "Будь особенно осторожен с миграциями в пятницу днём.",
+        "options": [
+          "Do",
+          "Did",
+          "Does"
+        ],
+        "correctIndex": 0,
+        "explanation": "Imperative emphasis → 'Do be'.",
+        "explanationRu": "Усиление в приказе → Do be."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-8",
+        "prompt": "I ___ want to postpone the launch, yet the bug is too risky.",
+        "promptRu": "Я действительно не хочу откладывать релиз, но баг слишком опасен.",
+        "options": [
+          "do",
+          "am",
+          "have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contrastive 'do'.",
+        "explanationRu": "Контраст → do."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-9",
+        "prompt": "The script ___ run in under two seconds on staging.",
+        "promptRu": "Скрипт действительно выполняется меньше чем за две секунды на стейджинге.",
+        "options": [
+          "does",
+          "is",
+          "has"
+        ],
+        "correctIndex": 0,
+        "explanation": "3rd person singular → 'does run'.",
+        "explanationRu": "3-е лицо → does run."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-10",
+        "prompt": "You ___ remember to attach the receipts, right?",
+        "promptRu": "Ты ведь точно не забудешь приложить чеки?",
+        "options": [
+          "do",
+          "are",
+          "have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Confirmation emphasis → 'do remember'.",
+        "explanationRu": "Уточнение → do remember."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-11",
+        "prompt": "Although the demo was short, it ___ prove the core idea.",
+        "promptRu": "Хотя демо было коротким, оно действительно доказало главную идею.",
+        "options": [
+          "did",
+          "was",
+          "had"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past emphasis → 'did prove'.",
+        "explanationRu": "Прошлое → did prove."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-12",
+        "prompt": "___ let me know if the webhook retries stop.",
+        "promptRu": "Обязательно дай знать, если ретраи вебхука прекратятся.",
+        "options": [
+          "Do",
+          "Did",
+          "Does"
+        ],
+        "correctIndex": 0,
+        "explanation": "Polite urgent request → 'Do let'.",
+        "explanationRu": "Просьба → Do let."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-13",
+        "prompt": "He ___ speak three languages, though he rarely shows off.",
+        "promptRu": "Он действительно говорит на трёх языках.",
+        "options": [
+          "does",
+          "is",
+          "has"
+        ],
+        "correctIndex": 0,
+        "explanation": "3rd person singular → 'does speak'.",
+        "explanationRu": "3-е лицо → does speak."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-14",
+        "prompt": "We ___ try to warn them before the price hike.",
+        "promptRu": "Мы действительно пытались предупредить их до повышения цен.",
+        "options": [
+          "did",
+          "were",
+          "had"
+        ],
+        "correctIndex": 0,
+        "explanation": "Past emphasis → 'did try'.",
+        "explanationRu": "Прошлое → did try."
+      },
+      {
+        "id": "b2-used-to-emphatic-do-auxiliaries-15",
+        "prompt": "I ___ miss working in a smaller, faster team.",
+        "promptRu": "Я правда скучаю по работе в более маленькой и быстрой команде.",
+        "options": [
+          "do",
+          "am",
+          "have"
+        ],
+        "correctIndex": 0,
+        "explanation": "Present emphasis → 'do miss'.",
+        "explanationRu": "Настоящее → do miss."
+      }
+    ]
+  },
+  {
+    "id": "b2-used-to-subjunctive-demand",
+    "level": "B2",
+    "title": "Subjunctive / Mandative 'that'-clauses",
+    "titleRu": "Сослагательное наклонение (suggest / insist / demand that)",
+    "formula": "recommend/insist/require + that + S + (should) + V1",
+    "formulaRu": "recommend/insist/require + that + подлежащее + (should) + V1",
+    "summary": "After verbs and adjectives of urgency, advice, or demand (insist, recommend, demand, crucial, essential), formal English uses a bare base verb (V1) or 'should + V1' in a 'that'-clause. Notice there is NO -s in the third person ('insist that he be', 'recommend that she take').",
+    "summaryRu": "После глаголов и прилагательных требования, совета или важности (insist, recommend, demand, crucial, essential) в формальном английском ставится начальная форма (V1) или 'should + V1'. Окончания -s нет ('insist that he be', 'recommend that she take').",
+    "notes": [
+      {
+        "en": "Negatives stay before the verb: 'essential that he not miss the call'.",
+        "ru": "Отрицание перед глаголом: 'essential that he not miss...'."
+      },
+      {
+        "en": "With 'to be', use 'be' for all subjects: 'crucial that the API be documented'.",
+        "ru": "Для to be всегда 'be': 'crucial that the API be...'."
+      },
+      {
+        "en": "In everyday speech, 'suggest + V-ing' is often simpler.",
+        "ru": "В разговорной речи часто проще 'suggest + V-ing'."
+      }
+    ],
+    "examples": [
+      {
+        "en": "Legal insisted that every contractor sign the updated DPA.",
+        "ru": "Юристы настояли, чтобы каждый подрядчик подписал обновлённый DPA.",
+        "highlight": "insisted that every contractor sign",
+        "highlightRu": "insisted that every contractor sign",
+        "note": "mandative V1",
+        "noteRu": "форма V1 без -s"
+      },
+      {
+        "en": "It is essential that backups be verified automatically every night.",
+        "ru": "Критически важно, чтобы бэкапы проверялись автоматически каждую ночь.",
+        "highlight": "that backups be verified",
+        "highlightRu": "that backups be verified",
+        "note": "passive subjunctive",
+        "noteRu": "пассив с be"
+      },
+      {
+        "en": "The lead recommended that we not deploy on Friday evening.",
+        "ru": "Тимлид порекомендовал не выкатывать релиз в пятницу вечером.",
+        "highlight": "that we not deploy",
+        "highlightRu": "that we not deploy",
+        "note": "negative subjunctive",
+        "noteRu": "отрицание"
+      },
+      {
+        "en": "They demanded that the vendor issue a full credit note.",
+        "ru": "Они потребовали, чтобы поставщик выставил полный кредит-ноту.",
+        "highlight": "demanded that the vendor issue",
+        "highlightRu": "demanded that the vendor issue",
+        "note": "demand + that",
+        "noteRu": "требование"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2-used-to-subjunctive-demand-1",
+        "prompt": "The architect recommended that the team ___ the monolith gradually.",
+        "promptRu": "Архитектор порекомендовал команде разбивать монолит постепенно.",
+        "options": [
+          "splits",
+          "split",
+          "splitting"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mandative subjunctive uses bare V1 ('split').",
+        "explanationRu": "После recommend that — V1 (split)."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-2",
+        "prompt": "It is vital that every user ___ two-factor authentication.",
+        "promptRu": "Критически важно, чтобы каждый пользователь включил 2FA.",
+        "options": [
+          "enables",
+          "enable",
+          "enabled"
+        ],
+        "correctIndex": 1,
+        "explanation": "Subjunctive after 'vital that' → 'enable'.",
+        "explanationRu": "После vital that → enable."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-3",
+        "prompt": "The board insisted that the report ___ published before Monday.",
+        "promptRu": "Совет директоров настоял, чтобы отчёт опубликовали до понедельника.",
+        "options": [
+          "is",
+          "be",
+          "was"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passive subjunctive → 'be published'.",
+        "explanationRu": "Пассив → be published."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-4",
+        "prompt": "They proposed that the meeting ___ moved to 3 p.m.",
+        "promptRu": "Они предложили перенести встречу на 15:00.",
+        "options": [
+          "be",
+          "is",
+          "being"
+        ],
+        "correctIndex": 0,
+        "explanation": "Subjunctive 'be'.",
+        "explanationRu": "Форма be."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-5",
+        "prompt": "It is crucial that he ___ share credentials in email.",
+        "promptRu": "Крайне важно, чтобы он не отправлял пароли по почте.",
+        "options": [
+          "doesn't",
+          "not",
+          "don't"
+        ],
+        "correctIndex": 1,
+        "explanation": "Negative subjunctive uses 'not + V1'.",
+        "explanationRu": "Отрицание → not."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-6",
+        "prompt": "The policy requires that all invoices ___ a PO number.",
+        "promptRu": "Политика требует, чтобы во всех счетах был номер PO.",
+        "options": [
+          "include",
+          "includes",
+          "included"
+        ],
+        "correctIndex": 0,
+        "explanation": "requires that + plural/base V1.",
+        "explanationRu": "Базовая форма include."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-7",
+        "prompt": "She urged that we ___ wait for the benchmark results.",
+        "promptRu": "Она настоятельно призвала дождаться результатов бенчмарка.",
+        "options": [
+          "are",
+          "should",
+          "were"
+        ],
+        "correctIndex": 1,
+        "explanation": "'should + V1' is an acceptable British/B2 variant.",
+        "explanationRu": "Вариант should + V1."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-8",
+        "prompt": "It is necessary that each service ___ its own health check.",
+        "promptRu": "Необходимо, чтобы у каждого сервиса был свой health check.",
+        "options": [
+          "has",
+          "have",
+          "having"
+        ],
+        "correctIndex": 1,
+        "explanation": "Subjunctive uses 'have' for all subjects.",
+        "explanationRu": "Для всех лиц — have."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-9",
+        "prompt": "He demanded that his name ___ removed from the credits.",
+        "promptRu": "Он потребовал удалить его имя из титров.",
+        "options": [
+          "be",
+          "is",
+          "are"
+        ],
+        "correctIndex": 0,
+        "explanation": "Passive subjunctive → 'be removed'.",
+        "explanationRu": "Пассив → be removed."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-10",
+        "prompt": "We suggest that she ___ the onboarding call tomorrow.",
+        "promptRu": "Предлагаем, чтобы она провела звонок онбординга завтра.",
+        "options": [
+          "leads",
+          "lead",
+          "led"
+        ],
+        "correctIndex": 1,
+        "explanation": "suggest that + V1 ('lead').",
+        "explanationRu": "V1 без -s (lead)."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-11",
+        "prompt": "It's imperative that no secrets ___ committed to Git.",
+        "promptRu": "Критически важно, чтобы никакие секреты не попадали в Git.",
+        "options": [
+          "are",
+          "be",
+          "were"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passive subjunctive → 'be committed'.",
+        "explanationRu": "Пассив → be committed."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-12",
+        "prompt": "The regulator ordered that the bank ___ stress tests quarterly.",
+        "promptRu": "Регулятор предписал банку проводить стресс-тесты ежеквартально.",
+        "options": [
+          "runs",
+          "run",
+          "running"
+        ],
+        "correctIndex": 1,
+        "explanation": "ordered that + V1 ('run').",
+        "explanationRu": "V1 (run)."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-13",
+        "prompt": "I advise that you ___ save a local copy first.",
+        "promptRu": "Советую сначала сохранить локальную копию.",
+        "options": [
+          "do",
+          "did",
+          "done"
+        ],
+        "correctIndex": 0,
+        "explanation": "Base verb 'do'.",
+        "explanationRu": "Начальная форма do."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-14",
+        "prompt": "It is requested that attendees ___ mute their mics on entry.",
+        "promptRu": "Участников просят отключать микрофоны при входе.",
+        "options": [
+          "keep",
+          "keeps",
+          "kept"
+        ],
+        "correctIndex": 0,
+        "explanation": "Subjunctive 'keep'.",
+        "explanationRu": "Форма keep."
+      },
+      {
+        "id": "b2-used-to-subjunctive-demand-15",
+        "prompt": "They asked that the refund ___ processed in EUR.",
+        "promptRu": "Они попросили провести возврат в евро.",
+        "options": [
+          "is",
+          "be",
+          "was"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passive subjunctive → 'be processed'.",
+        "explanationRu": "Пассив → be processed."
+      }
+    ]
+  }
+]
