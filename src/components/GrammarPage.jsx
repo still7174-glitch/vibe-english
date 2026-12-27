@@ -27,10 +27,12 @@ export default function GrammarPage({
   const [activeIndex, setActiveIndex] = useState(0);
   const [showRu, setShowRu] = useState(true);
   const [answers, setAnswers] = useState({});
+  const [revealedAnswers, setRevealedAnswers] = useState({});
 
   useEffect(() => {
     setActiveIndex(0);
     setAnswers({});
+    setRevealedAnswers({});
   }, [level]);
 
   const rule = rules[activeIndex] || null;
@@ -38,6 +40,7 @@ export default function GrammarPage({
   const handleSelectRule = (idx) => {
     setActiveIndex(idx);
     setAnswers({});
+    setRevealedAnswers({});
   };
 
   if (!rule) {
@@ -65,6 +68,10 @@ export default function GrammarPage({
   const selectablePractice = practiceItems.filter(
     (q) => Array.isArray(q?.options) && q.options.length > 0
   );
+  const openPractice = practiceItems.filter(
+    (q) => !(Array.isArray(q?.options) && q.options.length > 0) && (q?.question || q?.prompt)
+  );
+
   const practiceTotal = selectablePractice.length;
   const practiceCorrect = selectablePractice.filter((q, i) => {
     const qKey = q.id ?? `q-${i}`;
@@ -72,7 +79,7 @@ export default function GrammarPage({
   }).length;
 
   const formulaText = pickText(showRu, rule.formulaRu, rule.formula);
-  const summaryText = pickText(showRu, rule.summaryRu, rule.summary);
+  const summaryText = pickText(showRu, rule.summaryRu, rule.summary) || rule.rule || '';
   const examplesList = Array.isArray(rule.examples) ? rule.examples : [];
 
   return (
@@ -127,11 +134,7 @@ export default function GrammarPage({
           </div>
         )}
 
-        {summaryText && <p className="leading-7">{summaryText}</p>}
-
-        {!formulaText && !summaryText && rule.rule && (
-          <p className="whitespace-pre-line leading-7">{rule.rule}</p>
-        )}
+        {summaryText && <p className="whitespace-pre-line leading-7">{summaryText}</p>}
 
         {Array.isArray(rule.notes) && rule.notes.length > 0 && (
           <ul className="list-disc space-y-1 pl-5 text-sm">
@@ -146,7 +149,7 @@ export default function GrammarPage({
         )}
       </div>
 
-      {/* Примеры (3–4 на правило) */}
+      {/* Примеры */}
       <div className="ve-card space-y-3 rounded-xl border p-4">
         <h3 className="text-lg font-semibold">
           {showRu ? 'Примеры' : 'Examples'} ({examplesList.length})
@@ -172,16 +175,18 @@ export default function GrammarPage({
         </div>
       </div>
 
-      {/* Практика (8–12 заданий) */}
-      {practiceTotal > 0 && (
+      {/* Практика: тестовые задания + открытые карточки */}
+      {(practiceTotal > 0 || openPractice.length > 0) && (
         <div className="ve-card space-y-4 rounded-xl border p-4">
           <div className="flex items-center justify-between gap-2">
             <h3 className="text-lg font-semibold">
               {showRu ? 'Практика' : 'Practice'}
             </h3>
-            <span className="ve-muted text-xs">
-              {practiceCorrect}/{practiceTotal}
-            </span>
+            {practiceTotal > 0 && (
+              <span className="ve-muted text-xs">
+                {practiceCorrect}/{practiceTotal}
+              </span>
+            )}
           </div>
 
           {selectablePractice.map((q, i) => {
@@ -221,6 +226,39 @@ export default function GrammarPage({
             );
           })}
 
+          {openPractice.map((q, i) => {
+            const qKey = q.id ?? `open-${i}`;
+            const isOpen = Boolean(revealedAnswers[qKey]);
+            const explanationText = pickText(showRu, q.explanationRu, q.explanation);
+
+            return (
+              <div key={qKey} className="space-y-2 border-b pb-3 last:border-b-0 last:pb-0">
+                <div className="font-medium">{q.question || q.prompt}</div>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setRevealedAnswers((prev) => ({ ...prev, [qKey]: !prev[qKey] }))
+                  }
+                  className="ve-btn rounded-xl border px-3 py-1.5 text-xs"
+                >
+                  {isOpen
+                    ? showRu ? 'Скрыть ответ' : 'Hide answer'
+                    : showRu ? 'Показать ответ' : 'Show answer'}
+                </button>
+                {isOpen && (
+                  <div className="space-y-1 text-sm">
+                    {q.answer && (
+                      <div className="font-medium">
+                        {showRu ? 'Ответ' : 'Answer'}: {q.answer}
+                      </div>
+                    )}
+                    {explanationText && <div className="opacity-80">{explanationText}</div>}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+
           <div className="flex flex-wrap items-center gap-2 pt-1">
             {!isCompleted ? (
               <button
@@ -239,6 +277,7 @@ export default function GrammarPage({
                   type="button"
                   onClick={() => {
                     setAnswers({});
+                    setRevealedAnswers({});
                     onResetGrammar?.(rule.id ?? ruleKey);
                   }}
                   className="ve-btn rounded-xl border px-3 py-1.5 text-xs"
