@@ -6,6 +6,12 @@ const pickText = (showRu, ruVal, enVal) => {
   return enVal || ruVal || '';
 };
 
+const normalizeRules = (raw) => {
+  if (Array.isArray(raw)) return raw;
+  if (Array.isArray(raw?.topics)) return raw.topics;
+  return [];
+};
+
 export default function GrammarPage({
   level = 'A1',
   uiLang = 'ru',
@@ -15,7 +21,7 @@ export default function GrammarPage({
   onResetGrammar,
 }) {
   const isEn = uiLang === 'en';
-  const rules = GRAMMAR_LIBRARY[level] || [];
+  const rules = normalizeRules(GRAMMAR_LIBRARY?.[level]);
   const completedList = Array.isArray(completedGrammar) ? completedGrammar : [];
 
   const [activeIndex, setActiveIndex] = useState(0);
@@ -51,15 +57,23 @@ export default function GrammarPage({
     );
   }
 
+  const ruleKey = rule.id ?? `rule-${activeIndex}`;
   const isCompleted = completedList.includes(rule.id);
   const doneCount = rules.filter((r) => completedList.includes(r.id)).length;
-  const practiceTotal = (rule.practice || []).length;
-  const practiceCorrect = (rule.practice || []).filter(
-    (q) => answers[q.id] === q.correctIndex
-  ).length;
+
+  const practiceItems = Array.isArray(rule.practice) ? rule.practice : [];
+  const selectablePractice = practiceItems.filter(
+    (q) => Array.isArray(q?.options) && q.options.length > 0
+  );
+  const practiceTotal = selectablePractice.length;
+  const practiceCorrect = selectablePractice.filter((q, i) => {
+    const qKey = q.id ?? `q-${i}`;
+    return answers[qKey] === q.correctIndex;
+  }).length;
 
   const formulaText = pickText(showRu, rule.formulaRu, rule.formula);
   const summaryText = pickText(showRu, rule.summaryRu, rule.summary);
+  const examplesList = Array.isArray(rule.examples) ? rule.examples : [];
 
   return (
     <div className="ve-surface space-y-4 rounded-2xl border p-4 sm:p-5">
@@ -80,7 +94,7 @@ export default function GrammarPage({
           const itemDone = completedList.includes(item.id);
           return (
             <button
-              key={item.id}
+              key={item.id ?? idx}
               type="button"
               onClick={() => handleSelectRule(idx)}
               className={`${idx === activeIndex ? 've-pill-active' : 've-pill'} rounded-xl border px-3 py-1.5 text-xs font-medium`}
@@ -115,6 +129,10 @@ export default function GrammarPage({
 
         {summaryText && <p className="leading-7">{summaryText}</p>}
 
+        {!formulaText && !summaryText && rule.rule && (
+          <p className="whitespace-pre-line leading-7">{rule.rule}</p>
+        )}
+
         {Array.isArray(rule.notes) && rule.notes.length > 0 && (
           <ul className="list-disc space-y-1 pl-5 text-sm">
             {rule.notes.map((note, i) => {
@@ -131,16 +149,16 @@ export default function GrammarPage({
       {/* Примеры (3–4 на правило) */}
       <div className="ve-card space-y-3 rounded-xl border p-4">
         <h3 className="text-lg font-semibold">
-          {showRu ? 'Примеры' : 'Examples'} ({(rule.examples || []).length})
+          {showRu ? 'Примеры' : 'Examples'} ({examplesList.length})
         </h3>
         <div className="space-y-2">
-          {(rule.examples || []).map((ex, i) => {
-            const focusText = pickText(showRu, ex.highlightRu, ex.highlight);
-            const noteText = pickText(showRu, ex.noteRu, ex.note);
+          {examplesList.map((ex, i) => {
+            const focusText = pickText(showRu, ex?.highlightRu, ex?.highlight);
+            const noteText = pickText(showRu, ex?.noteRu, ex?.note);
             return (
               <div key={i} className="border-b pb-2 last:border-b-0 last:pb-0">
-                <div className="font-medium">{ex.en}</div>
-                {showRu && ex.ru && <div className="text-sm opacity-80">{ex.ru}</div>}
+                <div className="font-medium">{ex?.en}</div>
+                {showRu && ex?.ru && <div className="text-sm opacity-80">{ex.ru}</div>}
                 {(focusText || noteText) && (
                   <div className="text-xs opacity-70">
                     {focusText ? `${showRu ? 'Фокус' : 'Focus'}: ${focusText}` : ''}
@@ -166,15 +184,16 @@ export default function GrammarPage({
             </span>
           </div>
 
-          {rule.practice.map((q) => {
-            const picked = answers[q.id];
+          {selectablePractice.map((q, i) => {
+            const qKey = q.id ?? `q-${i}`;
+            const picked = answers[qKey];
             const isChecked = picked !== undefined;
             const isCorrect = picked === q.correctIndex;
             const explanationText = pickText(showRu, q.explanationRu, q.explanation);
 
             return (
-              <div key={q.id} className="space-y-2 border-b pb-3 last:border-b-0 last:pb-0">
-                <div className="font-medium">{q.prompt}</div>
+              <div key={qKey} className="space-y-2 border-b pb-3 last:border-b-0 last:pb-0">
+                <div className="font-medium">{q.prompt || q.question}</div>
                 {showRu && q.promptRu && (
                   <div className="text-sm opacity-75">{q.promptRu}</div>
                 )}
@@ -183,7 +202,7 @@ export default function GrammarPage({
                     <button
                       key={optIdx}
                       type="button"
-                      onClick={() => setAnswers((prev) => ({ ...prev, [q.id]: optIdx }))}
+                      onClick={() => setAnswers((prev) => ({ ...prev, [qKey]: optIdx }))}
                       className={`${picked === optIdx ? 've-pill-active' : 've-pill'} rounded-xl border px-3 py-1.5 text-xs`}
                     >
                       {opt}
@@ -206,7 +225,7 @@ export default function GrammarPage({
             {!isCompleted ? (
               <button
                 type="button"
-                onClick={() => onCompleteGrammar?.(rule.id)}
+                onClick={() => onCompleteGrammar?.(rule.id ?? ruleKey)}
                 className="ve-btn-primary rounded-xl border px-4 py-2 text-sm font-medium"
               >
                 {showRu ? 'Отметить пройденным' : 'Mark as completed'}
@@ -220,7 +239,7 @@ export default function GrammarPage({
                   type="button"
                   onClick={() => {
                     setAnswers({});
-                    onResetGrammar?.(rule.id);
+                    onResetGrammar?.(rule.id ?? ruleKey);
                   }}
                   className="ve-btn rounded-xl border px-3 py-1.5 text-xs"
                 >
