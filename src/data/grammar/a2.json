@@ -251,143 +251,143 @@
     "practice": [
       {
         "id": "a2-past-continuous-vs-past-simple-q1",
-        "prompt": "Which form fits best: I was cooking dinner when the lights went out.",
-        "promptRu": "Выберите верную форму для «Past Continuous и Past Simple в одном предложении» (задание 1).",
+        "prompt": "I ____ dinner when the lights went out.",
+        "promptRu": "Я ____ ужин, когда погас свет.",
         "options": [
-          "was cooking ... went out",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "was cooking",
+          "cooked",
+          "am cooking",
+          "have cooked"
         ],
         "correctIndex": 0,
-        "explanation": "'While' usually introduces Past Continuous; 'when' often precedes Past Simple.",
-        "explanationRu": "While чаще вводит Past Continuous, а when — Past Simple."
+        "explanation": "Ongoing background action in the past uses Past Continuous.",
+        "explanationRu": "Фоновый процесс в прошлом требует Past Continuous."
       },
       {
         "id": "a2-past-continuous-vs-past-simple-q2",
-        "prompt": "Complete the sentence naturally (Past Continuous и Past Simple в одном предложении).",
-        "promptRu": "Дополните фразу по правилу «Past Continuous и Past Simple в одном предложении» (задание 2).",
+        "prompt": "While they ____ to the coast, it started to rain.",
+        "promptRu": "Пока они ____ к побережью, начался дождь.",
         "options": [
           "were driving",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "drove",
+          "drive",
+          "have driven"
         ],
         "correctIndex": 0,
-        "explanation": "Past Continuous sets the ongoing background scene in the past, while Past Simple marks a shorter event that interrupts it or happens next. State verbs (know, want, love) usually stay in Past Simple.",
-        "explanationRu": "Past Continuous задаёт фоновый процесс в прошлом, а Past Simple обозначает короткое событие, которое его прерывает или следует дальше. Глаголы состояния (know, want, like) обычно остаются в Past Simple."
+        "explanation": "'While' usually introduces Past Continuous.",
+        "explanationRu": "После while обычно используется Past Continuous."
       },
       {
         "id": "a2-past-continuous-vs-past-simple-q3",
-        "prompt": "Spot the grammatically accurate choice (Past Continuous и Past Simple в одном предложении).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "We ____ still discussing the plan at midnight.",
+        "promptRu": "В полночь мы всё ещё ____ план.",
         "options": [
           "were discussing",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "discussed",
+          "are discussing",
+          "have discussed"
         ],
         "correctIndex": 0,
-        "explanation": "Do not use 'was knowing' or 'were wanting'.",
-        "explanationRu": "Избегайте форм was knowing или were wanting."
+        "explanation": "Action in progress at a specific past time.",
+        "explanationRu": "Действие в разгаре в конкретный момент прошлого."
       },
       {
         "id": "a2-past-continuous-vs-past-simple-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Past Continuous и Past Simple в одном предложении).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "He heard the alarm and immediately ____ the door.",
+        "promptRu": "Он услышал тревогу и сразу ____ дверь.",
         "options": [
-          "heard ... locked",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "locked",
+          "was locking",
+          "locks",
+          "has locked"
         ],
         "correctIndex": 0,
-        "explanation": "[+] was/were + V-ing (background)  |  [+] interrupted by V2  |  [?] Was/Were + S + V-ing?",
-        "explanationRu": "[+] was/were + V-ing (фон)  |  [+] прервано V2  |  [?] Was/Were + S + V-ing?"
+        "explanation": "Short sequential events use Past Simple.",
+        "explanationRu": "Последовательные короткие действия — Past Simple."
       },
       {
         "id": "a2-past-continuous-vs-past-simple-q5",
-        "prompt": "Practice 5 (Past Continuous vs Past Simple): select the standard form.",
-        "promptRu": "Практика 5 (Past Continuous и Past Simple в одном предложении): выберите стандартную форму.",
+        "prompt": "What ____ you ____ when I called at eight?",
+        "promptRu": "Что ты ____, когда я позвонил в восемь?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "were ... doing",
+          "did ... do",
+          "are ... doing",
+          "have ... done"
         ],
         "correctIndex": 0,
-        "explanation": "Past Continuous sets the ongoing background scene in the past, while Past Simple marks a shorter event that interrupts it or happens next. State verbs (know, want, love) usually stay in Past Simple.",
-        "explanationRu": "Past Continuous задаёт фоновый процесс в прошлом, а Past Simple обозначает короткое событие, которое его прерывает или следует дальше. Глаголы состояния (know, want, like) обычно остаются в Past Simple."
+        "explanation": "Interrupted/ongoing action question uses was/were + V-ing.",
+        "explanationRu": "Вопрос о фоновом действии строится через was/were + V-ing."
       },
       {
         "id": "a2-past-continuous-vs-past-simple-q6",
-        "prompt": "Practice 6 (Past Continuous vs Past Simple): select the standard form.",
-        "promptRu": "Практика 6 (Past Continuous и Past Simple в одном предложении): выберите стандартную форму.",
+        "prompt": "She fell asleep while she ____ the article.",
+        "promptRu": "Она уснула, пока ____ статью.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "was reading",
+          "read",
+          "is reading",
+          "has read"
         ],
         "correctIndex": 0,
-        "explanation": "Past Continuous sets the ongoing background scene in the past, while Past Simple marks a shorter event that interrupts it or happens next. State verbs (know, want, love) usually stay in Past Simple.",
-        "explanationRu": "Past Continuous задаёт фоновый процесс в прошлом, а Past Simple обозначает короткое событие, которое его прерывает или следует дальше. Глаголы состояния (know, want, like) обычно остаются в Past Simple."
+        "explanation": "Background action after 'while'.",
+        "explanationRu": "Фоновое действие после while."
       },
       {
         "id": "a2-past-continuous-vs-past-simple-q7",
-        "prompt": "Practice 7 (Past Continuous vs Past Simple): select the standard form.",
-        "promptRu": "Практика 7 (Past Continuous и Past Simple в одном предложении): выберите стандартную форму.",
+        "prompt": "They ____ football when it began to snow.",
+        "promptRu": "Они ____ в футбол, когда пошёл снег.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "were playing",
+          "played",
+          "play",
+          "had played"
         ],
         "correctIndex": 0,
-        "explanation": "Past Continuous sets the ongoing background scene in the past, while Past Simple marks a shorter event that interrupts it or happens next. State verbs (know, want, love) usually stay in Past Simple.",
-        "explanationRu": "Past Continuous задаёт фоновый процесс в прошлом, а Past Simple обозначает короткое событие, которое его прерывает или следует дальше. Глаголы состояния (know, want, like) обычно остаются в Past Simple."
+        "explanation": "Past Continuous for the ongoing activity.",
+        "explanationRu": "Past Continuous для продолжавшегося занятия."
       },
       {
         "id": "a2-past-continuous-vs-past-simple-q8",
-        "prompt": "Practice 8 (Past Continuous vs Past Simple): select the standard form.",
-        "promptRu": "Практика 8 (Past Continuous и Past Simple в одном предложении): выберите стандартную форму.",
+        "prompt": "I ____ him at the station, so we missed the bus.",
+        "promptRu": "Я ____ его на вокзале, поэтому мы опоздали на автобус.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "was meeting",
+          "met",
+          "am meeting",
+          "have met"
         ],
         "correctIndex": 0,
-        "explanation": "Past Continuous sets the ongoing background scene in the past, while Past Simple marks a shorter event that interrupts it or happens next. State verbs (know, want, love) usually stay in Past Simple.",
-        "explanationRu": "Past Continuous задаёт фоновый процесс в прошлом, а Past Simple обозначает короткое событие, которое его прерывает или следует дальше. Глаголы состояния (know, want, like) обычно остаются в Past Simple."
+        "explanation": "Use Past Continuous for an in-progress action at that moment.",
+        "explanationRu": "Процесс в момент события в прошлом."
       },
       {
         "id": "a2-past-continuous-vs-past-simple-q9",
-        "prompt": "Practice 9 (Past Continuous vs Past Simple): select the standard form.",
-        "promptRu": "Практика 9 (Past Continuous и Past Simple в одном предложении): выберите стандартную форму.",
+        "prompt": "____ it raining when you left the office?",
+        "promptRu": "Когда ты вышел из офиса, ____ дождь?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "Was",
+          "Did",
+          "Is",
+          "Has"
         ],
         "correctIndex": 0,
-        "explanation": "Past Continuous sets the ongoing background scene in the past, while Past Simple marks a shorter event that interrupts it or happens next. State verbs (know, want, love) usually stay in Past Simple.",
-        "explanationRu": "Past Continuous задаёт фоновый процесс в прошлом, а Past Simple обозначает короткое событие, которое его прерывает или следует дальше. Глаголы состояния (know, want, like) обычно остаются в Past Simple."
+        "explanation": "Use 'Was' with 'it' for Past Continuous.",
+        "explanationRu": "С it в Past Continuous используется was."
       },
       {
         "id": "a2-past-continuous-vs-past-simple-q10",
-        "prompt": "Practice 10 (Past Continuous vs Past Simple): select the standard form.",
-        "promptRu": "Практика 10 (Past Continuous и Past Simple в одном предложении): выберите стандартную форму.",
+        "prompt": "We ____ about the trip when Sarah walked in.",
+        "promptRu": "Мы ____ поездку, когда вошла Сара.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "were talking",
+          "talked",
+          "are talking",
+          "have talked"
         ],
         "correctIndex": 0,
-        "explanation": "Past Continuous sets the ongoing background scene in the past, while Past Simple marks a shorter event that interrupts it or happens next. State verbs (know, want, love) usually stay in Past Simple.",
-        "explanationRu": "Past Continuous задаёт фоновый процесс в прошлом, а Past Simple обозначает короткое событие, которое его прерывает или следует дальше. Глаголы состояния (know, want, like) обычно остаются в Past Simple."
+        "explanation": "Ongoing conversation interrupted by 'walked in'.",
+        "explanationRu": "Фоновый разговор, прерванный коротким событием."
       }
     ]
   },
@@ -447,143 +447,143 @@
     "practice": [
       {
         "id": "a2-future-going-to-vs-will-q1",
-        "prompt": "Which form fits best: We ____ to a bigger flat next spring.",
-        "promptRu": "Выберите верную форму для «Будущее время: be going to и will» (задание 1).",
+        "prompt": "We ____ to a bigger flat next spring.",
+        "promptRu": "Следующей весной мы ____ в квартиру побольше.",
         "options": [
           "are going to move",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "will moving",
+          "going to move",
+          "move will"
         ],
         "correctIndex": 0,
-        "explanation": "Deciding on the spot -> 'I'll carry that bag.'",
-        "explanationRu": "Решение в момент речи: I'll carry that bag."
+        "explanation": "Prior plan/intention uses 'be going to'.",
+        "explanationRu": "Заранее принятый план передаётся через be going to."
       },
       {
         "id": "a2-future-going-to-vs-will-q2",
-        "prompt": "Complete the sentence naturally (Будущее время: be going to и will).",
-        "promptRu": "Дополните фразу по правилу «Будущее время: be going to и will» (задание 2).",
+        "prompt": "Don't worry about the dishes, I ____ them later.",
+        "promptRu": "Не переживай насчёт посуды, я ____ их позже.",
         "options": [
-          "I'll wash",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "'ll wash",
+          "'m going wash",
+          "wash",
+          "washing"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'be going to' for prior intentions and predictions based on visible evidence. Use 'will' for spontaneous decisions, promises, offers, and general beliefs about the future.",
-        "explanationRu": "Конструкция be going to используется для заранее принятых планов и прогнозов по видимым признакам. Will подходит для спонтанных решений, обещаний, помощи и общих ожиданий."
+        "explanation": "Spontaneous offer/decision in speech uses 'will'.",
+        "explanationRu": "Спонтанное предложение помощи — will."
       },
       {
         "id": "a2-future-going-to-vs-will-q3",
-        "prompt": "Spot the grammatically accurate choice (Будущее время: be going to и will).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "Look at those dark clouds — it ____ soon.",
+        "promptRu": "Смотри, какие тучи — скоро ____.",
         "options": [
-          "going to miss",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "is going to rain",
+          "will raining",
+          "rains",
+          "is rain"
         ],
         "correctIndex": 0,
-        "explanation": "Visible evidence -> 'Look at those clouds, it's going to pour.'",
-        "explanationRu": "Видимый признак: Look at those clouds, it's going to pour."
+        "explanation": "Prediction based on visible evidence uses 'going to'.",
+        "explanationRu": "Прогноз по видимым признакам — going to."
       },
       {
         "id": "a2-future-going-to-vs-will-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Будущее время: be going to и will).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "I promise I ____ anyone your secret.",
+        "promptRu": "Обещаю, что никому ____ твой секрет.",
         "options": [
           "won't tell",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "am not going tell",
+          "don't tell",
+          "haven't told"
         ],
         "correctIndex": 0,
-        "explanation": "[+] am/is/are going to + V1 (plan/evidence)  |  [+] will + V1 (decision/offer)  |  [-] won't / aren't going to",
-        "explanationRu": "[+] am/is/are going to + V1 (план/факт)  |  [+] will + V1 (решение/обещание)  |  [-] won't / aren't going to"
+        "explanation": "Promises typically use 'will / won't'.",
+        "explanationRu": "Обещания обычно выражаются через will / won't."
       },
       {
         "id": "a2-future-going-to-vs-will-q5",
-        "prompt": "Practice 5 (Future: be going to vs will): select the standard form.",
-        "promptRu": "Практика 5 (Будущее время: be going to и will): выберите стандартную форму.",
+        "prompt": "My phone is at 1%. I ____ it in a minute.",
+        "promptRu": "На телефоне 1%. Я его сейчас ____.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "'ll charge",
+          "'m going charge",
+          "charge",
+          "charging"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'be going to' for prior intentions and predictions based on visible evidence. Use 'will' for spontaneous decisions, promises, offers, and general beliefs about the future.",
-        "explanationRu": "Конструкция be going to используется для заранее принятых планов и прогнозов по видимым признакам. Will подходит для спонтанных решений, обещаний, помощи и общих ожиданий."
+        "explanation": "On-the-spot decision uses 'will'.",
+        "explanationRu": "Решение, принятое в момент речи — will."
       },
       {
         "id": "a2-future-going-to-vs-will-q6",
-        "prompt": "Practice 6 (Future: be going to vs will): select the standard form.",
-        "promptRu": "Практика 6 (Будущее время: be going to и will): выберите стандартную форму.",
+        "prompt": "____ you ____ the new course this autumn?",
+        "promptRu": "Ты ____ новый курс этой осенью?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "Are ... going to take",
+          "Will ... taking",
+          "Do ... going to take",
+          "Are ... take"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'be going to' for prior intentions and predictions based on visible evidence. Use 'will' for spontaneous decisions, promises, offers, and general beliefs about the future.",
-        "explanationRu": "Конструкция be going to используется для заранее принятых планов и прогнозов по видимым признакам. Will подходит для спонтанных решений, обещаний, помощи и общих ожиданий."
+        "explanation": "Planned intention question uses be going to.",
+        "explanationRu": "Вопрос о намерении строится через be going to."
       },
       {
         "id": "a2-future-going-to-vs-will-q7",
-        "prompt": "Practice 7 (Future: be going to vs will): select the standard form.",
-        "promptRu": "Практика 7 (Будущее время: be going to и will): выберите стандартную форму.",
+        "prompt": "That bag looks heavy. I ____ it for you.",
+        "promptRu": "Сумка выглядит тяжёлой. Я тебе её ____.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "'ll carry",
+          "'m carrying to",
+          "carry",
+          "carried"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'be going to' for prior intentions and predictions based on visible evidence. Use 'will' for spontaneous decisions, promises, offers, and general beliefs about the future.",
-        "explanationRu": "Конструкция be going to используется для заранее принятых планов и прогнозов по видимым признакам. Will подходит для спонтанных решений, обещаний, помощи и общих ожиданий."
+        "explanation": "Spontaneous offer uses 'will'.",
+        "explanationRu": "Спонтанное предложение помощи — will."
       },
       {
         "id": "a2-future-going-to-vs-will-q8",
-        "prompt": "Practice 8 (Future: be going to vs will): select the standard form.",
-        "promptRu": "Практика 8 (Будущее время: be going to и will): выберите стандартную форму.",
+        "prompt": "Watch out! You ____ that glass.",
+        "promptRu": "Осторожно! Ты сейчас ____ стакан.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "'re going to drop",
+          "'ll dropping",
+          "drop",
+          "dropped"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'be going to' for prior intentions and predictions based on visible evidence. Use 'will' for spontaneous decisions, promises, offers, and general beliefs about the future.",
-        "explanationRu": "Конструкция be going to используется для заранее принятых планов и прогнозов по видимым признакам. Will подходит для спонтанных решений, обещаний, помощи и общих ожиданий."
+        "explanation": "Immediate evidence-based prediction.",
+        "explanationRu": "Очевидный прогноз прямо сейчас."
       },
       {
         "id": "a2-future-going-to-vs-will-q9",
-        "prompt": "Practice 9 (Future: be going to vs will): select the standard form.",
-        "promptRu": "Практика 9 (Будущее время: be going to и will): выберите стандартную форму.",
+        "prompt": "I think she ____ the interview without problems.",
+        "promptRu": "Думаю, она ____ собеседование без проблем.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "will pass",
+          "is passing to",
+          "passes",
+          "passed"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'be going to' for prior intentions and predictions based on visible evidence. Use 'will' for spontaneous decisions, promises, offers, and general beliefs about the future.",
-        "explanationRu": "Конструкция be going to используется для заранее принятых планов и прогнозов по видимым признакам. Will подходит для спонтанных решений, обещаний, помощи и общих ожиданий."
+        "explanation": "General belief/opinion about the future.",
+        "explanationRu": "Общее предположение о будущем."
       },
       {
         "id": "a2-future-going-to-vs-will-q10",
-        "prompt": "Practice 10 (Future: be going to vs will): select the standard form.",
-        "promptRu": "Практика 10 (Будущее время: be going to и will): выберите стандартную форму.",
+        "prompt": "We ____ buy a car this year; we're saving up.",
+        "promptRu": "Мы не ____ машину в этом году — копим деньги.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "aren't going to",
+          "won't to",
+          "don't going to",
+          "not going to"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'be going to' for prior intentions and predictions based on visible evidence. Use 'will' for spontaneous decisions, promises, offers, and general beliefs about the future.",
-        "explanationRu": "Конструкция be going to используется для заранее принятых планов и прогнозов по видимым признакам. Will подходит для спонтанных решений, обещаний, помощи и общих ожиданий."
+        "explanation": "Negative intention uses 'aren't going to'.",
+        "explanationRu": "Отрицательное намерение — aren't going to."
       }
     ]
   },
@@ -643,143 +643,143 @@
     "practice": [
       {
         "id": "a2-present-perfect-experience-result-q1",
-        "prompt": "Which form fits best: ____ sushi made with smoked eel?",
-        "promptRu": "Выберите верную форму для «Present Perfect: опыт и результат к настоящему» (задание 1).",
+        "prompt": "____ sushi made with smoked eel?",
+        "promptRu": "Ты когда-нибудь ____ суши с копчёным угрём?",
         "options": [
           "Have you ever tried",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "Did you ever try",
+          "Are you ever tried",
+          "Have you try"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'yet' in negatives and questions at the end of the clause.",
-        "explanationRu": "Yet ставится в конце отрицаний и вопросов."
+        "explanation": "Life experience without a finished time uses Present Perfect.",
+        "explanationRu": "Жизненный опыт без даты — Present Perfect."
       },
       {
         "id": "a2-present-perfect-experience-result-q2",
-        "prompt": "Complete the sentence naturally (Present Perfect: опыт и результат к настоящему).",
-        "promptRu": "Дополните фразу по правилу «Present Perfect: опыт и результат к настоящему» (задание 2).",
+        "prompt": "I have ____ sent the updated invoice to the client.",
+        "promptRu": "Я уже ____ обновлённый счёт клиенту.",
         "options": [
-          "have already sent",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "already",
+          "yet",
+          "ago",
+          "last"
         ],
         "correctIndex": 0,
-        "explanation": "Present Perfect links past actions to the present moment: life experiences (ever, never) and current results (already, just, yet). Do not pair it with finished past time markers like 'yesterday'.",
-        "explanationRu": "Present Perfect связывает прошлое с настоящим: жизненный опыт (ever, never) и актуальный результат (already, just, yet). Не используйте его с завершёнными маркерами вроде yesterday или last year."
+        "explanation": "'Already' fits affirmative result sentences.",
+        "explanationRu": "Already используется в утверждениях о результате."
       },
       {
         "id": "a2-present-perfect-experience-result-q3",
-        "prompt": "Spot the grammatically accurate choice (Present Perfect: опыт и результат к настоящему).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "She ____ her coursework yet.",
+        "promptRu": "Она ещё не ____ курсовую работу.",
         "options": [
-          "hasn't finished ... yet",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "hasn't finished",
+          "didn't finished",
+          "haven't finished",
+          "isn't finishing"
         ],
         "correctIndex": 0,
-        "explanation": "Switch to Past Simple once you give a specific past date.",
-        "explanationRu": "Если называете точную дату в прошлом, переходите на Past Simple."
+        "explanation": "Negative + 'yet' uses hasn't/haven't + V3.",
+        "explanationRu": "Отрицание с yet требует hasn't/haven't + V3."
       },
       {
         "id": "a2-present-perfect-experience-result-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Present Perfect: опыт и результат к настоящему).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "We've ____ arrived at the hotel.",
+        "promptRu": "Мы только что ____ в отель.",
         "options": [
-          "We've just arrived",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "just",
+          "yet",
+          "ever",
+          "ago"
         ],
         "correctIndex": 0,
-        "explanation": "[+] S + have/has + V3  |  [-] S + haven't/hasn't + V3  |  [?] Have/Has + S + V3?",
-        "explanationRu": "[+] S + have/has + V3  |  [-] S + haven't/hasn't + V3  |  [?] Have/Has + S + V3?"
+        "explanation": "'Just' expresses a very recent action.",
+        "explanationRu": "Just обозначает недавнее завершённое действие."
       },
       {
         "id": "a2-present-perfect-experience-result-q5",
-        "prompt": "Practice 5 (Present Perfect: Experience & Result): select the standard form.",
-        "promptRu": "Практика 5 (Present Perfect: опыт и результат к настоящему): выберите стандартную форму.",
+        "prompt": "Have you finished the report ____?",
+        "promptRu": "Ты уже ____ отчёт?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "yet",
+          "already",
+          "just",
+          "never"
         ],
         "correctIndex": 0,
-        "explanation": "Present Perfect links past actions to the present moment: life experiences (ever, never) and current results (already, just, yet). Do not pair it with finished past time markers like 'yesterday'.",
-        "explanationRu": "Present Perfect связывает прошлое с настоящим: жизненный опыт (ever, never) и актуальный результат (already, just, yet). Не используйте его с завершёнными маркерами вроде yesterday или last year."
+        "explanation": "'Yet' goes at the end of questions.",
+        "explanationRu": "Yet ставится в конце вопросов."
       },
       {
         "id": "a2-present-perfect-experience-result-q6",
-        "prompt": "Practice 6 (Present Perfect: Experience & Result): select the standard form.",
-        "promptRu": "Практика 6 (Present Perfect: опыт и результат к настоящему): выберите стандартную форму.",
+        "prompt": "He has ____ been to Iceland, so he wants to go.",
+        "promptRu": "Он ____ в Исландии, поэтому хочет поехать.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "never",
+          "ever",
+          "yet",
+          "ago"
         ],
         "correctIndex": 0,
-        "explanation": "Present Perfect links past actions to the present moment: life experiences (ever, never) and current results (already, just, yet). Do not pair it with finished past time markers like 'yesterday'.",
-        "explanationRu": "Present Perfect связывает прошлое с настоящим: жизненный опыт (ever, never) и актуальный результат (already, just, yet). Не используйте его с завершёнными маркерами вроде yesterday или last year."
+        "explanation": "'Never' states negative experience with positive verb.",
+        "explanationRu": "Never передаёт отрицательный опыт при утвердительном глаголе."
       },
       {
         "id": "a2-present-perfect-experience-result-q7",
-        "prompt": "Practice 7 (Present Perfect: Experience & Result): select the standard form.",
-        "promptRu": "Практика 7 (Present Perfect: опыт и результат к настоящему): выберите стандартную форму.",
+        "prompt": "They ____ three new clients this month.",
+        "promptRu": "В этом месяце они ____ трёх новых клиентов.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "have signed",
+          "signed",
+          "are signing",
+          "have sign"
         ],
         "correctIndex": 0,
-        "explanation": "Present Perfect links past actions to the present moment: life experiences (ever, never) and current results (already, just, yet). Do not pair it with finished past time markers like 'yesterday'.",
-        "explanationRu": "Present Perfect связывает прошлое с настоящим: жизненный опыт (ever, never) и актуальный результат (already, just, yet). Не используйте его с завершёнными маркерами вроде yesterday или last year."
+        "explanation": "Unfinished time period ('this month') + result.",
+        "explanationRu": "Незавершённый период (this month) и результат."
       },
       {
         "id": "a2-present-perfect-experience-result-q8",
-        "prompt": "Practice 8 (Present Perfect: Experience & Result): select the standard form.",
-        "promptRu": "Практика 8 (Present Perfect: опыт и результат к настоящему): выберите стандартную форму.",
+        "prompt": "____ your brother ever worked abroad?",
+        "promptRu": "Твой брат когда-нибудь ____ за границей?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "Has",
+          "Did",
+          "Does",
+          "Is"
         ],
         "correctIndex": 0,
-        "explanation": "Present Perfect links past actions to the present moment: life experiences (ever, never) and current results (already, just, yet). Do not pair it with finished past time markers like 'yesterday'.",
-        "explanationRu": "Present Perfect связывает прошлое с настоящим: жизненный опыт (ever, never) и актуальный результат (already, just, yet). Не используйте его с завершёнными маркерами вроде yesterday или last year."
+        "explanation": "Third-person singular uses 'Has'.",
+        "explanationRu": "Для 3-го лица ед. числа используется Has."
       },
       {
         "id": "a2-present-perfect-experience-result-q9",
-        "prompt": "Practice 9 (Present Perfect: Experience & Result): select the standard form.",
-        "promptRu": "Практика 9 (Present Perfect: опыт и результат к настоящему): выберите стандартную форму.",
+        "prompt": "I can't open the door — I ____ my key.",
+        "promptRu": "Не могу открыть дверь — я ____ ключ.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "'ve lost",
+          "lost",
+          "'m losing",
+          "had lose"
         ],
         "correctIndex": 0,
-        "explanation": "Present Perfect links past actions to the present moment: life experiences (ever, never) and current results (already, just, yet). Do not pair it with finished past time markers like 'yesterday'.",
-        "explanationRu": "Present Perfect связывает прошлое с настоящим: жизненный опыт (ever, never) и актуальный результат (already, just, yet). Не используйте его с завершёнными маркерами вроде yesterday или last year."
+        "explanation": "Present result of a past action.",
+        "explanationRu": "Актуальный результат в настоящем."
       },
       {
         "id": "a2-present-perfect-experience-result-q10",
-        "prompt": "Practice 10 (Present Perfect: Experience & Result): select the standard form.",
-        "promptRu": "Практика 10 (Present Perfect: опыт и результат к настоящему): выберите стандартную форму.",
+        "prompt": "We haven't ____ the new café on Main Street.",
+        "promptRu": "Мы ещё не ____ в новом кафе на Мейн-стрит.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "visited",
+          "visit",
+          "visiting",
+          "did visit"
         ],
         "correctIndex": 0,
-        "explanation": "Present Perfect links past actions to the present moment: life experiences (ever, never) and current results (already, just, yet). Do not pair it with finished past time markers like 'yesterday'.",
-        "explanationRu": "Present Perfect связывает прошлое с настоящим: жизненный опыт (ever, never) и актуальный результат (already, just, yet). Не используйте его с завершёнными маркерами вроде yesterday или last year."
+        "explanation": "Haven't requires V3 (past participle).",
+        "explanationRu": "После haven't нужна форма V3."
       }
     ]
   },
@@ -839,143 +839,143 @@
     "practice": [
       {
         "id": "a2-comparatives-superlatives-q1",
-        "prompt": "Which form fits best: This train is ____ the bus during rush hour.",
-        "promptRu": "Выберите верную форму для «Сравнительная и превосходная степени прилагательных» (задание 1).",
+        "prompt": "This train is much ____ the bus during rush hour.",
+        "promptRu": "В час пик этот поезд намного ____ автобуса.",
         "options": [
-          "much faster than",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "faster than",
+          "more fast than",
+          "fastest than",
+          "fast than"
         ],
         "correctIndex": 0,
-        "explanation": "Do not double up: avoid 'more better' or 'most easiest'.",
-        "explanationRu": "Не смешивайте формы: избегайте more better или most easiest."
+        "explanation": "Short adjective takes -er + than.",
+        "explanationRu": "Короткое прилагательное получает -er + than."
       },
       {
         "id": "a2-comparatives-superlatives-q2",
-        "prompt": "Complete the sentence naturally (Сравнительная и превосходная степени прилагательных).",
-        "promptRu": "Дополните фразу по правилу «Сравнительная и превосходная степени прилагательных» (задание 2).",
+        "prompt": "It was ____ hike of our entire trip.",
+        "promptRu": "Это был ____ поход за всю поездку.",
         "options": [
           "the most exhausting",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "most exhausting",
+          "the exhaustingest",
+          "more exhausting"
         ],
         "correctIndex": 0,
-        "explanation": "Short adjectives usually take -er / -est, while longer adjectives use more / the most. Irregular forms (good -> better -> best, bad -> worse -> worst, far -> further) must be memorized.",
-        "explanationRu": "Короткие прилагательные обычно образуют степени через -er / -est, длинные — через more / the most. Исключения (good -> better -> best, bad -> worse -> worst, far -> further) нужно запомнить."
+        "explanation": "Long adjective superlative uses 'the most'.",
+        "explanationRu": "Превосходная степень длинного прилагательного — the most."
       },
       {
         "id": "a2-comparatives-superlatives-q3",
-        "prompt": "Spot the grammatically accurate choice (Сравнительная и превосходная степени прилагательных).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "My pronunciation is ____ now than last year.",
+        "promptRu": "Моё произношение сейчас ____, чем в прошлом году.",
         "options": [
           "better",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "more good",
+          "best",
+          "gooder"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'the' before superlatives in standard contexts.",
-        "explanationRu": "Перед превосходной степенью обычно ставится артикль the."
+        "explanation": "Irregular comparative of 'good' is 'better'.",
+        "explanationRu": "Сравнительная степень от good — better."
       },
       {
         "id": "a2-comparatives-superlatives-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Сравнительная и превосходная степени прилагательных).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "The second option is ____ expensive.",
+        "promptRu": "Второй вариант ____ дорогой.",
         "options": [
-          "less expensive ... easier",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "less",
+          "least",
+          "fewest",
+          "little"
         ],
         "correctIndex": 0,
-        "explanation": "[+] adj-er / more + adj + than  |  [+] the + adj-est / the most + adj  |  [-] less + adj",
-        "explanationRu": "[+] adj-er / more + adj + than  |  [+] the + adj-est / the most + adj  |  [-] less + adj"
+        "explanation": "Use 'less' for downward comparison.",
+        "explanationRu": "Для сравнения в меньшую сторону используется less."
       },
       {
         "id": "a2-comparatives-superlatives-q5",
-        "prompt": "Practice 5 (Comparatives & Superlatives): select the standard form.",
-        "promptRu": "Практика 5 (Сравнительная и превосходная степени прилагательных): выберите стандартную форму.",
+        "prompt": "What is ____ river in your country?",
+        "promptRu": "Какая ____ река в твоей стране?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "the longest",
+          "longest",
+          "most long",
+          "longer"
         ],
         "correctIndex": 0,
-        "explanation": "Short adjectives usually take -er / -est, while longer adjectives use more / the most. Irregular forms (good -> better -> best, bad -> worse -> worst, far -> further) must be memorized.",
-        "explanationRu": "Короткие прилагательные обычно образуют степени через -er / -est, длинные — через more / the most. Исключения (good -> better -> best, bad -> worse -> worst, far -> further) нужно запомнить."
+        "explanation": "Superlative of short adjective 'long'.",
+        "explanationRu": "Превосходная степень короткого прилагательного long."
       },
       {
         "id": "a2-comparatives-superlatives-q6",
-        "prompt": "Practice 6 (Comparatives & Superlatives): select the standard form.",
-        "promptRu": "Практика 6 (Сравнительная и превосходная степени прилагательных): выберите стандартную форму.",
+        "prompt": "Today's traffic is ____ than yesterday's.",
+        "promptRu": "Сегодняшние пробки ____, чем вчерашние.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "worse",
+          "badder",
+          "more bad",
+          "worst"
         ],
         "correctIndex": 0,
-        "explanation": "Short adjectives usually take -er / -est, while longer adjectives use more / the most. Irregular forms (good -> better -> best, bad -> worse -> worst, far -> further) must be memorized.",
-        "explanationRu": "Короткие прилагательные обычно образуют степени через -er / -est, длинные — через more / the most. Исключения (good -> better -> best, bad -> worse -> worst, far -> further) нужно запомнить."
+        "explanation": "Irregular comparative of 'bad' is 'worse'.",
+        "explanationRu": "Сравнительная степень от bad — worse."
       },
       {
         "id": "a2-comparatives-superlatives-q7",
-        "prompt": "Practice 7 (Comparatives & Superlatives): select the standard form.",
-        "promptRu": "Практика 7 (Сравнительная и превосходная степени прилагательных): выберите стандартную форму.",
+        "prompt": "This chair is ____ than the wooden one.",
+        "promptRu": "Этот стул ____, чем деревянный.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "more comfortable",
+          "comfortabler",
+          "most comfortable",
+          "comfortablest"
         ],
         "correctIndex": 0,
-        "explanation": "Short adjectives usually take -er / -est, while longer adjectives use more / the most. Irregular forms (good -> better -> best, bad -> worse -> worst, far -> further) must be memorized.",
-        "explanationRu": "Короткие прилагательные обычно образуют степени через -er / -est, длинные — через more / the most. Исключения (good -> better -> best, bad -> worse -> worst, far -> further) нужно запомнить."
+        "explanation": "Three-syllable adjective uses 'more ... than'.",
+        "explanationRu": "Многосложное прилагательное образует сравнение с more."
       },
       {
         "id": "a2-comparatives-superlatives-q8",
-        "prompt": "Practice 8 (Comparatives & Superlatives): select the standard form.",
-        "promptRu": "Практика 8 (Сравнительная и превосходная степени прилагательных): выберите стандартную форму.",
+        "prompt": "She is the ____ runner on the team.",
+        "promptRu": "Она ____ бегунья в команде.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "fastest",
+          "most fast",
+          "faster",
+          "more fast"
         ],
         "correctIndex": 0,
-        "explanation": "Short adjectives usually take -er / -est, while longer adjectives use more / the most. Irregular forms (good -> better -> best, bad -> worse -> worst, far -> further) must be memorized.",
-        "explanationRu": "Короткие прилагательные обычно образуют степени через -er / -est, длинные — через more / the most. Исключения (good -> better -> best, bad -> worse -> worst, far -> further) нужно запомнить."
+        "explanation": "Superlative of 'fast' is 'fastest'.",
+        "explanationRu": "Превосходная степень от fast — fastest."
       },
       {
         "id": "a2-comparatives-superlatives-q9",
-        "prompt": "Practice 9 (Comparatives & Superlatives): select the standard form.",
-        "promptRu": "Практика 9 (Сравнительная и превосходная степени прилагательных): выберите стандартную форму.",
+        "prompt": "Could you speak a little ____, please?",
+        "promptRu": "Не могли бы вы говорить немного ____?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "more slowly",
+          "slowlier",
+          "most slowly",
+          "slower than"
         ],
         "correctIndex": 0,
-        "explanation": "Short adjectives usually take -er / -est, while longer adjectives use more / the most. Irregular forms (good -> better -> best, bad -> worse -> worst, far -> further) must be memorized.",
-        "explanationRu": "Короткие прилагательные обычно образуют степени через -er / -est, длинные — через more / the most. Исключения (good -> better -> best, bad -> worse -> worst, far -> further) нужно запомнить."
+        "explanation": "Adverb ending in -ly uses 'more'.",
+        "explanationRu": "Наречие на -ly образует сравнение через more."
       },
       {
         "id": "a2-comparatives-superlatives-q10",
-        "prompt": "Practice 10 (Comparatives & Superlatives): select the standard form.",
-        "promptRu": "Практика 10 (Сравнительная и превосходная степени прилагательных): выберите стандартную форму.",
+        "prompt": "That was ____ exam I've ever taken.",
+        "promptRu": "Это был ____ экзамен в моей жизни.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "the hardest",
+          "harder",
+          "most hard",
+          "hardest"
         ],
         "correctIndex": 0,
-        "explanation": "Short adjectives usually take -er / -est, while longer adjectives use more / the most. Irregular forms (good -> better -> best, bad -> worse -> worst, far -> further) must be memorized.",
-        "explanationRu": "Короткие прилагательные обычно образуют степени через -er / -est, длинные — через more / the most. Исключения (good -> better -> best, bad -> worse -> worst, far -> further) нужно запомнить."
+        "explanation": "Superlative requires 'the' + -est.",
+        "explanationRu": "Превосходная степень требует артикля the и -est."
       }
     ]
   },
@@ -1035,143 +1035,143 @@
     "practice": [
       {
         "id": "a2-quantifiers-q1",
-        "prompt": "Which form fits best: We don't have ____ left before boarding.",
-        "promptRu": "Выберите верную форму для «Квантификаторы количества: much, many, a lot of, few, little» (задание 1).",
+        "prompt": "We don't have ____ time left before boarding.",
+        "promptRu": "У нас осталось не так ____ времени до посадки.",
         "options": [
-          "much time",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "much",
+          "many",
+          "few",
+          "a few"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'a lot of' in affirmative sentences; 'much/many' are common in questions and negatives.",
-        "explanationRu": "A lot of чаще в утверждениях, much/many — в вопросах и отрицаниях."
+        "explanation": "'Time' is uncountable here -> much.",
+        "explanationRu": "Time здесь неисчисляемое -> much."
       },
       {
         "id": "a2-quantifiers-q2",
-        "prompt": "Complete the sentence naturally (Квантификаторы количества: much, many, a lot of, few, little).",
-        "promptRu": "Дополните фразу по правилу «Квантификаторы количества: much, many, a lot of, few, little» (задание 2).",
+        "prompt": "How ____ emails did you answer this morning?",
+        "promptRu": "На сколько ____ писем ты ответил сегодня утром?",
         "options": [
-          "How many emails",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "many",
+          "much",
+          "little",
+          "a little"
         ],
         "correctIndex": 0,
-        "explanation": "Match quantifiers to countable plurals and uncountable nouns. 'A few' and 'a little' mean 'some' (positive), whereas 'few' and 'little' mean 'almost none' (negative).",
-        "explanationRu": "Подбирайте квантификаторы под тип существительного. A few и a little означают «несколько / немного» (позитивный оттенок), а few и little — «почти нет» (негативный)."
+        "explanation": "'Emails' is countable plural -> many.",
+        "explanationRu": "Emails — исчисляемое множественное -> many."
       },
       {
         "id": "a2-quantifiers-q3",
-        "prompt": "Spot the grammatically accurate choice (Квантификаторы количества: much, many, a lot of, few, little).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "I have ____ questions about the schedule.",
+        "promptRu": "У меня есть ____ вопросов по расписанию.",
         "options": [
-          "a few questions",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "a few",
+          "a little",
+          "much",
+          "little"
         ],
         "correctIndex": 0,
-        "explanation": "Time/money as a sum behave like uncountable nouns with much/little.",
-        "explanationRu": "Время и деньги как сумма часто ведут себя как неисчисляемые."
+        "explanation": "'Questions' is countable; 'a few' = some.",
+        "explanationRu": "Questions исчисляемое; a few = несколько."
       },
       {
         "id": "a2-quantifiers-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Квантификаторы количества: much, many, a lot of, few, little).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "Very ____ students passed on the first try.",
+        "promptRu": "Очень ____ студентов сдали с первого раза.",
         "options": [
-          "Very few students",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "few",
+          "little",
+          "much",
+          "a little"
         ],
         "correctIndex": 0,
-        "explanation": "[+] a lot of + countable/uncountable  |  [?] how many + plural  |  [?] how much + uncountable  |  a few vs few / a little vs little",
-        "explanationRu": "[+] a lot of + ед./мн.  |  [?] how many + мн. ч.  |  [?] how much + неисч.  |  a few/few, a little/little"
+        "explanation": "Negative/small count with plural noun -> few.",
+        "explanationRu": "Малое количество с мн. ч. и негативным оттенком — few."
       },
       {
         "id": "a2-quantifiers-q5",
-        "prompt": "Practice 5 (Quantifiers: much, many, a lot of, few, little): select the standard form.",
-        "promptRu": "Практика 5 (Квантификаторы количества: much, many, a lot of, few, little): выберите стандартную форму.",
+        "prompt": "Add ____ salt to the soup, not too much.",
+        "promptRu": "Добавь ____ соли в суп, только не слишком много.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "a little",
+          "a few",
+          "many",
+          "few"
         ],
         "correctIndex": 0,
-        "explanation": "Match quantifiers to countable plurals and uncountable nouns. 'A few' and 'a little' mean 'some' (positive), whereas 'few' and 'little' mean 'almost none' (negative).",
-        "explanationRu": "Подбирайте квантификаторы под тип существительного. A few и a little означают «несколько / немного» (позитивный оттенок), а few и little — «почти нет» (негативный)."
+        "explanation": "'Salt' is uncountable -> a little.",
+        "explanationRu": "Salt неисчисляемое -> a little."
       },
       {
         "id": "a2-quantifiers-q6",
-        "prompt": "Practice 6 (Quantifiers: much, many, a lot of, few, little): select the standard form.",
-        "promptRu": "Практика 6 (Квантификаторы количества: much, many, a lot of, few, little): выберите стандартную форму.",
+        "prompt": "They spent ____ money on the renovation.",
+        "promptRu": "Они потратили ____ денег на ремонт.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "a lot of",
+          "many",
+          "few",
+          "a few"
         ],
         "correctIndex": 0,
-        "explanation": "Match quantifiers to countable plurals and uncountable nouns. 'A few' and 'a little' mean 'some' (positive), whereas 'few' and 'little' mean 'almost none' (negative).",
-        "explanationRu": "Подбирайте квантификаторы под тип существительного. A few и a little означают «несколько / немного» (позитивный оттенок), а few и little — «почти нет» (негативный)."
+        "explanation": "'A lot of' works in affirmative sentences with uncountables.",
+        "explanationRu": "A lot of подходит для утверждений с неисчисляемыми."
       },
       {
         "id": "a2-quantifiers-q7",
-        "prompt": "Practice 7 (Quantifiers: much, many, a lot of, few, little): select the standard form.",
-        "promptRu": "Практика 7 (Квантификаторы количества: much, many, a lot of, few, little): выберите стандартную форму.",
+        "prompt": "There is very ____ milk left in the fridge.",
+        "promptRu": "В холодильнике осталось очень ____ молока.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "little",
+          "few",
+          "many",
+          "a few"
         ],
         "correctIndex": 0,
-        "explanation": "Match quantifiers to countable plurals and uncountable nouns. 'A few' and 'a little' mean 'some' (positive), whereas 'few' and 'little' mean 'almost none' (negative).",
-        "explanationRu": "Подбирайте квантификаторы под тип существительного. A few и a little означают «несколько / немного» (позитивный оттенок), а few и little — «почти нет» (негативный)."
+        "explanation": "'Milk' is uncountable; 'little' = almost none.",
+        "explanationRu": "Milk неисчисляемое; little = почти нет."
       },
       {
         "id": "a2-quantifiers-q8",
-        "prompt": "Practice 8 (Quantifiers: much, many, a lot of, few, little): select the standard form.",
-        "promptRu": "Практика 8 (Квантификаторы количества: much, many, a lot of, few, little): выберите стандартную форму.",
+        "prompt": "How ____ sugar do you take in tea?",
+        "promptRu": "Сколько ____ сахара ты кладёшь в чай?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "much",
+          "many",
+          "few",
+          "a few"
         ],
         "correctIndex": 0,
-        "explanation": "Match quantifiers to countable plurals and uncountable nouns. 'A few' and 'a little' mean 'some' (positive), whereas 'few' and 'little' mean 'almost none' (negative).",
-        "explanationRu": "Подбирайте квантификаторы под тип существительного. A few и a little означают «несколько / немного» (позитивный оттенок), а few и little — «почти нет» (негативный)."
+        "explanation": "'Sugar' is uncountable -> how much.",
+        "explanationRu": "Sugar неисчисляемое -> how much."
       },
       {
         "id": "a2-quantifiers-q9",
-        "prompt": "Practice 9 (Quantifiers: much, many, a lot of, few, little): select the standard form.",
-        "promptRu": "Практика 9 (Квантификаторы количества: much, many, a lot of, few, little): выберите стандартную форму.",
+        "prompt": "We met ____ interesting people at the meetup.",
+        "promptRu": "На встрече мы познакомились с ____ интересными людьми.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "a lot of",
+          "much",
+          "little",
+          "a little"
         ],
         "correctIndex": 0,
-        "explanation": "Match quantifiers to countable plurals and uncountable nouns. 'A few' and 'a little' mean 'some' (positive), whereas 'few' and 'little' mean 'almost none' (negative).",
-        "explanationRu": "Подбирайте квантификаторы под тип существительного. A few и a little означают «несколько / немного» (позитивный оттенок), а few и little — «почти нет» (негативный)."
+        "explanation": "Affirmative plural count -> a lot of.",
+        "explanationRu": "Утверждение с мн. ч. -> a lot of."
       },
       {
         "id": "a2-quantifiers-q10",
-        "prompt": "Practice 10 (Quantifiers: much, many, a lot of, few, little): select the standard form.",
-        "promptRu": "Практика 10 (Квантификаторы количества: much, many, a lot of, few, little): выберите стандартную форму.",
+        "prompt": "I only have ____ minutes before my next call.",
+        "promptRu": "У меня есть всего ____ минут до следующего звонка.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "a few",
+          "a little",
+          "much",
+          "little"
         ],
         "correctIndex": 0,
-        "explanation": "Match quantifiers to countable plurals and uncountable nouns. 'A few' and 'a little' mean 'some' (positive), whereas 'few' and 'little' mean 'almost none' (negative).",
-        "explanationRu": "Подбирайте квантификаторы под тип существительного. A few и a little означают «несколько / немного» (позитивный оттенок), а few и little — «почти нет» (негативный)."
+        "explanation": "'Minutes' is countable -> a few.",
+        "explanationRu": "Minutes исчисляемое -> a few."
       }
     ]
   },
@@ -1231,143 +1231,143 @@
     "practice": [
       {
         "id": "a2-too-enough-q1",
-        "prompt": "Which form fits best: This coffee is ____ right now.",
-        "promptRu": "Выберите верную форму для «Степень достаточности: too и enough» (задание 1).",
+        "prompt": "This coffee is ____ hot to drink right now.",
+        "promptRu": "Этот кофе ____ горячий, чтобы пить его прямо сейчас.",
         "options": [
-          "too hot to drink",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "too",
+          "enough",
+          "too much",
+          "enough too"
         ],
         "correctIndex": 0,
-        "explanation": "Order: 'tall enough', NOT 'enough tall'.",
-        "explanationRu": "Порядок: tall enough, а не enough tall."
+        "explanation": "'Too' before adjective shows excess.",
+        "explanationRu": "Too перед прилагательным обозначает избыток."
       },
       {
         "id": "a2-too-enough-q2",
-        "prompt": "Complete the sentence naturally (Степень достаточности: too и enough).",
-        "promptRu": "Дополните фразу по правилу «Степень достаточности: too и enough» (задание 2).",
+        "prompt": "Are you ____ in that light jacket?",
+        "promptRu": "Тебе ____ в этой лёгкой куртке?",
         "options": [
           "warm enough",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "enough warm",
+          "too warm enough",
+          "warm too"
         ],
         "correctIndex": 0,
-        "explanation": "'Too' means more than necessary or desirable (negative limit). 'Enough' means sufficient and goes after adjectives/adverbs, but before nouns.",
-        "explanationRu": "Too означает «слишком» (превышение нормы), а enough — «достаточно». Следите за порядком слов: enough ставится после прилагательного/наречия, но перед существительным."
+        "explanation": "'Enough' comes after adjectives.",
+        "explanationRu": "Enough ставится после прилагательного."
       },
       {
         "id": "a2-too-enough-q3",
-        "prompt": "Spot the grammatically accurate choice (Степень достаточности: too и enough).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "We didn't have ____ chairs for all the guests.",
+        "promptRu": "Нам не хватило ____ для всех гостей.",
         "options": [
           "enough chairs",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "chairs enough",
+          "too chairs",
+          "enough chair"
         ],
         "correctIndex": 0,
-        "explanation": "Order: 'enough chairs', NOT 'chairs enough'.",
-        "explanationRu": "Порядок: enough chairs, а не chairs enough."
+        "explanation": "'Enough' comes before plural nouns.",
+        "explanationRu": "Enough ставится перед существительным."
       },
       {
         "id": "a2-too-enough-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Степень достаточности: too и enough).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "He didn't speak ____ for the back row.",
+        "promptRu": "Он говорил недостаточно ____ для заднего ряда.",
         "options": [
           "loudly enough",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "enough loudly",
+          "too loudly enough",
+          "loud enoughly"
         ],
         "correctIndex": 0,
-        "explanation": "[+] too + adj/adv (+ to V1)  |  [+] adj/adv + enough  |  [+] enough + noun",
-        "explanationRu": "[+] too + прил./наречие (+ to V1)  |  [+] прил./наречие + enough  |  [+] enough + существительное"
+        "explanation": "'Enough' follows adverbs.",
+        "explanationRu": "Enough идёт после наречия."
       },
       {
         "id": "a2-too-enough-q5",
-        "prompt": "Practice 5 (Too and Enough): select the standard form.",
-        "promptRu": "Практика 5 (Степень достаточности: too и enough): выберите стандартную форму.",
+        "prompt": "The flat is ____ small for a family of four.",
+        "promptRu": "Квартира ____ маленькая для семьи из четырёх человек.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "too",
+          "enough",
+          "many",
+          "few"
         ],
         "correctIndex": 0,
-        "explanation": "'Too' means more than necessary or desirable (negative limit). 'Enough' means sufficient and goes after adjectives/adverbs, but before nouns.",
-        "explanationRu": "Too означает «слишком» (превышение нормы), а enough — «достаточно». Следите за порядком слов: enough ставится после прилагательного/наречия, но перед существительным."
+        "explanation": "Excessive size/negative limit -> too.",
+        "explanationRu": "Превышение допустимого предела -> too."
       },
       {
         "id": "a2-too-enough-q6",
-        "prompt": "Practice 6 (Too and Enough): select the standard form.",
-        "promptRu": "Практика 6 (Степень достаточности: too и enough): выберите стандартную форму.",
+        "prompt": "She is old ____ to drive in this country.",
+        "promptRu": "Она достаточно ____, чтобы водить в этой стране.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "enough",
+          "too",
+          "much",
+          "very too"
         ],
         "correctIndex": 0,
-        "explanation": "'Too' means more than necessary or desirable (negative limit). 'Enough' means sufficient and goes after adjectives/adverbs, but before nouns.",
-        "explanationRu": "Too означает «слишком» (превышение нормы), а enough — «достаточно». Следите за порядком слов: enough ставится после прилагательного/наречия, но перед существительным."
+        "explanation": "Sufficient age -> old enough.",
+        "explanationRu": "Достаточный возраст -> old enough."
       },
       {
         "id": "a2-too-enough-q7",
-        "prompt": "Practice 7 (Too and Enough): select the standard form.",
-        "promptRu": "Практика 7 (Степень достаточности: too и enough): выберите стандартную форму.",
+        "prompt": "There wasn't ____ time to finish the slides.",
+        "promptRu": "Не было ____ времени, чтобы доделать слайды.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "enough",
+          "too",
+          "many",
+          "few"
         ],
         "correctIndex": 0,
-        "explanation": "'Too' means more than necessary or desirable (negative limit). 'Enough' means sufficient and goes after adjectives/adverbs, but before nouns.",
-        "explanationRu": "Too означает «слишком» (превышение нормы), а enough — «достаточно». Следите за порядком слов: enough ставится после прилагательного/наречия, но перед существительным."
+        "explanation": "'Enough time' — sufficient quantity.",
+        "explanationRu": "Enough time — достаточное количество времени."
       },
       {
         "id": "a2-too-enough-q8",
-        "prompt": "Practice 8 (Too and Enough): select the standard form.",
-        "promptRu": "Практика 8 (Степень достаточности: too и enough): выберите стандартную форму.",
+        "prompt": "This suitcase is ____ heavy for overhead storage.",
+        "promptRu": "Этот чемодан ____ тяжёлый для верхней полки.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "too",
+          "enough",
+          "enough to",
+          "too much"
         ],
         "correctIndex": 0,
-        "explanation": "'Too' means more than necessary or desirable (negative limit). 'Enough' means sufficient and goes after adjectives/adverbs, but before nouns.",
-        "explanationRu": "Too означает «слишком» (превышение нормы), а enough — «достаточно». Следите за порядком слов: enough ставится после прилагательного/наречия, но перед существительным."
+        "explanation": "Too + adjective.",
+        "explanationRu": "Too + прилагательное."
       },
       {
         "id": "a2-too-enough-q9",
-        "prompt": "Practice 9 (Too and Enough): select the standard form.",
-        "promptRu": "Практика 9 (Степень достаточности: too и enough): выберите стандартную форму.",
+        "prompt": "Do we have ____ bread for breakfast?",
+        "promptRu": "У нас есть ____ хлеба к завтраку?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "enough",
+          "too",
+          "few",
+          "many"
         ],
         "correctIndex": 0,
-        "explanation": "'Too' means more than necessary or desirable (negative limit). 'Enough' means sufficient and goes after adjectives/adverbs, but before nouns.",
-        "explanationRu": "Too означает «слишком» (превышение нормы), а enough — «достаточно». Следите за порядком слов: enough ставится после прилагательного/наречия, но перед существительным."
+        "explanation": "Enough + uncountable noun.",
+        "explanationRu": "Enough + неисчисляемое существительное."
       },
       {
         "id": "a2-too-enough-q10",
-        "prompt": "Practice 10 (Too and Enough): select the standard form.",
-        "promptRu": "Практика 10 (Степень достаточности: too и enough): выберите стандартную форму.",
+        "prompt": "The music isn't ____; turn it up a bit.",
+        "promptRu": "Музыка недостаточно ____; сделай погромче.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "loud enough",
+          "enough loud",
+          "too loud",
+          "loudly too"
         ],
         "correctIndex": 0,
-        "explanation": "'Too' means more than necessary or desirable (negative limit). 'Enough' means sufficient and goes after adjectives/adverbs, but before nouns.",
-        "explanationRu": "Too означает «слишком» (превышение нормы), а enough — «достаточно». Следите за порядком слов: enough ставится после прилагательного/наречия, но перед существительным."
+        "explanation": "Adjective + enough.",
+        "explanationRu": "Прилагательное + enough."
       }
     ]
   },
@@ -1427,143 +1427,143 @@
     "practice": [
       {
         "id": "a2-modals-have-to-must-should-q1",
-        "prompt": "Which form fits best: You ____ a laptop; everything is provided.",
-        "promptRu": "Выберите верную форму для «Модальные глаголы: have to, must, should» (задание 1).",
+        "prompt": "You ____ bring a laptop; everything is provided.",
+        "promptRu": "Ноутбук брать ____, всё предоставят.",
         "options": [
-          "don't have to bring",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "don't have to",
+          "mustn't",
+          "shouldn't",
+          "haven't"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'had to' for past obligation instead of 'must'.",
-        "explanationRu": "Для обязанности в прошлом используйте had to."
+        "explanation": "Lack of necessity = don't have to.",
+        "explanationRu": "Отсутствие необходимости — don't have to."
       },
       {
         "id": "a2-modals-have-to-must-should-q2",
-        "prompt": "Complete the sentence naturally (Модальные глаголы: have to, must, should).",
-        "promptRu": "Дополните фразу по правилу «Модальные глаголы: have to, must, should» (задание 2).",
+        "prompt": "You ____ park in front of the fire exit.",
+        "promptRu": "Здесь ____ парковаться перед пожарным выходом.",
         "options": [
-          "mustn't park",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "mustn't",
+          "don't have to",
+          "should",
+          "needn't to"
         ],
         "correctIndex": 0,
-        "explanation": "'Have to' and 'must' express obligation, while 'should' gives advice. Crucially, 'don't have to' means lack of necessity, whereas 'mustn't' means strict prohibition.",
-        "explanationRu": "Have to и must выражают обязанность, should — совет. Главный контраст: don't have to означает «не обязательно», а mustn't — «строго запрещено»."
+        "explanation": "Strict prohibition = mustn't.",
+        "explanationRu": "Строгий запрет — mustn't."
       },
       {
         "id": "a2-modals-have-to-must-should-q3",
-        "prompt": "Spot the grammatically accurate choice (Модальные глаголы: have to, must, should).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "You ____ back up your files before updating.",
+        "promptRu": "Тебе ____ сделать резервную копию перед обновлением.",
         "options": [
-          "should back up",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "should",
+          "mustn't",
+          "had to",
+          "don't have to"
         ],
         "correctIndex": 0,
-        "explanation": "Never confuse 'don't have to' with 'mustn't'.",
-        "explanationRu": "Не путайте don't have to и mustn't."
+        "explanation": "Advice/recommendation = should.",
+        "explanationRu": "Совет или рекомендация — should."
       },
       {
         "id": "a2-modals-have-to-must-should-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Модальные глаголы: have to, must, should).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "We ____ reschedule because of the flight delay.",
+        "promptRu": "Нам ____ перенести встречу из-за задержки рейса.",
         "options": [
-          "had to reschedule",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "had to",
+          "musted",
+          "should to",
+          "mustn't"
         ],
         "correctIndex": 0,
-        "explanation": "[+] have to / must (obligation)  |  [-] don't have to (no need)  |  [-] mustn't (prohibition)  |  should (advice)",
-        "explanationRu": "[+] have to / must (долженствование)  |  [-] don't have to (не нужно)  |  [-] mustn't (запрет)  |  should (совет)"
+        "explanation": "Past obligation uses 'had to'.",
+        "explanationRu": "Обязанность в прошлом — had to."
       },
       {
         "id": "a2-modals-have-to-must-should-q5",
-        "prompt": "Practice 5 (Modals: have to, must, should): select the standard form.",
-        "promptRu": "Практика 5 (Модальные глаголы: have to, must, should): выберите стандартную форму.",
+        "prompt": "Employees ____ wear ID badges inside the lab.",
+        "promptRu": "Сотрудники ____ носить бейджи внутри лаборатории.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "have to",
+          "should to",
+          "don't must",
+          "having to"
         ],
         "correctIndex": 0,
-        "explanation": "'Have to' and 'must' express obligation, while 'should' gives advice. Crucially, 'don't have to' means lack of necessity, whereas 'mustn't' means strict prohibition.",
-        "explanationRu": "Have to и must выражают обязанность, should — совет. Главный контраст: don't have to означает «не обязательно», а mustn't — «строго запрещено»."
+        "explanation": "Rule/obligation = have to.",
+        "explanationRu": "Правило/обязанность — have to."
       },
       {
         "id": "a2-modals-have-to-must-should-q6",
-        "prompt": "Practice 6 (Modals: have to, must, should): select the standard form.",
-        "promptRu": "Практика 6 (Модальные глаголы: have to, must, should): выберите стандартную форму.",
+        "prompt": "You ____ eat so much sugar before bed.",
+        "promptRu": "Тебе не ____ есть столько сахара перед сном.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "shouldn't",
+          "don't have to",
+          "had to",
+          "must"
         ],
         "correctIndex": 0,
-        "explanation": "'Have to' and 'must' express obligation, while 'should' gives advice. Crucially, 'don't have to' means lack of necessity, whereas 'mustn't' means strict prohibition.",
-        "explanationRu": "Have to и must выражают обязанность, should — совет. Главный контраст: don't have to означает «не обязательно», а mustn't — «строго запрещено»."
+        "explanation": "Negative advice = shouldn't.",
+        "explanationRu": "Совет не делать что-то — shouldn't."
       },
       {
         "id": "a2-modals-have-to-must-should-q7",
-        "prompt": "Practice 7 (Modals: have to, must, should): select the standard form.",
-        "promptRu": "Практика 7 (Модальные глаголы: have to, must, should): выберите стандартную форму.",
+        "prompt": "Visitors ____ touch the exhibits.",
+        "promptRu": "Посетителям ____ трогать экспонаты.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "mustn't",
+          "don't have to",
+          "should",
+          "could to"
         ],
         "correctIndex": 0,
-        "explanation": "'Have to' and 'must' express obligation, while 'should' gives advice. Crucially, 'don't have to' means lack of necessity, whereas 'mustn't' means strict prohibition.",
-        "explanationRu": "Have to и must выражают обязанность, should — совет. Главный контраст: don't have to означает «не обязательно», а mustn't — «строго запрещено»."
+        "explanation": "Prohibition = mustn't.",
+        "explanationRu": "Запрет — mustn't."
       },
       {
         "id": "a2-modals-have-to-must-should-q8",
-        "prompt": "Practice 8 (Modals: have to, must, should): select the standard form.",
-        "promptRu": "Практика 8 (Модальные глаголы: have to, must, should): выберите стандартную форму.",
+        "prompt": "Do we ____ pay a deposit today?",
+        "promptRu": "Нам ____ вносить залог сегодня?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "have to",
+          "must",
+          "should to",
+          "had to"
         ],
         "correctIndex": 0,
-        "explanation": "'Have to' and 'must' express obligation, while 'should' gives advice. Crucially, 'don't have to' means lack of necessity, whereas 'mustn't' means strict prohibition.",
-        "explanationRu": "Have to и must выражают обязанность, should — совет. Главный контраст: don't have to означает «не обязательно», а mustn't — «строго запрещено»."
+        "explanation": "Questions about obligation usually use 'have to'.",
+        "explanationRu": "Вопросы об обязанности чаще строятся с have to."
       },
       {
         "id": "a2-modals-have-to-must-should-q9",
-        "prompt": "Practice 9 (Modals: have to, must, should): select the standard form.",
-        "promptRu": "Практика 9 (Модальные глаголы: have to, must, should): выберите стандартную форму.",
+        "prompt": "I ____ finish this draft tonight; the deadline is tomorrow.",
+        "promptRu": "Мне ____ дописать черновик сегодня; дедлайн завтра.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "must",
+          "don't have to",
+          "mustn't",
+          "shouldn't"
         ],
         "correctIndex": 0,
-        "explanation": "'Have to' and 'must' express obligation, while 'should' gives advice. Crucially, 'don't have to' means lack of necessity, whereas 'mustn't' means strict prohibition.",
-        "explanationRu": "Have to и must выражают обязанность, should — совет. Главный контраст: don't have to означает «не обязательно», а mustn't — «строго запрещено»."
+        "explanation": "Strong personal obligation = must.",
+        "explanationRu": "Сильное личное долженствование — must."
       },
       {
         "id": "a2-modals-have-to-must-should-q10",
-        "prompt": "Practice 10 (Modals: have to, must, should): select the standard form.",
-        "promptRu": "Практика 10 (Модальные глаголы: have to, must, should): выберите стандартную форму.",
+        "prompt": "He ____ take a taxi; the metro is closed.",
+        "promptRu": "Ему ____ поехать на такси — метро закрыто.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "had to",
+          "must",
+          "should",
+          "hasn't to"
         ],
         "correctIndex": 0,
-        "explanation": "'Have to' and 'must' express obligation, while 'should' gives advice. Crucially, 'don't have to' means lack of necessity, whereas 'mustn't' means strict prohibition.",
-        "explanationRu": "Have to и must выражают обязанность, should — совет. Главный контраст: don't have to означает «не обязательно», а mustn't — «строго запрещено»."
+        "explanation": "Past necessity = had to.",
+        "explanationRu": "Вынужденное действие в прошлом — had to."
       }
     ]
   },
@@ -1623,143 +1623,143 @@
     "practice": [
       {
         "id": "a2-first-conditional-q1",
-        "prompt": "Which form fits best: If you finish the report early, we can leave at five.",
-        "promptRu": "Выберите верную форму для «First Conditional: реальное условие в будущем» (задание 1).",
+        "prompt": "If you ____ the report early, we can leave at five.",
+        "promptRu": "Если ты ____ отчёт пораньше, мы сможем уйти в пять.",
         "options": [
-          "If you finish ... we can leave",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "finish",
+          "will finish",
+          "finished",
+          "finishing"
         ],
         "correctIndex": 0,
-        "explanation": "Avoid 'If it will rain...'; write 'If it rains...'.",
-        "explanationRu": "Не говорите If it will rain — только If it rains."
+        "explanation": "Use Present Simple in the 'if' clause.",
+        "explanationRu": "В части с if используется Present Simple."
       },
       {
         "id": "a2-first-conditional-q2",
-        "prompt": "Complete the sentence naturally (First Conditional: реальное условие в будущем).",
-        "promptRu": "Дополните фразу по правилу «First Conditional: реальное условие в будущем» (задание 2).",
+        "prompt": "We'll miss the train unless we ____ up.",
+        "promptRu": "Мы опоздаем на поезд, если не ____.",
         "options": [
-          "unless we hurry",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "hurry",
+          "will hurry",
+          "hurried",
+          "don't hurry"
         ],
         "correctIndex": 0,
-        "explanation": "First Conditional describes real, likely situations in the future and their probable results. Use Present Simple in the 'if/unless' clause, not 'will'.",
-        "explanationRu": "First Conditional описывает реальные условия в будущем и вероятный результат. В части с if или unless ставится Present Simple, а не will."
+        "explanation": "'Unless' already carries negation; use Present Simple.",
+        "explanationRu": "Unless уже содержит отрицание; глагол в Present Simple."
       },
       {
         "id": "a2-first-conditional-q3",
-        "prompt": "Spot the grammatically accurate choice (First Conditional: реальное условие в будущем).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "If she calls while I'm out, ____ her to text me.",
+        "promptRu": "Если она позвонит, пока меня нет, ____ ей написать.",
         "options": [
-          "If she calls ... ask",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "ask",
+          "will ask",
+          "asked",
+          "asking"
         ],
         "correctIndex": 0,
-        "explanation": "Clause order can flip without changing meaning (omit the comma).",
-        "explanationRu": "Части можно поменять местами, убрав запятую."
+        "explanation": "Imperative is valid in the result clause.",
+        "explanationRu": "В главной части допустим повелительный наклонение."
       },
       {
         "id": "a2-first-conditional-q4",
-        "prompt": "Choose the correct option for a polite/clear context (First Conditional: реальное условие в будущем).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "I ____ that monitor unless it has USB-C.",
+        "promptRu": "Я не ____ этот монитор, если в нём нет USB-C.",
         "options": [
-          "won't buy ... unless",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "won't buy",
+          "don't buy",
+          "not buy",
+          "am not buying"
         ],
         "correctIndex": 0,
-        "explanation": "[+] If + Present Simple, will / can / may + V1  |  unless + Present Simple",
-        "explanationRu": "[+] If + Present Simple, will / can / may + V1  |  unless + Present Simple"
+        "explanation": "Result clause expresses future outcome with won't.",
+        "explanationRu": "Результат в будущем — won't + V1."
       },
       {
         "id": "a2-first-conditional-q5",
-        "prompt": "Practice 5 (First Conditional (Real Future)): select the standard form.",
-        "promptRu": "Практика 5 (First Conditional: реальное условие в будущем): выберите стандартную форму.",
+        "prompt": "If it ____ tomorrow, we'll stay indoors.",
+        "promptRu": "Если завтра ____, мы останемся дома.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "rains",
+          "will rain",
+          "rained",
+          "is rain"
         ],
         "correctIndex": 0,
-        "explanation": "First Conditional describes real, likely situations in the future and their probable results. Use Present Simple in the 'if/unless' clause, not 'will'.",
-        "explanationRu": "First Conditional описывает реальные условия в будущем и вероятный результат. В части с if или unless ставится Present Simple, а не will."
+        "explanation": "No 'will' after 'if'.",
+        "explanationRu": "После if не ставится will."
       },
       {
         "id": "a2-first-conditional-q6",
-        "prompt": "Practice 6 (First Conditional (Real Future)): select the standard form.",
-        "promptRu": "Практика 6 (First Conditional: реальное условие в будущем): выберите стандартную форму.",
+        "prompt": "What ____ you ____ if you miss the flight?",
+        "promptRu": "Что ты ____, если опоздаешь на рейс?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "will ... do",
+          "do ... do",
+          "would ... do",
+          "did ... do"
         ],
         "correctIndex": 0,
-        "explanation": "First Conditional describes real, likely situations in the future and their probable results. Use Present Simple in the 'if/unless' clause, not 'will'.",
-        "explanationRu": "First Conditional описывает реальные условия в будущем и вероятный результат. В части с if или unless ставится Present Simple, а не will."
+        "explanation": "Real future question uses will + V1.",
+        "explanationRu": "Вопрос о реальном будущем — will + V1."
       },
       {
         "id": "a2-first-conditional-q7",
-        "prompt": "Practice 7 (First Conditional (Real Future)): select the standard form.",
-        "promptRu": "Практика 7 (First Conditional: реальное условие в будущем): выберите стандартную форму.",
+        "prompt": "If they ____ on time, we'll start without them.",
+        "promptRu": "Если они не ____ вовремя, мы начнём без них.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "don't arrive",
+          "won't arrive",
+          "didn't arrive",
+          "aren't arrive"
         ],
         "correctIndex": 0,
-        "explanation": "First Conditional describes real, likely situations in the future and their probable results. Use Present Simple in the 'if/unless' clause, not 'will'.",
-        "explanationRu": "First Conditional описывает реальные условия в будущем и вероятный результат. В части с if или unless ставится Present Simple, а не will."
+        "explanation": "Negative Present Simple in 'if' clause.",
+        "explanationRu": "Отрицание в части с if — don't + V1."
       },
       {
         "id": "a2-first-conditional-q8",
-        "prompt": "Practice 8 (First Conditional (Real Future)): select the standard form.",
-        "promptRu": "Практика 8 (First Conditional: реальное условие в будущем): выберите стандартную форму.",
+        "prompt": "You can borrow my charger if you ____ it back.",
+        "promptRu": "Можешь взять мою зарядку, если ____ её обратно.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "bring",
+          "will bring",
+          "brought",
+          "bringing"
         ],
         "correctIndex": 0,
-        "explanation": "First Conditional describes real, likely situations in the future and their probable results. Use Present Simple in the 'if/unless' clause, not 'will'.",
-        "explanationRu": "First Conditional описывает реальные условия в будущем и вероятный результат. В части с if или unless ставится Present Simple, а не will."
+        "explanation": "'Can' can replace 'will' in the result.",
+        "explanationRu": "В главной части допустим can."
       },
       {
         "id": "a2-first-conditional-q9",
-        "prompt": "Practice 9 (First Conditional (Real Future)): select the standard form.",
-        "promptRu": "Практика 9 (First Conditional: реальное условие в будущем): выберите стандартную форму.",
+        "prompt": "We'll book the hotel as soon as we ____ the dates.",
+        "promptRu": "Мы забронируем отель, как только ____ даты.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "confirm",
+          "will confirm",
+          "confirmed",
+          "confirming"
         ],
         "correctIndex": 0,
-        "explanation": "First Conditional describes real, likely situations in the future and their probable results. Use Present Simple in the 'if/unless' clause, not 'will'.",
-        "explanationRu": "First Conditional описывает реальные условия в будущем и вероятный результат. В части с if или unless ставится Present Simple, а не will."
+        "explanation": "Time clauses also use Present Simple.",
+        "explanationRu": "Придаточные времени тоже используют Present Simple."
       },
       {
         "id": "a2-first-conditional-q10",
-        "prompt": "Practice 10 (First Conditional (Real Future)): select the standard form.",
-        "promptRu": "Практика 10 (First Conditional: реальное условие в будущем): выберите стандартную форму.",
+        "prompt": "If he ____ harder, he'll pass the exam.",
+        "promptRu": "Если он будет ____ усерднее, он сдаст экзамен.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "studies",
+          "will study",
+          "studied",
+          "study"
         ],
         "correctIndex": 0,
-        "explanation": "First Conditional describes real, likely situations in the future and their probable results. Use Present Simple in the 'if/unless' clause, not 'will'.",
-        "explanationRu": "First Conditional описывает реальные условия в будущем и вероятный результат. В части с if или unless ставится Present Simple, а не will."
+        "explanation": "Third-person singular Present Simple: studies.",
+        "explanationRu": "3-е лицо ед. числа в Present Simple — studies."
       }
     ]
   },
@@ -1819,143 +1819,143 @@
     "practice": [
       {
         "id": "a2-verb-patterns-to-infinitive-vs-ing-q1",
-        "prompt": "Which form fits best: They ____ the launch until next month.",
-        "promptRu": "Выберите верную форму для «Управление глаголов: to + V1 и V-ing» (задание 1).",
+        "prompt": "They decided ____ the launch until next month.",
+        "promptRu": "Они решили ____ запуск до следующего месяца.",
         "options": [
-          "decided to postpone",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "to postpone",
+          "postponing",
+          "postpone",
+          "to postponing"
         ],
         "correctIndex": 0,
-        "explanation": "Prepositions are always followed by V-ing ('interested in learning').",
-        "explanationRu": "После предлогов всегда идёт V-ing (interested in learning)."
+        "explanation": "'Decide' takes 'to + V1'.",
+        "explanationRu": "После decide идёт to + V1."
       },
       {
         "id": "a2-verb-patterns-to-infinitive-vs-ing-q2",
-        "prompt": "Complete the sentence naturally (Управление глаголов: to + V1 и V-ing).",
-        "promptRu": "Дополните фразу по правилу «Управление глаголов: to + V1 и V-ing» (задание 2).",
+        "prompt": "Do you mind ____ the window for a minute?",
+        "promptRu": "Ты не против ____ окно на минутку?",
         "options": [
-          "mind opening",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "opening",
+          "to open",
+          "open",
+          "opened"
         ],
         "correctIndex": 0,
-        "explanation": "English verbs govern whether the next verb takes 'to + V1' (decide, plan, promise, offer) or '-ing' (enjoy, avoid, mind, finish). Some verbs like 'like' or 'start' accept both.",
-        "explanationRu": "После одних глаголов нужен инфинитив с to (decide, plan, promise, offer), а после других — герундий V-ing (enjoy, avoid, mind, finish). Ряд глаголов (like, start) допускает оба варианта."
+        "explanation": "'Mind' takes V-ing.",
+        "explanationRu": "После mind используется V-ing."
       },
       {
         "id": "a2-verb-patterns-to-infinitive-vs-ing-q3",
-        "prompt": "Spot the grammatically accurate choice (Управление глаголов: to + V1 и V-ing).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "She avoids ____ in heavy fog.",
+        "promptRu": "Она избегает ____ в густом тумане.",
         "options": [
-          "avoids driving",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "driving",
+          "to drive",
+          "drive",
+          "driven"
         ],
         "correctIndex": 0,
-        "explanation": "Learn patterns in small pairs rather than guessing.",
-        "explanationRu": "Запоминайте связки группами, а не наугад."
+        "explanation": "'Avoid' takes V-ing.",
+        "explanationRu": "После avoid используется V-ing."
       },
       {
         "id": "a2-verb-patterns-to-infinitive-vs-ing-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Управление глаголов: to + V1 и V-ing).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "We hope ____ you at the meetup on Thursday.",
+        "promptRu": "Надеемся ____ тебя на встрече в четверг.",
         "options": [
-          "hope to see",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "to see",
+          "seeing",
+          "see",
+          "to seeing"
         ],
         "correctIndex": 0,
-        "explanation": "[+] decide/want/plan/hope + to V1  |  [+] enjoy/avoid/mind/finish + V-ing",
-        "explanationRu": "[+] decide/want/plan/hope + to V1  |  [+] enjoy/avoid/mind/finish + V-ing"
+        "explanation": "'Hope' takes 'to + V1'.",
+        "explanationRu": "После hope идёт to + V1."
       },
       {
         "id": "a2-verb-patterns-to-infinitive-vs-ing-q5",
-        "prompt": "Practice 5 (Verb Patterns: to + V1 vs V-ing): select the standard form.",
-        "promptRu": "Практика 5 (Управление глаголов: to + V1 и V-ing): выберите стандартную форму.",
+        "prompt": "I finished ____ the spreadsheet ten minutes ago.",
+        "promptRu": "Я закончил ____ таблицу десять минут назад.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "updating",
+          "to update",
+          "update",
+          "updated"
         ],
         "correctIndex": 0,
-        "explanation": "English verbs govern whether the next verb takes 'to + V1' (decide, plan, promise, offer) or '-ing' (enjoy, avoid, mind, finish). Some verbs like 'like' or 'start' accept both.",
-        "explanationRu": "После одних глаголов нужен инфинитив с to (decide, plan, promise, offer), а после других — герундий V-ing (enjoy, avoid, mind, finish). Ряд глаголов (like, start) допускает оба варианта."
+        "explanation": "'Finish' takes V-ing.",
+        "explanationRu": "После finish используется V-ing."
       },
       {
         "id": "a2-verb-patterns-to-infinitive-vs-ing-q6",
-        "prompt": "Practice 6 (Verb Patterns: to + V1 vs V-ing): select the standard form.",
-        "promptRu": "Практика 6 (Управление глаголов: to + V1 и V-ing): выберите стандартную форму.",
+        "prompt": "He promised ____ me as soon as he landed.",
+        "promptRu": "Он пообещал ____ мне, как только приземлится.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "to call",
+          "calling",
+          "call",
+          "to calling"
         ],
         "correctIndex": 0,
-        "explanation": "English verbs govern whether the next verb takes 'to + V1' (decide, plan, promise, offer) or '-ing' (enjoy, avoid, mind, finish). Some verbs like 'like' or 'start' accept both.",
-        "explanationRu": "После одних глаголов нужен инфинитив с to (decide, plan, promise, offer), а после других — герундий V-ing (enjoy, avoid, mind, finish). Ряд глаголов (like, start) допускает оба варианта."
+        "explanation": "'Promise' takes 'to + V1'.",
+        "explanationRu": "После promise идёт to + V1."
       },
       {
         "id": "a2-verb-patterns-to-infinitive-vs-ing-q7",
-        "prompt": "Practice 7 (Verb Patterns: to + V1 vs V-ing): select the standard form.",
-        "promptRu": "Практика 7 (Управление глаголов: to + V1 и V-ing): выберите стандартную форму.",
+        "prompt": "She's interested in ____ Portuguese.",
+        "promptRu": "Ей интересно ____ португальский.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "learning",
+          "to learn",
+          "learn",
+          "learned"
         ],
         "correctIndex": 0,
-        "explanation": "English verbs govern whether the next verb takes 'to + V1' (decide, plan, promise, offer) or '-ing' (enjoy, avoid, mind, finish). Some verbs like 'like' or 'start' accept both.",
-        "explanationRu": "После одних глаголов нужен инфинитив с to (decide, plan, promise, offer), а после других — герундий V-ing (enjoy, avoid, mind, finish). Ряд глаголов (like, start) допускает оба варианта."
+        "explanation": "Prepositions are followed by V-ing.",
+        "explanationRu": "После предлогов всегда идёт V-ing."
       },
       {
         "id": "a2-verb-patterns-to-infinitive-vs-ing-q8",
-        "prompt": "Practice 8 (Verb Patterns: to + V1 vs V-ing): select the standard form.",
-        "promptRu": "Практика 8 (Управление глаголов: to + V1 и V-ing): выберите стандартную форму.",
+        "prompt": "They offered ____ us with the luggage.",
+        "promptRu": "Они предложили ____ нам с багажом.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "to help",
+          "helping",
+          "help",
+          "to helping"
         ],
         "correctIndex": 0,
-        "explanation": "English verbs govern whether the next verb takes 'to + V1' (decide, plan, promise, offer) or '-ing' (enjoy, avoid, mind, finish). Some verbs like 'like' or 'start' accept both.",
-        "explanationRu": "После одних глаголов нужен инфинитив с to (decide, plan, promise, offer), а после других — герундий V-ing (enjoy, avoid, mind, finish). Ряд глаголов (like, start) допускает оба варианта."
+        "explanation": "'Offer' takes 'to + V1'.",
+        "explanationRu": "После offer идёт to + V1."
       },
       {
         "id": "a2-verb-patterns-to-infinitive-vs-ing-q9",
-        "prompt": "Practice 9 (Verb Patterns: to + V1 vs V-ing): select the standard form.",
-        "promptRu": "Практика 9 (Управление глаголов: to + V1 и V-ing): выберите стандартную форму.",
+        "prompt": "Can you imagine ____ without a map?",
+        "promptRu": "Можешь представить, как ____ без карты?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "travelling",
+          "to travel",
+          "travel",
+          "travelled"
         ],
         "correctIndex": 0,
-        "explanation": "English verbs govern whether the next verb takes 'to + V1' (decide, plan, promise, offer) or '-ing' (enjoy, avoid, mind, finish). Some verbs like 'like' or 'start' accept both.",
-        "explanationRu": "После одних глаголов нужен инфинитив с to (decide, plan, promise, offer), а после других — герундий V-ing (enjoy, avoid, mind, finish). Ряд глаголов (like, start) допускает оба варианта."
+        "explanation": "'Imagine' takes V-ing.",
+        "explanationRu": "После imagine используется V-ing."
       },
       {
         "id": "a2-verb-patterns-to-infinitive-vs-ing-q10",
-        "prompt": "Practice 10 (Verb Patterns: to + V1 vs V-ing): select the standard form.",
-        "promptRu": "Практика 10 (Управление глаголов: to + V1 и V-ing): выберите стандартную форму.",
+        "prompt": "We planned ____ earlier to beat the traffic.",
+        "promptRu": "Мы планировали ____ пораньше, чтобы объехать пробки.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "to leave",
+          "leaving",
+          "leave",
+          "to leaving"
         ],
         "correctIndex": 0,
-        "explanation": "English verbs govern whether the next verb takes 'to + V1' (decide, plan, promise, offer) or '-ing' (enjoy, avoid, mind, finish). Some verbs like 'like' or 'start' accept both.",
-        "explanationRu": "После одних глаголов нужен инфинитив с to (decide, plan, promise, offer), а после других — герундий V-ing (enjoy, avoid, mind, finish). Ряд глаголов (like, start) допускает оба варианта."
+        "explanation": "'Plan' takes 'to + V1'.",
+        "explanationRu": "После plan идёт to + V1."
       }
     ]
   },
@@ -2211,143 +2211,143 @@
     "practice": [
       {
         "id": "a2-present-continuous-future-q1",
-        "prompt": "Which form fits best: ____ the architect on site at ten tomorrow.",
-        "promptRu": "Выберите верную форму для «Present Continuous для договорённостей в будущем» (задание 1).",
+        "prompt": "We ____ the architect on site at ten tomorrow.",
+        "promptRu": "Завтра в десять мы ____ с архитектором на объекте.",
         "options": [
-          "We're meeting",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "'re meeting",
+          "meet",
+          "met",
+          "have met"
         ],
         "correctIndex": 0,
-        "explanation": "Usually paired with a future time phrase ('tomorrow at 6', 'on Friday').",
-        "explanationRu": "Обычно сопровождается маркером времени (tomorrow at 6, on Friday)."
+        "explanation": "Fixed future arrangement uses Present Continuous.",
+        "explanationRu": "Согласованная встреча в будущем — Present Continuous."
       },
       {
         "id": "a2-present-continuous-future-q2",
-        "prompt": "Complete the sentence naturally (Present Continuous для договорённостей в будущем).",
-        "promptRu": "Дополните фразу по правилу «Present Continuous для договорённостей в будущем» (задание 2).",
+        "prompt": "I ____ to Berlin next Tuesday morning.",
+        "promptRu": "В следующий вторник утром я ____ в Берлин.",
         "options": [
-          "I'm flying",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "'m flying",
+          "fly",
+          "flew",
+          "have flown"
         ],
         "correctIndex": 0,
-        "explanation": "Present Continuous expresses fixed future arrangements—usually involving other people, bookings, or calendar times. It feels more settled than 'going to'.",
-        "explanationRu": "Present Continuous передаёт согласованные планы на будущее: встречи с людьми, билеты, брони и точное время. Звучит конкретнее, чем going to."
+        "explanation": "Booked travel plan uses Present Continuous.",
+        "explanationRu": "Запланированный перелёт — Present Continuous."
       },
       {
         "id": "a2-present-continuous-future-q3",
-        "prompt": "Spot the grammatically accurate choice (Present Continuous для договорённостей в будущем).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "They ____ us for dinner tonight.",
+        "promptRu": "Сегодня вечером они с нами не ____.",
         "options": [
           "aren't joining",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "don't joining",
+          "won't joining",
+          "not joining"
         ],
         "correctIndex": 0,
-        "explanation": "Compare with 'be going to' for solo intentions.",
-        "explanationRu": "Для личных намерений без договорённостей чаще берут going to."
+        "explanation": "Negative arrangement uses aren't/isn't + V-ing.",
+        "explanationRu": "Отрицание договорённости — aren't/isn't + V-ing."
       },
       {
         "id": "a2-present-continuous-future-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Present Continuous для договорённостей в будущем).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "____ from home this Friday?",
+        "promptRu": "Ты ____ из дома в эту пятницу?",
         "options": [
           "Are you working",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "Do you working",
+          "Will you working",
+          "Have you working"
         ],
         "correctIndex": 0,
-        "explanation": "[+] S + am/is/are + V-ing + future time  |  [-] isn't/aren't + V-ing",
-        "explanationRu": "[+] S + am/is/are + V-ing + время  |  [-] isn't/aren't + V-ing"
+        "explanation": "Schedule question uses Present Continuous.",
+        "explanationRu": "Вопрос о расписании — Present Continuous."
       },
       {
         "id": "a2-present-continuous-future-q5",
-        "prompt": "Practice 5 (Present Continuous for Future Arrangements): select the standard form.",
-        "promptRu": "Практика 5 (Present Continuous для договорённостей в будущем): выберите стандартную форму.",
+        "prompt": "Sarah ____ her dentist at three o'clock.",
+        "promptRu": "Сара ____ к стоматологу в три часа.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "is seeing",
+          "sees",
+          "saw",
+          "has seen"
         ],
         "correctIndex": 0,
-        "explanation": "Present Continuous expresses fixed future arrangements—usually involving other people, bookings, or calendar times. It feels more settled than 'going to'.",
-        "explanationRu": "Present Continuous передаёт согласованные планы на будущее: встречи с людьми, билеты, брони и точное время. Звучит конкретнее, чем going to."
+        "explanation": "Appointment with a person.",
+        "explanationRu": "Запись/встреча с человеком."
       },
       {
         "id": "a2-present-continuous-future-q6",
-        "prompt": "Practice 6 (Present Continuous for Future Arrangements): select the standard form.",
-        "promptRu": "Практика 6 (Present Continuous для договорённостей в будущем): выберите стандартную форму.",
+        "prompt": "We ____ a new apartment on Saturday.",
+        "promptRu": "В субботу мы ____ новую квартиру.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "are viewing",
+          "view",
+          "viewed",
+          "have view"
         ],
         "correctIndex": 0,
-        "explanation": "Present Continuous expresses fixed future arrangements—usually involving other people, bookings, or calendar times. It feels more settled than 'going to'.",
-        "explanationRu": "Present Continuous передаёт согласованные планы на будущее: встречи с людьми, билеты, брони и точное время. Звучит конкретнее, чем going to."
+        "explanation": "Scheduled viewing.",
+        "explanationRu": "Назначенный просмотр."
       },
       {
         "id": "a2-present-continuous-future-q7",
-        "prompt": "Practice 7 (Present Continuous for Future Arrangements): select the standard form.",
-        "promptRu": "Практика 7 (Present Continuous для договорённостей в будущем): выберите стандартную форму.",
+        "prompt": "I ____ lunch with David at noon.",
+        "promptRu": "В полдень я ____ с Дэвидом.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "'m having",
+          "have",
+          "had",
+          "has having"
         ],
         "correctIndex": 0,
-        "explanation": "Present Continuous expresses fixed future arrangements—usually involving other people, bookings, or calendar times. It feels more settled than 'going to'.",
-        "explanationRu": "Present Continuous передаёт согласованные планы на будущее: встречи с людьми, билеты, брони и точное время. Звучит конкретнее, чем going to."
+        "explanation": "Arranged meal.",
+        "explanationRu": "Договорённый обед."
       },
       {
         "id": "a2-present-continuous-future-q8",
-        "prompt": "Practice 8 (Present Continuous for Future Arrangements): select the standard form.",
-        "promptRu": "Практика 8 (Present Continuous для договорённостей в будущем): выберите стандартную форму.",
+        "prompt": "Is Tom ____ to the conference next week?",
+        "promptRu": "Том ____ на конференцию на следующей неделе?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "coming",
+          "come",
+          "came",
+          "comes"
         ],
         "correctIndex": 0,
-        "explanation": "Present Continuous expresses fixed future arrangements—usually involving other people, bookings, or calendar times. It feels more settled than 'going to'.",
-        "explanationRu": "Present Continuous передаёт согласованные планы на будущее: встречи с людьми, билеты, брони и точное время. Звучит конкретнее, чем going to."
+        "explanation": "Question about a planned trip.",
+        "explanationRu": "Вопрос о запланированной поездке."
       },
       {
         "id": "a2-present-continuous-future-q9",
-        "prompt": "Practice 9 (Present Continuous for Future Arrangements): select the standard form.",
-        "promptRu": "Практика 9 (Present Continuous для договорённостей в будущем): выберите стандартную форму.",
+        "prompt": "They ____ the office next month.",
+        "promptRu": "В следующем месяце они ____ офис.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "aren't moving",
+          "don't move",
+          "not move",
+          "weren't moving"
         ],
         "correctIndex": 0,
-        "explanation": "Present Continuous expresses fixed future arrangements—usually involving other people, bookings, or calendar times. It feels more settled than 'going to'.",
-        "explanationRu": "Present Continuous передаёт согласованные планы на будущее: встречи с людьми, билеты, брони и точное время. Звучит конкретнее, чем going to."
+        "explanation": "Planned non-action.",
+        "explanationRu": "Отменённый/незапланированный переезд."
       },
       {
         "id": "a2-present-continuous-future-q10",
-        "prompt": "Practice 10 (Present Continuous for Future Arrangements): select the standard form.",
-        "promptRu": "Практика 10 (Present Continuous для договорённостей в будущем): выберите стандартную форму.",
+        "prompt": "My parents ____ on the evening train.",
+        "promptRu": "Мои родители ____ вечерним поездом.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "are arriving",
+          "arrive",
+          "arrived",
+          "have arrive"
         ],
         "correctIndex": 0,
-        "explanation": "Present Continuous expresses fixed future arrangements—usually involving other people, bookings, or calendar times. It feels more settled than 'going to'.",
-        "explanationRu": "Present Continuous передаёт согласованные планы на будущее: встречи с людьми, билеты, брони и точное время. Звучит конкретнее, чем going to."
+        "explanation": "Scheduled arrival.",
+        "explanationRu": "Запланированное прибытие."
       }
     ]
   },
@@ -2407,143 +2407,143 @@
     "practice": [
       {
         "id": "a2-present-perfect-vs-past-simple-q1",
-        "prompt": "Which form fits best: I've lost my keys. — Where did you put them?",
-        "promptRu": "Выберите верную форму для «Контраст Present Perfect и Past Simple» (задание 1).",
+        "prompt": "I've lost my keys. — Where ____ them?",
+        "promptRu": "Я потерял ключи. — Куда ты их ____?",
         "options": [
-          "I've lost ... did you put",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "did you put",
+          "have you put",
+          "were you put",
+          "do you put"
         ],
         "correctIndex": 0,
-        "explanation": "Conversations often open with Present Perfect and switch to Past Simple for details.",
-        "explanationRu": "Диалог часто начинается с Present Perfect, а детали уточняются в Past Simple."
+        "explanation": "Follow-up detail question switches to Past Simple.",
+        "explanationRu": "Уточнение деталей переходит в Past Simple."
       },
       {
         "id": "a2-present-perfect-vs-past-simple-q2",
-        "prompt": "Complete the sentence naturally (Контраст Present Perfect и Past Simple).",
-        "promptRu": "Дополните фразу по правилу «Контраст Present Perfect и Past Simple» (задание 2).",
+        "prompt": "We ____ the lease two weeks ago.",
+        "promptRu": "Мы ____ договор аренды две недели назад.",
         "options": [
-          "signed ... ago",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "signed",
+          "have signed",
+          "were signing",
+          "had sign"
         ],
         "correctIndex": 0,
-        "explanation": "Choose Present Perfect when the time period is still open or the present result matters; choose Past Simple when the event belongs to a closed past moment.",
-        "explanationRu": "Выбирайте Present Perfect, когда важен текущий результат или период ещё не закрыт; Past Simple — когда событие жёстко привязано к завершённому моменту в прошлом."
+        "explanation": "'Ago' requires Past Simple.",
+        "explanationRu": "Маркер ago требует Past Simple."
       },
       {
         "id": "a2-present-perfect-vs-past-simple-q3",
-        "prompt": "Spot the grammatically accurate choice (Контраст Present Perfect и Past Simple).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "____ my notebook today?",
+        "promptRu": "Никто сегодня не ____ мой блокнот?",
         "options": [
-          "Has anyone seen ... today",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "Has anyone seen",
+          "Did anyone see",
+          "Is anyone seeing",
+          "Does anyone see"
         ],
         "correctIndex": 0,
-        "explanation": "Never use 'ago' with Present Perfect.",
-        "explanationRu": "Слово ago не сочетается с Present Perfect."
+        "explanation": "Open period ('today') uses Present Perfect.",
+        "explanationRu": "Открытый период today — Present Perfect."
       },
       {
         "id": "a2-present-perfect-vs-past-simple-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Контраст Present Perfect и Past Simple).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "They ____ Kyoto in 2023.",
+        "promptRu": "Они ____ в Киото в 2023 году.",
         "options": [
-          "visited ... in 2023",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "visited",
+          "have visited",
+          "were visiting",
+          "visit"
         ],
         "correctIndex": 0,
-        "explanation": "Present Perfect: unfinished time / result  |  Past Simple: finished time (yesterday, in 2020)",
-        "explanationRu": "Present Perfect: связь с сейчас / опыт  |  Past Simple: завершённое время"
+        "explanation": "Finished year ('in 2023') requires Past Simple.",
+        "explanationRu": "Завершённый год in 2023 — Past Simple."
       },
       {
         "id": "a2-present-perfect-vs-past-simple-q5",
-        "prompt": "Practice 5 (Present Perfect vs Past Simple): select the standard form.",
-        "promptRu": "Практика 5 (Контраст Present Perfect и Past Simple): выберите стандартную форму.",
+        "prompt": "I ____ that film last night.",
+        "promptRu": "Я ____ этот фильм вчера вечером.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "watched",
+          "have watched",
+          "am watching",
+          "watch"
         ],
         "correctIndex": 0,
-        "explanation": "Choose Present Perfect when the time period is still open or the present result matters; choose Past Simple when the event belongs to a closed past moment.",
-        "explanationRu": "Выбирайте Present Perfect, когда важен текущий результат или период ещё не закрыт; Past Simple — когда событие жёстко привязано к завершённому моменту в прошлом."
+        "explanation": "Finished past time -> Past Simple.",
+        "explanationRu": "Вчерашний вечер — Past Simple."
       },
       {
         "id": "a2-present-perfect-vs-past-simple-q6",
-        "prompt": "Practice 6 (Present Perfect vs Past Simple): select the standard form.",
-        "promptRu": "Практика 6 (Контраст Present Perfect и Past Simple): выберите стандартную форму.",
+        "prompt": "She ____ three books so far this year.",
+        "promptRu": "В этом году она пока ____ три книги.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "has read",
+          "read",
+          "was reading",
+          "reads"
         ],
         "correctIndex": 0,
-        "explanation": "Choose Present Perfect when the time period is still open or the present result matters; choose Past Simple when the event belongs to a closed past moment.",
-        "explanationRu": "Выбирайте Present Perfect, когда важен текущий результат или период ещё не закрыт; Past Simple — когда событие жёстко привязано к завершённому моменту в прошлом."
+        "explanation": "Running total in an open period -> Present Perfect.",
+        "explanationRu": "Текущий итог за незавершённый год."
       },
       {
         "id": "a2-present-perfect-vs-past-simple-q7",
-        "prompt": "Practice 7 (Present Perfect vs Past Simple): select the standard form.",
-        "promptRu": "Практика 7 (Контраст Present Perfect и Past Simple): выберите стандартную форму.",
+        "prompt": "When ____ to Lisbon?",
+        "promptRu": "Когда вы ____ в Лиссабон?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "did you move",
+          "have you moved",
+          "were you move",
+          "do you move"
         ],
         "correctIndex": 0,
-        "explanation": "Choose Present Perfect when the time period is still open or the present result matters; choose Past Simple when the event belongs to a closed past moment.",
-        "explanationRu": "Выбирайте Present Perfect, когда важен текущий результат или период ещё не закрыт; Past Simple — когда событие жёстко привязано к завершённому моменту в прошлом."
+        "explanation": "'When' asking for past time uses Past Simple.",
+        "explanationRu": "Вопрос When о прошлом — Past Simple."
       },
       {
         "id": "a2-present-perfect-vs-past-simple-q8",
-        "prompt": "Practice 8 (Present Perfect vs Past Simple): select the standard form.",
-        "promptRu": "Практика 8 (Контраст Present Perfect и Past Simple): выберите стандартную форму.",
+        "prompt": "He ____ his phone, so he can't call you.",
+        "promptRu": "Он ____ телефон, поэтому не может позвонить.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "has broken",
+          "broke",
+          "was breaking",
+          "breaks"
         ],
         "correctIndex": 0,
-        "explanation": "Choose Present Perfect when the time period is still open or the present result matters; choose Past Simple when the event belongs to a closed past moment.",
-        "explanationRu": "Выбирайте Present Perfect, когда важен текущий результат или период ещё не закрыт; Past Simple — когда событие жёстко привязано к завершённому моменту в прошлом."
+        "explanation": "Present consequence -> Present Perfect.",
+        "explanationRu": "Результат в настоящем — Present Perfect."
       },
       {
         "id": "a2-present-perfect-vs-past-simple-q9",
-        "prompt": "Practice 9 (Present Perfect vs Past Simple): select the standard form.",
-        "promptRu": "Практика 9 (Контраст Present Perfect и Past Simple): выберите стандартную форму.",
+        "prompt": "We ____ a great coffee shop near the station.",
+        "promptRu": "Мы ____ отличную кофейню рядом с вокзалом.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "found",
+          "have found",
+          "finding",
+          "were find"
         ],
         "correctIndex": 0,
-        "explanation": "Choose Present Perfect when the time period is still open or the present result matters; choose Past Simple when the event belongs to a closed past moment.",
-        "explanationRu": "Выбирайте Present Perfect, когда важен текущий результат или период ещё не закрыт; Past Simple — когда событие жёстко привязано к завершённому моменту в прошлом."
+        "explanation": "Completed past discovery in a narrative.",
+        "explanationRu": "Завершённое действие в рассказе."
       },
       {
         "id": "a2-present-perfect-vs-past-simple-q10",
-        "prompt": "Practice 10 (Present Perfect vs Past Simple): select the standard form.",
-        "promptRu": "Практика 10 (Контраст Present Perfect и Past Simple): выберите стандартную форму.",
+        "prompt": "Have you ever ____ paella? — Yes, in Valencia.",
+        "promptRu": "Ты когда-нибудь ____ паэлью? — Да, в Валенсии.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "eaten",
+          "ate",
+          "eat",
+          "eating"
         ],
         "correctIndex": 0,
-        "explanation": "Choose Present Perfect when the time period is still open or the present result matters; choose Past Simple when the event belongs to a closed past moment.",
-        "explanationRu": "Выбирайте Present Perfect, когда важен текущий результат или период ещё не закрыт; Past Simple — когда событие жёстко привязано к завершённому моменту в прошлом."
+        "explanation": "Present Perfect for experience; V3 is eaten.",
+        "explanationRu": "Опыт в Present Perfect требует V3."
       }
     ]
   },
@@ -2603,143 +2603,143 @@
     "practice": [
       {
         "id": "a2-question-tags-q1",
-        "prompt": "Which form fits best: You've already booked the hotel, ____?",
-        "promptRu": "Выберите верную форму для «Разделительные вопросы (Question Tags)» (задание 1).",
+        "prompt": "You've already booked the hotel, ____?",
+        "promptRu": "Ты ведь уже забронировал отель, ____?",
         "options": [
           "haven't you",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "have you",
+          "didn't you",
+          "don't you"
         ],
         "correctIndex": 0,
-        "explanation": "Use 'aren't I?' for 'I am, aren't I?'.",
-        "explanationRu": "Для I am в разговорной речи используется aren't I?."
+        "explanation": "Positive 'have' tag is negative 'haven't you'.",
+        "explanationRu": "После утверждения с have идёт haven't you."
       },
       {
         "id": "a2-question-tags-q2",
-        "prompt": "Complete the sentence naturally (Разделительные вопросы (Question Tags)).",
-        "promptRu": "Дополните фразу по правилу «Разделительные вопросы (Question Tags)» (задание 2).",
+        "prompt": "He doesn't eat meat, ____?",
+        "promptRu": "Он не ест мясо, ____?",
         "options": [
           "does he",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "doesn't he",
+          "is he",
+          "did he"
         ],
         "correctIndex": 0,
-        "explanation": "Question tags attach a short auxiliary + pronoun check to the end of a statement. Opposite polarity is standard, and falling vs rising intonation shifts meaning from confirmation to genuine doubt.",
-        "explanationRu": "Разделительный вопрос добавляет короткий «хвостик» из вспомогательного глагола и местоимения. Знаки обычно противоположные: нисходящая интонация ждёт подтверждения, восходящая — уточняет."
+        "explanation": "Negative 'doesn't' tag is positive 'does he'.",
+        "explanationRu": "После отрицания с doesn't — does he."
       },
       {
         "id": "a2-question-tags-q3",
-        "prompt": "Spot the grammatically accurate choice (Разделительные вопросы (Question Tags)).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "Let's start the call on time, ____?",
+        "promptRu": "Начнём звонок вовремя, ____?",
         "options": [
           "shall we",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "do we",
+          "will we",
+          "aren't we"
         ],
         "correctIndex": 0,
-        "explanation": "Imperatives often take 'will you?' or 'won't you?'.",
-        "explanationRu": "После повелительного наклонения часто идёт will you?."
+        "explanation": "Standard tag for 'Let's' is 'shall we'.",
+        "explanationRu": "Стандартный хвост для Let's — shall we."
       },
       {
         "id": "a2-question-tags-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Разделительные вопросы (Question Tags)).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "They were late again, ____?",
+        "promptRu": "Они снова опоздали, ____?",
         "options": [
           "weren't they",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "were they",
+          "didn't they",
+          "aren't they"
         ],
         "correctIndex": 0,
-        "explanation": "[+] positive statement, negative tag?  |  [-] negative statement, positive tag?",
-        "explanationRu": "[+] утверждение, отрицательный хвост?  |  [-] отрицание, положительный хвост?"
+        "explanation": "Opposite polarity with 'were' -> weren't they.",
+        "explanationRu": "Противоположный знак с were — weren't they."
       },
       {
         "id": "a2-question-tags-q5",
-        "prompt": "Practice 5 (Question Tags): select the standard form.",
-        "promptRu": "Практика 5 (Разделительные вопросы (Question Tags)): выберите стандартную форму.",
+        "prompt": "I'm on the list, ____?",
+        "promptRu": "Я есть в списке, ____?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "aren't I",
+          "am not I",
+          "isn't I",
+          "don't I"
         ],
         "correctIndex": 0,
-        "explanation": "Question tags attach a short auxiliary + pronoun check to the end of a statement. Opposite polarity is standard, and falling vs rising intonation shifts meaning from confirmation to genuine doubt.",
-        "explanationRu": "Разделительный вопрос добавляет короткий «хвостик» из вспомогательного глагола и местоимения. Знаки обычно противоположные: нисходящая интонация ждёт подтверждения, восходящая — уточняет."
+        "explanation": "Colloquial tag for 'I am' is 'aren't I'.",
+        "explanationRu": "Разговорный хвост для I am — aren't I."
       },
       {
         "id": "a2-question-tags-q6",
-        "prompt": "Practice 6 (Question Tags): select the standard form.",
-        "promptRu": "Практика 6 (Разделительные вопросы (Question Tags)): выберите стандартную форму.",
+        "prompt": "You didn't forget the tickets, ____?",
+        "promptRu": "Ты ведь не забыл билеты, ____?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "did you",
+          "didn't you",
+          "have you",
+          "do you"
         ],
         "correctIndex": 0,
-        "explanation": "Question tags attach a short auxiliary + pronoun check to the end of a statement. Opposite polarity is standard, and falling vs rising intonation shifts meaning from confirmation to genuine doubt.",
-        "explanationRu": "Разделительный вопрос добавляет короткий «хвостик» из вспомогательного глагола и местоимения. Знаки обычно противоположные: нисходящая интонация ждёт подтверждения, восходящая — уточняет."
+        "explanation": "Negative 'didn't' -> positive 'did you'.",
+        "explanationRu": "После didn't — did you."
       },
       {
         "id": "a2-question-tags-q7",
-        "prompt": "Practice 7 (Question Tags): select the standard form.",
-        "promptRu": "Практика 7 (Разделительные вопросы (Question Tags)): выберите стандартную форму.",
+        "prompt": "She can drive manual, ____?",
+        "promptRu": "Она умеет водить механику, ____?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "can't she",
+          "can she",
+          "doesn't she",
+          "isn't she"
         ],
         "correctIndex": 0,
-        "explanation": "Question tags attach a short auxiliary + pronoun check to the end of a statement. Opposite polarity is standard, and falling vs rising intonation shifts meaning from confirmation to genuine doubt.",
-        "explanationRu": "Разделительный вопрос добавляет короткий «хвостик» из вспомогательного глагола и местоимения. Знаки обычно противоположные: нисходящая интонация ждёт подтверждения, восходящая — уточняет."
+        "explanation": "Repeat modal with opposite polarity.",
+        "explanationRu": "Повторяем модальный глагол с противоположным знаком."
       },
       {
         "id": "a2-question-tags-q8",
-        "prompt": "Practice 8 (Question Tags): select the standard form.",
-        "promptRu": "Практика 8 (Разделительные вопросы (Question Tags)): выберите стандартную форму.",
+        "prompt": "It's going to rain, ____?",
+        "promptRu": "Похоже, будет дождь, ____?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "isn't it",
+          "is it",
+          "won't it",
+          "doesn't it"
         ],
         "correctIndex": 0,
-        "explanation": "Question tags attach a short auxiliary + pronoun check to the end of a statement. Opposite polarity is standard, and falling vs rising intonation shifts meaning from confirmation to genuine doubt.",
-        "explanationRu": "Разделительный вопрос добавляет короткий «хвостик» из вспомогательного глагола и местоимения. Знаки обычно противоположные: нисходящая интонация ждёт подтверждения, восходящая — уточняет."
+        "explanation": "Tag matches 'is'.",
+        "explanationRu": "Хвостик согласуется с is."
       },
       {
         "id": "a2-question-tags-q9",
-        "prompt": "Practice 9 (Question Tags): select the standard form.",
-        "promptRu": "Практика 9 (Разделительные вопросы (Question Tags)): выберите стандартную форму.",
+        "prompt": "Open the window, ____?",
+        "promptRu": "Открой окно, ____?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "will you",
+          "do you",
+          "are you",
+          "shall you"
         ],
         "correctIndex": 0,
-        "explanation": "Question tags attach a short auxiliary + pronoun check to the end of a statement. Opposite polarity is standard, and falling vs rising intonation shifts meaning from confirmation to genuine doubt.",
-        "explanationRu": "Разделительный вопрос добавляет короткий «хвостик» из вспомогательного глагола и местоимения. Знаки обычно противоположные: нисходящая интонация ждёт подтверждения, восходящая — уточняет."
+        "explanation": "Imperatives commonly take 'will you'.",
+        "explanationRu": "После повелительного наклонения часто идёт will you."
       },
       {
         "id": "a2-question-tags-q10",
-        "prompt": "Practice 10 (Question Tags): select the standard form.",
-        "promptRu": "Практика 10 (Разделительные вопросы (Question Tags)): выберите стандартную форму.",
+        "prompt": "We won't lose the file, ____?",
+        "promptRu": "Мы ведь не потеряем файл, ____?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "will we",
+          "won't we",
+          "do we",
+          "shall we"
         ],
         "correctIndex": 0,
-        "explanation": "Question tags attach a short auxiliary + pronoun check to the end of a statement. Opposite polarity is standard, and falling vs rising intonation shifts meaning from confirmation to genuine doubt.",
-        "explanationRu": "Разделительный вопрос добавляет короткий «хвостик» из вспомогательного глагола и местоимения. Знаки обычно противоположные: нисходящая интонация ждёт подтверждения, восходящая — уточняет."
+        "explanation": "Negative 'won't' -> positive 'will we'.",
+        "explanationRu": "После won't — will we."
       }
     ]
   },
@@ -2799,143 +2799,143 @@
     "practice": [
       {
         "id": "a2-relative-clauses-who-which-that-q1",
-        "prompt": "Which form fits best: The colleague ____ the API is on leave this week.",
-        "promptRu": "Выберите верную форму для «Относительные придаточные: who, which, that, where» (задание 1).",
+        "prompt": "The colleague ____ the API is on leave this week.",
+        "promptRu": "Коллега, ____ API, на этой неделе в отпуске.",
         "options": [
           "who fixed",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "which fixed",
+          "where fixed",
+          "what fixed"
         ],
         "correctIndex": 0,
-        "explanation": "You can omit who/which/that when it is the object of the clause ('the book I bought').",
-        "explanationRu": "Союз можно опустить, если он является дополнением (the book I bought)."
+        "explanation": "Use 'who' for people.",
+        "explanationRu": "Для людей используется who."
       },
       {
         "id": "a2-relative-clauses-who-which-that-q2",
-        "prompt": "Complete the sentence naturally (Относительные придаточные: who, which, that, where).",
-        "promptRu": "Дополните фразу по правилу «Относительные придаточные: who, which, that, where» (задание 2).",
+        "prompt": "That's the café ____ we had our first lunch.",
+        "promptRu": "Это то кафе, ____ у нас был первый обед.",
         "options": [
-          "where we had",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "where",
+          "who",
+          "which",
+          "whose"
         ],
         "correctIndex": 0,
-        "explanation": "Relative clauses connect extra identifying information to a noun without starting a new sentence. Use 'who' for people, 'which' for things, 'where' for places, and 'that' in defining clauses.",
-        "explanationRu": "Относительные придаточные добавляют уточнение к существительному без нового предложения. Who — для людей, which — для предметов, where — для мест, that — универсально в определяющих фразах."
+        "explanation": "Use 'where' for places.",
+        "explanationRu": "Для мест используется where."
       },
       {
         "id": "a2-relative-clauses-who-which-that-q3",
-        "prompt": "Spot the grammatically accurate choice (Относительные придаточные: who, which, that, where).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "I still use the keyboard ____ you recommended.",
+        "promptRu": "Я до сих пор пользуюсь клавиатурой, ____ ты посоветовал.",
         "options": [
-          "that you recommended",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "that",
+          "who",
+          "where",
+          "what"
         ],
         "correctIndex": 0,
-        "explanation": "Do not repeat the pronoun ('the man who he...').",
-        "explanationRu": "Не дублируйте подлежащее местоимением."
+        "explanation": "Use 'that' or 'which' for things.",
+        "explanationRu": "Для предметов — that или which."
       },
       {
         "id": "a2-relative-clauses-who-which-that-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Относительные придаточные: who, which, that, where).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "The slides ____ yesterday are outdated.",
+        "promptRu": "Слайды, ____ вчера, устарели.",
         "options": [
           "which were attached",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "who were attached",
+          "where attached",
+          "what attached"
         ],
         "correctIndex": 0,
-        "explanation": "person -> who/that  |  thing -> which/that  |  place -> where",
-        "explanationRu": "человек -> who/that  |  предмет -> which/that  |  место -> where"
+        "explanation": "Things take 'which/that'.",
+        "explanationRu": "Для предметов — which/that."
       },
       {
         "id": "a2-relative-clauses-who-which-that-q5",
-        "prompt": "Practice 5 (Relative Clauses: who, which, that, where): select the standard form.",
-        "promptRu": "Практика 5 (Относительные придаточные: who, which, that, where): выберите стандартную форму.",
+        "prompt": "Do you know the woman ____ lives next door?",
+        "promptRu": "Ты знаешь женщину, ____ по соседству?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "who",
+          "which",
+          "where",
+          "whose"
         ],
         "correctIndex": 0,
-        "explanation": "Relative clauses connect extra identifying information to a noun without starting a new sentence. Use 'who' for people, 'which' for things, 'where' for places, and 'that' in defining clauses.",
-        "explanationRu": "Относительные придаточные добавляют уточнение к существительному без нового предложения. Who — для людей, which — для предметов, where — для мест, that — универсально в определяющих фразах."
+        "explanation": "Person subject -> who.",
+        "explanationRu": "Подлежащее-человек -> who."
       },
       {
         "id": "a2-relative-clauses-who-which-that-q6",
-        "prompt": "Practice 6 (Relative Clauses: who, which, that, where): select the standard form.",
-        "promptRu": "Практика 6 (Относительные придаточные: who, which, that, where): выберите стандартную форму.",
+        "prompt": "This is the hotel ____ we stayed last summer.",
+        "promptRu": "Это отель, ____ мы останавливались прошлым летом.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "where",
+          "who",
+          "which",
+          "whom"
         ],
         "correctIndex": 0,
-        "explanation": "Relative clauses connect extra identifying information to a noun without starting a new sentence. Use 'who' for people, 'which' for things, 'where' for places, and 'that' in defining clauses.",
-        "explanationRu": "Относительные придаточные добавляют уточнение к существительному без нового предложения. Who — для людей, which — для предметов, where — для мест, that — универсально в определяющих фразах."
+        "explanation": "Location clause -> where.",
+        "explanationRu": "Указание места -> where."
       },
       {
         "id": "a2-relative-clauses-who-which-that-q7",
-        "prompt": "Practice 7 (Relative Clauses: who, which, that, where): select the standard form.",
-        "promptRu": "Практика 7 (Относительные придаточные: who, which, that, where): выберите стандартную форму.",
+        "prompt": "The app ____ I downloaded is really fast.",
+        "promptRu": "Приложение, ____ я скачал, очень быстрое.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "that",
+          "who",
+          "where",
+          "what"
         ],
         "correctIndex": 0,
-        "explanation": "Relative clauses connect extra identifying information to a noun without starting a new sentence. Use 'who' for people, 'which' for things, 'where' for places, and 'that' in defining clauses.",
-        "explanationRu": "Относительные придаточные добавляют уточнение к существительному без нового предложения. Who — для людей, which — для предметов, where — для мест, that — универсально в определяющих фразах."
+        "explanation": "Defining clause for a thing.",
+        "explanationRu": "Определяющее придаточное для предмета."
       },
       {
         "id": "a2-relative-clauses-who-which-that-q8",
-        "prompt": "Practice 8 (Relative Clauses: who, which, that, where): select the standard form.",
-        "promptRu": "Практика 8 (Относительные придаточные: who, which, that, where): выберите стандартную форму.",
+        "prompt": "People ____ work late often drink more coffee.",
+        "promptRu": "Люди, ____ допоздна, часто пьют больше кофе.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "who",
+          "which",
+          "where",
+          "whose"
         ],
         "correctIndex": 0,
-        "explanation": "Relative clauses connect extra identifying information to a noun without starting a new sentence. Use 'who' for people, 'which' for things, 'where' for places, and 'that' in defining clauses.",
-        "explanationRu": "Относительные придаточные добавляют уточнение к существительному без нового предложения. Who — для людей, which — для предметов, where — для мест, that — универсально в определяющих фразах."
+        "explanation": "Plural people -> who.",
+        "explanationRu": "Люди -> who."
       },
       {
         "id": "a2-relative-clauses-who-which-that-q9",
-        "prompt": "Practice 9 (Relative Clauses: who, which, that, where): select the standard form.",
-        "promptRu": "Практика 9 (Относительные придаточные: who, which, that, where): выберите стандартную форму.",
+        "prompt": "Is that the room ____ the interview is?",
+        "promptRu": "Это та комната, ____ проходит собеседование?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "where",
+          "who",
+          "which",
+          "when"
         ],
         "correctIndex": 0,
-        "explanation": "Relative clauses connect extra identifying information to a noun without starting a new sentence. Use 'who' for people, 'which' for things, 'where' for places, and 'that' in defining clauses.",
-        "explanationRu": "Относительные придаточные добавляют уточнение к существительному без нового предложения. Who — для людей, which — для предметов, where — для мест, that — универсально в определяющих фразах."
+        "explanation": "Place -> where.",
+        "explanationRu": "Место -> where."
       },
       {
         "id": "a2-relative-clauses-who-which-that-q10",
-        "prompt": "Practice 10 (Relative Clauses: who, which, that, where): select the standard form.",
-        "promptRu": "Практика 10 (Относительные придаточные: who, which, that, where): выберите стандартную форму.",
+        "prompt": "The train ____ arrives at nine is express.",
+        "promptRu": "Поезд, ____ в девять, — экспресс.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "which",
+          "who",
+          "where",
+          "what"
         ],
         "correctIndex": 0,
-        "explanation": "Relative clauses connect extra identifying information to a noun without starting a new sentence. Use 'who' for people, 'which' for things, 'where' for places, and 'that' in defining clauses.",
-        "explanationRu": "Относительные придаточные добавляют уточнение к существительному без нового предложения. Who — для людей, which — для предметов, where — для мест, that — универсально в определяющих фразах."
+        "explanation": "Thing -> which/that.",
+        "explanationRu": "Предмет -> which/that."
       }
     ]
   },
@@ -2995,143 +2995,143 @@
     "practice": [
       {
         "id": "a2-reported-speech-basics-q1",
-        "prompt": "Which form fits best: She said (that) she was working from home that day.",
-        "promptRu": "Выберите верную форму для «Косвенная речь: базовый сдвиг времён» (задание 1).",
+        "prompt": "She said she ____ from home that day.",
+        "promptRu": "Она сказала, что в тот день ____ из дома.",
         "options": [
-          "said ... was working",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "was working",
+          "is working",
+          "works",
+          "will work"
         ],
         "correctIndex": 0,
-        "explanation": "'Tell' needs an object ('told me'); 'say' does not.",
-        "explanationRu": "После tell нужно дополнение (told me), после say — нет."
+        "explanation": "Present Continuous backshifts to Past Continuous.",
+        "explanationRu": "Present Continuous сдвигается в Past Continuous."
       },
       {
         "id": "a2-reported-speech-basics-q2",
-        "prompt": "Complete the sentence naturally (Косвенная речь: базовый сдвиг времён).",
-        "promptRu": "Дополните фразу по правилу «Косвенная речь: базовый сдвиг времён» (задание 2).",
+        "prompt": "He told ____ he would send the deck by noon.",
+        "promptRu": "Он сказал ____, что пришлёт презентацию к полудню.",
         "options": [
-          "told us ... would send",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "us",
+          "to us",
+          "we",
+          "our"
         ],
         "correctIndex": 0,
-        "explanation": "When reporting past speech after 'said' or 'told', verbs usually shift one step back in time (Present -> Past, will -> would). Pronouns and time words also adjust to the new context.",
-        "explanationRu": "При передаче чужих слов после said/told времена обычно сдвигаются на шаг назад (Present -> Past, will -> would). Также меняются местоимения и указатели времени."
+        "explanation": "'Tell' takes a direct object without 'to'.",
+        "explanationRu": "После tell идёт прямое дополнение без to."
       },
       {
         "id": "a2-reported-speech-basics-q3",
-        "prompt": "Spot the grammatically accurate choice (Косвенная речь: базовый сдвиг времён).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "They said they ____ the latest build.",
+        "promptRu": "Они сказали, что не ____ последнюю сборку.",
         "options": [
           "hadn't seen",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "haven't seen",
+          "don't see",
+          "didn't seen"
         ],
         "correctIndex": 0,
-        "explanation": "No backshift is required if the reporting verb is in the present.",
-        "explanationRu": "Если глагол в настоящем времени, сдвига нет."
+        "explanation": "Past Simple/Present Perfect backshifts to Past Perfect.",
+        "explanationRu": "Сдвиг в Past Perfect."
       },
       {
         "id": "a2-reported-speech-basics-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Косвенная речь: базовый сдвиг времён).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "Mark ____ he prefers morning stand-ups.",
+        "promptRu": "Марк ____, что предпочитает утренние созвоны.",
         "options": [
-          "says ... prefers",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "says",
+          "told",
+          "said to",
+          "speaking"
         ],
         "correctIndex": 0,
-        "explanation": "said/told + (that) + backshifted tense  |  say + (to someone)  |  tell + someone",
-        "explanationRu": "said/told + (that) + сдвиг времён  |  say + (кому)  |  tell + кому"
+        "explanation": "Present reporting verb keeps present tense.",
+        "explanationRu": "Настоящее время введения не требует сдвига."
       },
       {
         "id": "a2-reported-speech-basics-q5",
-        "prompt": "Practice 5 (Reported Speech: Basics): select the standard form.",
-        "promptRu": "Практика 5 (Косвенная речь: базовый сдвиг времён): выберите стандартную форму.",
+        "prompt": "Anna said she ____ tired after the flight.",
+        "promptRu": "Анна сказала, что ____ после перелёта.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "was",
+          "is",
+          "will be",
+          "has been"
         ],
         "correctIndex": 0,
-        "explanation": "When reporting past speech after 'said' or 'told', verbs usually shift one step back in time (Present -> Past, will -> would). Pronouns and time words also adjust to the new context.",
-        "explanationRu": "При передаче чужих слов после said/told времена обычно сдвигаются на шаг назад (Present -> Past, will -> would). Также меняются местоимения и указатели времени."
+        "explanation": "'Am/is' backshifts to 'was'.",
+        "explanationRu": "Am/is сдвигается в was."
       },
       {
         "id": "a2-reported-speech-basics-q6",
-        "prompt": "Practice 6 (Reported Speech: Basics): select the standard form.",
-        "promptRu": "Практика 6 (Косвенная речь: базовый сдвиг времён): выберите стандартную форму.",
+        "prompt": "He ____ me that the train was delayed.",
+        "promptRu": "Он ____ мне, что поезд задерживается.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "told",
+          "said",
+          "asked",
+          "spoke"
         ],
         "correctIndex": 0,
-        "explanation": "When reporting past speech after 'said' or 'told', verbs usually shift one step back in time (Present -> Past, will -> would). Pronouns and time words also adjust to the new context.",
-        "explanationRu": "При передаче чужих слов после said/told времена обычно сдвигаются на шаг назад (Present -> Past, will -> would). Также меняются местоимения и указатели времени."
+        "explanation": "Use 'told + object'.",
+        "explanationRu": "Используется told + дополнение."
       },
       {
         "id": "a2-reported-speech-basics-q7",
-        "prompt": "Practice 7 (Reported Speech: Basics): select the standard form.",
-        "promptRu": "Практика 7 (Косвенная речь: базовый сдвиг времён): выберите стандартную форму.",
+        "prompt": "She said she ____ finish by six.",
+        "promptRu": "Она сказала, что ____ к шести.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "would",
+          "will",
+          "can",
+          "shall"
         ],
         "correctIndex": 0,
-        "explanation": "When reporting past speech after 'said' or 'told', verbs usually shift one step back in time (Present -> Past, will -> would). Pronouns and time words also adjust to the new context.",
-        "explanationRu": "При передаче чужих слов после said/told времена обычно сдвигаются на шаг назад (Present -> Past, will -> would). Также меняются местоимения и указатели времени."
+        "explanation": "'Will' backshifts to 'would'.",
+        "explanationRu": "Will сдвигается в would."
       },
       {
         "id": "a2-reported-speech-basics-q8",
-        "prompt": "Practice 8 (Reported Speech: Basics): select the standard form.",
-        "promptRu": "Практика 8 (Косвенная речь: базовый сдвиг времён): выберите стандартную форму.",
+        "prompt": "They told us they ____ coming.",
+        "promptRu": "Они сказали нам, что не ____.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "weren't",
+          "aren't",
+          "won't",
+          "didn't"
         ],
         "correctIndex": 0,
-        "explanation": "When reporting past speech after 'said' or 'told', verbs usually shift one step back in time (Present -> Past, will -> would). Pronouns and time words also adjust to the new context.",
-        "explanationRu": "При передаче чужих слов после said/told времена обычно сдвигаются на шаг назад (Present -> Past, will -> would). Также меняются местоимения и указатели времени."
+        "explanation": "'Aren't' backshifts to 'weren't'.",
+        "explanationRu": "Aren't сдвигается в weren't."
       },
       {
         "id": "a2-reported-speech-basics-q9",
-        "prompt": "Practice 9 (Reported Speech: Basics): select the standard form.",
-        "promptRu": "Практика 9 (Косвенная речь: базовый сдвиг времён): выберите стандартную форму.",
+        "prompt": "Tom said, 'I ____ my password.'",
+        "promptRu": "Том сказал: «Я ____ пароль».",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "forgot",
+          "had forgot",
+          "forgetting",
+          "am forget"
         ],
         "correctIndex": 0,
-        "explanation": "When reporting past speech after 'said' or 'told', verbs usually shift one step back in time (Present -> Past, will -> would). Pronouns and time words also adjust to the new context.",
-        "explanationRu": "При передаче чужих слов после said/told времена обычно сдвигаются на шаг назад (Present -> Past, will -> would). Также меняются местоимения и указатели времени."
+        "explanation": "Direct speech keeps original tense.",
+        "explanationRu": "В прямой речи сдвига времён нет."
       },
       {
         "id": "a2-reported-speech-basics-q10",
-        "prompt": "Practice 10 (Reported Speech: Basics): select the standard form.",
-        "promptRu": "Практика 10 (Косвенная речь: базовый сдвиг времён): выберите стандартную форму.",
+        "prompt": "She ____ that she needed more time.",
+        "promptRu": "Она ____, что ей нужно больше времени.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "said",
+          "told",
+          "said to me",
+          "asked"
         ],
         "correctIndex": 0,
-        "explanation": "When reporting past speech after 'said' or 'told', verbs usually shift one step back in time (Present -> Past, will -> would). Pronouns and time words also adjust to the new context.",
-        "explanationRu": "При передаче чужих слов после said/told времена обычно сдвигаются на шаг назад (Present -> Past, will -> would). Также меняются местоимения и указатели времени."
+        "explanation": "'Say' without an object.",
+        "explanationRu": "Say без дополнения."
       }
     ]
   },
@@ -3191,143 +3191,143 @@
     "practice": [
       {
         "id": "a2-passive-voice-basics-q1",
-        "prompt": "Which form fits best: All invoices ____ automatically every night.",
-        "promptRu": "Выберите верную форму для «Пассивный залог: Present и Past Simple» (задание 1).",
+        "prompt": "All invoices ____ automatically every night.",
+        "promptRu": "Все счета автоматически ____ каждую ночь.",
         "options": [
           "are checked",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "check",
+          "is checked",
+          "were checking"
         ],
         "correctIndex": 0,
-        "explanation": "Add 'by + agent' only when the performer is relevant.",
-        "explanationRu": "Добавляйте by + исполнитель, только если это важно."
+        "explanation": "Present Simple Passive: are + V3.",
+        "explanationRu": "Present Simple Passive: are + V3."
       },
       {
         "id": "a2-passive-voice-basics-q2",
-        "prompt": "Complete the sentence naturally (Пассивный залог: Present и Past Simple).",
-        "promptRu": "Дополните фразу по правилу «Пассивный залог: Present и Past Simple» (задание 2).",
+        "prompt": "The new library ____ in October.",
+        "promptRu": "Новую библиотеку ____ в октябре.",
         "options": [
           "was opened",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "opened",
+          "is opened",
+          "were opened"
         ],
         "correctIndex": 0,
-        "explanation": "Passive voice puts the receiver of an action in the subject position when the action or result matters more than who did it. Form it with 'be' in the right tense plus V3.",
-        "explanationRu": "Пассивный залог ставит объект действия на место подлежащего, когда важнее сам процесс или результат. Строится через be в нужном времени и V3."
+        "explanation": "Past Simple Passive: was + V3.",
+        "explanationRu": "Past Simple Passive: was + V3."
       },
       {
         "id": "a2-passive-voice-basics-q3",
-        "prompt": "Spot the grammatically accurate choice (Пассивный залог: Present и Past Simple).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "English ____ in many international teams.",
+        "promptRu": "На английском ____ во многих командах.",
         "options": [
           "is spoken",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "speaks",
+          "are spoken",
+          "was speak"
         ],
         "correctIndex": 0,
-        "explanation": "Intransitive verbs like 'happen' or 'arrive' have no passive.",
-        "explanationRu": "Непереходные глаголы (happen, arrive) в пассиве не используются."
+        "explanation": "Singular subject + is + V3.",
+        "explanationRu": "Единственное число + is + V3."
       },
       {
         "id": "a2-passive-voice-basics-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Пассивный залог: Present и Past Simple).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "These headphones ____ in Copenhagen.",
+        "promptRu": "Эти наушники ____ в Копенгагене.",
         "options": [
           "were designed",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "designed",
+          "was designed",
+          "are design"
         ],
         "correctIndex": 0,
-        "explanation": "Present: am/is/are + V3  |  Past: was/were + V3  |  (+ by agent)",
-        "explanationRu": "Present: am/is/are + V3  |  Past: was/were + V3  |  (+ by исполнитель)"
+        "explanation": "Plural past passive: were + V3.",
+        "explanationRu": "Множественное число в прошлом: were + V3."
       },
       {
         "id": "a2-passive-voice-basics-q5",
-        "prompt": "Practice 5 (Passive Voice: Present & Past Simple): select the standard form.",
-        "promptRu": "Практика 5 (Пассивный залог: Present и Past Simple): выберите стандартную форму.",
+        "prompt": "The emails ____ sent an hour ago.",
+        "promptRu": "Письма ____ час назад.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "were",
+          "are",
+          "have",
+          "did"
         ],
         "correctIndex": 0,
-        "explanation": "Passive voice puts the receiver of an action in the subject position when the action or result matters more than who did it. Form it with 'be' in the right tense plus V3.",
-        "explanationRu": "Пассивный залог ставит объект действия на место подлежащего, когда важнее сам процесс или результат. Строится через be в нужном времени и V3."
+        "explanation": "Past passive plural auxiliary is 'were'.",
+        "explanationRu": "Вспомогательный глагол во мн. ч. прошлого — were."
       },
       {
         "id": "a2-passive-voice-basics-q6",
-        "prompt": "Practice 6 (Passive Voice: Present & Past Simple): select the standard form.",
-        "promptRu": "Практика 6 (Пассивный залог: Present и Past Simple): выберите стандартную форму.",
+        "prompt": "Coffee ____ in this café every morning.",
+        "promptRu": "Кофе ____ в этом кафе каждое утро.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "is roasted",
+          "roasts",
+          "are roasted",
+          "was roast"
         ],
         "correctIndex": 0,
-        "explanation": "Passive voice puts the receiver of an action in the subject position when the action or result matters more than who did it. Form it with 'be' in the right tense plus V3.",
-        "explanationRu": "Пассивный залог ставит объект действия на место подлежащего, когда важнее сам процесс или результат. Строится через be в нужном времени и V3."
+        "explanation": "Uncountable subject takes 'is + V3'.",
+        "explanationRu": "Неисчисляемое подлежащее — is + V3."
       },
       {
         "id": "a2-passive-voice-basics-q7",
-        "prompt": "Practice 7 (Passive Voice: Present & Past Simple): select the standard form.",
-        "promptRu": "Практика 7 (Пассивный залог: Present и Past Simple): выберите стандартную форму.",
+        "prompt": "The bug ____ fixed before the release.",
+        "promptRu": "Баг ____ до релиза.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "was",
+          "is",
+          "has",
+          "did"
         ],
         "correctIndex": 0,
-        "explanation": "Passive voice puts the receiver of an action in the subject position when the action or result matters more than who did it. Form it with 'be' in the right tense plus V3.",
-        "explanationRu": "Пассивный залог ставит объект действия на место подлежащего, когда важнее сам процесс или результат. Строится через be в нужном времени и V3."
+        "explanation": "Past passive singular -> was.",
+        "explanationRu": "Прошедшее время пассива, ед. ч. — was."
       },
       {
         "id": "a2-passive-voice-basics-q8",
-        "prompt": "Practice 8 (Passive Voice: Present & Past Simple): select the standard form.",
-        "promptRu": "Практика 8 (Пассивный залог: Present и Past Simple): выберите стандартную форму.",
+        "prompt": "Letters ____ delivered on Sundays here.",
+        "promptRu": "Здесь письма не ____ по воскресеньям.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "aren't",
+          "don't",
+          "weren't to",
+          "haven't"
         ],
         "correctIndex": 0,
-        "explanation": "Passive voice puts the receiver of an action in the subject position when the action or result matters more than who did it. Form it with 'be' in the right tense plus V3.",
-        "explanationRu": "Пассивный залог ставит объект действия на место подлежащего, когда важнее сам процесс или результат. Строится через be в нужном времени и V3."
+        "explanation": "Present passive negative uses aren't/isn't.",
+        "explanationRu": "Отрицание в Present Passive — aren't/isn't."
       },
       {
         "id": "a2-passive-voice-basics-q9",
-        "prompt": "Practice 9 (Passive Voice: Present & Past Simple): select the standard form.",
-        "promptRu": "Практика 9 (Пассивный залог: Present и Past Simple): выберите стандартную форму.",
+        "prompt": "When ____ the bridge built?",
+        "promptRu": "Когда ____ мост?",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "was",
+          "did",
+          "is",
+          "were"
         ],
         "correctIndex": 0,
-        "explanation": "Passive voice puts the receiver of an action in the subject position when the action or result matters more than who did it. Form it with 'be' in the right tense plus V3.",
-        "explanationRu": "Пассивный залог ставит объект действия на место подлежащего, когда важнее сам процесс или результат. Строится через be в нужном времени и V3."
+        "explanation": "Passive question uses 'be' + V3.",
+        "explanationRu": "Вопрос в пассиве строится через be + V3."
       },
       {
         "id": "a2-passive-voice-basics-q10",
-        "prompt": "Practice 10 (Passive Voice: Present & Past Simple): select the standard form.",
-        "promptRu": "Практика 10 (Пассивный залог: Present и Past Simple): выберите стандартную форму.",
+        "prompt": "The documents ____ signed by the director.",
+        "promptRu": "Документы ____ директором.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "were",
+          "did",
+          "have",
+          "are to"
         ],
         "correctIndex": 0,
-        "explanation": "Passive voice puts the receiver of an action in the subject position when the action or result matters more than who did it. Form it with 'be' in the right tense plus V3.",
-        "explanationRu": "Пассивный залог ставит объект действия на место подлежащего, когда важнее сам процесс или результат. Строится через be в нужном времени и V3."
+        "explanation": "Agent introduced with 'by' in passive.",
+        "explanationRu": "Исполнитель в пассиве вводится через by."
       }
     ]
   },
@@ -3387,143 +3387,143 @@
     "practice": [
       {
         "id": "a2-prepositions-time-place-movement-q1",
-        "prompt": "Which form fits best: Our flight leaves ____ morning.",
-        "promptRu": "Выберите верную форму для «Предлоги времени, места и движения» (задание 1).",
+        "prompt": "Our flight leaves ____ 7:45 on Monday.",
+        "promptRu": "Наш рейс вылетает ____ 7:45 в понедельник.",
         "options": [
-          "at 7:45 on Monday",
-          "Incorrect tense",
-          "Wrong agreement",
-          "Missing auxiliary"
+          "at",
+          "on",
+          "in",
+          "to"
         ],
         "correctIndex": 0,
-        "explanation": "No preposition before 'last/next/this/every' + time ('next Monday').",
-        "explanationRu": "Перед last/next/this/every + время предлог не нужен."
+        "explanation": "Clock times take 'at'.",
+        "explanationRu": "Точное время — at."
       },
       {
         "id": "a2-prepositions-time-place-movement-q2",
-        "prompt": "Complete the sentence naturally (Предлоги времени, места и движения).",
-        "promptRu": "Дополните фразу по правилу «Предлоги времени, места и движения» (задание 2).",
+        "prompt": "She walked ____ the room and sat down.",
+        "promptRu": "Она вошла ____ комнату и села.",
         "options": [
-          "into ... onto",
-          "Wrong order",
-          "Incorrect marker",
-          "Bad negation"
+          "into",
+          "in",
+          "at",
+          "on"
         ],
         "correctIndex": 0,
-        "explanation": "At A2, master the core contrasts between 'in/on/at' for time and place, and pair movement prepositions (into, onto, across, through) with verbs of motion.",
-        "explanationRu": "На уровне A2 важно уверенно различать in/on/at для времени и места, а также сочетать предлоги движения (into, onto, across, through) с глаголами перемещения."
+        "explanation": "Entering a space uses 'into'.",
+        "explanationRu": "Вход внутрь — into."
       },
       {
         "id": "a2-prepositions-time-place-movement-q3",
-        "prompt": "Spot the grammatically accurate choice (Предлоги времени, места и движения).",
-        "promptRu": "Найдите корректный вариант (задание 3).",
+        "prompt": "We cycled ____ the bridge and ____ the park.",
+        "promptRu": "Мы проехали ____ мосту и ____ парк.",
         "options": [
           "across ... through",
-          "Double negative",
-          "Wrong form",
-          "Unnatural tense"
+          "in ... on",
+          "at ... into",
+          "to ... at"
         ],
         "correctIndex": 0,
-        "explanation": "'Into' shows entering a space; 'in' shows being inside.",
-        "explanationRu": "Into — вход внутрь, in — нахождение внутри."
+        "explanation": "Surface = across; enclosed space = through.",
+        "explanationRu": "Поверхность — across, пространство — through."
       },
       {
         "id": "a2-prepositions-time-place-movement-q4",
-        "prompt": "Choose the correct option for a polite/clear context (Предлоги времени, места и движения).",
-        "promptRu": "Подберите точный вариант (задание 4).",
+        "prompt": "I'll see you ____ July.",
+        "promptRu": "Увидимся ____ июле.",
         "options": [
-          "in July",
-          "Literal error",
-          "Wrong subject",
-          "Mismatch"
+          "in",
+          "on",
+          "at",
+          "by"
         ],
         "correctIndex": 0,
-        "explanation": "Time: at (clock) / on (days) / in (months/years)  |  Move: into, onto, through, across",
-        "explanationRu": "Время: at / on / in  |  Движение: into, onto, through, across"
+        "explanation": "Months take 'in'.",
+        "explanationRu": "Месяцы — in."
       },
       {
         "id": "a2-prepositions-time-place-movement-q5",
-        "prompt": "Practice 5 (Prepositions: Time, Place & Movement): select the standard form.",
-        "promptRu": "Практика 5 (Предлоги времени, места и движения): выберите стандартную форму.",
+        "prompt": "The meeting is ____ Friday morning.",
+        "promptRu": "Встреча ____ пятницу утром.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "on",
+          "in",
+          "at",
+          "to"
         ],
         "correctIndex": 0,
-        "explanation": "At A2, master the core contrasts between 'in/on/at' for time and place, and pair movement prepositions (into, onto, across, through) with verbs of motion.",
-        "explanationRu": "На уровне A2 важно уверенно различать in/on/at для времени и места, а также сочетать предлоги движения (into, onto, across, through) с глаголами перемещения."
+        "explanation": "Days/dates take 'on'.",
+        "explanationRu": "Дни недели — on."
       },
       {
         "id": "a2-prepositions-time-place-movement-q6",
-        "prompt": "Practice 6 (Prepositions: Time, Place & Movement): select the standard form.",
-        "promptRu": "Практика 6 (Предлоги времени, места и движения): выберите стандартную форму.",
+        "prompt": "Put your bag ____ the chair, please.",
+        "promptRu": "Поставь сумку ____ стул, пожалуйста.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "onto",
+          "into",
+          "at",
+          "in"
         ],
         "correctIndex": 0,
-        "explanation": "At A2, master the core contrasts between 'in/on/at' for time and place, and pair movement prepositions (into, onto, across, through) with verbs of motion.",
-        "explanationRu": "На уровне A2 важно уверенно различать in/on/at для времени и места, а также сочетать предлоги движения (into, onto, across, through) с глаголами перемещения."
+        "explanation": "Movement onto a surface = onto.",
+        "explanationRu": "Движение на поверхность — onto."
       },
       {
         "id": "a2-prepositions-time-place-movement-q7",
-        "prompt": "Practice 7 (Prepositions: Time, Place & Movement): select the standard form.",
-        "promptRu": "Практика 7 (Предлоги времени, места и движения): выберите стандартную форму.",
+        "prompt": "We're meeting ____ next Monday.",
+        "promptRu": "Мы встречаемся ____ следующий понедельник.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "— (no preposition)",
+          "on",
+          "at",
+          "in"
         ],
         "correctIndex": 0,
-        "explanation": "At A2, master the core contrasts between 'in/on/at' for time and place, and pair movement prepositions (into, onto, across, through) with verbs of motion.",
-        "explanationRu": "На уровне A2 важно уверенно различать in/on/at для времени и места, а также сочетать предлоги движения (into, onto, across, through) с глаголами перемещения."
+        "explanation": "No preposition before 'next/last/this/every'.",
+        "explanationRu": "Перед next/last/this/every предлог не нужен."
       },
       {
         "id": "a2-prepositions-time-place-movement-q8",
-        "prompt": "Practice 8 (Prepositions: Time, Place & Movement): select the standard form.",
-        "promptRu": "Практика 8 (Предлоги времени, места и движения): выберите стандартную форму.",
+        "prompt": "The keys are ____ my coat pocket.",
+        "promptRu": "Ключи ____ кармане пальто.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "in",
+          "into",
+          "on",
+          "at"
         ],
         "correctIndex": 0,
-        "explanation": "At A2, master the core contrasts between 'in/on/at' for time and place, and pair movement prepositions (into, onto, across, through) with verbs of motion.",
-        "explanationRu": "На уровне A2 важно уверенно различать in/on/at для времени и места, а также сочетать предлоги движения (into, onto, across, through) с глаголами перемещения."
+        "explanation": "Static location inside = in.",
+        "explanationRu": "Нахождение внутри — in."
       },
       {
         "id": "a2-prepositions-time-place-movement-q9",
-        "prompt": "Practice 9 (Prepositions: Time, Place & Movement): select the standard form.",
-        "promptRu": "Практика 9 (Предлоги времени, места и движения): выберите стандартную форму.",
+        "prompt": "They walked ____ the station to catch the train.",
+        "promptRu": "Они пошли ____ вокзалу, чтобы успеть на поезд.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "to",
+          "at",
+          "in",
+          "into"
         ],
         "correctIndex": 0,
-        "explanation": "At A2, master the core contrasts between 'in/on/at' for time and place, and pair movement prepositions (into, onto, across, through) with verbs of motion.",
-        "explanationRu": "На уровне A2 важно уверенно различать in/on/at для времени и места, а также сочетать предлоги движения (into, onto, across, through) с глаголами перемещения."
+        "explanation": "Destination = to.",
+        "explanationRu": "Направление к цели — to."
       },
       {
         "id": "a2-prepositions-time-place-movement-q10",
-        "prompt": "Practice 10 (Prepositions: Time, Place & Movement): select the standard form.",
-        "promptRu": "Практика 10 (Предлоги времени, места и движения): выберите стандартную форму.",
+        "prompt": "She arrived ____ London late at night.",
+        "promptRu": "Она прилетела ____ Лондон поздно ночью.",
         "options": [
-          "Standard form",
-          "Distractor A",
-          "Distractor B",
-          "Distractor C"
+          "in",
+          "at",
+          "to",
+          "on"
         ],
         "correctIndex": 0,
-        "explanation": "At A2, master the core contrasts between 'in/on/at' for time and place, and pair movement prepositions (into, onto, across, through) with verbs of motion.",
-        "explanationRu": "На уровне A2 важно уверенно различать in/on/at для времени и места, а также сочетать предлоги движения (into, onto, across, through) с глаголами перемещения."
+        "explanation": "Cities/countries take 'in'.",
+        "explanationRu": "Города и страны — in."
       }
     ]
   }
