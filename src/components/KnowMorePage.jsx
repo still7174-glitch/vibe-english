@@ -1,5 +1,6 @@
 import { FUNCTIONAL_STYLES, KNOW_MORE_BY_LEVEL } from '../data/mockData';
 import IdiomsSection from './IdiomsSection';
+import SlangSection from './SlangSection';
 
 export default function KnowMorePage({ level, sectionKey, defaultStyle, uiLang, onSaveToVocab }) {
   const isEn = uiLang === 'en';
@@ -7,6 +8,16 @@ export default function KnowMorePage({ level, sectionKey, defaultStyle, uiLang, 
   if (sectionKey === 'idioms') {
     return (
       <IdiomsSection
+        level={level}
+        uiLang={uiLang}
+        onSaveToVocab={onSaveToVocab}
+      />
+    );
+  }
+
+  if (sectionKey === 'slang' || sectionKey === 'know:slang') {
+    return (
+      <SlangSection
         level={level}
         uiLang={uiLang}
         onSaveToVocab={onSaveToVocab}
