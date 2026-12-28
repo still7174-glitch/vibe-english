@@ -1,7 +1,9 @@
+import b1 from './b1.json';
+
 const SLANG_BY_LEVEL = {
   A1: [],
   A2: [],
-  B1: [],
+  B1: Array.isArray(b1) ? b1 : [],
   B2: [],
   C1: [],
 };
