@@ -1,10 +1,10 @@
 import a1 from './a1.json';
 import a2 from './a2.json';
-
+import b1 from './b1.json';
 const IDIOMS_BY_LEVEL = {
   A1: Array.isArray(a1) ? a1 : [],
   A2: Array.isArray(a2) ? a2 : [],
-  B1: [],
+  B1: Array.isArray(b1) ? b1 : [],
   B2: [],
   C1: [],
 };
