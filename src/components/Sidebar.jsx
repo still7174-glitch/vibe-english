@@ -1,10 +1,25 @@
 import { EXERCISE_ITEMS, KNOW_MORE_ITEMS } from '../data/mockData';
 import IconBadge from './IconBadge';
 
-export default function Sidebar({ activeRoute, onNavigate, streakDays, activeProfile, uiLang }) {
+export function SidebarContent({
+  activeRoute,
+  onNavigate,
+  streakDays,
+  activeProfile,
+  uiLang,
+  onAfterNavigate,
+}) {
   const isEn = uiLang === 'en';
+
+  const handleSelect = (route) => {
+    onNavigate(route);
+    if (typeof onAfterNavigate === 'function') {
+      onAfterNavigate();
+    }
+  };
+
   return (
-    <aside className="ve-surface hidden w-64 shrink-0 border-r p-3.5 md:flex md:flex-col md:justify-between">
+    <>
       <div className="space-y-5">
         <div>
           <div className="ve-accent-text px-2 py-1 text-[11px] font-semibold uppercase tracking-wider">
@@ -16,13 +31,14 @@ export default function Sidebar({ activeRoute, onNavigate, streakDays, activePro
               return (
                 <button
                   key={item.id}
-                  onClick={() => onNavigate(`ex:${item.id}`)}
+                  type="button"
+                  onClick={() => handleSelect(`ex:${item.id}`)}
                   className={`flex w-full items-center gap-2.5 rounded-xl border px-2.5 py-1.5 text-left text-sm transition ${
                     active ? 've-pill-active font-medium' : 'border-transparent hover:opacity-85'
                   }`}
                 >
                   <IconBadge name={item.icon} active={active} />
-                  <span>{isEn ? item.labelEn : item.labelRu}</span>
+                  <span className="truncate">{isEn ? item.labelEn : item.labelRu}</span>
                 </button>
               );
             })}
@@ -39,13 +55,16 @@ export default function Sidebar({ activeRoute, onNavigate, streakDays, activePro
               return (
                 <button
                   key={item.id}
-                  onClick={() => onNavigate(`know:${item.id}`)}
+                  type="button"
+                  onClick={() => handleSelect(`know:${item.id}`)}
                   className={`flex w-full items-center gap-2.5 rounded-xl border px-2.5 py-1.5 text-left text-sm transition ${
-                    active ? 've-pill-active font-medium' : 'border-transparent ve-muted hover:opacity-85'
+                    active
+                      ? 've-pill-active font-medium'
+                      : 'border-transparent ve-muted hover:opacity-85'
                   }`}
                 >
                   <IconBadge name={item.icon} active={active} />
-                  <span>{isEn ? item.labelEn : item.labelRu}</span>
+                  <span className="truncate">{isEn ? item.labelEn : item.labelRu}</span>
                 </button>
               );
             })}
@@ -54,31 +73,34 @@ export default function Sidebar({ activeRoute, onNavigate, streakDays, activePro
 
         <div className="space-y-1 border-t pt-3" style={{ borderColor: 'var(--border-hairline)' }}>
           <button
-            onClick={() => onNavigate('styles')}
+            type="button"
+            onClick={() => handleSelect('styles')}
             className={`flex w-full items-center gap-2.5 rounded-xl border px-2.5 py-1.5 text-left text-sm ${
               activeRoute === 'styles' ? 've-pill-active font-medium' : 'border-transparent hover:opacity-85'
             }`}
           >
             <IconBadge name="style" active={activeRoute === 'styles'} />
-            <span>{isEn ? 'Styles' : 'Функциональные стили'}</span>
+            <span className="truncate">{isEn ? 'Styles' : 'Функциональные стили'}</span>
           </button>
           <button
-            onClick={() => onNavigate('duel')}
+            type="button"
+            onClick={() => handleSelect('duel')}
             className={`flex w-full items-center gap-2.5 rounded-xl border px-2.5 py-1.5 text-left text-sm font-medium ${
               activeRoute === 'duel' ? 've-pill-active' : 'border-transparent hover:opacity-85'
             }`}
           >
             <IconBadge name="duel" active={activeRoute === 'duel'} />
-            <span>{isEn ? 'Friend Duel' : 'Дуэль с другом'}</span>
+            <span className="truncate">{isEn ? 'Friend Duel' : 'Дуэль с другом'}</span>
           </button>
         </div>
       </div>
 
       <button
-        onClick={() => onNavigate('settings')}
-        className="ve-card mt-6 flex items-center justify-between rounded-xl border px-3 py-2 text-xs hover:opacity-90"
+        type="button"
+        onClick={() => handleSelect('settings')}
+        className="ve-card mt-6 flex items-center justify-between gap-2 rounded-xl border px-3 py-2 text-xs hover:opacity-90"
       >
-        <span className="truncate font-medium">
+        <span className="min-w-0 truncate font-medium">
           {activeProfile?.avatar || '✦'} {activeProfile?.name || 'User'}{' '}
           <span className="ve-muted text-[10px]">{activeProfile?.handle || ''}</span>
         </span>
@@ -86,6 +108,14 @@ export default function Sidebar({ activeRoute, onNavigate, streakDays, activePro
           {streakDays} {isEn ? 'd' : 'дн.'}
         </span>
       </button>
+    </>
+  );
+}
+
+export default function Sidebar(props) {
+  return (
+    <aside className="ve-surface hidden w-64 shrink-0 border-r p-3.5 md:flex md:flex-col md:justify-between">
+      <SidebarContent {...props} />
     </aside>
   );
 }
