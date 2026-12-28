@@ -1,0 +1,48 @@
+const SLANG_BY_LEVEL = {
+  A1: [],
+  A2: [],
+  B1: [],
+  B2: [],
+  C1: [],
+};
+
+const SAFE_REGISTERS = new Set(['colloquial', 'slang']);
+
+export function getSlangByLevel(level = 'B1', options = {}) {
+  const { safeOnly = false, category = null } = options;
+  const key = String(level || 'B1').toUpperCase();
+  const baseItems = SLANG_BY_LEVEL[key] || SLANG_BY_LEVEL.B1;
+
+  return baseItems.filter((item) => {
+    const matchesCategory = !category || category === 'all' || item.category === category;
+    const matchesSafety = !safeOnly || SAFE_REGISTERS.has(item.register);
+    return matchesCategory && matchesSafety;
+  });
+}
+
+export function getAllSlang(options = {}) {
+  const { safeOnly = false, category = null } = options;
+
+  return Object.entries(SLANG_BY_LEVEL)
+    .flatMap(([level, items]) =>
+      (Array.isArray(items) ? items : []).map((item) => ({
+        ...item,
+        level: item.level || level,
+      }))
+    )
+    .filter((item) => {
+      const matchesCategory = !category || category === 'all' || item.category === category;
+      const matchesSafety = !safeOnly || SAFE_REGISTERS.has(item.register);
+      return matchesCategory && matchesSafety;
+    });
+}
+
+export function registerSlangLevel(level, items) {
+  const key = String(level || '').toUpperCase();
+  if (!Object.prototype.hasOwnProperty.call(SLANG_BY_LEVEL, key)) {
+    return;
+  }
+  SLANG_BY_LEVEL[key] = Array.isArray(items) ? items : [];
+}
+
+export default SLANG_BY_LEVEL;
