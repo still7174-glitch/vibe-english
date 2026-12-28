@@ -13,12 +13,13 @@ const CATEGORIES = [
 
 export default function SlangSection({
   level = 'B1',
+  uiLang = 'ru',
   onSaveToVocab,
   defaultSafeOnly = true,
 }) {
   const [category, setCategory] = useState('all');
   const [safeOnly, setSafeOnly] = useState(defaultSafeOnly);
-  const [showRu, setShowRu] = useState(true);
+  const [showRu, setShowRu] = useState(uiLang !== 'en');
   const [activeIndex, setActiveIndex] = useState(0);
   const [selectedOption, setSelectedOption] = useState(null);
 
@@ -29,8 +30,8 @@ export default function SlangSection({
 
   const current = items[activeIndex] || items[0] || null;
 
-  const handleSelectLevelOrFilter = (fn) => (value) => {
-    fn(value);
+  const resetAndSet = (setter) => (value) => {
+    setter(value);
     setActiveIndex(0);
     setSelectedOption(null);
   };
@@ -51,41 +52,42 @@ export default function SlangSection({
     if (!current || typeof onSaveToVocab !== 'function') return;
     onSaveToVocab({
       id: current.id,
-      term: current.term,
-      ipa: current.ipa,
-      meaningEn: current.meaningEn,
-      meaningRu: current.meaningRu,
-      level: current.level,
+      word: current.term,
+      translation: current.meaningRu,
+      example: current.examples?.[0]?.en || '',
+      level: current.level || level,
       source: 'slang',
     });
   };
 
   return (
-    <section className="slang-section">
-      <div className="slang-toolbar">
-        <div className="slang-categories">
+    <section className="space-y-4">
+      <div className="ve-surface flex flex-wrap items-center justify-between gap-3 rounded-2xl border p-3">
+        <div className="flex flex-wrap gap-1.5">
           {CATEGORIES.map((cat) => (
             <button
               key={cat.id}
               type="button"
-              className={category === cat.id ? 'is-active' : ''}
-              onClick={() => handleSelectLevelOrFilter(setCategory)(cat.id)}
+              onClick={() => resetAndSet(setCategory)(cat.id)}
+              className={`rounded-xl border px-3 py-1.5 text-xs font-medium transition ${
+                category === cat.id ? 've-pill-active' : 've-btn-ghost'
+              }`}
             >
               {cat.label}
             </button>
           ))}
         </div>
 
-        <div className="slang-toggles">
-          <label>
+        <div className="flex items-center gap-3 text-xs">
+          <label className="flex cursor-pointer items-center gap-1.5">
             <input
               type="checkbox"
               checked={safeOnly}
-              onChange={(e) => handleSelectLevelOrFilter(setSafeOnly)(e.target.checked)}
+              onChange={(e) => resetAndSet(setSafeOnly)(e.target.checked)}
             />
             Safe only
           </label>
-          <label>
+          <label className="flex cursor-pointer items-center gap-1.5">
             <input
               type="checkbox"
               checked={showRu}
@@ -97,64 +99,75 @@ export default function SlangSection({
       </div>
 
       {!current ? (
-        <div className="slang-empty">
+        <div className="ve-surface rounded-2xl border p-6 text-sm ve-muted">
           Для уровня {level} и выбранных фильтров карточек пока нет.
         </div>
       ) : (
-        <article className="slang-card">
-          <header className="slang-card-header">
+        <article className="ve-surface space-y-4 rounded-2xl border p-5">
+          <header className="flex flex-wrap items-start justify-between gap-3 border-b pb-3">
             <div>
-              <h2>{current.term}</h2>
-              {current.ipa && <span className="slang-ipa">{current.ipa}</span>}
+              <h2 className="text-2xl font-bold tracking-tight">{current.term}</h2>
+              {current.ipa && <div className="ve-muted text-sm">{current.ipa}</div>}
             </div>
-            <div className="slang-meta">
-              <span>{current.level}</span>
-              <span>{current.register}</span>
-              <span>
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <span className="ve-card rounded-lg border px-2.5 py-1">{current.level || level}</span>
+              {current.register && (
+                <span className="ve-card rounded-lg border px-2.5 py-1">{current.register}</span>
+              )}
+              <span className="ve-muted px-1">
                 {activeIndex + 1} / {items.length}
               </span>
             </div>
           </header>
 
-          <p className="slang-meaning-en">{current.meaningEn}</p>
-          {showRu && <p className="slang-meaning-ru">{current.meaningRu}</p>}
-
-          <div className="slang-nuance">
-            <strong>Нюанс:</strong> {showRu ? current.nuanceRu : current.nuanceEn}
+          <div className="space-y-1">
+            <p className="text-base font-medium">{current.meaningEn}</p>
+            {showRu && <p className="ve-muted text-sm">{current.meaningRu}</p>}
           </div>
 
-          <ul className="slang-examples">
+          {(current.nuanceRu || current.nuanceEn) && (
+            <div className="ve-card rounded-xl border p-3 text-sm">
+              <span className="font-semibold">{showRu ? 'Нюанс: ' : 'Nuance: '}</span>
+              <span>{showRu ? current.nuanceRu : current.nuanceEn}</span>
+            </div>
+          )}
+
+          <div className="space-y-2">
             {(current.examples || []).map((ex, idx) => (
-              <li key={idx}>
-                <span className="ex-context">[{ex.context}]</span> {ex.en}
-                {showRu && <div className="ex-ru">{ex.ru}</div>}
-              </li>
+              <div key={idx} className="ve-card rounded-xl border p-3 text-sm space-y-1">
+                <div className="flex items-start gap-2">
+                  {ex.context && (
+                    <span className="ve-muted shrink-0 rounded border px-1.5 py-0.5 text-[11px]">
+                      {ex.context}
+                    </span>
+                  )}
+                  <span>{ex.en}</span>
+                </div>
+                {showRu && ex.ru && <div className="ve-muted text-xs">{ex.ru}</div>}
+              </div>
             ))}
-          </ul>
+          </div>
 
           {current.quiz && (
-            <div className="slang-quiz">
-              <p className="quiz-prompt">
+            <div className="ve-card space-y-3 rounded-xl border p-4">
+              <p className="text-sm font-medium">
                 {showRu ? current.quiz.promptRu : current.quiz.promptEn}
               </p>
-              <div className="quiz-options">
-                {current.quiz.options.map((opt, idx) => {
+              <div className="grid gap-2 sm:grid-cols-2">
+                {(current.quiz.options || []).map((opt, idx) => {
                   const isPicked = selectedOption === idx;
                   const isRight = idx === current.quiz.answerIndex;
-                  const statusClass =
-                    selectedOption === null
-                      ? ''
-                      : isRight
-                        ? 'is-correct'
-                        : isPicked
-                          ? 'is-wrong'
-                          : '';
+                  let cls = 've-btn-ghost text-left';
+                  if (selectedOption !== null) {
+                    if (isRight) cls = 'border-emerald-500 bg-emerald-500/15 text-left';
+                    else if (isPicked) cls = 'border-rose-500 bg-rose-500/15 text-left';
+                  }
                   return (
                     <button
                       key={idx}
                       type="button"
-                      className={statusClass}
                       onClick={() => setSelectedOption(idx)}
+                      className={`rounded-xl border px-3 py-2 text-xs transition ${cls}`}
                     >
                       {opt}
                     </button>
@@ -162,21 +175,33 @@ export default function SlangSection({
                 })}
               </div>
               {selectedOption !== null && (
-                <p className="quiz-explanation">
+                <p className="ve-muted text-xs">
                   {showRu ? current.quiz.explanationRu : current.quiz.explanationEn}
                 </p>
               )}
             </div>
           )}
 
-          <footer className="slang-card-footer">
-            <button type="button" onClick={handlePrev}>
+          <footer className="flex flex-wrap items-center justify-between gap-2 pt-2">
+            <button
+              type="button"
+              onClick={handlePrev}
+              className="ve-btn-ghost rounded-xl border px-4 py-2 text-sm"
+            >
               Назад
             </button>
-            <button type="button" onClick={handleSave}>
+            <button
+              type="button"
+              onClick={handleSave}
+              className="ve-pill-active rounded-xl border px-4 py-2 text-sm font-medium"
+            >
               + В словарь
             </button>
-            <button type="button" onClick={handleNext}>
+            <button
+              type="button"
+              onClick={handleNext}
+              className="ve-btn-ghost rounded-xl border px-4 py-2 text-sm"
+            >
               Дальше
             </button>
           </footer>
