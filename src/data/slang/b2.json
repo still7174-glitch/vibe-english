@@ -1,0 +1,903 @@
+[
+  {
+    "id": "b2-slang-gaslight",
+    "level": "B2",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "gaslight",
+    "ipa": "/ˈɡæs.laɪt/",
+    "meaningEn": "manipulate someone into doubting their memory, perception, or judgment",
+    "meaningRu": "заставлять сомневаться в собственной памяти и адекватности восприятия",
+    "nuanceEn": "Often overused casually in chats; reserve for real manipulation or dry banter.",
+    "nuanceRu": "В чатах часто используют гиперболически; в серьёзном разборе лучше точнее.",
+    "examples": [
+      { "en": "Do not gaslight the team into thinking that spec was ever approved.", "ru": "Не внушай команде, что это ТЗ вообще когда-то согласовывали.", "context": "workplace" },
+      { "en": "Are you gaslighting me or did that endpoint really return 200?", "ru": "Ты меня разыгрываешь или этот эндпоинт реально вернул 200?", "context": "engineering" },
+      { "en": "Calling every disagreement gaslighting dulls the word.", "ru": "Называя любой спор газлайтингом, мы обесцениваем термин.", "context": "discussion" }
+    ],
+    "quiz": {
+      "promptEn": "What is the core idea of 'gaslighting'?",
+      "promptRu": "В чём суть слова gaslight?",
+      "options": ["making someone doubt their own reality", "giving an overly optimistic estimate", "ignoring a calendar invite", "refactoring legacy CSS"],
+      "answerIndex": 0,
+      "explanationEn": "Gaslighting erodes a person's trust in their own memory or facts.",
+      "explanationRu": "Gaslight — подрыв уверенности человека в фактах и собственном восприятии."
+    }
+  },
+  {
+    "id": "b2-slang-gatecrash",
+    "level": "B2",
+    "category": "social",
+    "register": "colloquial",
+    "term": "bandwidth",
+    "ipa": "/ˈbænd.wɪdθ/",
+    "meaningEn": "mental capacity, time, or energy to take on more work",
+    "meaningRu": "ментальный ресурс, свободное время или пропускная способность",
+    "nuanceEn": "Ubiquitous in tech and product talk; can sound corporate if overdone.",
+    "nuanceRu": "Повсеместно в IT и продукте; при переборе звучит как канцелярит.",
+    "examples": [
+      { "en": "I do not have the bandwidth to audit the mobile SDK this week.", "ru": "У меня нет ресурса на этой неделе проаудировать мобильный SDK.", "context": "engineering" },
+      { "en": "Bandwidth is tight until the launch clears.", "ru": "С ресурсами туго, пока не пройдёт релиз.", "context": "planning" },
+      { "en": "Save your bandwidth for the customer interviews.", "ru": "Побереги силы для интервью с клиентами.", "context": "research" }
+    ],
+    "quiz": {
+      "promptEn": "Saying 'I lack bandwidth' at work means ___.",
+      "promptRu": "Фраза «I lack bandwidth» на работе означает ___.",
+      "options": ["you do not have time or mental capacity", "your Wi-Fi router is unplugged", "the server needs more RAM", "you want a raise"],
+      "answerIndex": 0,
+      "explanationEn": "Bandwidth metaphorically refers to personal time and focus.",
+      "explanationRu": "Bandwidth — метафора доступного времени и внимания."
+    }
+  },
+  {
+    "id": "b2-slang-bikeshed",
+    "level": "B2",
+    "category": "workplace",
+    "register": "slang",
+    "term": "bikeshed",
+    "ipa": "/ˈbaɪk.ʃed/",
+    "meaningEn": "spend disproportionate energy arguing over trivial details",
+    "meaningRu": "устраивать долгие споры по мелочам вместо главного",
+    "nuanceEn": "Classic engineering slang (Parkinson's law of triviality).",
+    "nuanceRu": "Классический инженерный сленг про споры о цвете кнопки вместо архитектуры.",
+    "examples": [
+      { "en": "Stop bikeshedding the variable name and ship the migration.", "ru": "Хватит спорить о названии переменной — выкатывай миграцию.", "context": "code-review" },
+      { "en": "We bikeshedded the slide transitions for forty minutes.", "ru": "Мы сорок минут обсуждали переходы слайдов.", "context": "meetings" },
+      { "en": "Timebox naming debates to prevent bikeshedding.", "ru": "Ограничивай споры о нейминге по таймеру.", "context": "process" }
+    ],
+    "quiz": {
+      "promptEn": "'Bikeshedding' refers to ___.",
+      "promptRu": "Bikeshedding означает ___.",
+      "options": ["debating minor details over major issues", "building a bicycle rack", "writing load tests", "archiving old branches"],
+      "answerIndex": 0,
+      "explanationEn": "Bikeshedding is fixation on low-stakes trivia.",
+      "explanationRu": "Bikeshedding — залипание на второстепенных мелочах."
+    }
+  },
+  {
+    "id": "b2-slang-nerd-snipe",
+    "level": "B2",
+    "category": "workplace",
+    "register": "slang",
+    "term": "nerd-snipe",
+    "ipa": "/ˈnɜːd.snaɪp/",
+    "meaningEn": "distract someone with a clever puzzle so they drop their main task",
+    "meaningRu": "подбросить задачку-ловушку, на которой человек залипнет",
+    "nuanceEn": "Affectionate tech/research slang; often self-aware.",
+    "nuanceRu": "Дружеский сленг инженеров и аналитиков; часто с самоиронией.",
+    "examples": [
+      { "en": "That regex challenge totally nerd-sniped me all afternoon.", "ru": "Эта задачка на регулярки выбила меня на весь день.", "context": "engineering" },
+      { "en": "Do not nerd-snipe the team right before the demo.", "ru": "Не подкидывай головоломки прямо перед демо.", "context": "ops" },
+      { "en": "He nerd-sniped himself into writing a custom parser.", "ru": "Он сам себя затянул в написание кастомного парсера.", "context": "side-project" }
+    ],
+    "quiz": {
+      "promptEn": "If a riddle 'nerd-snipes' you, what happens?",
+      "promptRu": "Если задачка nerd-snipes тебя, что происходит?",
+      "options": ["you get pulled off your main work by curiosity", "you get promoted immediately", "your laptop overheats", "you mute your mic"],
+      "answerIndex": 0,
+      "explanationEn": "Nerd-sniping hijacks focus via an intriguing problem.",
+      "explanationRu": "Nerd-snipe — увод в сторону интересной, но несрочной задачей."
+    }
+  },
+  {
+    "id": "b2-slang-yak-shaving",
+    "level": "B2",
+    "category": "workplace",
+    "register": "slang",
+    "term": "yak shaving",
+    "ipa": "/ˈjæk ˌʃeɪ.vɪŋ/",
+    "meaningEn": "doing endless prerequisite chores before the actual task",
+    "meaningRu": "бесконечная цепочка подготовительных задач до сути дела",
+    "nuanceEn": "Common in dev diaries and retros to explain scope drift.",
+    "nuanceRu": "Часто в дневниках разработки и ретроспективах.",
+    "examples": [
+      { "en": "I wanted to update one icon and ended up yak shaving Webpack.", "ru": "Хотел поменять иконку, а в итоге чинил конфиг сборщика.", "context": "frontend" },
+      { "en": "Flag yak shaving early so the sprint stays honest.", "ru": "Подсвечивай побочные костыли заранее.", "context": "agile" },
+      { "en": "Three hours of yak shaving before writing a single test.", "ru": "Три часа подготовки до первого теста.", "context": "qa" }
+    ],
+    "quiz": {
+      "promptEn": "'Yak shaving' describes ___.",
+      "promptRu": "Yak shaving описывает ___.",
+      "options": ["recursive side tasks blocking the real goal", "automated deployment", "customer onboarding", "pricing tiers"],
+      "answerIndex": 0,
+      "explanationEn": "Yak shaving is getting bogged down in preconditions.",
+      "explanationRu": "Yak shaving — увязание в подготовительных мелочах."
+    }
+  },
+  {
+    "id": "b2-slang-hand-wave",
+    "level": "B2",
+    "category": "argumentation",
+    "register": "colloquial",
+    "term": "hand-wave",
+    "ipa": "/ˈhænd.weɪv/",
+    "meaningEn": "gloss over complex details or edge cases without proof",
+    "meaningRu": "отмахнуться от деталей, замазать сложный кусок общими словами",
+    "nuanceEn": "Works as verb and adjective ('hand-wavy assumptions').",
+    "nuanceRu": "Работает как глагол и прилагательное («поверхностные допущения»).",
+    "examples": [
+      { "en": "We cannot hand-wave security during the architecture review.", "ru": "На ревью архитектуры нельзя проскочить безопасность общими словами.", "context": "security" },
+      { "en": "The pitch felt hand-wavy on unit economics.", "ru": "В питче юнит-экономика была размазана.", "context": "startups" },
+      { "en": "Show the benchmark instead of hand-waving.", "ru": "Покажи замеры вместо общих фраз.", "context": "engineering" }
+    ],
+    "quiz": {
+      "promptEn": "Critiquing a proposal as 'hand-wavy' means it ___.",
+      "promptRu": "Критика предложения как hand-wavy значит, что оно ___.",
+      "options": ["skips rigorous proof or edge cases", "is printed in bold", "has too many charts", "is legally binding"],
+      "answerIndex": 0,
+      "explanationEn": "Hand-waving substitutes rhetoric for concrete mechanics.",
+      "explanationRu": "Hand-wave — подменять расчёты и детали общими словами."
+    }
+  },
+  {
+    "id": "b2-slang-dogfood",
+    "level": "B2",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "dogfood",
+    "ipa": "/ˈdɒɡ.fuːd/",
+    "meaningEn": "use your own product internally every day to test it",
+    "meaningRu": "тестировать свой продукт на себе в реальной работе",
+    "nuanceEn": "Standard product/engineering slang ('dogfooding').",
+    "nuanceRu": "Привычный продуктовый термин для внутренней проверки.",
+    "examples": [
+      { "en": "We dogfood the slang cards during our weekly syncs.", "ru": "Мы гоняем карточки сленга на еженедельных созвонах.", "context": "product" },
+      { "en": "Dogfooding caught the mobile scroll bug in ten minutes.", "ru": "Использование билда внутри команды поймало баг за десять минут.", "context": "qa" },
+      { "en": "If the team will not dogfood it, users will churn.", "ru": "Если команда сама этим не пользуется, удержания не будет.", "context": "strategy" }
+    ],
+    "quiz": {
+      "promptEn": "What is 'dogfooding' in software teams?",
+      "promptRu": "Что такое dogfooding в продуктовых командах?",
+      "options": ["running your own product in daily work", "outsourcing QA to agencies", "buying competitor licenses", "renaming the repo"],
+      "answerIndex": 0,
+      "explanationEn": "Dogfooding means eating your own cooking internally.",
+      "explanationRu": "Dogfooding — ежедневное использование собственного продукта."
+    }
+  },
+  {
+    "id": "b2-slang-nuke",
+    "level": "B2",
+    "category": "operations",
+    "register": "slang",
+    "term": "nuke",
+    "ipa": "/njuːk/",
+    "meaningEn": "wipe out, delete completely, or reset from scratch",
+    "meaningRu": "снести под ноль, удалить целиком, пересобрать с нуля",
+    "nuanceEn": "Common for branches, caches, and staging DBs; avoid in client comms.",
+    "nuanceRu": "Часто про ветки, кэш и стейджинг; в переписке с клиентом не нужно.",
+    "examples": [
+      { "en": "Nuke node_modules and run a clean install.", "ru": "Снеси node_modules и сделай чистую установку.", "context": "engineering" },
+      { "en": "We nuked the stale draft branch after merging.", "ru": "Мы удалили устаревшую ветку после мёржа.", "context": "git" },
+      { "en": "Do not nuke the analytics table without a snapshot.", "ru": "Не затирай таблицу аналитики без снапшота.", "context": "data" }
+    ],
+    "quiz": {
+      "promptEn": "Telling a dev to 'nuke the cache' means ___.",
+      "promptRu": "Просьба nuke the cache означает ___.",
+      "options": ["clear it completely", "encrypt it", "export it to CSV", "duplicate it twice"],
+      "answerIndex": 0,
+      "explanationEn": "Nuke is hyperbolic slang for total deletion or reset.",
+      "explanationRu": "Nuke — полное удаление или сброс."
+    }
+  },
+  {
+    "id": "b2-slang-yeet",
+    "level": "B2",
+    "category": "reactions",
+    "register": "slang",
+    "term": "yeet",
+    "ipa": "/jiːt/",
+    "meaningEn": "hurl away forcefully, discard, or launch impulsively",
+    "meaningRu": "зашвырнуть, выкинуть, отправить в прод без долгих раздумий",
+    "nuanceEn": "Playful internet/dev slang; opposite of 'yoink' (grab).",
+    "nuanceRu": "Игровой сленг; часто противопоставляется yoink («схватить»).",
+    "examples": [
+      { "en": "Let us yeet that unused legacy helper.", "ru": "Давай выкинем этот мёртвый хелпер.", "context": "refactoring" },
+      { "en": "They yeeted the v1 docs straight to archive.", "ru": "Документацию v1 отправили в архив одним махом.", "context": "docs" },
+      { "en": "Do not yeet untested SQL at production.", "ru": "Не закидывай непроверенный SQL в прод.", "context": "ops" }
+    ],
+    "quiz": {
+      "promptEn": "In slang, 'yeet' most often contrasts with ___.",
+      "promptRu": "В сленге yeet чаще всего противопоставляется ___.",
+      "options": ["yoink (grabbing or taking)", "merge (combining)", "cache (storing)", "audit (reviewing)"],
+      "answerIndex": 0,
+      "explanationEn": "Yeet means throwing or discarding; yoink means seizing.",
+      "explanationRu": "Yeet — швырнуть/убрать, yoink — стащить/забрать."
+    }
+  },
+  {
+    "id": "b2-slang-yoink",
+    "level": "B2",
+    "category": "workplace",
+    "register": "slang",
+    "term": "yoink",
+    "ipa": "/jɔɪŋk/",
+    "meaningEn": "snatch, borrow quickly, or lift an idea/snippet",
+    "meaningRu": "утащить, быстро забрать себе (идею, кусок кода)",
+    "nuanceEn": "Lighthearted; implies quick appropriation rather than malice.",
+    "nuanceRu": "Лёгкое слово; обычно без злого умысла, про быстрый реюз.",
+    "examples": [
+      { "en": "I am going to yoink that spacing token for the modal.", "ru": "Я, пожалуй, заберу этот токен отступов для модалки.", "context": "design" },
+      { "en": "Someone yoinked my chair between standups.", "ru": "Между дейли кто-то утащил мой стул.", "context": "office" },
+      { "en": "Feel free to yoink the regex from the gist.", "ru": "Смело забирай регулярку из гиста.", "context": "engineering" }
+    ],
+    "quiz": {
+      "promptEn": "'Yoinking' a snippet means ___.",
+      "promptRu": "Yoink фрагмент кода означает ___.",
+      "options": ["grabbing it quickly for reuse", "deleting the repository", "writing a license", "benchmarking latency"],
+      "answerIndex": 0,
+      "explanationEn": "Yoink is playful slang for snatching or taking.",
+      "explanationRu": "Yoink — шустро забрать себе."
+    }
+  },
+  {
+    "id": "b2-slang-unhinged",
+    "level": "B2",
+    "category": "reactions",
+    "register": "slang",
+    "term": "unhinged",
+    "ipa": "/ʌnˈhɪndʒd/",
+    "meaningEn": "wildly chaotic, unfiltered, or delightfully absurd",
+    "meaningRu": "отбитый в хорошем смысле, максимально хаотичный, без фильтров",
+    "nuanceEn": "Very common in meme copy and comedy; hyperbole in casual speech.",
+    "nuanceRu": "Часто в мемах и лёгкой самоиронии; в прямом смысле — нестабильный.",
+    "examples": [
+      { "en": "That 400-line commit message is completely unhinged.", "ru": "Этот коммит-месседж на 400 строк — полный отвал башки.", "context": "git" },
+      { "en": "The brand account leans into unhinged humor.", "ru": "Аккаунт бренда делает ставку на абсурдный юмор.", "context": "marketing" },
+      { "en": "Keep the PR notes calm, even if the workaround felt unhinged.", "ru": "Пиши заметки к PR спокойно, даже если костыль дикий.", "context": "team" }
+    ],
+    "quiz": {
+      "promptEn": "In internet slang, 'unhinged' usually describes ___.",
+      "promptRu": "В интернет-сленге unhinged обычно описывает ___.",
+      "options": ["chaotic or unfiltered humor", "strictly audited accounts", "quiet libraries", "standard forms"],
+      "answerIndex": 0,
+      "explanationEn": "Slang unhinged exaggerates boldness or absurdity.",
+      "explanationRu": "Unhinged — гипербола для дикого или предельно неформального."
+    }
+  },
+  {
+    "id": "b2-slang-feral",
+    "level": "B2",
+    "category": "lifestyle",
+    "register": "slang",
+    "term": "feral",
+    "ipa": "/ˈfɪər.əl/",
+    "meaningEn": "untamed, feral-tired, or running purely on instinct after crunch",
+    "meaningRu": "одичавший, на автопилоте после аврала",
+    "nuanceEn": "Playful hyperbole after late nights or deadlines.",
+    "nuanceRu": "Шутливая гипербола после бессонных ночей или дедлайнов.",
+    "examples": [
+      { "en": "By Friday afternoon the whole chat goes feral.", "ru": "К пятничному вечеру весь чат переходит в режим хаоса.", "context": "culture" },
+      { "en": "I feel feral after three hours of debugging.", "ru": "После трёх часов дебага я уже не человек.", "context": "engineering" },
+      { "en": "Order dinner before everyone gets feral.", "ru": "Закажи ужин, пока все окончательно не озверели.", "context": "team" }
+    ],
+    "quiz": {
+      "promptEn": "Saying 'I am going feral' after crunch usually means ___.",
+      "promptRu": "Фраза про feral после аврала обычно значит ___.",
+      "options": ["you are exhausted and unfiltered", "you booked a spa retreat", "you finished early", "you memorized the API"],
+      "answerIndex": 0,
+      "explanationEn": "Slang feral evokes wild exhaustion or lack of polish.",
+      "explanationRu": "Feral — крайняя усталость без оглядки на условности."
+    }
+  },
+  {
+    "id": "b2-slang-cooked-take",
+    "level": "B2",
+    "category": "argumentation",
+    "register": "colloquial",
+    "term": "hot take",
+    "ipa": "/hɒt teɪk/",
+    "meaningEn": "a quick, provocative opinion meant to spark debate",
+    "meaningRu": "горячий тейк, спорное мнение ради дискуссии",
+    "nuanceEn": "Standard in media, newsletters, and tech threads.",
+    "nuanceRu": "Стандарт для рассылок, подкастов и тредов.",
+    "examples": [
+      { "en": "Hot take: half of your status meetings should be memos.", "ru": "Спорный тейк: половину статус-встреч стоит заменить записками.", "context": "workplace" },
+      { "en": "Do not treat a hot take as a roadmap decision.", "ru": "Не воспринимай острый тейк как решение для роадмапа.", "context": "product" },
+      { "en": "That thread is full of recycled hot takes.", "ru": "В этом треде одни перепевы старых провокаций.", "context": "social" }
+    ],
+    "quiz": {
+      "promptEn": "A 'hot take' is designed to ___.",
+      "promptRu": "Hot take нужен для того, чтобы ___.",
+      "options": ["provoke fast discussion", "summarize legal terms", "compress images", "verify invoices"],
+      "answerIndex": 0,
+      "explanationEn": "Hot takes prioritize speed and friction over nuance.",
+      "explanationRu": "Hot take — быстрое и резкое мнение для спора."
+    }
+  },
+  {
+    "id": "b2-slang-cope-harder",
+    "level": "B2",
+    "category": "argumentation",
+    "register": "taboo-lite",
+    "term": "bullshit",
+    "ipa": "/ˈbʊl.ʃɪt/",
+    "meaningEn": "nonsense, hype, or dishonest spin",
+    "meaningRu": "чушь, пурга, маркетинговый туман",
+    "nuanceEn": "Taboo-lite: filtered out when Safe only is ON; common in candid speech.",
+    "nuanceRu": "Пограничный регистр: скрывается при Safe only; в речи встречается часто.",
+    "examples": [
+      { "en": "Cut the corporate bullshit and tell us the real ETA.", "ru": "Убери корпоративную воду и скажи реальное ETA.", "context": "meetings" },
+      { "en": "That metric is total bullshit without cohort data.", "ru": "Эта метрика — полная чушь без когортного разреза.", "context": "analytics" },
+      { "en": "Users sniff out bullshit onboarding copy fast.", "ru": "Пользователи быстро чуют фальшь в текстах онбординга.", "context": "copywriting" }
+    ],
+    "quiz": {
+      "promptEn": "In candid speech, calling a claim 'bullshit' means ___.",
+      "promptRu": "В жёстком разговорном тоне назвать утверждение bullshit значит ___.",
+      "options": ["it is dishonest nonsense", "it is verified by auditors", "it is a minor typo", "it is mandatory"],
+      "answerIndex": 0,
+      "explanationEn": "It bluntly rejects false or inflated claims.",
+      "explanationRu": "Резкий отказ от вранья и пустого пафоса."
+    }
+  },
+  {
+    "id": "b2-slang-bs",
+    "level": "B2",
+    "category": "workplace",
+    "register": "taboo-lite",
+    "term": "BS",
+    "ipa": "/ˌbiːˈes/",
+    "meaningEn": "polite shorthand for nonsense or inflated claims",
+    "meaningRu": "чушь, лапша (смягчённая аббревиатура)",
+    "nuanceEn": "Taboo-lite: filtered out when Safe only is ON; safer than full word in notes.",
+    "nuanceRu": "Отсеивается фильтром Safe only; в заметках используется как сокращение.",
+    "examples": [
+      { "en": "Zero-downtime claims are often BS on schema locks.", "ru": "Обещания нулевого даунтайма часто не работают при локах схемы.", "context": "database" },
+      { "en": "No BS guide to OAuth tokens.", "ru": "Гайд по OAuth-токенам без воды.", "context": "docs" },
+      { "en": "Call out BS estimates during sprint planning.", "ru": "Сразу лови нереалистичные оценки на планировании.", "context": "agile" }
+    ],
+    "quiz": {
+      "promptEn": "A 'no-BS guide' promises ___.",
+      "promptRu": "Гайд с пометкой «no-BS» обещает ___.",
+      "options": ["straight facts without fluff", "paid sponsorships", "hidden fees", "200-page theory"],
+      "answerIndex": 0,
+      "explanationEn": "No-BS signals directness and minimal marketing spin.",
+      "explanationRu": "No-BS — по делу, без воды и маркетинга."
+    }
+  },
+  {
+    "id": "b2-slang-pissed",
+    "level": "B2",
+    "category": "reactions",
+    "register": "taboo-lite",
+    "term": "pissed",
+    "ipa": "/pɪst/",
+    "meaningEn": "very angry (US); drunk (UK)",
+    "meaningRu": "взбешённый (US); пьяный (UK)",
+    "nuanceEn": "Taboo-lite: big regional trap between US and UK English.",
+    "nuanceRu": "Отсеивается Safe only; важная ловушка разницы US и UK.",
+    "examples": [
+      { "en": "Customers get pissed when checkout times out.", "ru": "Клиенты звереют, когда отваливается оплата.", "context": "product" },
+      { "en": "In London, 'pissed' usually means drunk, not angry.", "ru": "В Лондоне pissed чаще значит «пьяный», а не «злой».", "context": "culture" },
+      { "en": "He was pissed about the silent rollback.", "ru": "Он был в ярости из-за тихого отката.", "context": "ops" }
+    ],
+    "quiz": {
+      "promptEn": "What regional difference matters most for 'pissed'?",
+      "promptRu": "Какая региональная разница важнее всего для pissed?",
+      "options": ["angry in US vs. drunk in UK", "formal in US vs. archaic in UK", "noun only in US", "no difference"],
+      "answerIndex": 0,
+      "explanationEn": "US usually means annoyed/angry; UK commonly means intoxicated.",
+      "explanationRu": "В US — злой/раздражённый, в UK — пьяный."
+    }
+  },
+  {
+    "id": "b2-slang-low-hanging-fruit",
+    "level": "B2",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "low-hanging fruit",
+    "ipa": "/ˌləʊ.hæŋ.ɪŋ ˈfruːt/",
+    "meaningEn": "easy, high-impact wins you can grab first",
+    "meaningRu": "низко висящие фрукты, быстрые и лёгкие победы",
+    "nuanceEn": "Common in backlog triage; can sound cliché in decks.",
+    "nuanceRu": "Часто при разборе бэклога; в презентациях звучит избито.",
+    "examples": [
+      { "en": "Compressing images is classic low-hanging fruit.", "ru": "Сжатие картинок — классический быстрый выигрыш.", "context": "performance" },
+      { "en": "Grab the low-hanging fruit before starting the rewrite.", "ru": "Собери быстрые улучшения до начала реврайта.", "context": "planning" },
+      { "en": "We already cleared the low-hanging fruit in Q1.", "ru": "Простые победы мы закрыли ещё в Q1.", "context": "strategy" }
+    ],
+    "quiz": {
+      "promptEn": "'Low-hanging fruit' means tasks that are ___.",
+      "promptRu": "Low-hanging fruit — это задачи, которые ___.",
+      "options": ["easy to complete with quick payoff", "blocked by legal review", "impossible to measure", "only for interns"],
+      "answerIndex": 0,
+      "explanationEn": "It points to accessible early improvements.",
+      "explanationRu": "Лёгкие задачи с быстрым эффектом."
+    }
+  },
+  {
+    "id": "b2-slang-move-the-needle",
+    "level": "B2",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "move the needle",
+    "ipa": "/muːv ðə ˈniː.dəl/",
+    "meaningEn": "produce a noticeable, measurable change in a metric",
+    "meaningRu": "сдвинуть метрику, дать ощутимый эффект",
+    "nuanceEn": "Frequent in growth, retention, and executive reviews.",
+    "nuanceRu": "Часто в росте, ретеншне и отчётах.",
+    "examples": [
+      { "en": "Changing the button color will not move the needle on churn.", "ru": "Смена цвета кнопки не сдвинет отток.", "context": "analytics" },
+      { "en": "Focus on experiments that actually move the needle.", "ru": "Фокусируйся на экспериментах с реальным влиянием.", "context": "growth" },
+      { "en": "That onboarding tweak moved the needle by 6%.", "ru": "Правка онбординга подняла метрику на 6%.", "context": "product" }
+    ],
+    "quiz": {
+      "promptEn": "If a change 'moves the needle', it ___.",
+      "promptRu": "Если правка moves the needle, она ___.",
+      "options": ["visibly shifts key results", "hides the dashboard", "freezes deployments", "deletes logs"],
+      "answerIndex": 0,
+      "explanationEn": "Moving the needle implies real impact on outcomes.",
+      "explanationRu": "Даёт заметный сдвиг в показателях."
+    }
+  },
+  {
+    "id": "b2-slang-table-it",
+    "level": "B2",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "table it",
+    "ipa": "/ˈteɪ.bəl ɪt/",
+    "meaningEn": "defer a topic (UK) or bring it up for discussion (US)",
+    "meaningRu": "отложить тему на потом (UK) / вынести на обсуждение (US)",
+    "nuanceEn": "Classic contronym between British and American offices.",
+    "nuanceRu": "Классический контраним: в UK — отложить, в US — поднять.",
+    "examples": [
+      { "en": "Let us table pricing until we finish the beta.", "ru": "Отложим цены до конца беты (в британском смысле).", "context": "meetings" },
+      { "en": "Clarify whether you mean pause or raise when you table an item.", "ru": "Уточняй, пауза это или старт обсуждения.", "context": "ops" },
+      { "en": "We tabled the localization scope for next quarter.", "ru": "Скоуп локализации перенесли на следующий квартал.", "context": "planning" }
+    ],
+    "quiz": {
+      "promptEn": "Why is 'table a proposal' risky in global teams?",
+      "promptRu": "Почему «table a proposal» опасно в международных командах?",
+      "options": ["UK means defer while US often means bring up", "it is illegal in contracts", "it deletes the file", "it only applies to tables"],
+      "answerIndex": 0,
+      "explanationEn": "Regional interpretations of 'table' point in opposite directions.",
+      "explanationRu": "В UK и US смысл этого глагола противоположен."
+    }
+  },
+  {
+    "id": "b2-slang-rabbit-hole",
+    "level": "B2",
+    "category": "lifestyle",
+    "register": "colloquial",
+    "term": "rabbit hole",
+    "ipa": "/ˈræb.ɪt ˌhəʊl/",
+    "meaningEn": "a deep, time-consuming detour into niche details",
+    "meaningRu": "кроличья нора, затяжной уход в дебри",
+    "nuanceEn": "Very natural for research, debugging, and history reads.",
+    "nuanceRu": "Естественно для ресёрча, отладки и чтения статей.",
+    "examples": [
+      { "en": "I fell down a font-rendering rabbit hole for two hours.", "ru": "Я на два часа провалился в дебри рендеринга шрифтов.", "context": "frontend" },
+      { "en": "Set a timer so the RFC does not become a rabbit hole.", "ru": "Поставь таймер, чтобы RFC не увёл в бесконечные дебри.", "context": "docs" },
+      { "en": "That thread is a fun rabbit hole.", "ru": "Этот тред — залипательное погружение в тему.", "context": "reading" }
+    ],
+    "quiz": {
+      "promptEn": "Going down a 'rabbit hole' means ___.",
+      "promptRu": "Провалиться в rabbit hole означает ___.",
+      "options": ["getting absorbed in a long detour", "finishing early", "locking the repo", "sending a newsletter"],
+      "answerIndex": 0,
+      "explanationEn": "A rabbit hole is an all-consuming tangential dive.",
+      "explanationRu": "Долгий и увлекательный уход в сторону от задачи."
+    }
+  },
+  {
+    "id": "b2-slang-spiel",
+    "level": "B2",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "spiel",
+    "ipa": "/ʃpiːl/",
+    "meaningEn": "a prepared pitch, speech, or sales routine",
+    "meaningRu": "заготовленная речь, спич, продающий текст",
+    "nuanceEn": "Slightly skeptical or playful tone.",
+    "nuanceRu": "С лёгким оттенком иронии или скепсиса.",
+    "examples": [
+      { "en": "Skip the marketing spiel and show the live demo.", "ru": "Пропусти маркетинговый спич и покажи живое демо.", "context": "sales" },
+      { "en": "She has her onboarding spiel down cold.", "ru": "Она знает вводную речь назубок.", "context": "events" },
+      { "en": "Every tool gives the same AI spiel nowadays.", "ru": "Сейчас каждый сервис читает один и тот же спич про ИИ.", "context": "market" }
+    ],
+    "quiz": {
+      "promptEn": "A 'spiel' is usually a ___.",
+      "promptRu": "Spiel — это обычно ___.",
+      "options": ["rehearsed pitch or talk", "silent pause", "bug report", "refund check"],
+      "answerIndex": 0,
+      "explanationEn": "A spiel is a practiced persuasive monologue.",
+      "explanationRu": "Заготовленная речь или питч."
+    }
+  },
+  {
+    "id": "b2-slang-schtick",
+    "level": "B2",
+    "category": "social",
+    "register": "colloquial",
+    "term": "schtick",
+    "ipa": "/ʃtɪk/",
+    "meaningEn": "a recognizable gimmick, persona, or signature angle",
+    "meaningRu": "фишка, узнаваемый приём или образ",
+    "nuanceEn": "Common in comedy, creators, and brand positioning.",
+    "nuanceRu": "Часто в комедии, у авторов и в позиционировании.",
+    "examples": [
+      { "en": "Brutalist honesty is their whole schtick.", "ru": "Жёсткая честность — их главная фишка.", "context": "branding" },
+      { "en": "The sarcastic narrator schtick got old fast.", "ru": "Приём с саркастичным рассказчиком быстро приелся.", "context": "media" },
+      { "en": "Every newsletter needs a clear schtick.", "ru": "Каждой рассылке нужен свой узнаваемый угол.", "context": "writing" }
+    ],
+    "quiz": {
+      "promptEn": "A creator's 'schtick' is their ___.",
+      "promptRu": "Schtick автора — это его ___.",
+      "options": ["signature gimmick or style", "tax ID", "server region", "password policy"],
+      "answerIndex": 0,
+      "explanationEn": "Schtick denotes a recurring comedic or stylistic routine.",
+      "explanationRu": "Узнаваемый приём или манера подачи."
+    }
+  },
+  {
+    "id": "b2-slang-skive",
+    "level": "B2",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "skive",
+    "ipa": "/skaɪv/",
+    "meaningEn": "evade work or slip away from duty (chiefly UK)",
+    "meaningRu": "отлынивать, сачковать (в основном UK)",
+    "nuanceEn": "British/Commonwealth flavor; conversational.",
+    "nuanceRu": "Британский разговорный оттенок.",
+    "examples": [
+      { "en": "Do not skive off the retro just because it is Friday.", "ru": "Не отлынивай от ретро только потому, что пятница.", "context": "team" },
+      { "en": "He skived off early to catch the train.", "ru": "Он свалил пораньше, чтобы успеть на поезд.", "context": "office" },
+      { "en": "Skiving is obvious when commits stop.", "ru": "Сачковать тяжело, когда коммиты пропадают.", "context": "culture" }
+    ],
+    "quiz": {
+      "promptEn": "To 'skive off' means to ___.",
+      "promptRu": "Skive off означает ___.",
+      "options": ["skip work or responsibilities", "host a webinar", "audit billing", "mentor juniors"],
+      "answerIndex": 0,
+      "explanationEn": "Skive means shirking assigned duties.",
+      "explanationRu": "Уклоняться от работы или дежурства."
+    }
+  },
+  {
+    "id": "b2-slang-faff",
+    "level": "B2",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "faff",
+    "ipa": "/fæf/",
+    "meaningEn": "waste time on fiddly, pointless setup or dithering (UK)",
+    "meaningRu": "возиться впустую, тратить время на мелочную возню (UK)",
+    "nuanceEn": "Very common in British speech; works as noun and verb.",
+    "nuanceRu": "Очень живо в UK; работает и как существительное, и как глагол.",
+    "examples": [
+      { "en": "Less faff, more shipping.", "ru": "Меньше возни — больше релизов.", "context": "product" },
+      { "en": "Setting up Docker took way too much faff.", "ru": "Поднять Docker вышло слишком замороченно.", "context": "engineering" },
+      { "en": "Do not faff around with three themes today.", "ru": "Не трать сегодня время на перебор трёх тем.", "context": "design" }
+    ],
+    "quiz": {
+      "promptEn": "Cutting out 'faff' in a workflow means ___.",
+      "promptRu": "Убрать faff из процесса значит ___.",
+      "options": ["removing pointless fiddling", "adding more approvals", "duplicating slides", "slowing CI"],
+      "answerIndex": 0,
+      "explanationEn": "Faff is fussy, low-value time wasting.",
+      "explanationRu": "Пустая возня и потери времени на мелочи."
+    }
+  },
+  {
+    "id": "b2-slang-dodgy",
+    "level": "B2",
+    "category": "evaluation",
+    "register": "colloquial",
+    "term": "dodgy",
+    "ipa": "/ˈdɒdʒ.i/",
+    "meaningEn": "dishonest, risky, or poorly made",
+    "meaningRu": "мутный, стрёмный, криво собранный",
+    "nuanceEn": "B2 step up from 'sketchy'; very common in UK/AU.",
+    "nuanceRu": "Шаг дальше от sketchy; широко в UK и Австралии.",
+    "examples": [
+      { "en": "That third-party plugin has a dodgy permission list.", "ru": "У этого плагина слишком мутный список прав.", "context": "security" },
+      { "en": "The staging server felt dodgy after the patch.", "ru": "Стейджинг после патча вёл себя ненадёжно.", "context": "ops" },
+      { "en": "Avoid dodgy workarounds in payment flows.", "ru": "Не используй сомнительные костыли в оплатах.", "context": "finance" }
+    ],
+    "quiz": {
+      "promptEn": "A 'dodgy' vendor is one you should ___.",
+      "promptRu": "К подрядчику dodgy стоит относиться ___.",
+      "options": ["distrust or vet carefully", "auto-renew forever", "give admin keys", "feature on the homepage"],
+      "answerIndex": 0,
+      "explanationEn": "Dodgy signals questionable reliability or ethics.",
+      "explanationRu": "Ненадёжный или вызывающий подозрения."
+    }
+  },
+  {
+    "id": "b2-slang-gobsmacked",
+    "level": "B2",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "gobsmacked",
+    "ipa": "/ˈɡɒb.smækt/",
+    "meaningEn": "utterly astonished or speechless",
+    "meaningRu": "ошарашенный, без дара речи от удивления",
+    "nuanceEn": "Expressive British/Commonwealth idiom.",
+    "nuanceRu": "Выразительное британское слово для крайнего удивления.",
+    "examples": [
+      { "en": "We were gobsmacked by the latency drop.", "ru": "Мы обалдели от того, как упала задержка.", "context": "engineering" },
+      { "en": "She was gobsmacked when the demo worked live.", "ru": "Она была в шоке, когда демо сработало вживую.", "context": "events" },
+      { "en": "Honestly, I am gobsmacked by the turnout.", "ru": "Честно, я поражён явкой.", "context": "community" }
+    ],
+    "quiz": {
+      "promptEn": "Being 'gobsmacked' means being ___.",
+      "promptRu": "Быть gobsmacked значит быть ___.",
+      "options": ["completely shocked into silence", "mildly bored", "slightly hungry", "ready to log off"],
+      "answerIndex": 0,
+      "explanationEn": "Gobsmacked conveys overwhelming surprise.",
+      "explanationRu": "Крайне удивлённым, потерявшим дар речи."
+    }
+  },
+  {
+    "id": "b2-slang-chuffed",
+    "level": "B2",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "chuffed",
+    "ipa": "/tʃʌft/",
+    "meaningEn": "very pleased or proud of an outcome",
+    "meaningRu": "очень довольный, рад до безумия",
+    "nuanceEn": "Warm British slang; great for milestones.",
+    "nuanceRu": "Тёплый британский сленг для успехов и релизов.",
+    "examples": [
+      { "en": "I am chuffed that the quiz UI feels so clean.", "ru": "Очень рад, что интерфейс квиза вышел таким чистым.", "context": "design" },
+      { "en": "They were chuffed with the first user reviews.", "ru": "Они были в восторге от первых отзывов.", "context": "product" },
+      { "en": "Pretty chuffed to hit zero warnings.", "ru": "Доволен как слон, что warnings ушли в ноль.", "context": "build" }
+    ],
+    "quiz": {
+      "promptEn": "If a founder is 'chuffed' with a launch, they feel ___.",
+      "promptRu": "Если фаундер chuffed запуском, он чувствует ___.",
+      "options": ["genuinely delighted", "deeply resentful", "anxious about audits", "indifferent"],
+      "answerIndex": 0,
+      "explanationEn": "Chuffed means pleased or gratified.",
+      "explanationRu": "Искренне довольным и воодушевлённым."
+    }
+  },
+  {
+    "id": "b2-slang-gutted",
+    "level": "B2",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "gutted",
+    "ipa": "/ˈɡʌt.ɪd/",
+    "meaningEn": "deeply disappointed or devastated",
+    "meaningRu": "убитый горем, жутко расстроенный",
+    "nuanceEn": "Much stronger than 'bummer'; common in UK/AU.",
+    "nuanceRu": "Гораздо сильнее bummer; часто в UK и Австралии.",
+    "examples": [
+      { "en": "We were gutted when the conference moved online.", "ru": "Мы жутко расстроились, когда конференцию перенесли в онлайн.", "context": "events" },
+      { "en": "I am gutted I missed your talk.", "ru": "Очень жаль, что не попал на твой доклад.", "context": "chat" },
+      { "en": "Gutted to drop that feature from v1.", "ru": "Обидно вырезать эту фичу из v1.", "context": "product" }
+    ],
+    "quiz": {
+      "promptEn": "'Gutted' is a stronger version of ___.",
+      "promptRu": "Gutted — это более сильный вариант от ___.",
+      "options": ["disappointed", "amused", "curious", "relieved"],
+      "answerIndex": 0,
+      "explanationEn": "Gutted expresses acute disappointment.",
+      "explanationRu": "Сильное разочарование или досада."
+    }
+  },
+  {
+    "id": "b2-slang-bollocks",
+    "level": "B2",
+    "category": "evaluation",
+    "register": "taboo-lite",
+    "term": "bollocks",
+    "ipa": "/ˈbɒl.əks/",
+    "meaningEn": "nonsense (noun) or ruined/botched (as 'dog's bollocks' = top-tier)",
+    "meaningRu": "чушь, ерунда (а «the dog's bollocks» — высший класс)",
+    "nuanceEn": "Taboo-lite: filtered by Safe only; watch the noun vs. praise idiom.",
+    "nuanceRu": "Скрывается при Safe only; в связке dog's bollocks меняет знак.",
+    "examples": [
+      { "en": "That excuse is complete bollocks.", "ru": "Эта отмазка — полная чушь.", "context": "speech" },
+      { "en": "In UK slang, 'the dog's bollocks' means top quality.", "ru": "В британском сленге dog's bollocks — высший класс.", "context": "culture" },
+      { "en": "Do not write that in a client ticket.", "ru": "В тикет клиенту такое писать не стоит.", "context": "workplace" }
+    ],
+    "quiz": {
+      "promptEn": "What is tricky about 'bollocks' in British slang?",
+      "promptRu": "Что коварного в слове bollocks в британском сленге?",
+      "options": ["polarity flips in 'the dog's bollocks'", "it is formal legal jargon", "it only means weather", "it is silent"],
+      "answerIndex": 0,
+      "explanationEn": "Standalone it dismisses nonsense; with 'dog's' it praises.",
+      "explanationRu": "Само по себе — чушь, а в идиоме с dog's — похвала."
+    }
+  },
+  {
+    "id": "b2-slang-blimey",
+    "level": "B2",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "blimey",
+    "ipa": "/ˈblaɪ.mi/",
+    "meaningEn": "exclamation of surprise or disbelief (UK)",
+    "meaningRu": "ну ничего себе, батюшки (UK)",
+    "nuanceEn": "Dated/nostalgic British tone; often ironic today.",
+    "nuanceRu": "Слегка ретро-британское; сегодня часто звучит иронично.",
+    "examples": [
+      { "en": "Blimey, that JSON file is ten megabytes.", "ru": "Ничего себе, этот JSON весит десять мегабайт.", "context": "engineering" },
+      { "en": "Blimey, you finished early.", "ru": "Ого, ты закончил раньше срока.", "context": "speech" },
+      { "en": "Used mostly for playful retro flavor.", "ru": "Чаще используется для лёгкого ретро-оттенка.", "context": "style" }
+    ],
+    "quiz": {
+      "promptEn": "'Blimey' primarily expresses ___.",
+      "promptRu": "Blimey в первую очередь выражает ___.",
+      "options": ["surprise", "agreement on taxes", "apology", "farewell"],
+      "answerIndex": 0,
+      "explanationEn": "Blimey is an exclamation of amazement.",
+      "explanationRu": "Восклицание удивления."
+    }
+  },
+  {
+    "id": "b2-slang-cheeky",
+    "level": "B2",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "cheeky",
+    "ipa": "/ˈtʃiː.ki/",
+    "meaningEn": "impudent in a playful, charming way",
+    "meaningRu": "дерзкий, нахальный по-доброму",
+    "nuanceEn": "Very common in 'cheeky shortcut' or 'cheeky ask'.",
+    "nuanceRu": "Часто в связках вроде «наглая просьба» или «дерзкий трюк».",
+    "examples": [
+      { "en": "Can I make a cheeky request for one more example?", "ru": "Можно дерзкую просьбу — ещё один пример?", "context": "chat" },
+      { "en": "That caching layer is a cheeky optimization.", "ru": "Этот слой кэша — дерзкая оптимизация.", "context": "engineering" },
+      { "en": "Keep the tone cheeky, not rude.", "ru": "Держи тон игривым, а не грубым.", "context": "copywriting" }
+    ],
+    "quiz": {
+      "promptEn": "A 'cheeky' question is usually ___.",
+      "promptRu": "Вопрос cheeky обычно ___.",
+      "options": ["playfully bold", "strictly anonymous", "legally required", "melancholic"],
+      "answerIndex": 0,
+      "explanationEn": "Cheeky blends nerve with humor.",
+      "explanationRu": "Смелый и обаятельно-дерзкий."
+    }
+  },
+  {
+    "id": "b2-slang-knackered",
+    "level": "B2",
+    "category": "lifestyle",
+    "register": "colloquial",
+    "term": "knackered",
+    "ipa": "/ˈnæk.əd/",
+    "meaningEn": "worn out or broken down (UK/AU)",
+    "meaningRu": "вымотанный в хлам, ушатанный (UK/AU)",
+    "nuanceEn": "Stronger than 'zonked'; avoid in formal contexts.",
+    "nuanceRu": "Сильнее zonked; для неформальной речи.",
+    "examples": [
+      { "en": "After the release party, I was completely knackered.", "ru": "После релизной вечеринки я был в хлам.", "context": "lifestyle" },
+      { "en": "The old test runner is knackered.", "ru": "Старый раннер тестов совсем ушатался.", "context": "qa" },
+      { "en": "Let us wrap early — everyone is knackered.", "ru": "Закругляемся пораньше — все вымотались.", "context": "team" }
+    ],
+    "quiz": {
+      "promptEn": "If a laptop battery is 'knackered', it is ___.",
+      "promptRu": "Если батарея ноутбука knackered, она ___.",
+      "options": ["worn out and unreliable", "brand new", "solar-powered", "encrypted"],
+      "answerIndex": 0,
+      "explanationEn": "Knackered applies to both tired people and worn gear.",
+      "explanationRu": "Изношенный или полностью уставший."
+    }
+  },
+  {
+    "id": "b2-slang-fud",
+    "level": "B2",
+    "category": "argumentation",
+    "register": "colloquial",
+    "term": "FUD",
+    "ipa": "/fʌd/",
+    "meaningEn": "fear, uncertainty, and doubt spread to stall adoption",
+    "meaningRu": "страх, неуверенность и сомнения ради торможения решения",
+    "nuanceEn": "Classic tech/sales acronym.",
+    "nuanceRu": "Классический акроним из IT и конкурентной борьбы.",
+    "examples": [
+      { "en": "Do not spread FUD about open-source licensing without facts.", "ru": "Не разгоняй страхи вокруг лицензий опенсорса без фактов.", "context": "strategy" },
+      { "en": "Benchmarks cut through FUD quickly.", "ru": "Бенчмарки быстро снимают лишние сомнения.", "context": "sales" },
+      { "en": "Security reviews should verify risks, not manufacture FUD.", "ru": "Ревью безопасности должно проверять риски, а не пугать.", "context": "security" }
+    ],
+    "quiz": {
+      "promptEn": "What does 'FUD' stand for?",
+      "promptRu": "Как расшифровывается FUD?",
+      "options": ["Fear, Uncertainty, and Doubt", "Fast User Deployment", "Final Update Draft", "Fixed Unit Discount"],
+      "answerIndex": 0,
+      "explanationEn": "FUD is a tactic of sowing doubt.",
+      "explanationRu": "Fear, Uncertainty, and Doubt."
+    }
+  },
+  {
+    "id": "b2-slang-kludge",
+    "level": "B2",
+    "category": "workplace",
+    "register": "slang",
+    "term": "kludge",
+    "ipa": "/klʌdʒ/",
+    "meaningEn": "a clumsy, makeshift workaround that somehow works",
+    "meaningRu": "костыль, топорный обходной путь, который работает",
+    "nuanceEn": "Engineering slang; slightly more technical than 'hack'.",
+    "nuanceRu": "Инженерный сленг; чуть точнее, чем просто «хак».",
+    "examples": [
+      { "en": "That regex timeout is a kludge — file a proper fix.", "ru": "Этот таймаут на регулярке — костыль, заведи нормальную задачу.", "context": "engineering" },
+      { "en": "Temporary kludges often outlive their tickets.", "ru": "Временные костыли часто переживают свои задачи.", "context": "debt" },
+      { "en": "We used a kludge to unblock the demo.", "ru": "Мы поставили обходной костыль, чтобы разблокировать демо.", "context": "ops" }
+    ],
+    "quiz": {
+      "promptEn": "A 'kludge' is best described as ___.",
+      "promptRu": "Kludge лучше всего описать как ___.",
+      "options": ["an inelegant makeshift workaround", "a formal RFC", "a clean abstraction", "a zero-cost index"],
+      "answerIndex": 0,
+      "explanationEn": "A kludge patches a problem awkwardly.",
+      "explanationRu": "Неизящное временное решение."
+    }
+  },
+  {
+    "id": "b2-slang-smell-test",
+    "level": "B2",
+    "category": "evaluation",
+    "register": "colloquial",
+    "term": "smell test",
+    "ipa": "/smel test/",
+    "meaningEn": "a quick gut check to see if numbers or claims make sense",
+    "meaningRu": "проверка на здравый смысл, быстрый прикид цифр",
+    "nuanceEn": "Common in finance, product, and analytics.",
+    "nuanceRu": "Часто в финансах, продукте и аналитике.",
+    "examples": [
+      { "en": "Run a quick smell test on that conversion jump.", "ru": "Прогони этот скачок конверсии через проверку здравым смыслом.", "context": "analytics" },
+      { "en": "The forecast failed the smell test immediately.", "ru": "Прогноз сразу не прошёл проверку на адекватность.", "context": "finance" },
+      { "en": "Always pair dashboards with a smell test.", "ru": "Всегда сверяй дашборды с реальностью.", "context": "ops" }
+    ],
+    "quiz": {
+      "promptEn": "A 'smell test' is primarily a ___.",
+      "promptRu": "Smell test — это в первую очередь ___.",
+      "options": ["quick sanity check", "full legal audit", "load stress test", "color contrast check"],
+      "answerIndex": 0,
+      "explanationEn": "It catches obvious implausibility fast.",
+      "explanationRu": "Быстрая проверка на правдоподобие."
+    }
+  },
+  {
+    "id": "b2-slang-punt",
+    "level": "B2",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "punt",
+    "ipa": "/pʌnt/",
+    "meaningEn": "postpone a decision or pass it to a later cycle",
+    "meaningRu": "отфутболить решение на следующий цикл, отложить",
+    "nuanceEn": "Frequent in roadmap grooming and product reviews.",
+    "nuanceRu": "Часто при разборе бэклога и планировании.",
+    "examples": [
+      { "en": "Let us punt SSO to v2 so we ship on time.", "ru": "Отложим SSO на v2, чтобы выйти в срок.", "context": "scope" },
+      { "en": "Punting every edge case creates debt.", "ru": "Постоянный перенос граничных случаев копит долг.", "context": "engineering" },
+      { "en": "We punted the naming debate to Friday.", "ru": "Спор о названии перенесли на пятницу.", "context": "meetings" }
+    ],
+    "quiz": {
+      "promptEn": "To 'punt' a feature means to ___.",
+      "promptRu": "Punt фичу означает ___.",
+      "options": ["defer it to a later release", "ship it early", "double its budget", "patent it"],
+      "answerIndex": 0,
+      "explanationEn": "Punting kicks a decision down the road.",
+      "explanationRu": "Перенести решение на потом."
+    }
+  },
+  {
+    "id":
