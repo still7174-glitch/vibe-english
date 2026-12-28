@@ -1,0 +1,952 @@
+[
+  {
+    "id": "a2-break-the-ice",
+    "level": "A2",
+    "category": "communication",
+    "register": "informal",
+    "idiom": "break the ice",
+    "ipa": "/breɪk ðə aɪs/",
+    "meaningEn": "ease tension or start a friendly conversation",
+    "meaningRu": "разрядить обстановку, начать лёгкий разговор",
+    "literalRu": "разбить лёд",
+    "nuanceEn": "Common at parties, workshops, or the start of a meeting.",
+    "nuanceRu": "Уместно на встрече, воркшопе или в начале знакомства.",
+    "examples": [
+      {
+        "en": "The host told a quick joke to break the ice.",
+        "ru": "Ведущий рассказал короткую шутку, чтобы разрядить обстановку.",
+        "context": "meeting"
+      },
+      {
+        "en": "Asking about travel plans is an easy way to break the ice.",
+        "ru": "Вопрос о планах на поездку — простой способ начать разговор.",
+        "context": "networking"
+      },
+      {
+        "en": "It took five minutes to break the ice with the new team.",
+        "ru": "Потребовалось пять минут, чтобы снять неловкость с новой командой.",
+        "context": "workplace"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase fits starting a friendly chat in an awkward room?",
+      "promptRu": "Какая фраза подойдёт, чтобы начать разговор в неловкой обстановке?",
+      "options": ["break the ice", "cost an arm and a leg", "call it a day", "under the weather"],
+      "answerIndex": 0,
+      "explanationEn": "Break the ice means to reduce awkwardness at the start of interaction.",
+      "explanationRu": "Break the ice — снять напряжение и начать общение."
+    }
+  },
+  {
+    "id": "a2-under-the-weather",
+    "level": "A2",
+    "category": "health",
+    "register": "informal",
+    "idiom": "under the weather",
+    "ipa": "/ˌʌn.dər ðə ˈweð.ər/",
+    "meaningEn": "slightly sick, tired, or off",
+    "meaningRu": "нездоровиться, чувствовать себя неважно",
+    "literalRu": "под погодой",
+    "nuanceEn": "Good for mild colds or fatigue; not for serious medical emergencies.",
+    "nuanceRu": "Подходит для лёгкого недомогания или усталости, не для тяжёлых случаев.",
+    "examples": [
+      {
+        "en": "I am feeling a bit under the weather today.",
+        "ru": "Я сегодня чувствую себя немного неважно.",
+        "context": "morning"
+      },
+      {
+        "en": "Tom skipped the gym because he was under the weather.",
+        "ru": "Том пропустил зал, потому что приболел.",
+        "context": "health"
+      },
+      {
+        "en": "Have some hot tea if you are under the weather.",
+        "ru": "Выпей горячего чаю, если нездоровится.",
+        "context": "care"
+      }
+    ],
+    "quiz": {
+      "promptEn": "How do you say you feel slightly unwell today?",
+      "promptRu": "Как сказать, что ты сегодня слегка приболел?",
+      "options": ["under the weather", "piece of cake", "on the same page", "out of the blue"],
+      "answerIndex": 0,
+      "explanationEn": "Feeling under the weather describes mild illness or low energy.",
+      "explanationRu": "Under the weather — лёгкое недомогание."
+    }
+  },
+  {
+    "id": "a2-piece-of-cake",
+    "level": "A2",
+    "category": "study",
+    "register": "informal",
+    "idiom": "a piece of cake",
+    "ipa": "/ə piːs əv keɪk/",
+    "meaningEn": "very easy to do",
+    "meaningRu": "проще простого, раз плюнуть",
+    "literalRu": "кусочек торта",
+    "nuanceEn": "Casual expression; avoid it in formal academic writing.",
+    "nuanceRu": "Разговорная фраза; в формальных текстах лучше не использовать.",
+    "examples": [
+      {
+        "en": "The vocabulary quiz was a piece of cake.",
+        "ru": "Тест по словам был проще простого.",
+        "context": "exam"
+      },
+      {
+        "en": "Setting up the new phone is a piece of cake.",
+        "ru": "Настроить новый телефон — раз плюнуть.",
+        "context": "tech"
+      },
+      {
+        "en": "For her, baking bread is a piece of cake.",
+        "ru": "Для неё испечь хлеб — проще простого.",
+        "context": "cooking"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If a task is super easy, what can you call it?",
+      "promptRu": "Если задание совсем простое, как его можно назвать?",
+      "options": ["a piece of cake", "a long shot", "in hot water", "once in a blue moon"],
+      "answerIndex": 0,
+      "explanationEn": "A piece of cake means very easy.",
+      "explanationRu": "A piece of cake — очень легко."
+    }
+  },
+  {
+    "id": "a2-call-it-a-day",
+    "level": "A2",
+    "category": "workplace",
+    "register": "informal",
+    "idiom": "call it a day",
+    "ipa": "/kɔːl ɪt ə deɪ/",
+    "meaningEn": "stop working for the rest of the day",
+    "meaningRu": "закругляться на сегодня, закончить работу",
+    "literalRu": "назвать это днём",
+    "nuanceEn": "Used for work, study sessions, chores, or errands.",
+    "nuanceRu": "Используется про работу, учёбу, уборку или дела.",
+    "examples": [
+      {
+        "en": "It is six o'clock — let us call it a day.",
+        "ru": "Уже шесть часов — давай закругляться на сегодня.",
+        "context": "office"
+      },
+      {
+        "en": "We finished two chapters and called it a day.",
+        "ru": "Мы дочитали две главы и на сегодня закончили.",
+        "context": "study"
+      },
+      {
+        "en": "I am exhausted, so I am calling it a day early.",
+        "ru": "Я вымотался, поэтому закругляюсь пораньше.",
+        "context": "remote work"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What do you suggest when you want to stop working for today?",
+      "promptRu": "Что предложить, когда хочется закончить работу на сегодня?",
+      "options": ["call it a day", "bite the bullet", "keep an eye on", "get out of hand"],
+      "answerIndex": 0,
+      "explanationEn": "Call it a day means to finish what you are doing for the day.",
+      "explanationRu": "Call it a day — завершить дела на сегодня."
+    }
+  },
+  {
+    "id": "a2-on-the-same-page",
+    "level": "A2",
+    "category": "workplace",
+    "register": "neutral",
+    "idiom": "on the same page",
+    "ipa": "/ɒn ðə seɪm peɪdʒ/",
+    "meaningEn": "in agreement and sharing the same understanding",
+    "meaningRu": "на одной волне, одинаково понимать задачу",
+    "literalRu": "на одной странице",
+    "nuanceEn": "Very common in team chats, meetings, and project planning.",
+    "nuanceRu": "Очень часто встречается в командных чатах и на созвонах.",
+    "examples": [
+      {
+        "en": "Let us review the plan to make sure we are on the same page.",
+        "ru": "Давай сверим план, чтобы убедиться, что мы на одной волне.",
+        "context": "meeting"
+      },
+      {
+        "en": "Are we on the same page about the deadline?",
+        "ru": "Мы одинаково понимаем дедлайн?",
+        "context": "planning"
+      },
+      {
+        "en": "After that call, everyone was on the same page.",
+        "ru": "После того звонка все поняли задачу одинаково.",
+        "context": "teamwork"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does it mean if two coworkers are on the same page?",
+      "promptRu": "Что значит, если два коллеги on the same page?",
+      "options": ["they agree and understand the plan", "they are arguing loudly", "they missed the train", "they forgot the password"],
+      "answerIndex": 0,
+      "explanationEn": "Being on the same page means sharing the same view or plan.",
+      "explanationRu": "On the same page — понимать всё одинаково и быть согласными."
+    }
+  },
+  {
+    "id": "a2-keep-an-eye-on",
+    "level": "A2",
+    "category": "actions",
+    "register": "neutral",
+    "idiom": "keep an eye on",
+    "ipa": "/kiːp ən aɪ ɒn/",
+    "meaningEn": "watch carefully or check on something",
+    "meaningRu": "присматривать, следить за чем-то",
+    "literalRu": "держать глаз на",
+    "nuanceEn": "Works for luggage, pets, kids, soup on the stove, or tasks.",
+    "nuanceRu": "Подходит для багажа, питомцев, детей, еды на плите и задач.",
+    "examples": [
+      {
+        "en": "Can you keep an eye on my bag for a minute?",
+        "ru": "Можешь присмотреть за моей сумкой минутку?",
+        "context": "station"
+      },
+      {
+        "en": "Keep an eye on the pasta so it does not boil over.",
+        "ru": "Последи за пастой, чтобы она не убежала.",
+        "context": "kitchen"
+      },
+      {
+        "en": "We are keeping an eye on the weather forecast.",
+        "ru": "Мы следим за прогнозом погоды.",
+        "context": "travel"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'watch carefully'?",
+      "promptRu": "Какая фраза означает «внимательно следить»?",
+      "options": ["keep an eye on", "give a lift", "make up your mind", "in a nutshell"],
+      "answerIndex": 0,
+      "explanationEn": "Keep an eye on means to monitor or watch carefully.",
+      "explanationRu": "Keep an eye on — присматривать или контролировать."
+    }
+  },
+  {
+    "id": "a2-make-up-your-mind",
+    "level": "A2",
+    "category": "decisions",
+    "register": "neutral",
+    "idiom": "make up your mind",
+    "ipa": "/meɪk ʌp jɔːr maɪnd/",
+    "meaningEn": "decide after thinking",
+    "meaningRu": "решиться, принять решение",
+    "literalRu": "собрать свой ум",
+    "nuanceEn": "Often used in questions like 'Have you made up your mind?'.",
+    "nuanceRu": "Часто звучит в вопросе «Ты уже решил(а)?».",
+    "examples": [
+      {
+        "en": "Take your time to make up your mind.",
+        "ru": "Не торопись, подумай и реши.",
+        "context": "shopping"
+      },
+      {
+        "en": "I cannot make up my mind between tea and coffee.",
+        "ru": "Не могу решить: чай или кофе.",
+        "context": "cafe"
+      },
+      {
+        "en": "She finally made up her mind to move.",
+        "ru": "Она наконец решила переехать.",
+        "context": "life"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'make up your mind' mean?",
+      "promptRu": "Что означает make up your mind?",
+      "options": ["make a decision", "change your clothes", "forget a name", "write a note"],
+      "answerIndex": 0,
+      "explanationEn": "Make up your mind means to decide.",
+      "explanationRu": "Make up your mind — принять решение."
+    }
+  },
+  {
+    "id": "a2-out-of-the-blue",
+    "level": "A2",
+    "category": "basics",
+    "register": "informal",
+    "idiom": "out of the blue",
+    "ipa": "/aʊt əv ðə bluː/",
+    "meaningEn": "suddenly and without warning",
+    "meaningRu": "внезапно, как гром среди ясного неба",
+    "literalRu": "из синевы",
+    "nuanceEn": "Often paired with 'call', 'message', or 'question'.",
+    "nuanceRu": "Часто сочетается со звонком, сообщением или неожиданным вопросом.",
+    "examples": [
+      {
+        "en": "An old friend called me out of the blue.",
+        "ru": "Мне внезапно позвонил старый друг.",
+        "context": "phone"
+      },
+      {
+        "en": "The rain started out of the blue.",
+        "ru": "Дождь пошёл совершенно неожиданно.",
+        "context": "weather"
+      },
+      {
+        "en": "She asked a tough question out of the blue.",
+        "ru": "Она задала сложный вопрос без предупреждения.",
+        "context": "chat"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If news arrives with zero warning, it happens ___.",
+      "promptRu": "Если новость приходит совсем без предупреждения, это происходит ___.",
+      "options": ["out of the blue", "by accident", "step by step", "at times"],
+      "answerIndex": 0,
+      "explanationEn": "Out of the blue means unexpectedly.",
+      "explanationRu": "Out of the blue — внезапно, без предупреждения."
+    }
+  },
+  {
+    "id": "a2-in-a-nutshell",
+    "level": "A2",
+    "category": "communication",
+    "register": "neutral",
+    "idiom": "in a nutshell",
+    "ipa": "/ɪn ə ˈnʌt.ʃel/",
+    "meaningEn": "in short, using just a few words",
+    "meaningRu": "в двух словах, короче говоря",
+    "literalRu": "в скорлупе ореха",
+    "nuanceEn": "Great when summarizing an article, meeting, or story.",
+    "nuanceRu": "Удобно для краткого пересказа статьи, встречи или истории.",
+    "examples": [
+      {
+        "en": "In a nutshell, the app saves time.",
+        "ru": "Короче говоря, приложение экономит время.",
+        "context": "summary"
+      },
+      {
+        "en": "Can you explain the rule in a nutshell?",
+        "ru": "Можешь объяснить правило в двух словах?",
+        "context": "study"
+      },
+      {
+        "en": "That is the whole story in a nutshell.",
+        "ru": "Вот и вся история вкратце.",
+        "context": "conversation"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase introduces a very short summary?",
+      "promptRu": "Какая фраза вводит очень краткий итог?",
+      "options": ["in a nutshell", "on purpose", "at first sight", "for ages"],
+      "answerIndex": 0,
+      "explanationEn": "In a nutshell means briefly and concisely.",
+      "explanationRu": "In a nutshell — кратко, в двух словах."
+    }
+  },
+  {
+    "id": "a2-for-ages",
+    "level": "A2",
+    "category": "time",
+    "register": "informal",
+    "idiom": "for ages",
+    "ipa": "/fɔːr ˈeɪ.dʒɪz/",
+    "meaningEn": "for a very long time",
+    "meaningRu": "целую вечность, очень давно",
+    "literalRu": "на века",
+    "nuanceEn": "Hyperbolic and casual; common in 'haven't seen you for ages'.",
+    "nuanceRu": "Разговорное преувеличение; часто в «не виделись целую вечность».",
+    "examples": [
+      {
+        "en": "I have not seen you for ages!",
+        "ru": "Я не видел тебя целую вечность!",
+        "context": "greeting"
+      },
+      {
+        "en": "We waited for ages at the airport.",
+        "ru": "Мы очень долго ждали в аэропорту.",
+        "context": "travel"
+      },
+      {
+        "en": "I have wanted to visit Lisbon for ages.",
+        "ru": "Я уже сто лет хочу съездить в Лиссабон.",
+        "context": "plans"
+      }
+    ],
+    "quiz": {
+      "promptEn": "How do you say you haven't met a friend in a very long time?",
+      "promptRu": "Как сказать, что очень давно не виделся с другом?",
+      "options": ["for ages", "in time", "as usual", "right away"],
+      "answerIndex": 0,
+      "explanationEn": "For ages is an informal way to say 'for a long time'.",
+      "explanationRu": "For ages — разговорное «очень давно / целую вечность»."
+    }
+  },
+  {
+    "id": "a2-right-away",
+    "level": "A2",
+    "category": "time",
+    "register": "neutral",
+    "idiom": "right away",
+    "ipa": "/raɪt əˈweɪ/",
+    "meaningEn": "immediately, without delay",
+    "meaningRu": "сразу же, сию секунду",
+    "literalRu": "прямо прочь",
+    "nuanceEn": "Slightly friendlier and more everyday than 'at once'.",
+    "nuanceRu": "Чуть более живой повседневный вариант, чем at once.",
+    "examples": [
+      {
+        "en": "I will send the link right away.",
+        "ru": "Я отправлю ссылку прямо сейчас.",
+        "context": "chat"
+      },
+      {
+        "en": "Please fix the typo right away.",
+        "ru": "Пожалуйста, исправь опечатку сразу.",
+        "context": "work"
+      },
+      {
+        "en": "We knew the answer right away.",
+        "ru": "Мы сразу поняли ответ.",
+        "context": "quiz"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What is a natural synonym for 'immediately'?",
+      "promptRu": "Какой естественный синоним у слова immediately?",
+      "options": ["right away", "by chance", "sooner or later", "in fact"],
+      "answerIndex": 0,
+      "explanationEn": "Right away means immediately.",
+      "explanationRu": "Right away — сразу же, без задержки."
+    }
+  },
+  {
+    "id": "a2-by-chance",
+    "level": "A2",
+    "category": "basics",
+    "register": "neutral",
+    "idiom": "by chance",
+    "ipa": "/baɪ tʃɑːns/",
+    "meaningEn": "accidentally, not planned",
+    "meaningRu": "случайно, по воле случая",
+    "literalRu": "по шансу",
+    "nuanceEn": "Similar to 'by accident', often used for meetings or discoveries.",
+    "nuanceRu": "Близко к by accident, часто про случайные встречи или находки.",
+    "examples": [
+      {
+        "en": "We met at the cafe by chance.",
+        "ru": "Мы случайно встретились в кафе.",
+        "context": "meeting"
+      },
+      {
+        "en": "Did you find that book by chance?",
+        "ru": "Ты нашёл эту книгу случайно?",
+        "context": "shopping"
+      },
+      {
+        "en": "By chance, do you have a charger?",
+        "ru": "Случайно нет зарядки с собой?",
+        "context": "request"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'not planned'?",
+      "promptRu": "Какая фраза означает «незапланированно»?",
+      "options": ["by chance", "in advance", "no doubt", "at least"],
+      "answerIndex": 0,
+      "explanationEn": "By chance means by luck or coincidence.",
+      "explanationRu": "By chance — случайно, по совпадению."
+    }
+  },
+  {
+    "id": "a2-in-advance",
+    "level": "A2",
+    "category": "planning",
+    "register": "neutral",
+    "idiom": "in advance",
+    "ipa": "/ɪn ədˈvɑːns/",
+    "meaningEn": "before the time needed, ahead of time",
+    "meaningRu": "заранее, заблаговременно",
+    "literalRu": "в продвижении",
+    "nuanceEn": "Common for booking tickets, preparing slides, or asking favors.",
+    "nuanceRu": "Часто для брони билетов, подготовки или просьб заранее.",
+    "examples": [
+      {
+        "en": "Please book your train ticket in advance.",
+        "ru": "Пожалуйста, бронируй билет на поезд заранее.",
+        "context": "travel"
+      },
+      {
+        "en": "Thanks in advance for your help.",
+        "ru": "Заранее спасибо за помощь.",
+        "context": "email"
+      },
+      {
+        "en": "We prepared the questions in advance.",
+        "ru": "Мы подготовили вопросы заблаговременно.",
+        "context": "interview"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If you pay for a hotel before the trip, you pay ___.",
+      "promptRu": "Если оплачиваешь отель до поездки, ты платишь ___.",
+      "options": ["in advance", "too late", "on foot", "by heart"],
+      "answerIndex": 0,
+      "explanationEn": "In advance means ahead of time.",
+      "explanationRu": "In advance — заранее."
+    }
+  },
+  {
+    "id": "a2-at-least",
+    "level": "A2",
+    "category": "basics",
+    "register": "neutral",
+    "idiom": "at least",
+    "ipa": "/ət liːst/",
+    "meaningEn": "not less than; also used to show a small positive side",
+    "meaningRu": "по крайней мере, как минимум",
+    "literalRu": "на наименьшем",
+    "nuanceEn": "Works both for numbers and for comfort ('At least it's warm').",
+    "nuanceRu": "Работает и с числами, и для утешения («Зато тепло»).",
+    "examples": [
+      {
+        "en": "Study for at least ten minutes a day.",
+        "ru": "Занимайся хотя бы десять минут в день.",
+        "context": "habits"
+      },
+      {
+        "en": "It rained, but at least we were together.",
+        "ru": "Шёл дождь, но зато мы были вместе.",
+        "context": "walk"
+      },
+      {
+        "en": "There were at least twenty people in line.",
+        "ru": "В очереди было как минимум двадцать человек.",
+        "context": "city"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'minimum'?",
+      "promptRu": "Какая фраза означает «минимум»?",
+      "options": ["at least", "no longer", "as well", "get along"],
+      "answerIndex": 0,
+      "explanationEn": "At least sets a lower limit or points out a silver lining.",
+      "explanationRu": "At least — как минимум / по крайней мере."
+    }
+  },
+  {
+    "id": "a2-as-well",
+    "level": "A2",
+    "category": "communication",
+    "register": "neutral",
+    "idiom": "as well",
+    "ipa": "/əz wel/",
+    "meaningEn": "too, in addition",
+    "meaningRu": "тоже, также, вдобавок",
+    "literalRu": "как хорошо",
+    "nuanceEn": "Usually placed at the end of a positive sentence.",
+    "nuanceRu": "Обычно ставится в конце утвердительного предложения.",
+    "examples": [
+      {
+        "en": "I will have a sandwich and coffee as well.",
+        "ru": "Я возьму сэндвич и кофе заодно.",
+        "context": "cafe"
+      },
+      {
+        "en": "She speaks Spanish as well.",
+        "ru": "Она говорит ещё и по-испански.",
+        "context": "languages"
+      },
+      {
+        "en": "Bring your notebook as well.",
+        "ru": "Возьми с собой и блокнот тоже.",
+        "context": "class"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase can replace 'too' at the end of a sentence?",
+      "promptRu": "Какой фразой можно заменить too в конце предложения?",
+      "options": ["as well", "in vain", "far from", "up to you"],
+      "answerIndex": 0,
+      "explanationEn": "As well means 'also' or 'too'.",
+      "explanationRu": "As well — «тоже / также»."
+    }
+  },
+  {
+    "id": "a2-get-along",
+    "level": "A2",
+    "category": "people",
+    "register": "neutral",
+    "idiom": "get along",
+    "ipa": "/ɡet əˈlɒŋ/",
+    "meaningEn": "have a friendly relationship with someone",
+    "meaningRu": "ладить с кем-то, хорошо общаться",
+    "literalRu": "идти вдоль",
+    "nuanceEn": "Often used with 'with' ('get along with my neighbors').",
+    "nuanceRu": "Часто с предлогом with («ладить с соседями»).",
+    "examples": [
+      {
+        "en": "I get along well with my coworkers.",
+        "ru": "Я хорошо лажу с коллегами.",
+        "context": "work"
+      },
+      {
+        "en": "Do your dogs get along?",
+        "ru": "Твои собаки ладят между собой?",
+        "context": "pets"
+      },
+      {
+        "en": "They did not get along at first.",
+        "ru": "Сначала они не ладили.",
+        "context": "relationships"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'get along with someone' mean?",
+      "promptRu": "Что значит get along with someone?",
+      "options": ["be friendly and have few fights", "argue every day", "borrow money", "live far away"],
+      "answerIndex": 0,
+      "explanationEn": "Get along means to have a good, smooth relationship.",
+      "explanationRu": "Get along — ладить, хорошо уживаться."
+    }
+  },
+  {
+    "id": "a2-up-to-you",
+    "level": "A2",
+    "category": "decisions",
+    "register": "informal",
+    "idiom": "up to you",
+    "ipa": "/ʌp tə juː/",
+    "meaningEn": "your choice to decide",
+    "meaningRu": "решать тебе, на твоё усмотрение",
+    "literalRu": "вверх до тебя",
+    "nuanceEn": "Polite and relaxed way to hand the choice to the other person.",
+    "nuanceRu": "Мягкий способ отдать выбор собеседнику.",
+    "examples": [
+      {
+        "en": "Pizza or sushi? It is up to you.",
+        "ru": "Пицца или суши? Решать тебе.",
+        "context": "dinner"
+      },
+      {
+        "en": "You can join the call or watch the recording — up to you.",
+        "ru": "Можешь зайти на звонок или посмотреть запись — как хочешь.",
+        "context": "work"
+      },
+      {
+        "en": "It is up to you when we start.",
+        "ru": "Тебе решать, когда начнём.",
+        "context": "plans"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What do you say when your friend can choose the movie?",
+      "promptRu": "Что сказать, если друг сам выбирает фильм?",
+      "options": ["it's up to you", "no wonder", "so much for", "take part"],
+      "answerIndex": 0,
+      "explanationEn": "It's up to you means the decision is yours.",
+      "explanationRu": "It's up to you — выбор за тобой."
+    }
+  },
+  {
+    "id": "a2-no-wonder",
+    "level": "A2",
+    "category": "basics",
+    "register": "informal",
+    "idiom": "no wonder",
+    "ipa": "/nəʊ ˈwʌn.dər/",
+    "meaningEn": "it is not surprising",
+    "meaningRu": "неудивительно, ничего странного",
+    "literalRu": "никакого чуда",
+    "nuanceEn": "Used when the reason for something suddenly makes sense.",
+    "nuanceRu": "Когда причина происходящего становится очевидной.",
+    "examples": [
+      {
+        "en": "You stayed up until 3 a.m.? No wonder you are sleepy!",
+        "ru": "Ты не спал до трёх ночи? Неудивительно, что хочется спать!",
+        "context": "sleep"
+      },
+      {
+        "en": "No wonder the room is cold — the window is open.",
+        "ru": "Неудивительно, что в комнате холодно — окно открыто.",
+        "context": "home"
+      },
+      {
+        "en": "No wonder everyone likes that cafe.",
+        "ru": "Неудивительно, что всем нравится это кафе.",
+        "context": "city"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'not surprising'?",
+      "promptRu": "Какая фраза означает «неудивительно»?",
+      "options": ["no wonder", "in case", "at once", "by mistake"],
+      "answerIndex": 0,
+      "explanationEn": "No wonder expresses that a result is expected.",
+      "explanationRu": "No wonder — неудивительно."
+    }
+  },
+  {
+    "id": "a2-in-case",
+    "level": "A2",
+    "category": "planning",
+    "register": "neutral",
+    "idiom": "in case",
+    "ipa": "/ɪn keɪs/",
+    "meaningEn": "as a precaution in case something happens",
+    "meaningRu": "на всякий случай",
+    "literalRu": "в случае",
+    "nuanceEn": "Often followed by a short clause or noun ('in case of rain').",
+    "nuanceRu": "Часто перед условием или существительным («на случай дождя»).",
+    "examples": [
+      {
+        "en": "Take an umbrella just in case.",
+        "ru": "Возьми зонт на всякий случай.",
+        "context": "weather"
+      },
+      {
+        "en": "I saved a backup copy in case the Wi-Fi drops.",
+        "ru": "Я сохранил копию на случай, если отвалится Wi-Fi.",
+        "context": "tech"
+      },
+      {
+        "en": "Write down the address in case your phone dies.",
+        "ru": "Запиши адрес, вдруг сядет телефон.",
+        "context": "travel"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Why do you carry a power bank?",
+      "promptRu": "Зачем брать с собой пауэрбанк?",
+      "options": ["just in case", "on time", "so far", "once more"],
+      "answerIndex": 0,
+      "explanationEn": "In case prepares for a possible situation.",
+      "explanationRu": "In case — на всякий случай."
+    }
+  },
+  {
+    "id": "a2-take-part",
+    "level": "A2",
+    "category": "social",
+    "register": "neutral",
+    "idiom": "take part",
+    "ipa": "/teɪk pɑːrt/",
+    "meaningEn": "participate in an event or activity",
+    "meaningRu": "принимать участие",
+    "literalRu": "взять часть",
+    "nuanceEn": "Usually paired with 'in' ('take part in a contest').",
+    "nuanceRu": "Обычно с предлогом in («участвовать в конкурсе»).",
+    "examples": [
+      {
+        "en": "Will you take part in the speaking club?",
+        "ru": "Ты будешь участвовать в разговорном клубе?",
+        "context": "study"
+      },
+      {
+        "en": "Over fifty runners took part in the race.",
+        "ru": "В забеге приняли участие больше пятидесяти человек.",
+        "context": "sports"
+      },
+      {
+        "en": "Everyone can take part in the survey.",
+        "ru": "Поучаствовать в опросе может каждый.",
+        "context": "community"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'participate'?",
+      "promptRu": "Какая фраза означает «участвовать»?",
+      "options": ["take part", "run out", "give up", "look for"],
+      "answerIndex": 0,
+      "explanationEn": "Take part means to join an event or activity.",
+      "explanationRu": "Take part — принимать участие."
+    }
+  },
+  {
+    "id": "a2-run-out-of",
+    "level": "A2",
+    "category": "daily-life",
+    "register": "neutral",
+    "idiom": "run out of",
+    "ipa": "/rʌn aʊt əv/",
+    "meaningEn": "have no more left of something",
+    "meaningRu": "закончиться (о запасах, времени, батарее)",
+    "literalRu": "выбежать из",
+    "nuanceEn": "Very useful for groceries, ink, time, or mobile data.",
+    "nuanceRu": "Очень полезно для продуктов, времени или трафика.",
+    "examples": [
+      {
+        "en": "We ran out of milk this morning.",
+        "ru": "У нас сегодня утром закончилось молоко.",
+        "context": "kitchen"
+      },
+      {
+        "en": "I am running out of time to finish the slides.",
+        "ru": "У меня заканчивается время на слайды.",
+        "context": "work"
+      },
+      {
+        "en": "Do not run out of battery before the trip.",
+        "ru": "Не посади батарею до поездки.",
+        "context": "travel"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If there is no coffee left in the office, you ___ coffee.",
+      "promptRu": "Если в офисе не осталось кофе, у вас ___ кофе.",
+      "options": ["ran out of", "put on", "turned on", "came back"],
+      "answerIndex": 0,
+      "explanationEn": "Run out of means to exhaust a supply.",
+      "explanationRu": "Run out of — исчерпать запас, закончиться."
+    }
+  },
+  {
+    "id": "a2-give-up",
+    "level": "A2",
+    "category": "study",
+    "register": "neutral",
+    "idiom": "give up",
+    "ipa": "/ɡɪv ʌp/",
+    "meaningEn": "stop trying or quit a habit",
+    "meaningRu": "сдаваться, бросать попытки или привычку",
+    "literalRu": "отдать вверх",
+    "nuanceEn": "Used for both quitting efforts and stopping habits like smoking.",
+    "nuanceRu": "Подходит и для «бросить пытаться», и для отказа от привычки.",
+    "examples": [
+      {
+        "en": "Do not give up after one hard lesson.",
+        "ru": "Не сдавайся после одного сложного урока.",
+        "context": "learning"
+      },
+      {
+        "en": "He gave up sugar last month.",
+        "ru": "Он отказался от сахара в прошлом месяце.",
+        "context": "health"
+      },
+      {
+        "en": "We almost gave up looking for parking.",
+        "ru": "Мы почти перестали искать парковку.",
+        "context": "city"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'never give up' encourage you to do?",
+      "promptRu": "К чему призывает фраза never give up?",
+      "options": ["keep trying", "go to sleep", "pay in cash", "change your name"],
+      "answerIndex": 0,
+      "explanationEn": "Give up means to stop trying.",
+      "explanationRu": "Give up — сдаться, бросить."
+    }
+  },
+  {
+    "id": "a2-figure-out",
+    "level": "A2",
+    "category": "study",
+    "register": "informal",
+    "idiom": "figure out",
+    "ipa": "/ˈfɪɡ.ər aʊt/",
+    "meaningEn": "understand or solve something after thinking",
+    "meaningRu": "разобраться, понять, вычислить",
+    "literalRu": "вычислить наружу",
+    "nuanceEn": "Everyday verb for bugs, puzzles, schedules, and rules.",
+    "nuanceRu": "Повседневный глагол для багов, задач, расписаний и правил.",
+    "examples": [
+      {
+        "en": "I finally figured out how the new app works.",
+        "ru": "Я наконец разобрался, как работает новое приложение.",
+        "context": "tech"
+      },
+      {
+        "en": "Can you help me figure out this grammar rule?",
+        "ru": "Можешь помочь разобраться с этим правилом?",
+        "context": "study"
+      },
+      {
+        "en": "We need to figure out the budget.",
+        "ru": "Нам нужно прикинуть бюджет.",
+        "context": "planning"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'find the solution or understand'?",
+      "promptRu": "Какая фраза означает «найти решение или разобраться»?",
+      "options": ["figure out", "look after", "wake up", "go out"],
+      "answerIndex": 0,
+      "explanationEn": "Figure out means to understand or solve.",
+      "explanationRu": "Figure out — разобраться, понять."
+    }
+  },
+  {
+    "id": "a2-look-forward-to",
+    "level": "A2",
+    "category": "social",
+    "register": "neutral",
+    "idiom": "look forward to",
+    "ipa": "/lʊk ˈfɔː.wərd tuː/",
+    "meaningEn": "feel excited about something in the future",
+    "meaningRu": "ждать с нетерпением, предвкушать",
+    "literalRu": "смотреть вперёд к",
+    "nuanceEn": "After 'to', use a noun or -ing verb ('looking forward to seeing you').",
+    "nuanceRu": "После to ставится существительное или глагол с -ing.",
+    "examples": [
+      {
+        "en": "I am looking forward to the weekend.",
+        "ru": "Я с нетерпением жду выходных.",
+        "context": "friday"
+      },
+      {
+        "en": "We look forward to meeting you.",
+        "ru": "Будем рады встрече с вами.",
+        "context": "email"
+      },
+      {
+        "en": "She is looking forward to starting her course.",
+        "ru": "Она предвкушает старт курса.",
+        "context": "study"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase expresses excitement about an upcoming trip?",
+      "promptRu": "Какая фраза выражает предвкушение поездки?",
+      "options": ["look forward to", "get in a hurry", "fall behind", "put off"],
+      "answerIndex": 0,
+      "explanationEn": "Look forward to means to anticipate something positively.",
+      "explanationRu": "Look forward to — ждать с нетерпением."
+    }
+  },
+  {
+    "id": "a2-put-off",
+    "level": "A2",
+    "category": "habits",
+    "register": "neutral",
+    "idiom": "put off",
+    "ipa": "/pʊt ɒf/",
+    "meaningEn": "delay or postpone something",
+    "meaningRu": "откладывать на потом",
+    "literalRu": "положить прочь",
+    "nuanceEn": "Similar to 'postpone', often used for tasks or dentist visits.",
+    "nuanceRu": "Близко к postpone, часто про задачи или неприятные дела.",
+    "examples": [
+      {
+        "en": "Do not put off your review cards.",
+        "ru": "Не откладывай карточки на потом.",
+        "context": "srs"
+      },
+      {
+        "en": "We put off the meeting until Thursday.",
+        "ru": "Мы перенесли встречу на четверг.",
+        "context": "work"
+      },
+      {
+        "en": "I kept putting off cleaning the desk.",
+        "ru": "Я всё откладывал уборку стола.",
+        "context": "home"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If you delay homework until tomorrow, you ___ it.",
+      "promptRu": "Если откладываешь домашку на завтра, ты её ___.",
+      "options": ["put off", "take care of", "hang on", "make sense"],
+      "answerIndex": 0,
+      "explanationEn": "Put off means to postpone.",
+      "explanationRu": "Put off — откладывать."
+    }
+  }
+]
