@@ -1,0 +1,927 @@
+[
+  {
+    "id": "b1-bite-the-bullet",
+    "level": "B1",
+    "category": "decisions",
+    "register": "informal",
+    "idiom": "bite the bullet",
+    "ipa": "/baɪt ðə ˈbʊl.ɪt/",
+    "meaningEn": "force yourself to do something unpleasant or difficult that you have been avoiding",
+    "meaningRu": "стиснуть зубы и сделать то, что давно откладывал",
+    "nuanceEn": "Common in everyday speech and workplace chats when facing a tough call or payment.",
+    "nuanceRu": "Часто в разговорной речи и рабочих чатах, когда нужно решиться на неприятный шаг или трату.",
+    "examples": [
+      {
+        "en": "I finally bit the bullet and booked the dentist appointment.",
+        "ru": "Я наконец стиснул зубы и записался к стоматологу.",
+        "context": "health"
+      },
+      {
+        "en": "We should bite the bullet and migrate the database this weekend.",
+        "ru": "Нам стоит решиться и перенести базу в эти выходные.",
+        "context": "workplace"
+      },
+      {
+        "en": "It is expensive, so just bite the bullet and buy a decent chair.",
+        "ru": "Дороговато, но просто возьми и купи нормальное кресло.",
+        "context": "shopping"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which idiom fits forcing yourself to do a dreaded task right now?",
+      "promptRu": "Какая идиома подойдёт, чтобы заставить себя сделать пугающую задачу?",
+      "options": ["bite the bullet", "cut corners", "miss the boat", "hit the sack"],
+      "answerIndex": 0,
+      "explanationEn": "Bite the bullet means to accept a hard or uncomfortable necessity and get it over with.",
+      "explanationRu": "Bite the bullet — решиться на неприятное, но неизбежное дело."
+    }
+  },
+  {
+    "id": "b1-cut-corners",
+    "level": "B1",
+    "category": "workplace",
+    "register": "informal",
+    "idiom": "cut corners",
+    "ipa": "/kʌt ˈkɔː.nərz/",
+    "meaningEn": "do something cheaply, quickly, or with less care, often hurting quality",
+    "meaningRu": "халтурить, экономить на качестве или шагах ради скорости",
+    "nuanceEn": "Usually negative; widely used in project management, construction, and QA.",
+    "nuanceRu": "Обычно с негативным оттенком; часто в проектах, разработке и проверке качества.",
+    "examples": [
+      {
+        "en": "Do not cut corners on security tests before launch.",
+        "ru": "Не экономь на тестах безопасности перед запуском.",
+        "context": "tech"
+      },
+      {
+        "en": "The contractor cut corners and the paint started peeling.",
+        "ru": "Подрядчик схалтурил, и краска начала облезать.",
+        "context": "home"
+      },
+      {
+        "en": "We cannot cut corners if we want clients to trust us.",
+        "ru": "Мы не можем срезать углы, если хотим доверия клиентов.",
+        "context": "business"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does it mean if a team cuts corners on a release?",
+      "promptRu": "Что значит, если команда cut corners при релизе?",
+      "options": ["they skip steps to save time or money", "they double the budget", "they delay for a year", "they hire more designers"],
+      "answerIndex": 0,
+      "explanationEn": "Cutting corners means skipping proper steps or quality checks.",
+      "explanationRu": "Cut corners — пропускать важные этапы ради скорости или экономии."
+    }
+  },
+  {
+    "id": "b1-miss-the-boat",
+    "level": "B1",
+    "category": "opportunities",
+    "register": "informal",
+    "idiom": "miss the boat",
+    "ipa": "/mɪs ðə bəʊt/",
+    "meaningEn": "miss an opportunity because you acted too late",
+    "meaningRu": "упустить шанс, опоздать с решением",
+    "nuanceEn": "Typical for job applications, discounts, housing deals, or trends.",
+    "nuanceRu": "Типично для откликов на вакансии, скидок, аренды или трендов.",
+    "examples": [
+      {
+        "en": "If you wait until Friday to apply, you might miss the boat.",
+        "ru": "Если будешь ждать до пятницы с откликом, можешь упустить шанс.",
+        "context": "career"
+      },
+      {
+        "en": "We missed the boat on early-bird tickets.",
+        "ru": "Мы прозевали билеты по ранней цене.",
+        "context": "events"
+      },
+      {
+        "en": "He feels he missed the boat on buying that apartment.",
+        "ru": "Он считает, что упустил возможность купить ту квартиру.",
+        "context": "finance"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'be too late to get a good opportunity'?",
+      "promptRu": "Какая фраза означает «опоздать с хорошей возможностью»?",
+      "options": ["miss the boat", "get the hang of", "on the fence", "wrap your head around"],
+      "answerIndex": 0,
+      "explanationEn": "Miss the boat describes missing out due to delay.",
+      "explanationRu": "Miss the boat — упустить момент из-за промедления."
+    }
+  },
+  {
+    "id": "b1-on-the-fence",
+    "level": "B1",
+    "category": "decisions",
+    "register": "informal",
+    "idiom": "on the fence",
+    "ipa": "/ɒn ðə fens/",
+    "meaningEn": "undecided between two options",
+    "meaningRu": "в раздумьях, не определиться между двумя вариантами",
+    "nuanceEn": "Used in polls, career choices, and casual debates.",
+    "nuanceRu": "Используется в опросах, выборе работы и обычных спорах.",
+    "examples": [
+      {
+        "en": "I am still on the fence about switching to the annual plan.",
+        "ru": "Я пока в раздумьях, переходить ли на годовой тариф.",
+        "context": "subscriptions"
+      },
+      {
+        "en": "Half the group was on the fence before the demo.",
+        "ru": "Половина группы колебалась до показа демо.",
+        "context": "meetings"
+      },
+      {
+        "en": "Stop sitting on the fence and pick a side.",
+        "ru": "Хватит колебаться, выбери уже сторону.",
+        "context": "conversation"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If someone is on the fence about a job offer, they ___.",
+      "promptRu": "Если человек on the fence насчёт оффера, он ___.",
+      "options": ["have not decided yet", "already signed it", "rejected it angrily", "forgot the company name"],
+      "answerIndex": 0,
+      "explanationEn": "Being on the fence means remaining undecided.",
+      "explanationRu": "On the fence — ещё не принять решение."
+    }
+  },
+  {
+    "id": "b1-get-the-hang-of",
+    "level": "B1",
+    "category": "study",
+    "register": "informal",
+    "idiom": "get the hang of",
+    "ipa": "/ɡet ðə hæŋ əv/",
+    "meaningEn": "learn how to do something reasonably well through practice",
+    "meaningRu": "набить руку, приноровиться, понять принцип",
+    "nuanceEn": "Great for tools, shortcuts, sports, driving, or new workflows.",
+    "nuanceRu": "Отлично для инструментов, горячих клавиш, спорта и рабочих процессов.",
+    "examples": [
+      {
+        "en": "It takes a few days to get the hang of Git branches.",
+        "ru": "Нужно пару дней, чтобы приноровиться к веткам в Git.",
+        "context": "tech"
+      },
+      {
+        "en": "Once you get the hang of it, pronunciation feels easier.",
+        "ru": "Как только набьёшь руку, произношение даётся легче.",
+        "context": "study"
+      },
+      {
+        "en": "She finally got the hang of parallel parking.",
+        "ru": "Она наконец освоила параллельную парковку.",
+        "context": "driving"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'figure out the practical technique'?",
+      "promptRu": "Какая фраза означает «освоить навык на практике»?",
+      "options": ["get the hang of", "call it a day", "fall behind", "take for granted"],
+      "answerIndex": 0,
+      "explanationEn": "Get the hang of something means mastering its basic knack.",
+      "explanationRu": "Get the hang of — понять механику и начать уверенно делать."
+    }
+  },
+  {
+    "id": "b1-fall-behind",
+    "level": "B1",
+    "category": "habits",
+    "register": "neutral",
+    "idiom": "fall behind",
+    "ipa": "/fɔːl bɪˈhaɪnd/",
+    "meaningEn": "fail to keep up with a schedule, pace, or group",
+    "meaningRu": "отставать от графика, темпа или программы",
+    "nuanceEn": "Used in coursework, sprint tracking, fitness, and payments.",
+    "nuanceRu": "Применяется в учёбе, спринтах, спорте и платежах.",
+    "examples": [
+      {
+        "en": "If you skip three lessons, it is easy to fall behind.",
+        "ru": "Если пропустить три урока, легко отстать от программы.",
+        "context": "study"
+      },
+      {
+        "en": "Our delivery fell behind because of supplier delays.",
+        "ru": "Поставка отстала от графика из-за задержек у поставщика.",
+        "context": "workplace"
+      },
+      {
+        "en": "I did a quick weekend sprint to catch up after falling behind.",
+        "ru": "Я устроил мини-спринт в выходные, чтобы наверстать упущенное.",
+        "context": "productivity"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What happens if you fall behind on your reading goals?",
+      "promptRu": "Что происходит, если ты fall behind по чтению?",
+      "options": ["you are slower than your planned pace", "you finish early", "you double your speed", "you change the topic"],
+      "answerIndex": 0,
+      "explanationEn": "Fall behind means progressing more slowly than expected.",
+      "explanationRu": "Fall behind — идти медленнее намеченного плана."
+    }
+  },
+  {
+    "id": "b1-take-for-granted",
+    "level": "B1",
+    "category": "people",
+    "register": "neutral",
+    "idiom": "take for granted",
+    "ipa": "/teɪk fɔːr ˈɡrɑːn.tɪd/",
+    "meaningEn": "fail to appreciate someone or something because it is always there",
+    "meaningRu": "принимать как должное, недооценивать",
+    "nuanceEn": "Common in relationships, teamwork, and discussions about infrastructure.",
+    "nuanceRu": "Часто в отношениях, командной работе и разговорах о бытовых удобствах.",
+    "examples": [
+      {
+        "en": "People often take fast internet for granted until it drops.",
+        "ru": "Люди часто принимают быстрый интернет как должное, пока он не пропадёт.",
+        "context": "tech"
+      },
+      {
+        "en": "Never take a supportive teammate for granted.",
+        "ru": "Никогда не воспринимай поддерживающего коллегу как должное.",
+        "context": "workplace"
+      },
+      {
+        "en": "I took her patience for granted back then.",
+        "ru": "Тогда я недооценивал её терпение.",
+        "context": "relationships"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase describes undervaluing something familiar?",
+      "promptRu": "Какая фраза описывает привычку недооценивать знакомое?",
+      "options": ["take for granted", "bring up", "rule out", "give a heads-up"],
+      "answerIndex": 0,
+      "explanationEn": "Take for granted means assuming value without gratitude or check.",
+      "explanationRu": "Take for granted — считать чем-то само собой разумеющимся."
+    }
+  },
+  {
+    "id": "b1-give-a-heads-up",
+    "level": "B1",
+    "category": "communication",
+    "register": "informal",
+    "idiom": "give a heads-up",
+    "ipa": "/ɡɪv ə ˈhedz.ʌp/",
+    "meaningEn": "warn or inform someone in advance",
+    "meaningRu": "предупредить заранее, дать наводку",
+    "nuanceEn": "Standard in Slack/Telegram chats, emails, and standups.",
+    "nuanceRu": "Стандартно для мессенджеров, писем и созвонов.",
+    "examples": [
+      {
+        "en": "Just a heads-up: the server restarts at midnight.",
+        "ru": "Просто предупреждаю: сервер перезагрузится в полночь.",
+        "context": "tech"
+      },
+      {
+        "en": "Can you give me a heads-up before you reschedule?",
+        "ru": "Можешь предупредить заранее, прежде чем переносить встречу?",
+        "context": "calendar"
+      },
+      {
+        "en": "Thanks for the heads-up about the traffic jam.",
+        "ru": "Спасибо, что предупредил про пробку.",
+        "context": "travel"
+      }
+    ],
+    "quiz": {
+      "promptEn": "When is 'give a heads-up' most useful?",
+      "promptRu": "Когда лучше всего использовать give a heads-up?",
+      "options": ["before an unexpected change happens", "after a project ends", "when ordering dessert", "at the end of a book"],
+      "answerIndex": 0,
+      "explanationEn": "A heads-up is advance notice so others can prepare.",
+      "explanationRu": "Heads-up — заблаговременное предупреждение."
+    }
+  },
+  {
+    "id": "b1-bring-up",
+    "level": "B1",
+    "category": "communication",
+    "register": "neutral",
+    "idiom": "bring up",
+    "ipa": "/brɪŋ ʌp/",
+    "meaningEn": "mention a topic or issue in conversation",
+    "meaningRu": "поднять тему, затронуть вопрос",
+    "nuanceEn": "Separable phrasal verb; very common in meetings and feedback.",
+    "nuanceRu": "Разделяемый фразовый глагол; часто на встречах и в фидбэке.",
+    "examples": [
+      {
+        "en": "I will bring up the budget question at standup.",
+        "ru": "Я подниму вопрос бюджета на дейли.",
+        "context": "workplace"
+      },
+      {
+        "en": "She brought up a great point about mobile padding.",
+        "ru": "Она подметила важную деталь про отступы на мобильном.",
+        "context": "design"
+      },
+      {
+        "en": "Better not bring up politics at dinner.",
+        "ru": "Лучше не поднимать тему политики за ужином.",
+        "context": "social"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'introduce a topic into a discussion'?",
+      "promptRu": "Какая фраза означает «ввести тему в разговор»?",
+      "options": ["bring up", "back down", "tune out", "spell out"],
+      "answerIndex": 0,
+      "explanationEn": "Bring up means to start talking about a subject.",
+      "explanationRu": "Bring up — поднять тему для обсуждения."
+    }
+  },
+  {
+    "id": "b1-rule-out",
+    "level": "B1",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "rule out",
+    "ipa": "/ruːl aʊt/",
+    "meaningEn": "exclude a possibility or option",
+    "meaningRu": "исключить вариант, отмести версию",
+    "nuanceEn": "Frequent in debugging, medicine, investigations, and planning.",
+    "nuanceRu": "Часто в дебаге, медицине, расследованиях и планировании.",
+    "examples": [
+      {
+        "en": "We ruled out a CSS bug after checking the logs.",
+        "ru": "Мы исключили баг в CSS после проверки логов.",
+        "context": "tech"
+      },
+      {
+        "en": "Do not rule out remote work for this role.",
+        "ru": "Не исключай удалёнку для этой позиции.",
+        "context": "hiring"
+      },
+      {
+        "en": "The doctor ruled out a fracture.",
+        "ru": "Врач исключил перелом.",
+        "context": "health"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If engineers rule out a network outage, they ___.",
+      "promptRu": "Если инженеры rule out сбой сети, они ___.",
+      "options": ["decide it is not the cause", "buy new routers", "shut down the app", "ignore the user"],
+      "answerIndex": 0,
+      "explanationEn": "Rule out means to eliminate something as impossible or unlikely.",
+      "explanationRu": "Rule out — исключить версию или вариант."
+    }
+  },
+  {
+    "id": "b1-wrap-your-head-around",
+    "level": "B1",
+    "category": "study",
+    "register": "informal",
+    "idiom": "wrap your head around",
+    "ipa": "/ræp jɔːr hed əˈraʊnd/",
+    "meaningEn": "manage to understand something complex or surprising",
+    "meaningRu": "переварить, разобраться в чём-то сложном или неожиданном",
+    "nuanceEn": "Most often used in negatives or questions ('cannot wrap my head around').",
+    "nuanceRu": "Чаще в отрицаниях и вопросах («никак не укладывается в голове»).",
+    "examples": [
+      {
+        "en": "I still cannot wrap my head around this timezone math.",
+        "ru": "Я всё ещё не могу переварить расчёты с часовыми поясами.",
+        "context": "travel"
+      },
+      {
+        "en": "Give me a minute to wrap my head around the new flow.",
+        "ru": "Дай минуту, чтобы уложить в голове новый сценарий.",
+        "context": "workplace"
+      },
+      {
+        "en": "It is hard to wrap your head around how fast AI tools change.",
+        "ru": "Сложно осознать, как быстро меняются ИИ-инструменты.",
+        "context": "tech"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase fits struggling to grasp a tricky concept?",
+      "promptRu": "Какая фраза подходит, когда сложно понять запутанную идею?",
+      "options": ["wrap your head around", "hit the road", "pay off", "keep in touch"],
+      "answerIndex": 0,
+      "explanationEn": "Wrap your head around means to comprehend something difficult.",
+      "explanationRu": "Wrap your head around — понять и осмыслить сложное."
+    }
+  },
+  {
+    "id": "b1-pay-off",
+    "level": "B1",
+    "category": "growth",
+    "register": "neutral",
+    "idiom": "pay off",
+    "ipa": "/peɪ ɒf/",
+    "meaningEn": "produce good results after time or effort",
+    "meaningRu": "окупиться, дать плоды",
+    "nuanceEn": "Works for studying, investing, habits, and long-term projects.",
+    "nuanceRu": "Подходит для учёбы, инвестиций, привычек и долгих проектов.",
+    "examples": [
+      {
+        "en": "Daily listening practice finally paid off.",
+        "ru": "Ежедневное аудирование наконец окупилось.",
+        "context": "study"
+      },
+      {
+        "en": "Refactoring the router early will pay off later.",
+        "ru": "Ранний рефакторинг роутера окупится позже.",
+        "context": "tech"
+      },
+      {
+        "en": "Her patience paid off with a promotion.",
+        "ru": "Её терпение принесло плоды в виде повышения.",
+        "context": "career"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does it mean if hard work pays off?",
+      "promptRu": "Что значит, если усилия pays off?",
+      "options": ["it brings a worthwhile reward", "it costs extra fees", "it gets cancelled", "it stays secret"],
+      "answerIndex": 0,
+      "explanationEn": "Pay off means to yield a positive return or result.",
+      "explanationRu": "Pay off — оправдать вложения и дать результат."
+    }
+  },
+  {
+    "id": "b1-hit-the-road",
+    "level": "B1",
+    "category": "travel",
+    "register": "informal",
+    "idiom": "hit the road",
+    "ipa": "/hɪt ðə rəʊd/",
+    "meaningEn": "set off on a trip or leave",
+    "meaningRu": "трогаться в путь, выдвигаться",
+    "nuanceEn": "Casual and upbeat; common for road trips and departures.",
+    "nuanceRu": "Бодрая разговорная фраза для поездок и выезда.",
+    "examples": [
+      {
+        "en": "Let us hit the road before rush hour starts.",
+        "ru": "Давай выезжать до начала часа пик.",
+        "context": "driving"
+      },
+      {
+        "en": "We hit the road at six in the morning.",
+        "ru": "Мы тронулись в путь в шесть утра.",
+        "context": "travel"
+      },
+      {
+        "en": "I should hit the road — my train is in an hour.",
+        "ru": "Мне пора выдвигаться — поезд через час.",
+        "context": "farewell"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase is a casual way to say 'start traveling'?",
+      "promptRu": "Какая фраза разговорно означает «отправляться в путь»?",
+      "options": ["hit the road", "back out", "settle down", "sort out"],
+      "answerIndex": 0,
+      "explanationEn": "Hit the road means to begin a journey or depart.",
+      "explanationRu": "Hit the road — выехать, отправиться в дорогу."
+    }
+  },
+  {
+    "id": "b1-sort-out",
+    "level": "B1",
+    "category": "workplace",
+    "register": "informal",
+    "idiom": "sort out",
+    "ipa": "/sɔːrt aʊt/",
+    "meaningEn": "resolve a problem, organize things, or clarify details",
+    "meaningRu": "разрулить, уладить, навести порядок в делах",
+    "nuanceEn": "Very common in British and everyday English for logistics and bugs.",
+    "nuanceRu": "Очень часто в повседневном английском для задач, багов и быта.",
+    "examples": [
+      {
+        "en": "We will sort out the billing issue tomorrow.",
+        "ru": "Завтра разберёмся с вопросом оплаты.",
+        "context": "support"
+      },
+      {
+        "en": "I need to sort out my notes before the exam.",
+        "ru": "Мне нужно разобрать конспекты перед экзаменом.",
+        "context": "study"
+      },
+      {
+        "en": "Everything got sorted out after one quick call.",
+        "ru": "Всё уладилось после одного короткого звонка.",
+        "context": "communication"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'fix a mess or arrange details'?",
+      "promptRu": "Какая фраза означает «уладить проблему или разложить по местам»?",
+      "options": ["sort out", "put up with", "hold back", "turn down"],
+      "answerIndex": 0,
+      "explanationEn": "Sort out means to organize or solve a practical issue.",
+      "explanationRu": "Sort out — привести в порядок или решить вопрос."
+    }
+  },
+  {
+    "id": "b1-put-up-with",
+    "level": "B1",
+    "category": "people",
+    "register": "informal",
+    "idiom": "put up with",
+    "ipa": "/pʊt ʌp wɪð/",
+    "meaningEn": "tolerate something annoying without complaining",
+    "meaningRu": "терпеть, мириться с чем-то раздражающим",
+    "nuanceEn": "Used for noise, bugs, bad habits, or difficult conditions.",
+    "nuanceRu": "Используется про шум, баги, привычки или неудобные условия.",
+    "examples": [
+      {
+        "en": "I cannot put up with constant pop-ups anymore.",
+        "ru": "Я больше не могу терпеть постоянные попапы.",
+        "context": "tech"
+      },
+      {
+        "en": "How do you put up with that loud construction?",
+        "ru": "Как ты терпишь эту громкую стройку?",
+        "context": "housing"
+      },
+      {
+        "en": "She put up with a two-hour commute for a year.",
+        "ru": "Она год мирилась с двухчасовой дорогой.",
+        "context": "workplace"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does it mean to put up with a slow laptop?",
+      "promptRu": "Что значит put up with медленный ноутбук?",
+      "options": ["tolerate it despite annoyance", "replace it immediately", "repair it for free", "sell it online"],
+      "answerIndex": 0,
+      "explanationEn": "Put up with means enduring something unpleasant.",
+      "explanationRu": "Put up with — терпеть неудобство."
+    }
+  },
+  {
+    "id": "b1-turn-down",
+    "level": "B1",
+    "category": "decisions",
+    "register": "neutral",
+    "idiom": "turn down",
+    "ipa": "/tɜːn daʊn/",
+    "meaningEn": "reject an offer, invitation, or request (also lower volume)",
+    "meaningRu": "отклонить предложение или отказ (также убавить звук)",
+    "nuanceEn": "Very frequent with job offers, pitches, and invitations.",
+    "nuanceRu": "Часто с офферами, предложениями и приглашениями.",
+    "examples": [
+      {
+        "en": "He turned down the offer because the hours were too rigid.",
+        "ru": "Он отклонил предложение из-за слишком жёсткого графика.",
+        "context": "career"
+      },
+      {
+        "en": "Can you turn down the music a bit?",
+        "ru": "Можешь немного убавить музыку?",
+        "context": "home"
+      },
+      {
+        "en": "They turned down our feature request for now.",
+        "ru": "Они пока отклонили наш запрос на фичу.",
+        "context": "product"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If you turn down an invitation, you ___.",
+      "promptRu": "Если ты turn down приглашение, ты ___.",
+      "options": ["politely decline it", "accept it right away", "forward it to everyone", "reschedule it twice"],
+      "answerIndex": 0,
+      "explanationEn": "Turn down means refusing an offer or reducing volume/heat.",
+      "explanationRu": "Turn down — отказать или убавить уровень."
+    }
+  },
+  {
+    "id": "b1-back-out",
+    "level": "B1",
+    "category": "people",
+    "register": "informal",
+    "idiom": "back out",
+    "ipa": "/bæk aʊt/",
+    "meaningEn": "withdraw from an agreement or plan at the last minute",
+    "meaningRu": "отказаться от договорённости или соскочить в последний момент",
+    "nuanceEn": "Often paired with 'of' ('back out of a deal').",
+    "nuanceRu": "Часто с предлогом of («выйти из сделки»).",
+    "examples": [
+      {
+        "en": "Two speakers backed out of the conference yesterday.",
+        "ru": "Вчера двое спикеров снялись с конференции.",
+        "context": "events"
+      },
+      {
+        "en": "Do not back out now — we already booked the table.",
+        "ru": "Не сливайся сейчас, мы уже забронировали стол.",
+        "context": "social"
+      },
+      {
+        "en": "The buyer backed out at the last moment.",
+        "ru": "Покупатель вышел из сделки в последний момент.",
+        "context": "business"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'cancel your part in an agreed plan'?",
+      "promptRu": "Какая фраза означает «отменить своё участие в договорённости»?",
+      "options": ["back out", "follow up", "chip in", "catch up"],
+      "answerIndex": 0,
+      "explanationEn": "Back out means abandoning a commitment.",
+      "explanationRu": "Back out — отказаться от взятых обязательств."
+    }
+  },
+  {
+    "id": "b1-follow-up",
+    "level": "B1",
+    "category": "workplace",
+    "register": "neutral",
+    "idiom": "follow up",
+    "ipa": "/ˈfɒl.əʊ ʌp/",
+    "meaningEn": "check back or continue action after an earlier message or meeting",
+    "meaningRu": "вернуться с апдейтом, дожать вопрос после встречи или письма",
+    "nuanceEn": "Core phrase in sales, hiring, support, and project updates.",
+    "nuanceRu": "Базовая фраза для переписок, найма, поддержки и статусов.",
+    "examples": [
+      {
+        "en": "I am following up on the design specs we discussed.",
+        "ru": "Возвращаюсь к спекам дизайна, которые мы обсуждали.",
+        "context": "email"
+      },
+      {
+        "en": "Let us follow up next week once the metrics settle.",
+        "ru": "Вернёмся к этому на следующей неделе, когда устаканятся метрики.",
+        "context": "analytics"
+      },
+      {
+        "en": "Remember to follow up with candidates who completed the task.",
+        "ru": "Не забудь написать кандидатам, которые выполнили задание.",
+        "context": "hiring"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What is a follow-up email?",
+      "promptRu": "Что такое follow-up письмо?",
+      "options": ["a message continuing a previous conversation", "an unsubscribe link", "a spam invoice", "a vacation auto-reply"],
+      "answerIndex": 0,
+      "explanationEn": "Follow up means taking next steps or checking progress after prior contact.",
+      "explanationRu": "Follow up — продолжение коммуникации или проверка статуса."
+    }
+  },
+  {
+    "id": "b1-chip-in",
+    "level": "B1",
+    "category": "social",
+    "register": "informal",
+    "idiom": "chip in",
+    "ipa": "/tʃɪp ɪn/",
+    "meaningEn": "contribute money, time, or effort to a shared goal",
+    "meaningRu": "скинуться, внести свою долю или помощь",
+    "nuanceEn": "Common for gifts, group dinners, open-source fixes, and chores.",
+    "nuanceRu": "Часто для подарков, ужинов, правок и общих дел.",
+    "examples": [
+      {
+        "en": "Everyone chipped in ten euros for her farewell gift.",
+        "ru": "Все скинулись по десять евро на подарок ей на прощание.",
+        "context": "office"
+      },
+      {
+        "en": "Can you chip in with the slides before noon?",
+        "ru": "Можешь подключиться к слайдам до полудня?",
+        "context": "teamwork"
+      },
+      {
+        "en": "Thanks to everyone who chipped in during the incident.",
+        "ru": "Спасибо всем, кто помог во время инцидента.",
+        "context": "tech"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'pitch in money or help with others'?",
+      "promptRu": "Какая фраза означает «вложиться деньгами или помощью вместе со всеми»?",
+      "options": ["chip in", "zone out", "call off", "settle for"],
+      "answerIndex": 0,
+      "explanationEn": "Chip in means contributing a share.",
+      "explanationRu": "Chip in — скинуться или помочь в общем деле."
+    }
+  },
+  {
+    "id": "b1-catch-up",
+    "level": "B1",
+    "category": "communication",
+    "register": "informal",
+    "idiom": "catch up",
+    "ipa": "/kætʃ ʌp/",
+    "meaningEn": "exchange news after a break, or reach the current pace",
+    "meaningRu": "поболтать и сверить новости; также наверстать упущенное",
+    "nuanceEn": "Works both socially ('catch up over coffee') and for backlog ('catch up on tickets').",
+    "nuanceRu": "Работает и для встреч («поболтать за кофе»), и для бэклога.",
+    "examples": [
+      {
+        "en": "Let us catch up over coffee next Thursday.",
+        "ru": "Давай пообщаемся за кофе в следующий четверг.",
+        "context": "social"
+      },
+      {
+        "en": "I spent Sunday catching up on unread messages.",
+        "ru": "Я потратил воскресенье, чтобы разобрать непрочитанные сообщения.",
+        "context": "productivity"
+      },
+      {
+        "en": "Run ahead — I will catch up in two minutes.",
+        "ru": "Беги вперёд, я догоню через пару минут.",
+        "context": "sports"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'catch up with an old friend' mean?",
+      "promptRu": "Что значит catch up with an old friend?",
+      "options": ["talk and share recent life updates", "argue about the past", "borrow a car", "send a formal report"],
+      "answerIndex": 0,
+      "explanationEn": "Catch up means sharing news or getting back to speed.",
+      "explanationRu": "Catch up — сверить новости или догнать темп."
+    }
+  },
+  {
+    "id": "b1-call-off",
+    "level": "B1",
+    "category": "planning",
+    "register": "neutral",
+    "idiom": "call off",
+    "ipa": "/kɔːl ɒf/",
+    "meaningEn": "cancel an event, match, or plan that was already scheduled",
+    "meaningRu": "отменить встречу, мероприятие или план",
+    "nuanceEn": "Different from 'put off' (which means postpone to later).",
+    "nuanceRu": "Отличается от put off (перенести на потом): call off — именно отменить.",
+    "examples": [
+      {
+        "en": "They called off the outdoor concert due to lightning.",
+        "ru": "Концерт под открытым небом отменили из-за молний.",
+        "context": "weather"
+      },
+      {
+        "en": "We called off the sync since everything is clear in docs.",
+        "ru": "Мы отменили созвон, раз всё понятно в документах.",
+        "context": "workplace"
+      },
+      {
+        "en": "The search was called off at dusk.",
+        "ru": "Поиски свернули в сумерках.",
+        "context": "news"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'cancel' rather than 'postpone'?",
+      "promptRu": "Какая фраза означает именно «отменить», а не «перенести»?",
+      "options": ["call off", "look into", "bring about", "carry on"],
+      "answerIndex": 0,
+      "explanationEn": "Call off means cancelling something planned.",
+      "explanationRu": "Call off — отменить запланированное."
+    }
+  },
+  {
+    "id": "b1-look-into",
+    "level": "B1",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "look into",
+    "ipa": "/lʊk ˈɪn.tuː/",
+    "meaningEn": "investigate or check the facts about something",
+    "meaningRu": "изучить вопрос, проверить детали, разобраться",
+    "nuanceEn": "Polite, practical verb for support tickets, bugs, and options.",
+    "nuanceRu": "Уместный глагол для тикетов, багов, цен и вариантов.",
+    "examples": [
+      {
+        "en": "Support is looking into why the webhook timed out.",
+        "ru": "Поддержка разбирается, почему вебхук упал по таймауту.",
+        "context": "tech"
+      },
+      {
+        "en": "We should look into cheaper hosting tiers.",
+        "ru": "Нам стоит изучить более дешёвые тарифы хостинга.",
+        "context": "finance"
+      },
+      {
+        "en": "I will look into that course and tell you what I think.",
+        "ru": "Я посмотрю этот курс и скажу своё мнение.",
+        "context": "study"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If a manager says 'I will look into it', they will ___.",
+      "promptRu": "Если руководитель говорит «I will look into it», он ___.",
+      "options": ["investigate and gather facts", "immediately fire someone", "delete the repository", "ignore the email"],
+      "answerIndex": 0,
+      "explanationEn": "Look into means checking details or investigating.",
+      "explanationRu": "Look into — проверить и изучить вопрос."
+    }
+  },
+  {
+    "id": "b1-settle-for",
+    "level": "B1",
+    "category": "decisions",
+    "register": "neutral",
+    "idiom": "settle for",
+    "ipa": "/ˈset.əl fɔːr/",
+    "meaningEn": "accept something less than ideal because it is good enough",
+    "meaningRu": "согласиться на вариант попроще, довольствоваться меньшим",
+    "nuanceEn": "Common in housing searches, compromises, and product trade-offs.",
+    "nuanceRu": "Часто при поиске жилья, компромиссах и выборе продукта.",
+    "examples": [
+      {
+        "en": "We could not find a direct flight, so we settled for one stop.",
+        "ru": "Прямого рейса не нашли, поэтому согласились на одну пересадку.",
+        "context": "travel"
+      },
+      {
+        "en": "Do not settle for vague answers in an interview.",
+        "ru": "Не соглашайся на размытые ответы на собеседовании.",
+        "context": "career"
+      },
+      {
+        "en": "For MVP, let us settle for a simple local cache.",
+        "ru": "Для MVP ограничимся простым локальным кэшем.",
+        "context": "tech"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'settle for a second-best option' mean?",
+      "promptRu": "Что значит settle for второй по качеству вариант?",
+      "options": ["accept it as a compromise", "refuse every option", "demand a refund", "win first place"],
+      "answerIndex": 0,
+      "explanationEn": "Settle for means accepting less than your first choice.",
+      "explanationRu": "Settle for — принять компромиссный вариант."
+    }
+  },
+  {
+    "id": "b1-carry-on",
+    "level": "B1",
+    "category": "habits",
+    "register": "neutral",
+    "idiom": "carry on",
+    "ipa": "/ˈkær.i ɒn/",
+    "meaningEn": "continue doing something despite interruption or difficulty",
+    "meaningRu": "продолжать, не останавливаться",
+    "nuanceEn": "Natural in both spoken encouragement and instructions.",
+    "nuanceRu": "Естественно и в поддержке, и в инструкциях.",
+    "examples": [
+      {
+        "en": "Sorry for the noise — please carry on.",
+        "ru": "Извините за шум — продолжайте, пожалуйста.",
+        "context": "meeting"
+      },
+      {
+        "en": "Carry on reviewing five idioms a day.",
+        "ru": "Продолжай повторять по пять идиом в день.",
+        "context": "study"
+      },
+      {
+        "en": "The team carried on shipping fixes during the holiday.",
+        "ru": "Команда продолжила выкатывать фиксы в праздники.",
+        "context": "workplace"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase is a direct synonym of 'continue'?",
+      "promptRu": "Какая фраза является прямым синонимом continue?",
+      "options": ["carry on", "give up", "zone out", "call off"],
+      "answerIndex": 0,
+      "explanationEn": "Carry on means to keep going.",
+      "explanationRu": "Carry on — продолжать начатое."
+    }
+  },
+  {
+    "id": "b1-zone-out",
+    "level": "B1",
+    "category": "habits",
+    "register": "informal",
+    "idiom": "zone out",
+    "ipa": "/zəʊn aʊt/",
+    "meaningEn": "stop paying attention and drift off mentally",
+    "meaningRu": "залипнуть, отключиться мыслями, потерять фокус",
+    "nuanceEn": "Very common for long calls, lectures, or late-night scrolling.",
+    "nuanceRu": "Очень часто про долгие созвоны, лекции или поздний скролл.",
+    "examples": [
+      {
+        "en": "I zoned out halfway through the two-hour webinar.",
+        "ru": "Я отключился на середине двухчасового вебинара.",
+        "context": "study"
+      },
+      {
+        "en": "Sorry, can you repeat that? I zoned out for a second.",
+        "ru": "Извини, повтори, пожалуйста? Я на секунду завис.",
+        "context": "call"
+      },
+      {
+        "en": "Short breaks stop me from zoning out.",
+        "ru": "Короткие паузы не дают мне выпадать из фокуса.",
+        "context": "productivity"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If you zone out during a lecture, you ___.",
+      "promptRu": "Если ты zone out на лекции, ты ___.",
+      "options": ["lose mental focus", "take notes fast", "ask three questions", "record the audio"],
+      "answerIndex": 0,
+      "explanationEn": "Zone out means spacing out or losing concentration.",
+      "explanationRu": "Zone out — потерять концентрацию и уйти в свои мысли."
+    }
+  }
+]
