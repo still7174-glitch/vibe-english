@@ -7,7 +7,6 @@ const GLYPHS = {
   flame: '🔥',
   tag: '🏷',
   aa: 'Aa',
-  tree: 'T',
   spark: '✦',
   chat: '💬',
   style: '🎨',
