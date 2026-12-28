@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import TopBar from './components/TopBar';
 import Sidebar from './components/Sidebar';
 import BottomNav from './components/BottomNav';
+import MobileMenuDrawer from './components/MobileMenuDrawer';
 import VocabPage from './components/VocabPage';
 import MistakesPage from './components/MistakesPage';
 import SpeakingPage from './components/SpeakingPage';
@@ -196,6 +197,7 @@ export default function App() {
   const [session, setSession] = useState(() => readSavedSession());
   const [state, setState] = useState(loadState);
   const [route, setRoute] = useState('home');
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [authOpen, setAuthOpen] = useState(() => !readSavedSession());
   const [groupCode, setGroupCode] = useState(() => {
     try {
@@ -301,7 +303,6 @@ export default function App() {
         EMPTY_PROFILE_DATA();
       const nextData = {
         ...EMPTY_PROFILE_DATA(),
-      
         ...rawData,
         completedGrammar: Array.isArray(rawData.completedGrammar) ? rawData.completedGrammar : [],
         words: dedupeWords(rawData.words, existingProfile.level),
@@ -1026,12 +1027,13 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen pb-16 md:pb-6">
+    <div className="min-h-screen pb-24 md:pb-6">
       <TopBar
         level={level}
         uiLang={uiLang}
         onLevelChange={handleLevelChange}
         onNavigate={setRoute}
+        onOpenMenu={() => setMobileMenuOpen(true)}
         activeRoute={route}
         stats={stats}
       />
@@ -1045,7 +1047,21 @@ export default function App() {
         />
         <main className="min-w-0 flex-1 p-3 sm:p-5">{renderContent()}</main>
       </div>
-      <BottomNav activeRoute={route} onNavigate={setRoute} uiLang={uiLang} />
+      <MobileMenuDrawer
+        open={mobileMenuOpen}
+        onClose={() => setMobileMenuOpen(false)}
+        activeRoute={route}
+        onNavigate={setRoute}
+        streakDays={activeData.activity.streakDays}
+        activeProfile={activeProfile}
+        uiLang={uiLang}
+      />
+      <BottomNav
+        activeRoute={route}
+        onNavigate={setRoute}
+        onOpenMenu={() => setMobileMenuOpen(true)}
+        uiLang={uiLang}
+      />
       <AuthGateModal
         open={authOpen || !hasSession}
         forced={!hasSession}
