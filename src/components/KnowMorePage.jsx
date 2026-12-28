@@ -1,7 +1,19 @@
 import { FUNCTIONAL_STYLES, KNOW_MORE_BY_LEVEL } from '../data/mockData';
+import IdiomsSection from './IdiomsSection';
 
 export default function KnowMorePage({ level, sectionKey, defaultStyle, uiLang, onSaveToVocab }) {
   const isEn = uiLang === 'en';
+
+  if (sectionKey === 'idioms') {
+    return (
+      <IdiomsSection
+        level={level}
+        uiLang={uiLang}
+        onSaveToVocab={onSaveToVocab}
+      />
+    );
+  }
+
   if (sectionKey === 'styles') {
     return (
       <div className="ve-surface rounded-2xl border p-5 space-y-3">
@@ -37,7 +49,11 @@ export default function KnowMorePage({ level, sectionKey, defaultStyle, uiLang, 
               <div className="font-medium">{item.en}</div>
               <div className="ve-muted text-xs">{item.ru}</div>
             </div>
-            <button onClick={() => onSaveToVocab({ word: item.en, translation: item.ru, example: '', level })} className="ve-btn-ghost rounded-xl border px-3 py-1.5 text-xs">
+            <button
+              type="button"
+              onClick={() => onSaveToVocab?.({ word: item.en, translation: item.ru, example: '', level })}
+              className="ve-btn-ghost rounded-xl border px-3 py-1.5 text-xs"
+            >
               + {isEn ? `Add to ${level}` : `В ${level}`}
             </button>
           </div>
