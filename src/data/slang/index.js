@@ -1,12 +1,13 @@
 import b1 from './b1.json';
 import a1a2 from './a1-a2.json';
+import b2 from './b2.json';
 
 const A1_A2_ITEMS = Array.isArray(a1a2) ? a1a2 : [];
 const SLANG_BY_LEVEL = {
   A1: A1_A2_ITEMS,
   A2: A1_A2_ITEMS,
   B1: Array.isArray(b1) ? b1 : [],
-  B2: [],
+  B2: Array.isArray(b2) ? b2 : [],
   C1: [],
 };
 
