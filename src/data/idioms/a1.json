@@ -1,1 +1,600 @@
 
+[
+  {
+    "id": "a1-nice-to-meet-you",
+    "level": "A1",
+    "category": "greetings",
+    "register": "neutral",
+    "idiom": "nice to meet you",
+    "ipa": "/naɪs tə miːt juː/",
+    "meaningRu": "приятно познакомиться",
+    "meaningEn": "pleased to meet someone for the first time",
+    "literalRu": "приятно встретить тебя",
+    "nuanceRu": "Стандартная фраза при знакомстве; в неформальной речи часто звучит как nice meeting you.",
+    "nuanceEn": "Standard greeting on first meeting; often shortened informally.",
+    "examples": [
+      {
+        "en": "Hi Anna, nice to meet you.",
+        "ru": "Привет, Анна, приятно познакомиться.",
+        "context": "first meeting"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Что сказать новому знакомому при первой встрече?",
+      "promptEn": "What do you say when meeting someone for the first time?",
+      "options": ["nice to meet you", "good night", "see you later", "no problem"],
+      "answerIndex": 0,
+      "explanationRu": "Nice to meet you — базовая фраза при знакомстве."
+    }
+  },
+  {
+    "id": "a1-see-you-soon",
+    "level": "A1",
+    "category": "greetings",
+    "register": "informal",
+    "idiom": "see you soon",
+    "ipa": "/siː juː suːn/",
+    "meaningRu": "скоро увидимся",
+    "meaningEn": "goodbye with plans to meet again soon",
+    "literalRu": "увижу тебя скоро",
+    "nuanceRu": "Подходит для друзей, коллег и переписки.",
+    "nuanceEn": "Natural for friends, coworkers, and chats.",
+    "examples": [
+      {
+        "en": "Bye! See you soon at the cafe.",
+        "ru": "Пока! Скоро увидимся в кафе.",
+        "context": "farewell"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Как коротко попрощаться с другом, если скоро встретитесь?",
+      "promptEn": "How do you say goodbye if you'll meet again soon?",
+      "options": ["see you soon", "good morning", "my turn", "take a seat"],
+      "answerIndex": 0,
+      "explanationRu": "See you soon — «скоро увидимся»."
+    }
+  },
+  {
+    "id": "a1-how-are-you-doing",
+    "level": "A1",
+    "category": "greetings",
+    "register": "informal",
+    "idiom": "how are you doing",
+    "ipa": "/haʊ ər juː ˈduː.ɪŋ/",
+    "meaningRu": "как дела, как ты",
+    "meaningEn": "casual way to ask how someone is",
+    "literalRu": "как ты делаешь",
+    "nuanceRu": "Чаще всего отвечает на него короткое I'm good или Not bad.",
+    "nuanceEn": "Usually answered briefly with 'I'm good' or 'Not bad'.",
+    "examples": [
+      {
+        "en": "Hey Tom, how are you doing?",
+        "ru": "Эй, Том, как дела?",
+        "context": "casual chat"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Какой вопрос звучит естественно при встрече с другом?",
+      "promptEn": "Which question sounds natural when greeting a friend?",
+      "options": ["how are you doing", "what time is it", "no rush", "by heart"],
+      "answerIndex": 0,
+      "explanationRu": "How are you doing — разговорный вариант «как дела?»."
+    }
+  },
+  {
+    "id": "a1-no-problem",
+    "level": "A1",
+    "category": "communication",
+    "register": "informal",
+    "idiom": "no problem",
+    "ipa": "/nəʊ ˈprɒb.ləm/",
+    "meaningRu": "без проблем, не за что",
+    "meaningEn": "it is easy to help or you are welcome",
+    "literalRu": "нет проблемы",
+    "nuanceRu": "Очень частый ответ на спасибо или просьбу о помощи.",
+    "nuanceEn": "Very common reply to thanks or requests.",
+    "examples": [
+      {
+        "en": "Thanks for the water. — No problem!",
+        "ru": "Спасибо за воду. — Без проблем!",
+        "context": "helping out"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Как вежливо и просто ответить на «Спасибо за помощь»?",
+      "promptEn": "How do you casually reply to 'Thanks for helping'?",
+      "options": ["no problem", "sleep tight", "cold turkey", "break a leg"],
+      "answerIndex": 0,
+      "explanationRu": "No problem — «не за что / без проблем»."
+    }
+  },
+  {
+    "id": "a1-my-pleasure",
+    "level": "A1",
+    "category": "communication",
+    "register": "neutral",
+    "idiom": "my pleasure",
+    "ipa": "/maɪ ˈpleʒ.ər/",
+    "meaningRu": "рад помочь, обращайтесь",
+    "meaningEn": "polite way to say you are happy to help",
+    "literalRu": "моё удовольствие",
+    "nuanceRu": "Чуть более тёплый и вежливый ответ на thank you, чем no problem.",
+    "nuanceEn": "Slightly warmer and more polite than 'no problem'.",
+    "examples": [
+      {
+        "en": "Thank you for the directions. — My pleasure.",
+        "ru": "Спасибо за подсказку. — Всегда пожалуйста.",
+        "context": "service"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Что значит my pleasure в ответ на благодарность?",
+      "promptEn": "What does 'my pleasure' mean after 'thank you'?",
+      "options": ["рад помочь", "я опоздал", "мне холодно", "повтори ещё раз"],
+      "answerIndex": 0,
+      "explanationRu": "My pleasure — вежливое «обращайтесь / рад помочь»."
+    }
+  },
+  {
+    "id": "a1-take-a-seat",
+    "level": "A1",
+    "category": "daily-life",
+    "register": "neutral",
+    "idiom": "take a seat",
+    "ipa": "/teɪk ə siːt/",
+    "meaningRu": "присаживайтесь, садитесь",
+    "meaningEn": "sit down, please",
+    "literalRu": "взять сиденье",
+    "nuanceRu": "Уместно дома, в офисе, в кафе и на приёме.",
+    "nuanceEn": "Fits offices, cafes, classrooms, and homes.",
+    "examples": [
+      {
+        "en": "Please take a seat and wait here.",
+        "ru": "Пожалуйста, присаживайтесь и подождите здесь.",
+        "context": "reception"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Какая фраза приглашает человека сесть?",
+      "promptEn": "Which phrase invites someone to sit down?",
+      "options": ["take a seat", "hang on", "go ahead", "make up"],
+      "answerIndex": 0,
+      "explanationRu": "Take a seat — «садитесь / присаживайтесь»."
+    }
+  },
+  {
+    "id": "a1-go-ahead",
+    "level": "A1",
+    "category": "communication",
+    "register": "neutral",
+    "idiom": "go ahead",
+    "ipa": "/ɡəʊ əˈhed/",
+    "meaningRu": "валяй, начинай, проходи",
+    "meaningEn": "start, proceed, or do it",
+    "literalRu": "идти вперёд",
+    "nuanceRu": "Используется, когда даёшь разрешение начать говорить или действовать.",
+    "nuanceEn": "Used to give permission to start or continue.",
+    "examples": [
+      {
+        "en": "Can I ask a question? — Yes, go ahead.",
+        "ru": "Можно задать вопрос? — Да, конечно.",
+        "context": "lesson"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Что ответить на «Можно я зайду?», если не против?",
+      "promptEn": "How do you allow someone to enter or start?",
+      "options": ["go ahead", "fall asleep", "out of order", "so far"],
+      "answerIndex": 0,
+      "explanationRu": "Go ahead — «начинай / проходи / действуй»."
+    }
+  },
+  {
+    "id": "a1-hang-on",
+    "level": "A1",
+    "category": "communication",
+    "register": "informal",
+    "idiom": "hang on",
+    "ipa": "/hæŋ ɒn/",
+    "meaningRu": "подожди секунду, не вешай трубку",
+    "meaningEn": "wait a moment",
+    "literalRu": "держаться на весу",
+    "nuanceRu": "Разговорный аналог wait a second; в деловом письме лучше не писать.",
+    "nuanceEn": "Informal 'wait a second'; avoid in formal emails.",
+    "examples": [
+      {
+        "en": "Hang on, I am looking for my keys.",
+        "ru": "Подожди, я ищу ключи.",
+        "context": "at home"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Как попросить друга подождать минутку в разговоре?",
+      "promptEn": "How do you ask a friend to wait a second?",
+      "options": ["hang on", "get dressed", "wake up", "on time"],
+      "answerIndex": 0,
+      "explanationRu": "Hang on — разговорное «подожди»."
+    }
+  },
+  {
+    "id": "a1-on-time",
+    "level": "A1",
+    "category": "time",
+    "register": "neutral",
+    "idiom": "on time",
+    "ipa": "/ɒn taɪm/",
+    "meaningRu": "вовремя, по расписанию",
+    "meaningEn": "at the planned time, not late",
+    "literalRu": "на времени",
+    "nuanceRu": "Не путать с in time (успеть до какого-то момента).",
+    "nuanceEn": "Different from 'in time' (early enough before a deadline).",
+    "examples": [
+      {
+        "en": "The bus is always on time.",
+        "ru": "Автобус всегда приходит вовремя.",
+        "context": "transport"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Что значит прийти на урок on time?",
+      "promptEn": "What does arriving 'on time' mean?",
+      "options": ["ровно к началу", "на час позже", "вчера", "по ошибке"],
+      "answerIndex": 0,
+      "explanationRu": "On time — точно по расписанию."
+    }
+  },
+  {
+    "id": "a1-in-a-hurry",
+    "level": "A1",
+    "category": "time",
+    "register": "neutral",
+    "idiom": "in a hurry",
+    "ipa": "/ɪn ə ˈhʌr.i/",
+    "meaningRu": "в спешке, торопиться",
+    "meaningEn": "rushing because there is little time",
+    "literalRu": "в спешке",
+    "nuanceRu": "Обычно употребляется с глаголом to be (I'm in a hurry).",
+    "nuanceEn": "Usually paired with 'be' ('I'm in a hurry').",
+    "examples": [
+      {
+        "en": "Sorry, I am in a hurry today.",
+        "ru": "Извини, я сегодня спешу.",
+        "context": "morning"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Какая фраза описывает человека, который спешит?",
+      "promptEn": "Which phrase describes someone rushing?",
+      "options": ["in a hurry", "at home", "by bus", "all right"],
+      "answerIndex": 0,
+      "explanationRu": "Be in a hurry — «торопиться / спешить»."
+    }
+  },
+  {
+    "id": "a1-no-rush",
+    "level": "A1",
+    "category": "time",
+    "register": "informal",
+    "idiom": "no rush",
+    "ipa": "/nəʊ rʌʃ/",
+    "meaningRu": "не спеши, времени хватает",
+    "meaningEn": "take your time, there is no deadline",
+    "literalRu": "никакой спешки",
+    "nuanceRu": "Хорошо снимает напряжение при просьбе или отправке сообщения.",
+    "nuanceEn": "Reassuring phrase for replies and requests.",
+    "examples": [
+      {
+        "en": "Reply whenever you can, no rush.",
+        "ru": "Ответь, когда сможешь, без спешки.",
+        "context": "messaging"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Что значит «No rush» в переписке?",
+      "promptEn": "What does 'No rush' mean in a chat?",
+      "options": ["не торопись", "срочно звони", "уже закрыто", "ошибка"],
+      "answerIndex": 0,
+      "explanationRu": "No rush — «не спеши / дедлайна нет»."
+    }
+  },
+  {
+    "id": "a1-so-far",
+    "level": "A1",
+    "category": "basics",
+    "register": "neutral",
+    "idiom": "so far",
+    "ipa": "/səʊ fɑːr/",
+    "meaningRu": "пока что, до сих пор",
+    "meaningEn": "until now",
+    "literalRu": "так далеко",
+    "nuanceRu": "Часто стоит в конце предложения, когда подводишь промежуточный итог.",
+    "nuanceEn": "Often placed at the end of a sentence for a current status.",
+    "examples": [
+      {
+        "en": "The trip is great so far.",
+        "ru": "Поездка пока проходит отлично.",
+        "context": "travel"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Какая фраза переводится как «пока что»?",
+      "promptEn": "Which phrase means 'until now'?",
+      "options": ["so far", "far away", "at once", "once more"],
+      "answerIndex": 0,
+      "explanationRu": "So far — «пока что / до настоящего момента»."
+    }
+  },
+  {
+    "id": "a1-once-more",
+    "level": "A1",
+    "category": "study",
+    "register": "neutral",
+    "idiom": "once more",
+    "ipa": "/wʌns mɔːr/",
+    "meaningRu": "ещё раз",
+    "meaningEn": "one more time",
+    "literalRu": "один раз больше",
+    "nuanceRu": "Полезно на уроках английского и при аудировании.",
+    "nuanceEn": "Handy in language classes and listening practice.",
+    "examples": [
+      {
+        "en": "Can you say that once more, please?",
+        "ru": "Можете сказать это ещё раз, пожалуйста?",
+        "context": "study"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Как попросить повторить фразу ещё раз?",
+      "promptEn": "How do you ask to repeat something one more time?",
+      "options": ["once more", "at first", "in fact", "by car"],
+      "answerIndex": 0,
+      "explanationRu": "Once more — «ещё раз»."
+    }
+  },
+  {
+    "id": "a1-by-heart",
+    "level": "A1",
+    "category": "study",
+    "register": "neutral",
+    "idiom": "by heart",
+    "ipa": "/baɪ hɑːt/",
+    "meaningRu": "наизусть",
+    "meaningEn": "from memory without reading",
+    "literalRu": "сердцем",
+    "nuanceRu": "Говорится про стихи, песни, номера телефонов и фразы.",
+    "nuanceEn": "Used for poems, lyrics, numbers, and phrases.",
+    "examples": [
+      {
+        "en": "I know this short poem by heart.",
+        "ru": "Я знаю это короткое стихотворение наизусть.",
+        "context": "learning"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Что значит learn a song by heart?",
+      "promptEn": "What does 'learn a song by heart' mean?",
+      "options": ["выучить наизусть", "спеть громко", "записать на видео", "перевести"],
+      "answerIndex": 0,
+      "explanationRu": "By heart — «наизусть»."
+    }
+  },
+  {
+    "id": "a1-make-sense",
+    "level": "A1",
+    "category": "study",
+    "register": "neutral",
+    "idiom": "make sense",
+    "ipa": "/meɪk sens/",
+    "meaningRu": "иметь смысл, быть понятным",
+    "meaningEn": "be logical or easy to understand",
+    "literalRu": "сделать смысл",
+    "nuanceRu": "Часто используется в вопросе Does that make sense? (Понятно?).",
+    "nuanceEn": "Common in 'Does that make sense?'",
+    "examples": [
+      {
+        "en": "Your example makes sense now.",
+        "ru": "Твой пример теперь понятен.",
+        "context": "explanation"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Что спрашивает учитель фразой «Does this make sense?»?",
+      "promptEn": "What does 'Does this make sense?' ask?",
+      "options": ["это понятно / логично?", "сколько это стоит?", "который час?", "кто пришёл?"],
+      "answerIndex": 0,
+      "explanationRu": "Make sense — «иметь смысл / быть понятным»."
+    }
+  },
+  {
+    "id": "a1-all-right",
+    "level": "A1",
+    "category": "basics",
+    "register": "neutral",
+    "idiom": "all right",
+    "ipa": "/ˌɔːl ˈraɪt/",
+    "meaningRu": "в порядке, нормально, ладно",
+    "meaningEn": "okay, safe, or acceptable",
+    "literalRu": "всё правильно",
+    "nuanceRu": "Подходит и как вопрос (Are you all right?), и как согласие.",
+    "nuanceEn": "Works both as a check-in question and agreement.",
+    "examples": [
+      {
+        "en": "Are you all right? You look tired.",
+        "ru": "Ты в порядке? Ты выглядишь уставшим.",
+        "context": "care"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Какая фраза подходит, чтобы спросить «Ты в порядке?»?",
+      "promptEn": "Which phrase asks 'Are you okay?'",
+      "options": ["all right", "good luck", "take care", "wake up"],
+      "answerIndex": 0,
+      "explanationRu": "All right — «в порядке / нормально»."
+    }
+  },
+  {
+    "id": "a1-take-care",
+    "level": "A1",
+    "category": "greetings",
+    "register": "neutral",
+    "idiom": "take care",
+    "ipa": "/teɪk keər/",
+    "meaningRu": "береги себя, пока",
+    "meaningEn": "friendly goodbye wishing safety",
+    "literalRu": "бери заботу",
+    "nuanceRu": "Мягкое прощание с друзьями, родными и коллегами.",
+    "nuanceEn": "Warm goodbye for friends, family, and coworkers.",
+    "examples": [
+      {
+        "en": "Have a safe trip and take care!",
+        "ru": "Хорошей дороги и береги себя!",
+        "context": "travel"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Где уместнее всего сказать Take care?",
+      "promptEn": "Where does 'Take care' fit best?",
+      "options": ["при прощании", "при заказе кофе", "в начале звонка", "в магазине"],
+      "answerIndex": 0,
+      "explanationRu": "Take care — тёплое «береги себя / пока»."
+    }
+  },
+  {
+    "id": "a1-good-luck",
+    "level": "A1",
+    "category": "social",
+    "register": "neutral",
+    "idiom": "good luck",
+    "ipa": "/ɡʊd lʌk/",
+    "meaningRu": "удачи",
+    "meaningEn": "wish for success",
+    "literalRu": "хорошая удача",
+    "nuanceRu": "Перед экзаменом, собеседованием или выступлением.",
+    "nuanceEn": "Used before tests, interviews, or presentations.",
+    "examples": [
+      {
+        "en": "Good luck with your English test!",
+        "ru": "Удачи на тесте по английскому!",
+        "context": "exam"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Что сказать другу перед экзаменом?",
+      "promptEn": "What do you tell a friend before an exam?",
+      "options": ["good luck", "never mind", "out of bed", "at last"],
+      "answerIndex": 0,
+      "explanationRu": "Good luck — «удачи»."
+    }
+  },
+  {
+    "id": "a1-never-mind",
+    "level": "A1",
+    "category": "communication",
+    "register": "informal",
+    "idiom": "never mind",
+    "ipa": "/ˈnev.ər maɪnd/",
+    "meaningRu": "не важно, забудь, ничего страшного",
+    "meaningEn": "it does not matter or forget about it",
+    "literalRu": "никогда не обращай внимания",
+    "nuanceRu": "Удобно, когда не хочешь нагружать человека мелочью.",
+    "nuanceEn": "Useful when a small mistake or question does not matter.",
+    "examples": [
+      {
+        "en": "Sorry I cannot open the link. — Never mind.",
+        "ru": "Извини, не могу открыть ссылку. — Не страшно.",
+        "context": "chat"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Какое значение ближе всего к never mind?",
+      "promptEn": "Which meaning is closest to 'never mind'?",
+      "options": ["не важно / забудь", "я согласен", "повтори громче", "до завтра"],
+      "answerIndex": 0,
+      "explanationRu": "Never mind — «не важно / ничего страшного»."
+    }
+  },
+  {
+    "id": "a1-at-last",
+    "level": "A1",
+    "category": "time",
+    "register": "neutral",
+    "idiom": "at last",
+    "ipa": "/ət lɑːst/",
+    "meaningRu": "наконец-то",
+    "meaningEn": "after a long wait",
+    "literalRu": "наконец",
+    "nuanceRu": "Показывает облегчение после долгого ожидания.",
+    "nuanceEn": "Expresses relief after waiting.",
+    "examples": [
+      {
+        "en": "At last, the weekend is here.",
+        "ru": "Наконец-то наступили выходные.",
+        "context": "friday"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Какая фраза передаёт «наконец-то» после ожидания?",
+      "promptEn": "Which phrase means 'after a long wait'?",
+      "options": ["at last", "at home", "at work", "at once"],
+      "answerIndex": 0,
+      "explanationRu": "At last — «наконец-то»."
+    }
+  },
+  {
+    "id": "a1-at-once",
+    "level": "A1",
+    "category": "time",
+    "register": "neutral",
+    "idiom": "at once",
+    "ipa": "/ət wʌns/",
+    "meaningRu": "сразу, немедленно",
+    "meaningEn": "immediately",
+    "literalRu": "за один раз",
+    "nuanceRu": "Часто встречается в инструкциях и просьбах.",
+    "nuanceEn": "Common in instructions and urgent requests.",
+    "examples": [
+      {
+        "en": "Please call me at once.",
+        "ru": "Пожалуйста, позвони мне сразу.",
+        "context": "urgent"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Что значит «Come at once»?",
+      "promptEn": "What does 'Come at once' mean?",
+      "options": ["приходи сразу", "приходи завтра", "не приходи", "подожди час"],
+      "answerIndex": 0,
+      "explanationRu": "At once — «сразу / немедленно»."
+    }
+  },
+  {
+    "id": "a1-wake-up",
+    "level": "A1",
+    "category": "daily-life",
+    "register": "neutral",
+    "idiom": "wake up",
+    "ipa": "/weɪk ʌp/",
+    "meaningRu": "просыпаться, будить",
+    "meaningEn": "stop sleeping",
+    "literalRu": "проснуться вверх",
+    "nuanceRu": "Отличается от get up (встать с кровати).",
+    "nuanceEn": "Different from 'get up' (leave the bed).",
+    "examples": [
+      {
+        "en": "I wake up at seven every day.",
+        "ru": "Я просыпаюсь в семь каждый день.",
+        "context": "routine"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Какой глагол означает «просыпаться»?",
+      "promptEn": "Which phrase means 'stop sleeping'?",
+      "options": ["wake up", "go out", "turn off", "sit down"],
+      "answerIndex": 0,
+      "explanationRu": "Wake up — «просыпаться»."
+    }
+  },
+  {
+    "id": "a1-get-up",
+    "level": "A1",
+    "category": "daily-life",
