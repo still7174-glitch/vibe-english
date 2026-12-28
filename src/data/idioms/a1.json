@@ -1,4 +1,3 @@
-
 [
   {
     "id": "a1-nice-to-meet-you",
@@ -598,3 +597,27 @@
     "id": "a1-get-up",
     "level": "A1",
     "category": "daily-life",
+    "register": "neutral",
+    "idiom": "get up",
+    "ipa": "/ɡet ʌp/",
+    "meaningRu": "вставать (с постели)",
+    "meaningEn": "leave bed or stand up",
+    "literalRu": "подняться вверх",
+    "nuanceRu": "Базовый фразовый глагол для описания утренней рутины.",
+    "nuanceEn": "Core phrasal verb for morning routines.",
+    "examples": [
+      {
+        "en": "She gets up early on Mondays.",
+        "ru": "Она рано встаёт по понедельникам.",
+        "context": "routine"
+      }
+    ],
+    "quiz": {
+      "promptRu": "Что значит «get up early»?",
+      "promptEn": "What does 'get up early' mean?",
+      "options": ["рано вставать", "поздно ложиться", "быстро есть", "долго ждать"],
+      "answerIndex": 0,
+      "explanationRu": "Get up — «вставать с постели»."
+    }
+  }
+]
