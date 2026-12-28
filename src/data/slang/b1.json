@@ -1,0 +1,495 @@
+[
+  {
+    "id": "b1-slang-lowkey",
+    "level": "B1",
+    "category": "reactions",
+    "register": "slang",
+    "term": "lowkey",
+    "ipa": "/ˌləʊˈkiː/",
+    "meaningEn": "quietly, moderately, or secretly feeling or wanting something",
+    "meaningRu": "втихаря, немного, без лишнего пафоса",
+    "nuanceEn": "Very common in casual speech and chats; opposite of 'highkey'.",
+    "nuanceRu": "Очень часто в переписках и разговорной речи; антоним — highkey.",
+    "examples": [
+      { "en": "I am lowkey exhausted after this sprint.", "ru": "Я, если честно, немного вымотался после этого спринта.", "context": "workplace" },
+      { "en": "She lowkey wants to move to Lisbon.", "ru": "Она в глубине души хочет переехать в Лиссабон.", "context": "chat" },
+      { "en": "That cafe is lowkey the best spot around.", "ru": "Это кафе — тихий топ среди местных.", "context": "city" }
+    ],
+    "quiz": {
+      "promptEn": "What does 'lowkey' usually signal in a casual text?",
+      "promptRu": "Что обычно означает lowkey в переписке?",
+      "options": ["a mild or understated feeling", "an official legal notice", "loud anger", "a strict deadline"],
+      "answerIndex": 0,
+      "explanationEn": "Lowkey softens a statement or shows a subtle preference.",
+      "explanationRu": "Lowkey смягчает фразу или указывает на скрытую симпатию."
+    }
+  },
+  {
+    "id": "b1-slang-highkey",
+    "level": "B1",
+    "category": "reactions",
+    "register": "slang",
+    "term": "highkey",
+    "ipa": "/ˌhaɪˈkiː/",
+    "meaningEn": "openly, strongly, or obviously",
+    "meaningRu": "открыто, жёстко, без стеснения",
+    "nuanceEn": "Informal contrast to 'lowkey'; fits strong opinions among friends.",
+    "nuanceRu": "Разговорный контраст к lowkey; уместно для прямых реакций в чатах.",
+    "examples": [
+      { "en": "I highkey love the new dark theme.", "ru": "Мне прям очень нравится новая тёмная тема.", "context": "design" },
+      { "en": "He is highkey stressed about the demo.", "ru": "Он заметно на нервах перед демо.", "context": "team" },
+      { "en": "That playlist is highkey carrying our road trip.", "ru": "Этот плейлист реально тащит всю поездку.", "context": "travel" }
+    ],
+    "quiz": {
+      "promptEn": "Which word best contrasts with 'lowkey'?",
+      "promptRu": "Какое слово лучше всего противопоставляется lowkey?",
+      "options": ["highkey", "barely", "seldom", "allegedly"],
+      "answerIndex": 0,
+      "explanationEn": "Highkey means openly or intensely.",
+      "explanationRu": "Highkey — открыто и ярко выраженно."
+    }
+  },
+  {
+    "id": "b1-slang-vibe",
+    "level": "B1",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "vibe",
+    "ipa": "/vaɪb/",
+    "meaningEn": "mood, atmosphere, or general impression of a place or person",
+    "meaningRu": "вайб, атмосфера, общее ощущение",
+    "nuanceEn": "Works as both noun and verb ('vibe with an idea').",
+    "nuanceRu": "Работает и как существительное, и как глагол («заходит идея»).",
+    "examples": [
+      { "en": "This studio has a really calm vibe.", "ru": "У этой студии очень спокойный вайб.", "context": "place" },
+      { "en": "I do not really vibe with that color palette.", "ru": "Мне не особо откликается эта палитра.", "context": "design" },
+      { "en": "Good playlists set the vibe fast.", "ru": "Хорошие плейлисты быстро задают настроение.", "context": "social" }
+    ],
+    "quiz": {
+      "promptEn": "If you 'vibe with' a teammate's pitch, you ___.",
+      "promptRu": "Если ты vibe with питч коллеги, ты ___.",
+      "options": ["connect with and like the direction", "reject it in writing", "mute the call", "change the billing"],
+      "answerIndex": 0,
+      "explanationEn": "To vibe with something means to feel aligned with it.",
+      "explanationRu": "Vibe with — чувствовать совпадение по духу."
+    }
+  },
+  {
+    "id": "b1-slang-legit",
+    "level": "B1",
+    "category": "evaluation",
+    "register": "colloquial",
+    "term": "legit",
+    "ipa": "/ləˈdʒɪt/",
+    "meaningEn": "genuine, reliable, or actually good",
+    "meaningRu": "настоящий, годный, заслуживающий доверия",
+    "nuanceEn": "Short for 'legitimate'; used for tools, advice, and offers.",
+    "nuanceRu": "Сокращение от legitimate; подходит для сервисов, советов и людей.",
+    "examples": [
+      { "en": "Is that language app actually legit?", "ru": "Это приложение для языка реально годное?", "context": "study" },
+      { "en": "She gave us some legit feedback on the UX.", "ru": "Она дала по-настоящему дельный фидбэк по UX.", "context": "product" },
+      { "en": "That looks like a legit shortcut.", "ru": "Похоже на рабочий лайфхак.", "context": "tech" }
+    ],
+    "quiz": {
+      "promptEn": "Calling a tutorial 'legit' means it is ___.",
+      "promptRu": "Назвать туториал legit значит сказать, что он ___.",
+      "options": ["authentic and genuinely useful", "full of ads", "outdated since 2010", "paid enterprise software"],
+      "answerIndex": 0,
+      "explanationEn": "Legit signals authenticity or high quality.",
+      "explanationRu": "Legit — подлинный, рабочий и качественный."
+    }
+  },
+  {
+    "id": "b1-slang-sus",
+    "level": "B1",
+    "category": "evaluation",
+    "register": "slang",
+    "term": "sus",
+    "ipa": "/sʌs/",
+    "meaningEn": "suspicious, shady, or questionable",
+    "meaningRu": "подозрительный, мутный, вызывающий вопросы",
+    "nuanceEn": "Short for 'suspect'; very common in gaming, security, and chats.",
+    "nuanceRu": "От suspect; часто в играх, инфобезе и переписках.",
+    "examples": [
+      { "en": "That redirect link looks a bit sus.", "ru": "Эта ссылка редиректа выглядит подозрительно.", "context": "security" },
+      { "en": "His excuse sounded super sus.", "ru": "Его отмазка прозвучала максимально мутно.", "context": "conversation" },
+      { "en": "Zero logs after a deploy is always sus.", "ru": "Ноль логов после деплоя — всегда повод насторожиться.", "context": "engineering" }
+    ],
+    "quiz": {
+      "promptEn": "When a message feels 'sus', you should ___.",
+      "promptRu": "Когда сообщение кажется sus, стоит ___.",
+      "options": ["check it carefully before trusting", "share your password", "ignore every warning", "delete your contacts"],
+      "answerIndex": 0,
+      "explanationEn": "Sus means suspicious or untrustworthy.",
+      "explanationRu": "Sus — подозрительный, не внушающий доверия."
+    }
+  },
+  {
+    "id": "b1-slang-clout",
+    "level": "B1",
+    "category": "social",
+    "register": "slang",
+    "term": "clout",
+    "ipa": "/klaʊt/",
+    "meaningEn": "social influence, status, or clout-chasing attention",
+    "meaningRu": "вес, влияние, медийный авторитет",
+    "nuanceEn": "Can be neutral/positive in business or ironic online ('for clout').",
+    "nuanceRu": "В бизнесе — реальный вес, в сети часто иронично («ради охватов»).",
+    "examples": [
+      { "en": "They posted the hot take mostly for clout.", "ru": "Они выложили спорный пост в основном ради охватов.", "context": "social" },
+      { "en": "Open-source maintainers often carry serious clout.", "ru": "Мейнтейнеры опенсорса нередко имеют большой вес.", "context": "tech" },
+      { "en": "You do not need clout to ship a helpful tool.", "ru": "Не нужен медийный вес, чтобы выкатить полезный инструмент.", "context": "indie" }
+    ],
+    "quiz": {
+      "promptEn": "Doing something 'for clout' means doing it for ___.",
+      "promptRu": "Делать что-то for clout значит делать это ради ___.",
+      "options": ["attention, status, or likes", "tax deductions", "offline backups", "quiet sleep"],
+      "answerIndex": 0,
+      "explanationEn": "Clout refers to influence or social prestige.",
+      "explanationRu": "Clout — влияние или погоня за статусом/охватами."
+    }
+  },
+  {
+    "id": "b1-slang-ghost",
+    "level": "B1",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "ghost",
+    "ipa": "/ɡəʊst/",
+    "meaningEn": "suddenly stop replying to messages or disappear without explanation",
+    "meaningRu": "пропасть с радаров, заигнорить и не отвечать",
+    "nuanceEn": "Used in dating, freelancing, recruiting, and group chats.",
+    "nuanceRu": "Применяется к перепискам, фрилансу, найму и знакомствам.",
+    "examples": [
+      { "en": "The client approved the draft and then ghosted us.", "ru": "Клиент согласовал драфт и пропал.", "context": "freelance" },
+      { "en": "Do not ghost teammates when a task slips.", "ru": "Не пропадай молча, если задача съезжает.", "context": "workplace" },
+      { "en": "He ghosted the chat for three weeks.", "ru": "Он не заходил в чат три недели.", "context": "social" }
+    ],
+    "quiz": {
+      "promptEn": "If a lead 'ghosts' you after a call, they ___.",
+      "promptRu": "Если лид ghosts тебя после звонка, он ___.",
+      "options": ["stop responding with no notice", "send a signed contract", "ask for a demo", "leave a five-star review"],
+      "answerIndex": 0,
+      "explanationEn": "Ghosting is cutting off communication abruptly.",
+      "explanationRu": "Ghost — резко перестать выходить на связь."
+    }
+  },
+  {
+    "id": "b1-slang-flex",
+    "level": "B1",
+    "category": "social",
+    "register": "slang",
+    "term": "flex",
+    "ipa": "/fleks/",
+    "meaningEn": "show off an achievement, item, or skill",
+    "meaningRu": "похвастаться, козырнуть чем-то",
+    "nuanceEn": "Can be playful ('weird flex') or literal bragging.",
+    "nuanceRu": "Бывает и прямым хвастовством, и ироничным («странный флекс»).",
+    "examples": [
+      { "en": "Zero bugs in prod is a nice flex.", "ru": "Ноль багов на проде — неплохой повод похвастаться.", "context": "engineering" },
+      { "en": "That slide deck felt like a subtle flex.", "ru": "Эта презентация выглядела как тонкий флекс.", "context": "workplace" },
+      { "en": "Weird flex, but I finished the book in one flight.", "ru": "Странный флекс, но я дочитал книгу за один перелёт.", "context": "travel" }
+    ],
+    "quiz": {
+      "promptEn": "What is a 'flex' in everyday English?",
+      "promptRu": "Что такое flex в разговорном английском?",
+      "options": ["displaying a skill or possession to impress", "a stretching routine", "a refund policy", "a syntax error"],
+      "answerIndex": 0,
+      "explanationEn": "Flexing means boasting or showing off.",
+      "explanationRu": "Flex — демонстрация успеха, вещи или навыка."
+    }
+  },
+  {
+    "id": "b1-slang-salty",
+    "level": "B1",
+    "category": "reactions",
+    "register": "slang",
+    "term": "salty",
+    "ipa": "/ˈsɔːl.ti/",
+    "meaningEn": "bitter, resentful, or annoyed about a minor loss",
+    "meaningRu": "обиженный, душный от досады, затаивший обиду",
+    "nuanceEn": "Playful in gaming/chats; avoid in formal HR feedback.",
+    "nuanceRu": "Уместно в играх и чатах; в формальном фидбэке лучше не писать.",
+    "examples": [
+      { "en": "Do not be salty just because your PR got requested changes.", "ru": "Не дуйся из-за того, что к твоему PR попросили правки.", "context": "code-review" },
+      { "en": "He is still salty about losing the quiz.", "ru": "Он до сих пор злится из-за проигрыша в квизе.", "context": "games" },
+      { "en": "A few users were salty about the UI shift.", "ru": "Несколько пользователей ворчали из-за смены интерфейса.", "context": "product" }
+    ],
+    "quiz": {
+      "promptEn": "Someone acting 'salty' after a match is mostly ___.",
+      "promptRu": "Человек, который ведёт себя salty после матча, скорее всего ___.",
+      "options": ["bitter or petty about losing", "celebrating a trophy", "taking a nap", "writing documentation"],
+      "answerIndex": 0,
+      "explanationEn": "Salty describes lingering annoyance or resentment.",
+      "explanationRu": "Salty — задетый, обиженный по мелочи."
+    }
+  },
+  {
+    "id": "b1-slang-cringe",
+    "level": "B1",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "cringe",
+    "ipa": "/krɪndʒ/",
+    "meaningEn": "embarrassing or awkward to watch or read",
+    "meaningRu": "кринжовый, вызывающий испанский стыд",
+    "nuanceEn": "Works as adjective, noun, and verb ('I cringed at that pitch').",
+    "nuanceRu": "Работает как прилагательное, существительное и глагол.",
+    "examples": [
+      { "en": "That buzzword-heavy ad was pure cringe.", "ru": "Эта реклама с баззвордами — чистый кринж.", "context": "marketing" },
+      { "en": "I still cringe at my 2018 commit messages.", "ru": "Мне до сих пор стыдно за свои коммиты 2018 года.", "context": "engineering" },
+      { "en": "Keep the copy grounded so it does not cringe.", "ru": "Пиши проще, чтобы текст не вызывал неловкости.", "context": "copywriting" }
+    ],
+    "quiz": {
+      "promptEn": "If a promo video is 'cringe', viewers feel ___.",
+      "promptRu": "Если проморолик cringe, зрители испытывают ___.",
+      "options": ["second-hand embarrassment", "deep relaxation", "legal certainty", "hunger"],
+      "answerIndex": 0,
+      "explanationEn": "Cringe describes awkwardness or secondhand embarrassment.",
+      "explanationRu": "Cringe — неловкость, испанский стыд."
+    }
+  },
+  {
+    "id": "b1-slang-gatekeep",
+    "level": "B1",
+    "category": "workplace",
+    "register": "slang",
+    "term": "gatekeep",
+    "ipa": "/ˈɡeɪt.kiːp/",
+    "meaningEn": "hoard information, access, or entry to keep a group exclusive",
+    "meaningRu": "жадничать знаниями, закрывать вход для новичков",
+    "nuanceEn": "Common in tech communities, fandoms, and career advice.",
+    "nuanceRu": "Часто в IT-сообществах, фандомах и обсуждениях карьеры.",
+    "examples": [
+      { "en": "Do not gatekeep the checklist — pin it in the channel.", "ru": "Не зажимай чек-лист — закрепи его в канале.", "context": "teamwork" },
+      { "en": "Senior devs who gatekeep docs slow everyone down.", "ru": "Сеньоры, которые держат доки при себе, тормозят всех.", "context": "engineering" },
+      { "en": "Nobody should gatekeep beginner grammar tips.", "ru": "Никому не стоит скрывать базовые советы по грамматике.", "context": "study" }
+    ],
+    "quiz": {
+      "promptEn": "What does it mean to 'gatekeep' a resource?",
+      "promptRu": "Что значит gatekeep ресурс?",
+      "options": ["restrict access or withhold helpful info", "translate it into five languages", "host it on a CDN", "archive it publicly"],
+      "answerIndex": 0,
+      "explanationEn": "Gatekeeping controls or blocks others from joining or learning.",
+      "explanationRu": "Gatekeep — намеренно не делиться доступом или знаниями."
+    }
+  },
+  {
+    "id": "b1-slang-clap-back",
+    "level": "B1",
+    "category": "communication",
+    "register": "slang",
+    "term": "clap back",
+    "ipa": "/klæp bæk/",
+    "meaningEn": "deliver a sharp, witty comeback to criticism or an insult",
+    "meaningRu": "резко и остро ответить на выпад, дать отпор",
+    "nuanceEn": "Social media and banter; usually too spicy for client support.",
+    "nuanceRu": "Для соцсетей и подколок; в поддержке клиентам обычно лишнее.",
+    "examples": [
+      { "en": "Her clap back shut down the troll in one line.", "ru": "Её жёсткий ответ заткнул тролля одной строчкой.", "context": "social" },
+      { "en": "No need to clap back at every vague comment.", "ru": "Не обязательно огрызаться на каждый расплывчатый коммент.", "context": "online" },
+      { "en": "That documentation note was a polite clap back.", "ru": "Эта пометка в доках была вежливым ответом на упрёк.", "context": "workplace" }
+    ],
+    "quiz": {
+      "promptEn": "A 'clap back' is primarily a ___.",
+      "promptRu": "Clap back — это в первую очередь ___.",
+      "options": ["pointed reply to criticism", "calendar reminder", "refund receipt", "warm handshake"],
+      "answerIndex": 0,
+      "explanationEn": "A clap back is a quick, assertive retort.",
+      "explanationRu": "Clap back — колкий или жёсткий ответ на критику."
+    }
+  },
+  {
+    "id": "b1-slang-mid",
+    "level": "B1",
+    "category": "evaluation",
+    "register": "slang",
+    "term": "mid",
+    "ipa": "/mɪd/",
+    "meaningEn": "mediocre, average, or underwhelming",
+    "meaningRu": "так себе, проходняк, ничего особенного",
+    "nuanceEn": "Short for 'mid-tier'; sharper dismissal than 'okay'.",
+    "nuanceRu": "От mid-tier; звучит более скептично, чем просто okay.",
+    "examples": [
+      { "en": "The sequel was pretty mid compared to the first film.", "ru": "Сиквел вышел так себе по сравнению с первым фильмом.", "context": "media" },
+      { "en": "Honestly, that template library is mid.", "ru": "Честно говоря, эта библиотека шаблонов — проходняк.", "context": "design" },
+      { "en": "Coffee here is mid, but the Wi-Fi is fast.", "ru": "Кофе здесь средний, зато Wi-Fi быстрый.", "context": "cafe" }
+    ],
+    "quiz": {
+      "promptEn": "If a friend calls a launch 'mid', they think it is ___.",
+      "promptRu": "Если друг называет запуск mid, он считает, что он ___.",
+      "options": ["mediocre and unimpressive", "a historic breakthrough", "completely broken", "free forever"],
+      "answerIndex": 0,
+      "explanationEn": "Mid dismisses something as average at best.",
+      "explanationRu": "Mid — посредственный, без вау-эффекта."
+    }
+  },
+  {
+    "id": "b1-slang-slap",
+    "level": "B1",
+    "category": "reactions",
+    "register": "slang",
+    "term": "slap",
+    "ipa": "/slæp/",
+    "meaningEn": "be extraordinarily good (often used for music or food)",
+    "meaningRu": "качать, быть бомбой (чаще про музыку или еду)",
+    "nuanceEn": "Commonly 'this slaps' or 'that track slaps'.",
+    "nuanceRu": "Часто в связке this slaps — про трек, блюдо или дизайн.",
+    "examples": [
+      { "en": "This lo-fi focus playlist really slaps.", "ru": "Этот лоу-фай плейлист для фокуса реально качает.", "context": "study" },
+      { "en": "Those street tacos slap after a long hike.", "ru": "Эти тако после долгого похода — просто огонь.", "context": "food" },
+      { "en": "The new typography system slaps on retina screens.", "ru": "Новая типографика на ретине смотрится бомбически.", "context": "ui" }
+    ],
+    "quiz": {
+      "promptEn": "When someone says 'that album slaps', they mean it ___.",
+      "promptRu": "Когда говорят «that album slaps», имеют в виду, что он ___.",
+      "options": ["sounds amazing", "is scratched and unplayable", "costs too much", "is too quiet"],
+      "answerIndex": 0,
+      "explanationEn": "Slaps is slang praise for something great.",
+      "explanationRu": "Slaps — сленговая похвала за крутое качество."
+    }
+  },
+  {
+    "id": "b1-slang-bet",
+    "level": "B1",
+    "category": "communication",
+    "register": "slang",
+    "term": "bet",
+    "ipa": "/bet/",
+    "meaningEn": "agreed, sounds good, or count on it",
+    "meaningRu": "договорились, по рукам, принято",
+    "nuanceEn": "Used as a one-word confirmation in casual chats.",
+    "nuanceRu": "Работает как короткое подтверждение в переписке.",
+    "examples": [
+      { "en": "We ship at 4 p.m. — Bet.", "ru": "Катим в 16:00. — Договорились.", "context": "workplace" },
+      { "en": "I will bring extra adapters. — Bet, thanks.", "ru": "Возьму лишние переходники. — Супер, спасибо.", "context": "events" },
+      { "en": "Bet you cannot finish the deck in ten minutes.", "ru": "Спорим, не добьёшь презентацию за десять минут.", "context": "banter" }
+    ],
+    "quiz": {
+      "promptEn": "Replying 'Bet' to 'See you at 7' means ___.",
+      "promptRu": "Ответ Bet на «See you at 7» означает ___.",
+      "options": ["sounds good, I am in", "I cannot make it", "ask me later", "wrong address"],
+      "answerIndex": 0,
+      "explanationEn": "Bet functions as a casual 'okay / deal'.",
+      "explanationRu": "Bet — разговорное «принято / по рукам»."
+    }
+  },
+  {
+    "id": "b1-slang-cap",
+    "level": "B1",
+    "category": "communication",
+    "register": "slang",
+    "term": "cap",
+    "ipa": "/kæp/",
+    "meaningEn": "a lie or exaggeration ('no cap' = for real, no lie)",
+    "meaningRu": "враньё, преувеличение (no cap — без шуток, честно)",
+    "nuanceEn": "Most learners encounter 'no cap' first in chats and streams.",
+    "nuanceRu": "Чаще всего встречается в связке no cap — «без обмана».",
+    "examples": [
+      { "en": "No cap, that voice note saved me an hour.", "ru": "Без шуток, это голосовое сэкономило мне час.", "context": "chat" },
+      { "en": "Saying you read the EULA is pure cap.", "ru": "Говорить, что ты читал лицензионное соглашение, — чистый гон.", "context": "humor" },
+      { "en": "This shortcut actually works, no cap.", "ru": "Этот шорткат реально работает, без обмана.", "context": "tech" }
+    ],
+    "quiz": {
+      "promptEn": "What does 'no cap' emphasize at the end of a sentence?",
+      "promptRu": "Что подчёркивает no cap в конце фразы?",
+      "options": ["honesty with no exaggeration", "sarcasm only", "a request for money", "a typo"],
+      "answerIndex": 0,
+      "explanationEn": "No cap means 'no lie' or 'seriously'.",
+      "explanationRu": "No cap — честно, без преувеличений."
+    }
+  },
+  {
+    "id": "b1-slang-touch-grass",
+    "level": "B1",
+    "category": "lifestyle",
+    "register": "slang",
+    "term": "touch grass",
+    "ipa": "/tʌtʃ ɡrɑːs/",
+    "meaningEn": "step away from screens and online drama to get perspective",
+    "meaningRu": "выйти на улицу, проветрить голову от сети и споров",
+    "nuanceEn": "Playful advice or mild roast; avoid with clients.",
+    "nuanceRu": "Шутливый совет или лёгкий подъём; с клиентами лучше не использовать.",
+    "examples": [
+      { "en": "We have been arguing about fonts for two hours — time to touch grass.", "ru": "Спорим о шрифтах уже два часа — пора проветриться.", "context": "design" },
+      { "en": "Logging off after 6 p.m. helps everyone touch grass.", "ru": "Выходить из сети после шести помогает всем перезагрузиться.", "context": "habits" },
+      { "en": "Take a walk and touch some grass before replying.", "ru": "Пройдись и остынь, прежде чем отвечать.", "context": "conflict" }
+    ],
+    "quiz": {
+      "promptEn": "Telling a friend to 'touch grass' suggests they should ___.",
+      "promptRu": "Совет другу touch grass предлагает ему ___.",
+      "options": ["take a break from screens and drama", "buy a lawnmower", "refresh the browser", "mute notifications forever"],
+      "answerIndex": 0,
+      "explanationEn": "Touch grass urges stepping offline for healthier perspective.",
+      "explanationRu": "Touch grass — оторваться от экранов и переключиться."
+    }
+  },
+  {
+    "id": "b1-slang-baked-in",
+    "level": "B1",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "baked in",
+    "ipa": "/beɪkt ɪn/",
+    "meaningEn": "built into a system or plan from the start",
+    "meaningRu": "зашито в систему, заложено изначально",
+    "nuanceEn": "Very natural in product, security, and budgeting talks.",
+    "nuanceRu": "Очень естественно для продукта, безопасности и бюджетов.",
+    "examples": [
+      { "en": "Accessibility needs to be baked into the components.", "ru": "Доступность должна быть зашита в компоненты с самого начала.", "context": "engineering" },
+      { "en": "We already have a buffer baked into the timeline.", "ru": "У нас уже заложен буфер в сроки.", "context": "planning" },
+      { "en": "Retry logic is baked into the client.", "ru": "Логика ретраев уже встроена в клиент.", "context": "tech" }
+    ],
+    "quiz": {
+      "promptEn": "If a cost is 'baked in', it is ___.",
+      "promptRu": "Если расход baked in, он ___.",
+      "options": ["already included in the plan", "hidden as an illegal fee", "paid in cash only", "removed after launch"],
+      "answerIndex": 0,
+      "explanationEn": "Baked in means integrated rather than bolted on later.",
+      "explanationRu": "Baked in — встроенный изначально, а не прикрученный потом."
+    }
+  },
+  {
+    "id": "b1-slang-cope",
+    "level": "B1",
+    "category": "reactions",
+    "register": "slang",
+    "term": "cope",
+    "ipa": "/kəʊp/",
+    "meaningEn": "struggle to accept an unpleasant reality (often used as a roast)",
+    "meaningRu": "пытаться смириться, заниматься самообманом после провала",
+    "nuanceEn": "Online banter ('cope harder'); keep out of supportive coaching.",
+    "nuanceRu": "Сетевой подъём («не вывозишь»); в бережном обучении лучше не применять.",
+    "examples": [
+      { "en": "Blaming the compiler for a missing semicolon is pure cope.", "ru": "Винить компилятор за пропущенную точку с запятой — чистый самообман.", "context": "engineering" },
+      { "en": "Let them cope with the leaderboard results.", "ru": "Пусть переживают результаты таблицы лидеров.", "context": "games" },
+      { "en": "That excuse is hard cope after missing the deadline.", "ru": "После проваленного дедлайна это звучит как попытка оправдаться.", "context": "workplace" }
+    ],
+    "quiz": {
+      "promptEn": "In internet slang, 'cope' usually mocks ___.",
+      "promptRu": "В интернет-сленге cope чаще всего высмеивает ___.",
+      "options": ["rationalizing a loss or mistake", "writing clean unit tests", "saving money in an index fund", "arriving early"],
+      "answerIndex": 0,
+      "explanationEn": "Slang cope implies defending oneself against an obvious setback.",
+      "explanationRu": "Cope — попытка защитить эго после неудачи."
+    }
+  },
+  {
+    "id": "b1-slang-ratio",
+    "level": "B1",
+    "category": "social",
+    "register": "slang",
+    "term": "ratio",
+    "ipa": "/ˈreɪ.ʃi.əʊ/",
+    "meaningEn": "get far more replies or quote-reposts than likes, signaling disapproval",
+    "meaningRu": "словить «рацио» — куча ответов/цитат при минимуме лайков",
+    "nuanceEn": "Specific to X/Threads-style feeds and online debates.",
+    "nuanceRu": "Специфично для лент с ответами/цитатами и споров в соцсетях.",
+    "examples": [
+      { "en": "Their announcement got ratioed within ten minutes.", "ru": "Их анонс заминусили в ответах за десять минут.", "context": "social" },
+      { "en": "A single reply ratioed the original thread.", "ru": "Один ответ набрал больше реакций, чем весь исходный тред.", "context": "online" },
+      { "en": "That hot take is asking for a ratio.", "ru": "Этот спорный пост сам напрашивается на жёсткие ответы.", "context": "media" }
+    ],
+    "quiz": {
+      "promptEn": "Getting 'ratioed' online usually indicates ___.",
+      "promptRu
