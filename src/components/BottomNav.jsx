@@ -1,4 +1,4 @@
-export default function BottomNav({ activeRoute, onNavigate, uiLang }) {
+export default function BottomNav({ activeRoute, onNavigate, onOpenMenu, uiLang }) {
   const isEn = uiLang === 'en';
   const tabs = [
     { id: 'home', label: isEn ? 'Home' : 'Главная', icon: '✦' },
@@ -8,14 +8,15 @@ export default function BottomNav({ activeRoute, onNavigate, uiLang }) {
   ];
 
   return (
-    <nav className="ve-surface fixed inset-x-0 bottom-0 z-30 flex border-t backdrop-blur md:hidden">
+    <nav className="ve-surface safe-bottom fixed inset-x-0 bottom-0 z-30 flex border-t backdrop-blur md:hidden">
       {tabs.map((t) => {
         const active = activeRoute === t.id;
         return (
           <button
             key={t.id}
+            type="button"
             onClick={() => onNavigate(t.id)}
-            className={`flex flex-1 flex-col items-center gap-0.5 py-2 text-[11px] font-medium ${
+            className={`flex min-w-0 flex-1 flex-col items-center gap-0.5 py-2 text-[11px] font-medium ${
               active ? 've-accent-text' : 've-muted'
             }`}
           >
@@ -26,10 +27,23 @@ export default function BottomNav({ activeRoute, onNavigate, uiLang }) {
             >
               {t.icon}
             </span>
-            <span>{t.label}</span>
+            <span className="truncate">{t.label}</span>
           </button>
         );
       })}
+
+      {typeof onOpenMenu === 'function' && (
+        <button
+          type="button"
+          onClick={onOpenMenu}
+          className="ve-muted flex min-w-0 flex-1 flex-col items-center gap-0.5 py-2 text-[11px] font-medium"
+        >
+          <span className="ve-pill inline-flex h-5 w-5 items-center justify-center rounded-full border text-[10px]">
+            ☰
+          </span>
+          <span className="truncate">{isEn ? 'More' : 'Ещё'}</span>
+        </button>
+      )}
     </nav>
   );
 }
