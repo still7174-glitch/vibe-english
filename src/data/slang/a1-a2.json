@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "a1a2-slang-cool",
+    "level": "A1-A2",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "cool",
+    "ipa": "/kuːl/",
+    "meaningEn": "good, impressive, or acceptable",
+    "meaningRu": "круто, нормально, идёт",
+    "nuanceEn": "Universal everyday approval; safe for almost any casual chat.",
+    "nuanceRu": "Универсальное одобрение; уместно почти в любом неформальном диалоге.",
+    "examples": [
+      { "en": "That new desk setup looks really cool.", "ru": "Новый сетап стола выглядит очень круто.", "context": "workspace" },
+      { "en": "We can start at 10 — cool?", "ru": "Можем начать в 10 — нормально?", "context": "chat" },
+      { "en": "Cool story, let us test it.", "ru": "Принято, давай проверим на практике.", "context": "banter" }
+    ],
+    "quiz": {
+      "promptEn": "Replying 'Cool' to a plan usually means ___.",
+      "promptRu": "Ответ Cool на план обычно означает ___.",
+      "options": ["it sounds good to me", "I am canceling", "too expensive", "wrong time zone"],
+      "answerIndex": 0,
+      "explanationEn": "Cool signals agreement or positive approval.",
+      "explanationRu": "Cool — согласие или одобрение."
+    }
+  },
+  {
+    "id": "a1a2-slang-awesome",
+    "level": "A1-A2",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "awesome",
+    "ipa": "/ˈɔː.səm/",
+    "meaningEn": "very good or exciting",
+    "meaningRu": "потрясающе, супер, огонь",
+    "nuanceEn": "Warm and enthusiastic; common in speech and messages.",
+    "nuanceRu": "Живое и тёплое одобрение для речи и переписок.",
+    "examples": [
+      { "en": "Thanks for fixing the link — awesome.", "ru": "Спасибо, что починил ссылку — супер.", "context": "team" },
+      { "en": "We had an awesome weekend trip.", "ru": "У нас была классная поездка на выходных.", "context": "travel" },
+      { "en": "That is awesome news.", "ru": "Это отличные новости.", "context": "chat" }
+    ],
+    "quiz": {
+      "promptEn": "If someone calls your idea 'awesome', they ___.",
+      "promptRu": "Если кто-то называет идею awesome, он ___.",
+      "options": ["likes it a lot", "refuses to read it", "finds it confusing", "wants a refund"],
+      "answerIndex": 0,
+      "explanationEn": "Awesome expresses strong praise.",
+      "explanationRu": "Awesome — сильная положительная оценка."
+    }
+  },
+  {
+    "id": "a1a2-slang-chill",
+    "level": "A1-A2",
+    "category": "lifestyle",
+    "register": "colloquial",
+    "term": "chill",
+    "ipa": "/tʃɪl/",
+    "meaningEn": "relaxed, calm, or to hang out without pressure",
+    "meaningRu": "расслабленный, спокойный; чиллить, отдыхать",
+    "nuanceEn": "Works as adjective and verb ('chill out', 'chill at home').",
+    "nuanceRu": "Работает как прилагательное и глагол («расслабиться», «потусить дома»).",
+    "examples": [
+      { "en": "Let us just chill tonight and watch a movie.", "ru": "Давай сегодня просто почиллим и посмотрим фильм.", "context": "home" },
+      { "en": "Our new manager is pretty chill.", "ru": "Наш новый руководитель довольно спокойный.", "context": "workplace" },
+      { "en": "Chill, we still have twenty minutes.", "ru": "Спокойно, у нас ещё двадцать минут.", "context": "speech" }
+    ],
+    "quiz": {
+      "promptEn": "A 'chill' evening means an evening that is ___.",
+      "promptRu": "Вечер chill — это вечер ___.",
+      "options": ["calm and low-stress", "packed with deadlines", "loud and formal", "canceled early"],
+      "answerIndex": 0,
+      "explanationEn": "Chill describes a relaxed mood or activity.",
+      "explanationRu": "Chill — расслабленный и без спешки."
+    }
+  },
+  {
+    "id": "a1a2-slang-hang-out",
+    "level": "A1-A2",
+    "category": "social",
+    "register": "colloquial",
+    "term": "hang out",
+    "ipa": "/hæŋ aʊt/",
+    "meaningEn": "spend time together casually",
+    "meaningRu": "тусоваться, проводить время вместе без повода",
+    "nuanceEn": "Essential A1-A2 phrase for friends and casual plans.",
+    "nuanceRu": "Базовая фраза для друзей и неформальных встреч.",
+    "examples": [
+      { "en": "Want to hang out after class?", "ru": "Хочешь погулять после занятий?", "context": "study" },
+      { "en": "We usually hang out at the coffee shop.", "ru": "Мы обычно зависаем в кофейне.", "context": "city" },
+      { "en": "It was great hanging out with you.", "ru": "Было здорово пообщаться вживую.", "context": "social" }
+    ],
+    "quiz": {
+      "promptEn": "'Hang out' most closely means ___.",
+      "promptRu": "Hang out ближе всего к ___.",
+      "options": ["spend casual time together", "argue loudly", "pack luggage", "send an invoice"],
+      "answerIndex": 0,
+      "explanationEn": "To hang out is to socialize informally.",
+      "explanationRu": "Hang out — неформально проводить время."
+    }
+  },
+  {
+    "id": "a1a2-slang-my-bad",
+    "level": "A1-A2",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "my bad",
+    "ipa": "/maɪ bæd/",
+    "meaningEn": "my mistake, sorry about that",
+    "meaningRu": "мой косяк, виноват, извини",
+    "nuanceEn": "Short casual apology; use 'I apologize' in formal emails.",
+    "nuanceRu": "Короткое извинение за мелочь; в официальных письмах лучше не писать.",
+    "examples": [
+      { "en": "My bad, I sent the old link.", "ru": "Мой косяк, скинул старую ссылку.", "context": "chat" },
+      { "en": "My bad for being five minutes late.", "ru": "Извини, что опоздал на пять минут.", "context": "meetings" },
+      { "en": "Oh, my bad — wrong file.", "ru": "Ой, пардон — не тот файл.", "context": "workplace" }
+    ],
+    "quiz": {
+      "promptEn": "Someone says 'My bad!' after bumping into you. They are ___.",
+      "promptRu": "Кто-то говорит My bad! после столкновения. Он ___.",
+      "options": ["apologizing casually", "asking a question", "saying goodbye", "giving directions"],
+      "answerIndex": 0,
+      "explanationEn": "My bad is an informal way to own a minor mistake.",
+      "explanationRu": "My bad — разговорное «мой косяк / извини»."
+    }
+  },
+  {
+    "id": "a1a2-slang-no-worries",
+    "level": "A1-A2",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "no worries",
+    "ipa": "/nəʊ ˈwʌr.iz/",
+    "meaningEn": "it is okay, do not stress about it",
+    "meaningRu": "без проблем, не парься, всё норм",
+    "nuanceEn": "Friendly reply to thanks or small apologies.",
+    "nuanceRu": "Дружелюбный ответ на благодарность или мелкое извинение.",
+    "examples": [
+      { "en": "Thanks for the notes! — No worries.", "ru": "Спасибо за конспект! — Без проблем.", "context": "study" },
+      { "en": "No worries if you reply tomorrow.", "ru": "Ничего страшного, если ответишь завтра.", "context": "chat" },
+      { "en": "No worries, we fixed it.", "ru": "Не переживай, мы всё поправили.", "context": "team" }
+    ],
+    "quiz": {
+      "promptEn": "When is 'no worries' a natural response?",
+      "promptRu": "Когда no worries звучит естественно?",
+      "options": ["after someone says thanks or sorry", "at the start of a contract", "when ordering a receipt", "during roll call"],
+      "answerIndex": 0,
+      "explanationEn": "No worries reassures the other person.",
+      "explanationRu": "No worries — снимает неловкость после извинений или спасибо."
+    }
+  },
+  {
+    "id": "a1a2-slang-for-real",
+    "level": "A1-A2",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "for real",
+    "ipa": "/fɔːr rɪəl/",
+    "meaningEn": "seriously, truly, not joking",
+    "meaningRu": "серьёзно, правда, без шуток",
+    "nuanceEn": "Can be a statement ('I mean it for real') or a question ('For real?').",
+    "nuanceRu": "Бывает и утверждением, и вопросом («Правда?»).",
+    "examples": [
+      { "en": "Are you for real about the free tickets?", "ru": "Ты серьёзно насчёт бесплатных билетов?", "context": "chat" },
+      { "en": "I need to sleep for real this time.", "ru": "На этот раз мне правда нужно выспаться.", "context": "habits" },
+      { "en": "For real, that helped a lot.", "ru": "Без шуток, это сильно помогло.", "context": "feedback" }
+    ],
+    "quiz": {
+      "promptEn": "Asking 'For real?' expresses ___.",
+      "promptRu": "Вопрос For real? выражает ___.",
+      "options": ["surprise or disbelief", "boredom", "farewell", "hunger"],
+      "answerIndex": 0,
+      "explanationEn": "For real checks whether something is true.",
+      "explanationRu": "For real? — переспрашивает, правда ли это."
+    }
+  },
+  {
+    "id": "a1a2-slang-heads-up",
+    "level": "A1-A2",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "heads up",
+    "ipa": "/hedz ʌp/",
+    "meaningEn": "an advance warning or quick notice",
+    "meaningRu": "предупреждение заранее, на заметку",
+    "nuanceEn": "Super useful in chats and team threads.",
+    "nuanceRu": "Очень полезно для чатов и рабочих переписок.",
+    "examples": [
+      { "en": "Just a heads up: the server restarts at midnight.", "ru": "На заметку: сервер перезагрузится в полночь.", "context": "tech" },
+      { "en": "Thanks for the heads up about traffic.", "ru": "Спасибо, что предупредил про пробки.", "context": "travel" },
+      { "en": "Give me a heads up before you call.", "ru": "Маякни перед тем, как звонить.", "context": "chat" }
+    ],
+    "quiz": {
+      "promptEn": "A 'heads up' helps someone ___.",
+      "promptRu": "Heads up помогает человеку ___.",
+      "options": ["prepare before something happens", "forget a meeting", "close an account", "translate a book"],
+      "answerIndex": 0,
+      "explanationEn": "A heads up gives advance notice.",
+      "explanationRu": "Heads up — предупредить заранее."
+    }
+  },
+  {
+    "id": "a1a2-slang-gonna",
+    "level": "A1-A2",
+    "category": "speech",
+    "register": "colloquial",
+    "term": "gonna",
+    "ipa": "/ˈɡɒn.ə/",
+    "meaningEn": "going to (spoken contraction)",
+    "meaningRu": "собираюсь / буду (разговорное стяжение от going to)",
+    "nuanceEn": "Normal in speech, lyrics, and texts; avoid in formal writing.",
+    "nuanceRu": "Нормально для речи, песен и чатов; в формальном письме не нужно.",
+    "examples": [
+      { "en": "I am gonna grab a coffee.", "ru": "Я сейчас возьму кофе.", "context": "speech" },
+      { "en": "What are you gonna do tonight?", "ru": "Что будешь делать вечером?", "context": "chat" },
+      { "en": "It is gonna rain soon.", "ru": "Скоро пойдёт дождь.", "context": "weather" }
+    ],
+    "quiz": {
+      "promptEn": "'Gonna' is a casual spoken form of ___.",
+      "promptRu": "Gonna — это разговорная форма от ___.",
+      "options": ["going to", "gone to", "got to", "good at"],
+      "answerIndex": 0,
+      "explanationEn": "Gonna shortens 'going to'.",
+      "explanationRu": "Gonna — сокращение от going to."
+    }
+  },
+  {
+    "id": "a1a2-slang-wanna",
+    "level": "A1-A2",
+    "category": "speech",
+    "register": "colloquial",
+    "term": "wanna",
+    "ipa": "/ˈwɒn.ə/",
+    "meaningEn": "want to (spoken contraction)",
+    "meaningRu": "хочу / хочешь (разговорное стяжение от want to)",
+    "nuanceEn": "Common in casual speech and informal chats.",
+    "nuanceRu": "Часто в разговорной речи и переписке с друзьями.",
+    "examples": [
+      { "en": "Do you wanna join the call?", "ru": "Хочешь зайти на созвон?", "context": "workplace" },
+      { "en": "I do not wanna wait in line.", "ru": "Не хочу стоять в очереди.", "context": "city" },
+      { "en": "Tell me what you wanna learn.", "ru": "Скажи, что хочешь выучить.", "context": "study" }
+    ],
+    "quiz": {
+      "promptEn": "'Wanna' replaces ___ in casual speech.",
+      "promptRu": "Wanna в разговорной речи заменяет ___.",
+      "options": ["want to", "went to", "was able", "would have"],
+      "answerIndex": 0,
+      "explanationEn": "Wanna is a contracted form of 'want to'.",
+      "explanationRu": "Wanna — стяжение от want to."
+    }
+  },
+  {
+    "id": "a1a2-slang-gotta",
+    "level": "A1-A2",
+    "category": "speech",
+    "register": "colloquial",
+    "term": "gotta",
+    "ipa": "/ˈɡɒt.ə/",
+    "meaningEn": "have got to / must (spoken contraction)",
+    "meaningRu": "надо / нужно / пора (от have got to)",
+    "nuanceEn": "Everyday spoken shorthand for necessity.",
+    "nuanceRu": "Повседневное разговорное «надо».",
+    "examples": [
+      { "en": "I gotta run, my train is arriving.", "ru": "Мне пора бежать, поезд подходит.", "context": "travel" },
+      { "en": "You gotta try this song.", "ru": "Тебе точно надо послушать этот трек.", "context": "music" },
+      { "en": "We gotta finish the slides today.", "ru": "Нам нужно добить слайды сегодня.", "context": "team" }
+    ],
+    "quiz": {
+      "promptEn": "'I gotta go' means ___.",
+      "promptRu": "I gotta go означает ___.",
+      "options": ["I need to leave now", "I forgot my bag", "I arrived early", "I stayed home"],
+      "answerIndex": 0,
+      "explanationEn": "Gotta expresses obligation or urgency.",
+      "explanationRu": "Gotta — необходимость или срочность."
+    }
+  },
+  {
+    "id": "a1a2-slang-kinda",
+    "level": "A1-A2",
+    "category": "speech",
+    "register": "colloquial",
+    "term": "kinda",
+    "ipa": "/ˈkaɪn.də/",
+    "meaningEn": "kind of, somewhat, a little",
+    "meaningRu": "типа, вроде как, немного",
+    "nuanceEn": "Softens adjectives and verbs in casual speech.",
+    "nuanceRu": "Смягчает оценки и глаголы в разговорной речи.",
+    "examples": [
+      { "en": "This room is kinda loud.", "ru": "В этой комнате как-то шумно.", "context": "place" },
+      { "en": "I kinda like the blue button better.", "ru": "Мне вроде даже больше нравится синяя кнопка.", "context": "ui" },
+      { "en": "It is kinda late to start.", "ru": "Начинать уже поздновато.", "context": "time" }
+    ],
+    "quiz": {
+      "promptEn": "Saying 'I am kinda tired' means you are ___.",
+      "promptRu": "Фраза «I am kinda tired» значит, что ты ___.",
+      "options": ["moderately tired", "completely asleep", "full of energy", "never tired"],
+      "answerIndex": 0,
+      "explanationEn": "Kinda softens a description to 'somewhat'.",
+      "explanationRu": "Kinda — «немного / вроде как»."
+    }
+  },
+  {
+    "id": "a1a2-slang-sorta",
+    "level": "A1-A2",
+    "category": "speech",
+    "register": "colloquial",
+    "term": "sorta",
+    "ipa": "/ˈsɔː.tə/",
+    "meaningEn": "sort of, partially, in a way",
+    "meaningRu": "отчасти, вроде бы, как бы",
+    "nuanceEn": "Close twin of 'kinda'; informal spoken English.",
+    "nuanceRu": "Ближайший синоним kinda для устной речи.",
+    "examples": [
+      { "en": "That sorta makes sense.", "ru": "В этом вроде есть смысл.", "context": "speech" },
+      { "en": "I sorta forgot the password.", "ru": "Я как бы забыл пароль.", "context": "tech" },
+      { "en": "We are sorta ready for launch.", "ru": "Мы почти готовы к запуску.", "context": "workplace" }
+    ],
+    "quiz": {
+      "promptEn": "'Sorta' is closest in meaning to ___.",
+      "promptRu": "Sorta ближе всего по смыслу к ___.",
+      "options": ["partially or roughly", "100 percent", "never", "officially"],
+      "answerIndex": 0,
+      "explanationEn": "Sorta indicates a partial or approximate match.",
+      "explanationRu": "Sorta — частично, приблизительно."
+    }
+  },
+  {
+    "id": "a1a2-slang-omg",
+    "level": "A1-A2",
+    "category": "internet",
+    "register": "colloquial",
+    "term": "OMG",
+    "ipa": "/ˌəʊ.emˈdʒiː/",
+    "meaningEn": "oh my God (reaction to surprise or excitement)",
+    "meaningRu": "о боже (реакция на удивление или восторг)",
+    "nuanceEn": "Classic text abbreviation; works for good or bad surprises.",
+    "nuanceRu": "Классическое сокращение для чатов; подходит для любых эмоций.",
+    "examples": [
+      { "en": "OMG, the ticket is finally booked!", "ru": "О боже, билет наконец забронирован!", "context": "travel" },
+      { "en": "OMG, did you see the score?", "ru": "Ого, видел счёт?", "context": "sports" },
+      { "en": "OMG, I forgot my charger.", "ru": "Блин, я забыл зарядку.", "context": "chat" }
+    ],
+    "quiz": {
+      "promptEn": "People usually type 'OMG' to show ___.",
+      "promptRu": "OMG обычно пишут, чтобы показать ___.",
+      "options": ["surprise or strong emotion", "a phone number", "a calendar date", "a street address"],
+      "answerIndex": 0,
+      "explanationEn": "OMG is an interjection for sudden emotion.",
+      "explanationRu": "OMG — восклицание при резкой эмоции."
+    }
+  },
+  {
+    "id": "a1a2-slang-lol",
+    "level": "A1-A2",
+    "category": "internet",
+    "register": "colloquial",
+    "term": "lol",
+    "ipa": "/lɒl/",
+    "meaningEn": "laughing out loud (often softens a message)",
+    "meaningRu": "ржу / хаха (часто смягчает тон сообщения)",
+    "nuanceEn": "In modern chats, often means a light chuckle rather than roaring laughter.",
+    "nuanceRu": "В современных чатах чаще означает лёгкую улыбку, а не хохот.",
+    "examples": [
+      { "en": "Same here, lol.", "ru": "Жиза, хаха.", "context": "chat" },
+      { "en": "I spelled my own name wrong, lol.", "ru": "Я ошибся в собственном имени, лол.", "context": "humor" },
+      { "en": "Good luck with that, lol.", "ru": "Удачи с этим, ну ты даёшь.", "context": "banter" }
+    ],
+    "quiz": {
+      "promptEn": "In modern texting, 'lol' often acts as ___.",
+      "promptRu": "В современных переписках lol часто работает как ___.",
+      "options": ["a light laugh or tone softener", "a legal signature", "a formal greeting", "a warning alarm"],
+      "answerIndex": 0,
+      "explanationEn": "Lol softens remarks and shows humor.",
+      "explanationRu": "Lol смягчает фразу и задаёт лёгкий тон."
+    }
+  },
+  {
+    "id": "a1a2-slang-idk",
+    "level": "A1-A2",
+    "category": "internet",
+    "register": "colloquial",
+    "term": "idk",
+    "ipa": "/ˌaɪ.diːˈkeɪ/",
+    "meaningEn": "I do not know",
+    "meaningRu": "не знаю, без понятия",
+    "nuanceEn": "Very common in quick text replies.",
+    "nuanceRu": "Очень часто в быстрых ответах в мессенджерах.",
+    "examples": [
+      { "en": "What time is the quiz? — Idk, check the chat.", "ru": "Во сколько квиз? — Не знаю, глянь в чате.", "context": "study" },
+      { "en": "Idk if that works on mobile.", "ru": "Не знаю, работает ли это на мобиле.", "context": "tech" },
+      { "en": "Idk, maybe tomorrow.", "ru": "Хз, может завтра.", "context": "chat" }
+    ],
+    "quiz": {
+      "promptEn": "'Idk' stands for ___.",
+      "promptRu": "Idk расшифровывается как ___.",
+      "options": ["I do not know", "I drive keys", "In daily kind", "Inside deck"],
+      "answerIndex": 0,
+      "explanationEn": "Idk is short for 'I don't know'.",
+      "explanationRu": "Idk — сокращение от I don't know."
+    }
+  },
+  {
+    "id": "a1a2-slang-tbh",
+    "level": "A1-A2",
+    "category": "internet",
+    "register": "colloquial",
+    "term": "tbh",
+    "ipa": "/ˌtiː.biːˈeɪtʃ/",
+    "meaningEn": "to be honest",
+    "meaningRu": "если честно, по правде говоря",
+    "nuanceEn": "Great for sharing a candid opinion in chats.",
+    "nuanceRu": "Удобно для честного мнения в переписке.",
+    "examples": [
+      { "en": "Tbh, I prefer short lessons.", "ru": "Если честно, мне больше нравятся короткие уроки.", "context": "study" },
+      { "en": "Tbh, that was easier than expected.", "ru": "Честно говоря, это оказалось проще, чем думал.", "context": "workplace" },
+      { "en": "I have not read it yet, tbh.", "ru": "Я ещё не читал, если честно.", "context": "chat" }
+    ],
+    "quiz": {
+      "promptEn": "What does 'tbh' mean in a message?",
+      "promptRu": "Что значит tbh в сообщении?",
+      "options": ["to be honest", "try by hand", "take back home", "two big hours"],
+      "answerIndex": 0,
+      "explanationEn": "Tbh introduces an honest opinion.",
+      "explanationRu": "Tbh — «если честно»."
+    }
+  },
+  {
+    "id": "a1a2-slang-imo",
+    "level": "A1-A2",
+    "category": "internet",
+    "register": "colloquial",
+    "term": "imo",
+    "ipa": "/ˌaɪ.emˈəʊ/",
+    "meaningEn": "in my opinion",
+    "meaningRu": "по моему мнению, имхо",
+    "nuanceEn": "Shorthand for stating a personal view.",
+    "nuanceRu": "Короткая пометка для личного мнения.",
+    "examples": [
+      { "en": "Imo, this photo is clearer.", "ru": "По-моему, это фото чётче.", "context": "design" },
+      { "en": "Imo, practice beats theory at first.", "ru": "Имхо, на старте практика важнее теории.", "context": "study" },
+      { "en": "Keep the title short, imo.", "ru": "Заголовок лучше сделать короче, имхо.", "context": "writing" }
+    ],
+    "quiz": {
+      "promptEn": "'Imo' signals that the writer is ___.",
+      "promptRu": "Imo показывает, что автор ___.",
+      "options": ["sharing a personal opinion", "quoting a law", "reading a receipt", "setting an alarm"],
+      "answerIndex": 0,
+      "explanationEn": "Imo stands for 'in my opinion'.",
+      "explanationRu": "Imo — «по моему мнению»."
+    }
+  },
+  {
+    "id": "a1a2-slang-brb",
+    "level": "A1-A2",
+    "category": "internet",
+    "register": "colloquial",
+    "term": "brb",
+    "ipa": "/ˌbiː.ɑːrˈbiː/",
+    "meaningEn": "be right back",
+    "meaningRu": "сейчас вернусь, отойду на секунду",
+    "nuanceEn": "Classic chat and gaming status.",
+    "nuanceRu": "Классический статус для чатов и игр.",
+    "examples": [
+      { "en": "Brb, getting water.", "ru": "Сейчас вернусь, налью воды.", "context": "chat" },
+      { "en": "Brb in two minutes.", "ru": "Буду через две минуты.", "context": "call" },
+      { "en": "Do not start without me — brb.", "ru": "Не начинайте без меня — мигом.", "context": "team" }
+    ],
+    "quiz": {
+      "promptEn": "Typing 'brb' tells others you ___.",
+      "promptRu": "Brb сообщает остальным, что ты ___.",
+      "options": ["will return very soon", "are logging off forever", "changed your name", "finished the course"],
+      "answerIndex": 0,
+      "explanationEn": "Brb means 'be right back'.",
+      "explanationRu": "Brb — «сейчас вернусь»."
+    }
+  },
+  {
+    "id": "a1a2-slang-afk",
+    "level": "A1-A2",
+    "category": "internet",
+    "register": "colloquial",
+    "term": "AFK",
+    "ipa": "/ˌeɪ.efˈkeɪ/",
+    "meaningEn": "away from keyboard",
+    "meaningRu": "отошёл от компа, не у экрана",
+    "nuanceEn": "Common in gaming, Discord, and remote chats.",
+    "nuanceRu": "Часто в играх, Discord и удалённых командах.",
+    "examples": [
+      { "en": "I am going AFK for lunch.", "ru": "Отхожу от компа на обед.", "context": "remote" },
+      { "en": "Sorry for the late reply, I was AFK.", "ru": "Извини за долгий ответ, был не у экрана.", "context": "chat" },
+      { "en": "He went AFK mid-game.", "ru": "Он отошёл прямо посреди игры.", "context": "games" }
+    ],
+    "quiz": {
+      "promptEn": "'AFK' means ___.",
+      "promptRu": "AFK означает ___.",
+      "options": ["away from keyboard", "after final key", "always fast knot", "audio for kids"],
+      "answerIndex": 0,
+      "explanationEn": "AFK stands for 'away from keyboard'.",
+      "explanationRu": "AFK — отошёл от клавиатуры/компьютера."
+    }
+  },
+  {
+    "id": "a1a2-slang-dm",
+    "level": "A1-A2",
+    "category": "internet",
+    "register": "colloquial",
+    "term": "DM",
+    "ipa": "/ˌdiːˈem/",
+    "meaningEn": "direct message (or to message someone privately)",
+    "meaningRu": "личка, личное сообщение (или написать в личку)",
+    "nuanceEn": "Works as noun and verb ('DM me the link').",
+    "nuanceRu": "Работает как существительное и глагол («скинь в личку»).",
+    "examples": [
+      { "en": "DM me your email and I will invite you.", "ru": "Напиши почту в личку, и я скину инвайт.", "context": "workplace" },
+      { "en": "Check your DMs!", "ru": "Загляни в личку!", "context": "chat" },
+      { "en": "I sent the details via DM.", "ru": "Детали отправил личным сообщением.", "context": "social" }
+    ],
+    "quiz": {
+      "promptEn": "If someone says 'DM me', they want you to ___.",
+      "promptRu": "Если просят DM me, от тебя ждут ___.",
+      "options": ["send a private message", "post on a billboard", "delete the thread", "call the police"],
+      "answerIndex": 0,
+      "explanationEn": "DM means direct message.",
+      "explanationRu": "DM — личное сообщение."
+    }
+  },
+  {
+    "id": "a1a2-slang-fyi",
+    "level": "A1-A2",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "FYI",
+    "ipa": "/ˌef.waɪˈaɪ/",
+    "meaningEn": "for your information",
+    "meaningRu": "к сведению, просто чтобы ты знал",
+    "nuanceEn": "Used in chats and emails; can sound dry if overused.",
+    "nuanceRu": "Для чатов и писем; при частом повторении может звучать суховато.",
+    "examples": [
+      { "en": "FYI, the room changed to Room B.", "ru": "К сведению, аудиторию поменяли на B.", "context": "study" },
+      { "en": "FYI, the sale ends tonight.", "ru": "Просто чтобы ты знал: скидки кончатся сегодня.", "context": "shopping" },
+      { "en": "Sharing this doc FYI.", "ru": "Кидаю документ просто для справки.", "context": "workplace" }
+    ],
+    "quiz": {
+      "promptEn": "'FYI' is used to ___.",
+      "promptRu": "FYI используют, чтобы ___.",
+      "options": ["share helpful information", "ask for payment", "end a friendship", "report a crime"],
+      "answerIndex": 0,
+      "explanationEn": "FYI means 'for your information'.",
+      "explanationRu": "FYI — «к сведению»."
+    }
+  },
+  {
+    "id": "a1a2-slang-asap",
+    "level": "A1-A2",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "ASAP",
+    "ipa": "/ˈeɪ.sæp/",
+    "meaningEn": "as soon as possible",
+    "meaningRu": "как можно скорее, срочно",
+    "nuanceEn": "Common in both casual messages and work tasks.",
+    "nuanceRu": "Уместно и в переписке, и в рабочих задачах.",
+    "examples": [
+      { "en": "Please reply ASAP.", "ru": "Ответь, пожалуйста, как можно скорее.", "context": "chat" },
+      { "en": "We need that fix ASAP.", "ru": "Нам нужен этот фикс срочно.", "context": "engineering" },
+      { "en": "Call me ASAP when you land.", "ru": "Набери сразу, как приземлишься.", "context": "travel" }
+    ],
+    "quiz": {
+      "promptEn": "A task marked 'ASAP' needs attention ___.",
+      "promptRu": "Задача с пометкой ASAP требует внимания ___.",
+      "options": ["as soon as possible", "next winter", "only on Sundays", "after graduation"],
+      "answerIndex": 0,
+      "explanationEn": "ASAP means 'as soon as possible'.",
+      "explanationRu": "ASAP — «как можно скорее»."
+    }
+  },
+  {
+    "id": "a1a2-slang-bff",
+    "level": "A1-A2",
+    "category": "social",
+    "register": "colloquial",
+    "term": "BFF",
+    "ipa": "/ˌbiː.efˈef/",
+    "meaningEn": "best friends forever",
+    "meaningRu": "лучшие друзья навеки",
+    "nuanceEn": "Playful, nostalgic, or friendly chat shorthand.",
+    "nuanceRu": "Игривое или дружеское сокращение для переписок.",
+    "examples": [
+      { "en": "We have been BFFs since school.", "ru": "Мы лучшие друзья со школы.", "context": "friendship" },
+      { "en": "Coffee buddies are instant BFFs.", "ru": "Спутники по кофе быстро становятся лучшими друзьями.", "context": "cafe" },
+      { "en": "Thanks, BFF!", "ru": "Спасибо, бро!", "context": "chat" }
+    ],
+    "quiz": {
+      "promptEn": "'BFF' refers to ___.",
+      "promptRu": "BFF означает ___.",
+      "options": ["best friends forever", "big fast files", "budget food fund", "basic final form"],
+      "answerIndex": 0,
+      "explanationEn": "BFF means 'best friends forever'.",
+      "explanationRu": "BFF — лучшие друзья навеки."
+    }
+  },
+  {
+    "id": "a1a2-slang-yolo",
+    "level": "A1-A2",
+    "category": "lifestyle",
+    "register": "slang",
+    "term": "YOLO",
+    "ipa": "/ˈjəʊ.ləʊ/",
+    "meaningEn": "you only live once (excuse for a bold or spontaneous choice)",
+    "meaningRu": "живём один раз (повод для спонтанного шага)",
+    "nuanceEn": "Often used jokingly before trying something new.",
+    "nuanceRu": "Часто в шутку перед спонтанной покупкой или поездкой.",
+    "examples": [
+      { "en": "YOLO, let us try the spicy noodles.", "ru": "Один раз живём, давай возьмём острую лапшу.", "context": "food" },
+      { "en": "YOLO — booking the morning flight.", "ru": "Гуляем — беру утренний рейс.", "context": "travel" },
+      { "en": "Do not use YOLO as your backup plan.", "ru": "Не делай YOLO своим планом бэкапа.", "context": "humor" }
+    ],
+    "quiz": {
+      "promptEn": "People say 'YOLO' jokingly to justify ___.",
+      "promptRu": "YOLO в шутку говорят, чтобы оправдать ___.",
+      "options": ["a spontaneous choice", "a tax audit", "reading a manual", "locking the door"],
+      "answerIndex": 0,
+      "explanationEn": "YOLO stands for 'you only live once'.",
+      "explanationRu": "YOLO — «живём один раз»."
+    }
+  },
+  {
+    "id": "a1a2-slang-lit",
+    "level": "A1-A2",
+    "category": "reactions",
+    "register": "slang",
+    "term": "lit",
+    "ipa": "/lɪt/",
+    "meaningEn": "amazing, exciting, or full of energy",
+    "meaningRu": "огонь, круто, зажигательно",
+    "nuanceEn": "Informal praise for parties, concerts, or launches.",
+    "nuanceRu": "Разговорная похвала для вечеринок, релизов и встреч.",
+    "examples": [
+      { "en": "The concert last night was lit.", "ru": "Вчерашний концерт был просто огонь.", "context": "music" },
+      { "en": "Your new portfolio site is lit.", "ru": "Твой новый сайт-портфолио — пушка.", "context": "design" },
+      { "en": "Hope the meetup is lit.", "ru": "Надеюсь, встреча пройдёт круто.", "context": "events" }
+    ],
+    "quiz": {
+      "promptEn": "Calling a party 'lit' means it was ___.",
+      "promptRu": "Назвать вечеринку lit значит, что она была ___.",
+      "options": ["lively and awesome", "empty and quiet", "canceled in May", "too cold"],
+      "answerIndex": 0,
+      "explanationEn": "Lit is slang for exciting or great.",
+      "explanationRu": "Lit — крутой, драйвовый."
+    }
+  },
+  {
+    "id": "a1a2-slang-sick",
+    "level": "A1-A2",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "sick",
+    "ipa": "/sɪk/",
+    "meaningEn": "awesome or impressive (in positive slang)",
+    "meaningRu": "круто, лютый класс (в позитивном сленге)",
+    "nuanceEn": "Context matters: outside slang it still means 'ill'.",
+    "nuanceRu": "Важен контекст: в прямом смысле это по-прежнему «больной».",
+    "examples": [
+      { "en": "Those animations are sick!", "ru": "Анимации просто огонь!", "context": "ui" },
+      { "en": "He pulled off a sick trick.", "ru": "Он выдал крутейший трюк.", "context": "sports" },
+      { "en": "Sick bike, where did you get it?", "ru": "Классный велик, где взял?", "context": "city" }
+    ],
+    "quiz": {
+      "promptEn": "In positive slang, 'That jacket is sick!' means ___.",
+      "promptRu": "В позитивном сленге «That jacket is sick!» значит ___.",
+      "options": ["the jacket looks awesome", "the jacket is torn", "the jacket needs medicine", "the jacket is invisible"],
+      "answerIndex": 0,
+      "explanationEn": "In slang, sick can praise something impressive.",
+      "explanationRu": "В сленге sick может означать «крутой»."
+    }
+  },
+  {
+    "id": "a1a2-slang-dope",
+    "level": "A1-A2",
+    "category": "reactions",
+    "register": "slang",
+    "term": "dope",
+    "ipa": "/dəʊp/",
+    "meaningEn": "very cool or impressive",
+    "meaningRu": "крутой, классный, топ",
+    "nuanceEn": "Casual praise for art, music, or gear.",
+    "nuanceRu": "Разговорная похвала для музыки, графики или гаджетов.",
+    "examples": [
+      { "en": "That cover art is super dope.", "ru": "Обложка просто супер.", "context": "design" },
+      { "en": "Dope idea for the intro.", "ru": "Крутая идея для интро.", "context": "video" },
+      { "en": "You have a dope studio.", "ru": "У тебя классная студия.", "context": "place" }
+    ],
+    "quiz": {
+      "promptEn": "'Dope' is closest to ___.",
+      "promptRu": "Dope ближе всего к ___.",
+      "options": ["cool and impressive", "boring", "expensive only", "confusing"],
+      "answerIndex": 0,
+      "explanationEn": "Dope is informal praise.",
+      "explanationRu": "Dope — неформальное «круто»."
+    }
+  },
+  {
+    "id": "a1a2-slang-legit-easy",
+    "level": "A1-A2",
+    "category": "evaluation",
+    "register": "colloquial",
+    "term": "no biggie",
+    "ipa": "/nəʊ ˈbɪɡ.i/",
+    "meaningEn": "no big deal, not a problem",
+    "meaningRu": "ерунда, пустяки, не страшно",
+    "nuanceEn": "Relaxed reply when something minor goes wrong.",
+    "nuanceRu": "Лёгкий ответ, когда случилась мелочь.",
+    "examples": [
+      { "en": "Sorry I missed the call. — No biggie.", "ru": "Извини, пропустил звонок. — Пустяки.", "context": "chat" },
+      { "en": "It is no biggie to redo that slide.", "ru": "Переделать этот слайд — вообще не проблема.", "context": "workplace" },
+      { "en": "No biggie, we can try again.", "ru": "Ничего страшного, попробуем ещё раз.", "context": "study" }
+    ],
+    "quiz": {
+      "promptEn": "'No biggie' means ___.",
+      "promptRu": "No biggie означает ___.",
+      "options": ["it is not a big problem", "it is a major emergency", "we must stop now", "pay double"],
+      "answerIndex": 0,
+      "explanationEn": "No biggie shortens 'no big deal'.",
+      "explanationRu": "No biggie — «ничего страшного»."
+    }
+  },
+  {
+    "id": "a1a2-slang-my-jam",
+    "level": "A1-A2",
+    "category": "lifestyle",
+    "register": "colloquial",
+    "term": "my jam",
+    "ipa": "/maɪ dʒæm/",
+    "meaningEn": "something you really love (often music or hobbies)",
+    "meaningRu": "моя тема, то, что мне реально заходит",
+    "nuanceEn": "Friendly, upbeat expression.",
+    "nuanceRu": "Живое и доброжелательное выражение.",
+    "examples": [
+      { "en": "Indie pop is totally my jam.", "ru": "Инди-поп — вообще моя тема.", "context": "music" },
+      { "en": "Short flashcards are my jam.", "ru": "Короткие карточки — прямо моё.", "context": "study" },
+      { "en": "Spicy food is not really my jam.", "ru": "Острая еда — не совсем по мне.", "context": "food" }
+    ],
+    "quiz": {
+      "promptEn": "If a song is 'your jam', you ___.",
+      "promptRu": "Если песня — your jam, ты ___.",
+      "options": ["really enjoy it", "never heard it", "find it too loud", "want to delete it"],
+      "answerIndex": 0,
+      "explanationEn": "Your jam means a favorite style or activity.",
+      "explanationRu": "My jam — то, что очень нравится."
+    }
+  },
+  {
+    "id": "a1a2-slang-score",
+    "level": "A1-A2",
+    "category": "evaluation",
+    "register": "colloquial",
+    "term": "score",
+    "ipa": "/skɔːr/",
+    "meaningEn": "get something great, cheap, or lucky",
+    "meaningRu": "урвать, удачно достать",
+    "nuanceEn": "Very natural for deals, seats, and tickets.",
+    "nuanceRu": "Естественно для скидок, мест и билетов.",
+    "examples": [
+      { "en": "I scored two front-row seats.", "ru": "Я урвал два места в первом ряду.", "context": "events" },
+      { "en": "Did you score a discount?", "ru": "Удалось выбить скидку?", "context": "shopping" },
+      { "en": "Nice score on that monitor.", "ru": "Отличный улов с монитором.", "context": "tech" }
+    ],
+    "quiz": {
+      "promptEn": "To 'score' a deal means to ___.",
+      "promptRu": "Score скидку означает ___.",
+      "options": ["get it luckily or easily", "lose your receipt", "return the item", "raise the price"],
+      "answerIndex": 0,
+      "explanationEn": "Score means obtaining something desirable.",
+      "explanationRu": "Score — удачно получить."
+    }
+  },
+  {
+    "id": "a1a2-slang-bummer",
+    "level": "A1-A2",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "bummer",
+    "ipa": "/ˈbʌm.ər/",
+    "meaningEn": "a disappointment or annoying situation",
+    "meaningRu": "облом, досада, жаль",
+    "nuanceEn": "Mild and everyday; great for canceled plans or rain.",
+    "nuanceRu": "Мягкое разговорное слово для мелких обломов.",
+    "examples": [
+      { "en": "The cafe is closed — total bummer.", "ru": "Кафе закрыто — вот облом.", "context": "city" },
+      { "en": "It is a bummer you cannot make it.", "ru": "Жаль, что ты не сможешь прийти.", "context": "chat" },
+      { "en": "Rain on match day is a bummer.", "ru": "Дождь в день матча — обидно.", "context": "sports" }
+    ],
+    "quiz": {
+      "promptEn": "'What a bummer!' expresses ___.",
+      "promptRu": "What a bummer! выражает ___.",
+      "options": ["disappointment", "excitement", "gratitude", "surprise gift"],
+      "answerIndex": 0,
+      "explanationEn": "A bummer is an annoying or disappointing thing.",
+      "explanationRu": "Bummer — досадный облом."
+    }
+  },
+  {
+    "id": "a1a2-slang-sketchy",
+    "level": "A1-A2",
+    "category": "evaluation",
+    "register": "colloquial",
+    "term": "sketchy",
+    "ipa": "/ˈsketʃ.i/",
+    "meaningEn": "doubtful, unsafe, or not fully reliable",
+    "meaningRu": "сомнительный, стрёмный, ненадёжный",
+    "nuanceEn": "Good bridge to 'sus' at B1; works for links, Wi-Fi, and plans.",
+    "nuanceRu": "Хороший мостик к sus; подходит для ссылок, Wi-Fi и планов.",
+    "examples": [
+      { "en": "That download link looks sketchy.", "ru": "Эта ссылка на скачивание выглядит стрёмно.", "context": "security" },
+      { "en": "The hotel Wi-Fi was pretty sketchy.", "ru": "Wi-Fi в отеле работал совсем ненадёжно.", "context": "travel" },
+      { "en": "His timeline sounds sketchy.", "ru": "Его сроки звучат сомнительно.", "context": "workplace" }
+    ],
+    "quiz": {
+      "promptEn": "If a Wi-Fi connection is 'sketchy', it is ___.",
+      "promptRu": "Если Wi-Fi sketchy, он ___.",
+      "options": ["unreliable or spotty", "fiber-fast", "password-free", "brand new"],
+      "answerIndex": 0,
+      "explanationEn": "Sketchy means dubious or unstable.",
+      "explanationRu": "Sketchy — ненадёжный или подозрительный."
+    }
+  },
+  {
+    "id": "a1a2-slang-crave",
+    "level": "A1-A2",
+    "category": "lifestyle",
+    "register": "colloquial",
+    "term": "craving",
+    "ipa": "/ˈkreɪ.vɪŋ/",
+    "meaningEn": "a strong desire for something (often food or a break)",
+    "meaningRu": "сильная тяга, жутко хочется",
+    "nuanceEn": "Common in everyday talk about snacks, coffee, or rest.",
+    "nuanceRu": "Часто в быту про еду, кофе или отдых.",
+    "examples": [
+      { "en": "I am craving pizza after work.", "ru": "Мне жутко хочется пиццы после работы.", "context": "food" },
+      { "en": "Late-night coffee cravings are real.", "ru": "Ночная тяга к кофе — дело знакомое.", "context": "habits" },
+      { "en": "Craving a quiet walk right now.", "ru": "Прямо сейчас хочется тихо погулять.", "context": "mood" }
+    ],
+    "quiz": {
+      "promptEn": "To 'crave' something means to ___.",
+      "promptRu": "Crave что-то означает ___.",
+      "options": ["want it strongly", "dislike it", "forget it", "sell it"],
+      "answerIndex": 0,
+      "explanationEn": "Craving is an intense urge.",
+      "explanationRu": "Craving — сильное желание."
+    }
+  },
+  {
+    "id": "a1a2-slang-zonked",
+    "level": "A1-A2",
+    "category": "lifestyle",
+    "register": "colloquial",
+    "term": "zonked",
+    "ipa": "/zɒŋkt/",
+    "meaningEn": "completely exhausted and ready to sleep",
+    "meaningRu": "вырубает, в хлам уставший",
+    "nuanceEn": "Casual, expressive way to say 'very tired'.",
+    "nuanceRu": "Живой разговорный вариант вместо tired.",
+    "examples": [
+      { "en": "After the flight, I was totally zonked.", "ru": "После перелёта меня просто вырубило.", "context": "travel" },
+      { "en": "Do not text me after 10 — I am zonked.", "ru": "Не пиши после десяти — я уже сплю.", "context": "chat" },
+      { "en": "Everyone looked zonked after the exam.", "ru": "После экзамена все выглядели выжатыми.", "context": "study" }
+    ],
+    "quiz": {
+      "promptEn": "If you are 'zonked', you most need ___.",
+      "promptRu": "Если ты zonked, тебе больше всего нужно ___.",
+      "options": ["sleep and rest", "loud music", "extra homework", "a marathon"],
+      "answerIndex": 0,
+      "explanationEn": "Zonked means worn out or asleep.",
+      "explanationRu": "Zonked — без сил, хочется спать."
+    }
+  },
+  {
+    "id": "a1a2-slang-pumped",
+    "level": "A1-A2",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "pumped",
+    "ipa": "/pʌmpt/",
+    "meaningEn": "excited and ready for something",
+    "meaningRu": "заряженный, на взводе от предвкушения",
+    "nuanceEn": "Often in 'pumped for' or 'pumped about'.",
+    "nuanceRu": "Часто в связке pumped for / pumped about.",
+    "examples": [
+      { "en": "I am pumped for the new season.", "ru": "Я прям жду новый сезон.", "context": "media" },
+      { "en": "The team is pumped about the demo.", "ru": "Команда заряжена перед демо.", "context": "workplace" },
+      { "en": "Pumped to finally meet you!", "ru": "Очень рад наконец познакомиться!", "context": "events" }
+    ],
+    "quiz": {
+      "promptEn": "Being 'pumped' for a trip means feeling ___.",
+      "promptRu": "Быть pumped перед поездкой значит чувствовать ___.",
+      "options": ["excited and eager", "bored and sleepy", "angry at traffic", "confused"],
+      "answerIndex": 0,
+      "explanationEn": "Pumped means hyped or enthusiastic.",
+      "explanationRu": "Pumped — в предвкушении и на драйве."
+    }
+  },
+  {
+    "id": "a1a2-slang-hyped",
+    "level": "A1-A2",
+    "category": "reactions",
+    "register": "colloquial",
+    "term": "hyped",
+    "ipa": "/haɪpt/",
+    "meaningEn": "very excited or enthusiastic about an upcoming event",
+    "meaningRu": "на хайпе, в восторге от ожидания",
+    "nuanceEn": "Used for releases, games, and concerts.",
+    "nuanceRu": "Для релизов, игр, фильмов и концертов.",
+    "examples": [
+      { "en": "Everyone is hyped for the update.", "ru": "Все ждут обновления с большим интересом.", "context": "tech" },
+      { "en": "No need to over-hype the beta.", "ru": "Не стоит слишком раздувать ожидания от беты.", "context": "marketing" },
+      { "en": "I am super hyped for Friday.", "ru": "Жду пятницу не дождусь.", "context": "workplace" }
+    ],
+    "quiz": {
+      "promptEn": "'Hyped' is closest to ___.",
+      "promptRu": "Hyped ближе всего к ___.",
+      "options": ["enthusiastic and eager", "exhausted", "indifferent", "lost"],
+      "answerIndex": 0,
+      "explanationEn": "Hyped signals strong anticipation.",
+      "explanationRu": "Hyped — сильное предвкушение."
+    }
+  },
+  {
+    "id": "a1a2-slang-babe-check",
+    "level": "A1-A2",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "ping me",
+    "ipa": "/pɪŋ miː/",
+    "meaningEn": "send me a quick message or reminder",
+    "meaningRu": "маякни, черкани коротко",
+    "nuanceEn": "Everyday workplace and chat verb.",
+    "nuanceRu": "Повседневный глагол для чатов и работы.",
+    "examples": [
+      { "en": "Ping me when you are free.", "ru": "Маякни, когда освободишься.", "context": "workplace" },
+      { "en": "Just pinged you the file.", "ru": "Только что скинул тебе файл.", "context": "chat" },
+      { "en": "Ping me if the link breaks.", "ru": "Дай знать, если ссылка отвалится.", "context": "support" }
+    ],
+    "quiz": {
+      "promptEn": "'Ping me' asks for ___.",
+      "promptRu": "Ping me — это просьба ___.",
+      "options": ["a quick message or nudge", "a printed letter", "a bank transfer", "a silence period"],
+      "answerIndex": 0,
+      "explanationEn": "To ping someone is to message them briefly.",
+      "explanationRu": "Ping — коротко написать или напомнить."
+    }
+  },
+  {
+    "id": "a1a2-slang-vibe-check",
+    "level": "A1-A2",
+    "category": "reactions",
+    "register": "slang",
+    "term": "vibe check",
+    "ipa": "/vaɪb tʃek/",
+    "meaningEn": "a quick check of the mood or general impression",
+    "meaningRu": "проверка вайба, быстрая оценка атмосферы",
+    "nuanceEn": "Playful phrase for chats, teams, and intros.",
+    "nuanceRu": "Игривая фраза для чатов, команд и стартов.",
+    "examples": [
+      { "en": "Quick vibe check: how is everyone feeling?", "ru": "Быстрая проверка вайба: как настроение у всех?", "context": "team" },
+      { "en": "The landing page passed the vibe check.", "ru": "Лендинг прошёл проверку на вайб.", "context": "design" },
+      { "en": "Bad vibe check in that comment thread.", "ru": "Тяжёлая атмосфера в том треде.", "context": "social" }
+    ],
+    "quiz": {
+      "promptEn": "A 'vibe check' tests ___.",
+      "promptRu": "Vibe check проверяет ___.",
+      "options": ["mood and atmosphere", "RAM capacity", "tax brackets", "spelling rules"],
+      "answerIndex": 0,
+      "explanationEn": "A vibe check gauges feelings or tone.",
+      "explanationRu": "Vibe check — оценка настроя и атмосферы."
+    }
+  },
+  {
+    "id": "a1a2-slang-tl-dr",
+    "level": "A1-A2",
+    "category": "internet",
+    "register": "colloquial",
+    "term": "TL;DR",
+    "ipa": "/ˌtiː.el.diːˈɑːr/",
+    "meaningEn": "too long; did not read (a short summary)",
+    "meaningRu": "слишком длинно, суть в двух словах",
+    "nuanceEn": "Used as a header for a 1–2 line summary.",
+    "nuanceRu": "Часто ставится перед кратким резюме на пару строк.",
+    "examples": [
+      { "en": "TL;DR: the meeting moved to 3 p.m.", "ru": "Суть: встречу перенесли на 15:00.", "context": "workplace" },
+      { "en": "Add a TL;DR at the top of the note.", "ru": "Добавь краткую выжимку в начало заметки.", "context": "writing" },
+      { "en": "TL;DR, it works.", "ru": "Если коротко — работает.", "context": "chat" }
+    ],
+    "quiz": {
+      "promptEn": "Adding a 'TL;DR' to a long post provides ___.",
+      "promptRu": "TL;DR в длинном посте даёт ___.",
+      "options": ["a quick summary", "full source code", "footnotes only", "a password"],
+      "answerIndex": 0,
+      "explanationEn": "TL;DR stands for 'too long; did not read'.",
+      "explanationRu": "TL;DR — краткий пересказ сути."
+    }
+  },
+  {
+    "id": "a1a2-slang-noms",
+    "level": "A1-A2",
+    "category": "lifestyle",
+    "register": "colloquial",
+    "term": "grub",
+    "ipa": "/ɡrʌb/",
+    "meaningEn": "food or a casual meal",
+    "meaningRu": "еда, перекус, хавчик",
+    "nuanceEn": "Informal everyday word, very common in UK/US speech.",
+    "nuanceRu": "Разговорное слово для еды, привычное в речи.",
+    "examples": [
+      { "en": "Let us grab some grub before the talk.", "ru": "Давай перекусим перед выступлением.", "context": "food" },
+      { "en": "Good grub around here.", "ru": "Тут вкусно кормят.", "context": "city" },
+      { "en": "Time for grub!", "ru": "Пора подкрепиться!", "context": "travel" }
+    ],
+    "quiz": {
+      "promptEn": "'Grab some grub' means ___.",
+      "promptRu": "Grab some grub означает ___.",
+      "options": ["get something to eat", "buy new shoes", "charge a phone", "book a hotel"],
+      "answerIndex": 0,
+      "explanationEn": "Grub is casual slang for food.",
+      "explanationRu": "Grub — разговорное «еда»."
+    }
+  },
+  {
+    "id": "a1a2-slang-bye-for-now",
+    "level": "A1-A2",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "catch you later",
+    "ipa": "/kætʃ juː ˈleɪ.tər/",
+    "meaningEn": "see you soon, talk later",
+    "meaningRu": "увидимся, спишемся позже",
+    "nuanceEn": "Friendly casual sign-off.",
+    "nuanceRu": "Лёгкое прощание для друзей и коллег.",
+    "examples": [
+      { "en": "Gotta run — catch you later!", "ru": "Пора бежать — спишемся!", "context": "chat" },
+      { "en": "Catch you later at the meetup.", "ru": "Увидимся позже на встрече.", "context": "events" },
+      { "en": "Cool talk, catch you later.", "ru": "Классно поболтали, на связи.", "context": "speech" }
+    ],
+    "quiz": {
+      "promptEn": "'Catch you later' is a casual way to ___.",
+      "promptRu": "Catch you later — это разговорный способ ___.",
+      "options": ["say goodbye for now", "ask for a discount", "report a bug", "start a lecture"],
+      "answerIndex": 0,
+      "explanationEn": "Catch you later is an informal farewell.",
+      "explanationRu": "Catch you later — неформальное прощание."
+    }
+  }
+]
