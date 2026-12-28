@@ -1,0 +1,752 @@
+[
+  {
+    "id": "c1-slang-affluenza",
+    "level": "C1",
+    "category": "social",
+    "register": "colloquial",
+    "term": "affluenza",
+    "ipa": "/ˌæf.luˈen.zə/",
+    "meaningEn": "a satirical blend of affluence and influenza: entitlement bred by extreme wealth",
+    "meaningRu": "ироничный гибрид богатства и гриппа: вседозволенность от избытка денег",
+    "nuanceEn": "Portmanteau critique; almost always journalistic or sardonic.",
+    "nuanceRu": "Слово-бумажник; почти всегда звучит сатирически или публицистически.",
+    "examples": [
+      { "en": "The founder's apology read like a textbook case of affluenza.", "ru": "Извинение основателя звучало как хрестоматийный пример аффлюэнцы.", "context": "media" },
+      { "en": "Critics mocked the pitch deck for its tone-deaf affluenza.", "ru": "Критики высмеяли питч-дек за оторванный от жизни барский тон.", "context": "critique" },
+      { "en": "Satire uses affluenza to lampoon zero-consequence privilege.", "ru": "Сатира использует этот термин, чтобы высмеять безнаказанность.", "context": "essay" }
+    ],
+    "quiz": {
+      "promptEn": "'Affluenza' is a portmanteau criticizing ___.",
+      "promptRu": "Affluenza — это контаминация, высмеивающая ___.",
+      "options": ["entitlement caused by extreme wealth", "chronic sleep deprivation", "compiler warnings", "inflationary accounting"],
+      "answerIndex": 0,
+      "explanationEn": "It blends affluence and influenza to mock wealthy entitlement.",
+      "explanationRu": "Сочетание достатка и болезни для иронии над вседозволенностью."
+    }
+  },
+  {
+    "id": "c1-slang-performativity",
+    "level": "C1",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "performative",
+    "ipa": "/pəˈfɔː.mə.tɪv/",
+    "meaningEn": "done mainly for optics or signaling rather than genuine substance",
+    "meaningRu": "показушный, сделанный ради картинки и сигналов, а не сути",
+    "nuanceEn": "Sharp C1 critique in culture, PR, and internal memos.",
+    "nuanceRu": "Точная оценка в PR, культуре и рабочих обсуждениях.",
+    "examples": [
+      { "en": "Publishing a manifesto without changing hiring is purely performative.", "ru": "Выпустить манифест и не менять найм — чистая показуха.", "context": "culture" },
+      { "en": "Users can spot performative empathy in milliseconds.", "ru": "Пользователи считывают наигранное сочувствие за секунды.", "context": "product" },
+      { "en": "Keep the retrospective candid instead of performative.", "ru": "Пусть ретроспектива будет честной, а не для галочки.", "context": "team" }
+    ],
+    "quiz": {
+      "promptEn": "Calling an initiative 'performative' implies it ___.",
+      "promptRu": "Назвать инициативу performative значит указать, что она ___.",
+      "options": ["prioritizes signaling over real action", "has zero latency", "requires a notary", "is strictly private"],
+      "answerIndex": 0,
+      "explanationEn": "In slang, performative signals hollow optics.",
+      "explanationRu": "Акцент на внешнем жесте без реального содержания."
+    }
+  },
+  {
+    "id": "c1-slang-astroturf",
+    "level": "C1",
+    "category": "internet",
+    "register": "colloquial",
+    "term": "astroturf",
+    "ipa": "/ˈæs.trəʊ.tɜːf/",
+    "meaningEn": "manufacture fake grassroots support or orchestrated buzz",
+    "meaningRu": "имитировать низовую поддержку, нагонять искусственный ажиотаж",
+    "nuanceEn": "Contrasts with organic 'grassroots' movements.",
+    "nuanceRu": "Противопоставляется органическому grassroots.",
+    "examples": [
+      { "en": "The launch thread looked astroturfed with identical five-word replies.", "ru": "Тред запуска выглядел накрученным из-за одинаковых ответов.", "context": "social" },
+      { "en": "Astroturfing backfires once analysts trace the account ages.", "ru": "Искусственный хайп бьёт по репутации, когда всплывают даты аккаунтов.", "context": "comms" },
+      { "en": "Avoid astroturfing reviews; ask real customers instead.", "ru": "Не имитируй отзывы — проси обратную связь у живых клиентов.", "context": "growth" }
+    ],
+    "quiz": {
+      "promptEn": "'Astroturfing' is the opposite of ___.",
+      "promptRu": "Astroturfing — это антипод ___.",
+      "options": ["authentic grassroots enthusiasm", "unit testing", "cold storage", "rate limiting"],
+      "answerIndex": 0,
+      "explanationEn": "Astroturfing fakes public consensus.",
+      "explanationRu": "Имитация массовой поддержки вместо живой."
+    }
+  },
+  {
+    "id": "c1-slang-en-shittification",
+    "level": "C1",
+    "category": "evaluation",
+    "register": "taboo-lite",
+    "term": "enshittification",
+    "ipa": "/enˌʃɪt.ɪ.fɪˈkeɪ.ʃən/",
+    "meaningEn": "the gradual degradation of an online platform as it extracts value from users and partners",
+    "meaningRu": "постепенная деградация платформы ради монетизации за счёт пользователей",
+    "nuanceEn": "Taboo-lite: filtered by Safe only; widely cited in tech essays.",
+    "nuanceRu": "Отсеивается Safe only; устойчивый термин из разборов платформ.",
+    "examples": [
+      { "en": "Feed ranking shifts are often blamed on enshittification.", "ru": "Сдвиги в лентах часто объясняют деградацией платформ.", "context": "media" },
+      { "en": "Ad load creeping above the fold accelerates enshittification.", "ru": "Рост рекламы выше первого экрана ускоряет просадку UX.", "context": "product" },
+      { "en": "Independent tools earn loyalty by resisting enshittification.", "ru": "Независимые инструменты держат доверие, не ломая опыт.", "context": "strategy" }
+    ],
+    "quiz": {
+      "promptEn": "'Enshittification' describes ___.",
+      "promptRu": "Enshittification описывает ___.",
+      "options": ["gradual platform decay from value extraction", "instant database replication", "open-source licensing", "keyboard remapping"],
+      "answerIndex": 0,
+      "explanationEn": "It captures progressive UX erosion under monetization pressure.",
+      "explanationRu": "Постепенное ухудшение сервиса ради выжимки выручки."
+    }
+  },
+  {
+    "id": "c1-slang-weasel-words",
+    "level": "C1",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "weasel words",
+    "ipa": "/ˈwiː.zəl wɜːdz/",
+    "meaningEn": "evasive qualifiers that create an impression without a verifiable claim",
+    "meaningRu": "обтекаемые оговорки, создающие видимость факта без ответственности",
+    "nuanceEn": "Essential editorial/legal-adjacent term ('up to', 'may help').",
+    "nuanceRu": "Точный редакторский термин для размытых формулировок.",
+    "examples": [
+      { "en": "Strip the weasel words out of the SLA before signing.", "ru": "Убери обтекаемые оговорки из SLA до подписания.", "context": "legal" },
+      { "en": "Phrases like 'industry-leading' act as weasel words without proof.", "ru": "Обороты вроде «лидер рынка» без цифр — пустые оговорки.", "context": "copywriting" },
+      { "en": "Good technical writing replaces weasel words with bounds.", "ru": "Хороший техрайт заменяет расплывчатость на границы.", "context": "docs" }
+    ],
+    "quiz": {
+      "promptEn": "The main goal of 'weasel words' is to ___.",
+      "promptRu": "Главная задача weasel words — ___.",
+      "options": ["imply a claim while dodging accountability", "shorten URLs", "encrypt payloads", "format timestamps"],
+      "answerIndex": 0,
+      "explanationEn": "Weasel words hedge meaning so nothing can be disproven.",
+      "explanationRu": "Создать впечатление утверждения без проверяемого обязательства."
+    }
+  },
+  {
+    "id": "c1-slang-faux-pas",
+    "level": "C1",
+    "category": "social",
+    "register": "colloquial",
+    "term": "clapter",
+    "ipa": "/ˈklæp.tər/",
+    "meaningEn": "applause triggered by ideological agreement rather than humor",
+    "meaningRu": "аплодисменты в ответ на идеологический лозунг, а не на шутку",
+    "nuanceEn": "Sharp comedy/criticism coinage.",
+    "nuanceRu": "Острый термин из театральной и стендап-критики.",
+    "examples": [
+      { "en": "The keynote traded punchlines for predictable clapter.", "ru": "Доклад променял остроумие на предсказуемые хлопки.", "context": "events" },
+      { "en": "Panels often devolve into mutual clapter.", "ru": "Панельные дискуссии нередко скатываются в обмен одобрениями.", "context": "media" },
+      { "en": "Clapter feels flat on a rewatch.", "ru": "При повторном просмотре такие аплодисменты звучат пусто.", "context": "critique" }
+    ],
+    "quiz": {
+      "promptEn": "'Clapter' happens when an audience claps for ___.",
+      "promptRu": "Clapter возникает, когда зал хлопает за ___.",
+      "options": ["moral or ideological signaling", "a technical bug fix", "a musical key change", "a raffle draw"],
+      "answerIndex": 0,
+      "explanationEn": "Clapter blends clapping and laughter for virtue-signaling applause.",
+      "explanationRu": "Хлопки вместо смеха в ответ на ожидаемую позицию."
+    }
+  },
+  {
+    "id": "c1-slang-doomscroll",
+    "level": "C1",
+    "category": "lifestyle",
+    "register": "colloquial",
+    "term": "doomscroll",
+    "ipa": "/ˈduːm.skrəʊl/",
+    "meaningEn": "compulsively consume negative news feeds despite rising anxiety",
+    "meaningRu": "залипать в тревожных лентах новостей вопреки росту стресса",
+    "nuanceEn": "Modern lexicalized slang; works as verb and noun.",
+    "nuanceRu": "Устоявшийся современный термин; глагол и существительное.",
+    "examples": [
+      { "en": "Thirty minutes of doomscrolling ruined my focus before standup.", "ru": "Полчаса думскроллинга сломали фокус перед дейли.", "context": "habits" },
+      { "en": "Mute breaking-news alerts to curb late-night doomscrolling.", "ru": "Выключи пуши новостей, чтобы не скроллить на ночь.", "context": "wellbeing" },
+      { "en": "Algorithms monetize doomscrolling far better than calm reading.", "ru": "Алгоритмы монетизируют тревожный скролл лучше спокойного чтения.", "context": "media" }
+    ],
+    "quiz": {
+      "promptEn": "'Doomscrolling' typically leaves a reader feeling ___.",
+      "promptRu": "После doomscrolling читатель обычно чувствует ___.",
+      "options": ["drained and anxious", "refreshed and rested", "financially audited", "fully certified"],
+      "answerIndex": 0,
+      "explanationEn": "It describes compulsive intake of distressing updates.",
+      "explanationRu": "Навязчивое чтение тревожных лент с ростом усталости."
+    }
+  },
+  {
+    "id": "c1-slang-ragebait",
+    "level": "C1",
+    "category": "internet",
+    "register": "colloquial",
+    "term": "ragebait",
+    "ipa": "/ˈreɪdʒ.beɪt/",
+    "meaningEn": "content engineered to provoke anger and quote-reply engagement",
+    "meaningRu": "контент-приманка на злобу, рассчитанный на холивары и репосты",
+    "nuanceEn": "Evolution of clickbait toward outrage economics.",
+    "nuanceRu": "Развитие кликбейта в сторону экономики возмущения.",
+    "examples": [
+      { "en": "Do not feed obvious ragebait with a serious rebuttal.", "ru": "Не корми очевидный рейджбейт серьёзной отповедью.", "context": "social" },
+      { "en": "Ragebait inflates impressions while poisoning brand trust.", "ru": "Приманки на злобу раздувают охваты, но убивают доверие.", "context": "marketing" },
+      { "en": "Block accounts whose entire funnel is ragebait.", "ru": "Банить аккаунты, живущие на провокациях, экономит нервы.", "context": "hygiene" }
+    ],
+    "quiz": {
+      "promptEn": "What metric does 'ragebait' primarily chase?",
+      "promptRu": "Какую метрику в первую очередь гонит ragebait?",
+      "options": ["angry replies and shares", "long-term retention", "refund reductions", "clean documentation"],
+      "answerIndex": 0,
+      "explanationEn": "Ragebait monetizes outrage-driven interactions.",
+      "explanationRu": "Реакции злости, споры и цитирования."
+    }
+  },
+  {
+    "id": "c1-slang-parasocial",
+    "level": "C1",
+    "category": "social",
+    "register": "colloquial",
+    "term": "parasocial",
+    "ipa": "/ˌpær.əˈsəʊ.ʃəl/",
+    "meaningEn": "one-sided emotional attachment to a creator, brand, or public figure",
+    "meaningRu": "односторонняя эмоциональная привязанность к автору или бренду",
+    "nuanceEn": "Psychology term turned everyday creator/marketing slang.",
+    "nuanceRu": "Термин из психологии, ставший рабочим сленгом авторов.",
+    "examples": [
+      { "en": "Parasocial loyalty can mask weak product fundamentals.", "ru": "Парасоциальная лояльность способна маскировать слабый продукт.", "context": "strategy" },
+      { "en": "Healthy boundaries keep community chat from turning parasocial.", "ru": "Здоровые рамки не дают комьюнити уйти в парасоциальность.", "context": "community" },
+      { "en": "Newsletters often build parasocial trust through weekly notes.", "ru": "Рассылки часто формируют доверие за счёт регулярных заметок.", "context": "media" }
+    ],
+    "quiz": {
+      "promptEn": "A 'parasocial' bond is defined by being ___.",
+      "promptRu": "Ключевой признак парасоциальной связи — ___.",
+      "options": ["one-sided", "legally binding", "strictly anonymous", "short-lived"],
+      "answerIndex": 0,
+      "explanationEn": "One party invests emotionally while the other barely knows them.",
+      "explanationRu": "Асимметрия: вовлечённость есть только с одной стороны."
+    }
+  },
+  {
+    "id": "c1-slang-main-character-syndrome",
+    "level": "C1",
+    "category": "social",
+    "register": "slang",
+    "term": "main-character energy",
+    "ipa": "/meɪn ˈkær.ɪk.tər ˈen.ə.dʒi/",
+    "meaningEn": "acting as if every room revolves around your narrative arc",
+    "meaningRu": "ощущение себя главным героем любой сцены (с иронией)",
+    "nuanceEn": "Can praise confidence or mock self-absorption.",
+    "nuanceRu": "Бывает и комплиментом уверенности, и насмешкой над эгоцентризмом.",
+    "examples": [
+      { "en": "Walking into the retro with a coffee mug gave real main-character energy.", "ru": "Заход на ретро с кружкой кофе выдал вайб главного героя.", "context": "banter" },
+      { "en": "Main-character syndrome gets exhausting in collaborative specs.", "ru": "Синдром главного героя утомляет при совместной работе над ТЗ.", "context": "team" },
+      { "en": "Channel it into ownership, not monologues.", "ru": "Переводи это в ответственность, а не в монологи.", "context": "leadership" }
+    ],
+    "quiz": {
+      "promptEn": "In group work, 'main-character syndrome' is a risk when someone ___.",
+      "promptRu": "В командной работе синдром главного героя мешает, когда человек ___.",
+      "options": ["centers every decision on their own spotlight", "documents edge cases", "shares credit", "checks latency"],
+      "answerIndex": 0,
+      "explanationEn": "It flags over-indexing on personal narrative over shared goals.",
+      "explanationRu": "Ставит собственный образ выше общих задач."
+    }
+  },
+  {
+    "id": "c1-slang-cope",
+    "level": "C1",
+    "category": "argumentation",
+    "register": "slang",
+    "term": "cope",
+    "ipa": "/kəʊp/",
+    "meaningEn": "rationalize a loss or denial as if it were a victory",
+    "meaningRu": "психологическая защита, попытка выдать провал за успех",
+    "nuanceEn": "Sharp internet noun/verb; often paired with 'seethe'.",
+    "nuanceRu": "Резкое интернет-слово; часто в паре с seethe.",
+    "examples": [
+      { "en": "Calling a 40% traffic drop 'higher intent' is pure cope.", "ru": "Называть падение трафика на 40% «ростом качества» — чистый самообман.", "context": "analytics" },
+      { "en": "Benchmarks ended the cope in under five minutes.", "ru": "Бенчмарки закрыли все оправдания меньше чем за пять минут.", "context": "engineering" },
+      { "en": "Do not confuse healthy reframing with cope.", "ru": "Не путай здоровый рефрейминг с попыткой выдать минус за плюс.", "context": "reflection" }
+    ],
+    "quiz": {
+      "promptEn": "In internet slang, 'cope' usually targets ___.",
+      "promptRu": "В интернет-сленге cope обычно бьёт по ___.",
+      "options": ["defensive rationalizations after a setback", "accurate forecasting", "clean refactoring", "polite greetings"],
+      "answerIndex": 0,
+      "explanationEn": "It mocks coping mechanisms framed as superiority.",
+      "explanationRu": "Защитные рационализации после неудачи."
+    }
+  },
+  {
+    "id": "c1-slang-seethe",
+    "level": "C1",
+    "category": "reactions",
+    "register": "slang",
+    "term": "seethe",
+    "ipa": "/siːð/",
+    "meaningEn": "simmer with suppressed rage or envy online",
+    "meaningRu": "кипеть от глухой злости или зависти в стороне",
+    "nuanceEn": "Derisive spectator slang; avoid in serious feedback.",
+    "nuanceRu": "Насмешливое слово наблюдателя; в рабочем фидбэке неуместно.",
+    "examples": [
+      { "en": "He spent the whole thread seething over a minor wording tweak.", "ru": "Он весь тред кипел из-за мелкой правки формулировки.", "context": "social" },
+      { "en": "Shipping quietly is better than seething in quote-tweets.", "ru": "Тихо выкатить фичу полезнее, чем злиться в репостах.", "context": "culture" },
+      { "en": "Keep docs neutral so critics have less to seethe about.", "ru": "Держи документацию сухой и предметной.", "context": "writing" }
+    ],
+    "quiz": {
+      "promptEn": "Someone 'seething' online is primarily experiencing ___.",
+      "promptRu": "Человек, который seething в сети, прежде всего испытывает ___.",
+      "options": ["suppressed anger or resentment", "calm detachment", "mild curiosity", "genuine relief"],
+      "answerIndex": 0,
+      "explanationEn": "Slang seethe implies stewing in anger.",
+      "explanationRu": "Скрытое кипение от злости или обиды."
+    }
+  },
+  {
+    "id": "c1-slang-glow-up",
+    "level": "C1",
+    "category": "evaluation",
+    "register": "colloquial",
+    "term": "glow-up",
+    "ipa": "/ˈɡləʊ ʌp/",
+    "meaningEn": "a striking transformation in polish, aesthetics, or capability",
+    "meaningRu": "мощный апгрейд, заметное преображение в качестве",
+    "nuanceEn": "Works for people, UI redesigns, and documentation.",
+    "nuanceRu": "Подходит и для людей, и для редизайна интерфейса или доков.",
+    "examples": [
+      { "en": "The typography glow-up made the docs twice as readable.", "ru": "Апгрейд типографики сделал документацию вдвое читаемее.", "context": "design" },
+      { "en": "That legacy repo had an impressive glow-up.", "ru": "У этого старого репозитория случилось мощное преображение.", "context": "engineering" },
+      { "en": "A real glow-up comes from habits, not filters.", "ru": "Настоящий апгрейд идёт от привычек, а не от фильтров.", "context": "lifestyle" }
+    ],
+    "quiz": {
+      "promptEn": "A 'glow-up' in a product redesign means ___.",
+      "promptRu": "Glow-up в редизайне продукта означает ___.",
+      "options": ["a dramatic improvement in polish", "reverting to v0.1", "removing navigation", "hiding error states"],
+      "answerIndex": 0,
+      "explanationEn": "Glow-up highlights a visible upward transformation.",
+      "explanationRu": "Заметный качественный скачок в подаче и исполнении."
+    }
+  },
+  {
+    "id": "c1-slang-schadenfreude-lite",
+    "level": "C1",
+    "category": "evaluation",
+    "register": "colloquial",
+    "term": "cringe-adjacent",
+    "ipa": "/krɪndʒ əˈdʒeɪ.sənt/",
+    "meaningEn": "bordering on awkwardness or secondhand embarrassment",
+    "meaningRu": "на грани испанского стыда, почти кринж",
+    "nuanceEn": "Nuanced hedge for borderline tone.",
+    "nuanceRu": "Тонкая оговорка для пограничного по стилю текста.",
+    "examples": [
+      { "en": "The opening joke was cringe-adjacent, so we cut it.", "ru": "Вступительная шутка была на грани кринжа — мы её вырезали.", "context": "copywriting" },
+      { "en": "Corporate TikToks often hover in cringe-adjacent territory.", "ru": "Корпоративные ролики часто балансируют на грани неловкости.", "context": "marketing" },
+      { "en": "A little self-awareness rescues cringe-adjacent lines.", "ru": "Капля самоиронии спасает спорные реплики.", "context": "style" }
+    ],
+    "quiz": {
+      "promptEn": "If a draft is 'cringe-adjacent', it is ___.",
+      "promptRu": "Если черновик cringe-adjacent, он ___.",
+      "options": ["close to awkwardness without crossing fully", "legally encrypted", "strictly academic", "impossible to edit"],
+      "answerIndex": 0,
+      "explanationEn": "It hedges proximity to secondhand embarrassment.",
+      "explanationRu": "Близок к неловкости, но ещё не перешёл черту."
+    }
+  },
+  {
+    "id": "c1-slang-skunkworks",
+    "level": "C1",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "skunkworks",
+    "ipa": "/ˈskʌŋk.wɜːks/",
+    "meaningEn": "a small, autonomous R&D group working outside standard bureaucracy",
+    "meaningRu": "автономная R&D-ячейка в обход основной бюрократии",
+    "nuanceEn": "Originates in aerospace; implies speed and low process overhead.",
+    "nuanceRu": "Из авиастроения; про высокую скорость и минимум согласований.",
+    "examples": [
+      { "en": "Spin up a skunkworks spike to test the new parser in two days.", "ru": "Собери автономный спайк на два дня, чтобы проверить парсер.", "context": "engineering" },
+      { "en": "Skunkworks prototypes still need security review before GA.", "ru": "Прототипам из R&D всё равно нужен аудит безопасности до релиза.", "context": "security" },
+      { "en": "Keep skunkworks goals narrow so they do not drift.", "ru": "Держи рамки таких команд узкими, чтобы не уплыть в сторону.", "context": "strategy" }
+    ],
+    "quiz": {
+      "promptEn": "A 'skunkworks' team typically operates with ___.",
+      "promptRu": "Команда skunkworks обычно работает ___.",
+      "options": ["high autonomy and minimal red tape", "daily committee votes", "public billing queues", "frozen roadmaps"],
+      "answerIndex": 0,
+      "explanationEn": "Skunkworks projects bypass heavy routine constraints.",
+      "explanationRu": "С высокой автономией и минимумом формальностей."
+    }
+  },
+  {
+    "id": "c1-slang-chesterton-fence",
+    "level": "C1",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "Chesterton's fence",
+    "ipa": "/ˈtʃes.tə.tənz fens/",
+    "meaningEn": "do not remove a legacy rule or constraint until you know why it exists",
+    "meaningRu": "не сноси старое правило или костыль, пока не поймёшь его причину",
+    "nuanceEn": "Architectural/editorial heuristic; concise C1 shorthand.",
+    "nuanceRu": "Архитектурное правило для рефакторинга и процессов.",
+    "examples": [
+      { "en": "Check the git blame before deleting that guard — Chesterton's fence.", "ru": "Глянь blame перед удалением проверки — правило забора Честертона.", "context": "engineering" },
+      { "en": "Document why the rate limit exists instead of invoking Chesterton's fence blindly.", "ru": "Фиксируй причину лимита, чтобы не опираться на догадки.", "context": "docs" },
+      { "en": "Respecting Chesterton's fence saves costly regressions.", "ru": "Учёт прошлых ограничений спасает от дорогих регрессий.", "context": "ops" }
+    ],
+    "quiz": {
+      "promptEn": "Invoking 'Chesterton's fence' urges you to ___.",
+      "promptRu": "Апелляция к забору Честертона призывает ___.",
+      "options": ["understand origin before removing a constraint", "delete all comments", "skip load tests", "double ad spend"],
+      "answerIndex": 0,
+      "explanationEn": "It warns against tearing down unfamiliar safeguards blindly.",
+      "explanationRu": "Сначала разобраться в причине ограничения, потом менять."
+    }
+  },
+  {
+    "id": "c1-slang-hair-on-fire",
+    "level": "C1",
+    "category": "operations",
+    "register": "colloquial",
+    "term": "hair-on-fire",
+    "ipa": "/heər ɒn ˈfaɪər/",
+    "meaningEn": "urgent, acute pain that buyers pay to fix immediately",
+    "meaningRu": "острая горящая боль, которую готовы лечить здесь и сейчас",
+    "nuanceEn": "Classic product/VC shorthand for urgency.",
+    "nuanceRu": "Часто в продукте и венчуре для описания срочности.",
+    "examples": [
+      { "en": "Build for hair-on-fire problems, not nice-to-have polish.", "ru": "Решай горящие проблемы, а не косметику «было бы неплохо».", "context": "product" },
+      { "en": "Outages create hair-on-fire urgency; feature requests rarely do.", "ru": "Падения дают мгновенный приоритет, запросы фич — почти никогда.", "context": "support" },
+      { "en": "Sales cycles shorten when the pain is hair-on-fire.", "ru": "Цикл сделки короче, когда проблема бьёт прямо сейчас.", "context": "gtm" }
+    ],
+    "quiz": {
+      "promptEn": "A 'hair-on-fire' problem is characterized by ___.",
+      "promptRu": "Проблема hair-on-fire отличается тем, что она ___.",
+      "options": ["immediate, acute urgency", "optional aesthetic value", "zero user impact", "annual renewal only"],
+      "answerIndex": 0,
+      "explanationEn": "It signals urgent pain demanding rapid relief.",
+      "explanationRu": "Острой срочностью и прямым ущербом."
+    }
+  },
+  {
+    "id": "c1-slang-table-stakes",
+    "level": "C1",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "table stakes",
+    "ipa": "/ˈteɪ.bəl steɪks/",
+    "meaningEn": "baseline requirements needed just to compete, not differentiators",
+    "meaningRu": "базовый минимум для входа в рынок, а не преимущество",
+    "nuanceEn": "Useful antidote to marketing hype.",
+    "nuanceRu": "Хороший фильтр против маркетингового преувеличения.",
+    "examples": [
+      { "en": "HTTPS and SSO are table stakes for enterprise buyers.", "ru": "HTTPS и SSO — базовый минимум для корпоративных клиентов.", "context": "security" },
+      { "en": "Do not pitch basic search as a moat; it is table stakes.", "ru": "Не выдавай обычный поиск за конкурентное преимущество.", "context": "strategy" },
+      { "en": "Keyboard navigation is table stakes in developer tools.", "ru": "Навигация с клавиатуры — норма для инструментов разработки.", "context": "ux" }
+    ],
+    "quiz": {
+      "promptEn": "'Table stakes' features are ones that ___.",
+      "promptRu": "Фичи уровня table stakes — это те, которые ___.",
+      "options": ["are expected just to participate", "guarantee monopoly pricing", "replace onboarding", "stay hidden"],
+      "answerIndex": 0,
+      "explanationEn": "Table stakes set the floor, not the ceiling.",
+      "explanationRu": "Минимальный порог входа, но не отстройка."
+    }
+  },
+  {
+    "id": "c1-slang-armchair-quarterback",
+    "level": "C1",
+    "category": "argumentation",
+    "register": "colloquial",
+    "term": "Monday-morning quarterback",
+    "ipa": "/ˌmʌn.deɪ ˈmɔː.nɪŋ ˈkwɔː.tə.bæk/",
+    "meaningEn": "criticize decisions in hindsight without bearing operational risk",
+    "meaningRu": "диванный критик задним числом, без ответственности за риск",
+    "nuanceEn": "Sharp idiom for postmortems that blame rather than learn.",
+    "nuanceRu": "Точная метафора для разборов полётов, где ищут виноватых.",
+    "examples": [
+      { "en": "Postmortems lose trust when they turn into Monday-morning quarterbacking.", "ru": "Постмортемы теряют доверие, когда превращаются в критику задним числом.", "context": "ops" },
+      { "en": "It is easy to quarterback the launch after seeing the metrics.", "ru": "Легко учить, как надо было запускать, уже глядя на графики.", "context": "review" },
+      { "en": "Focus on systemic fixes, not hindsight lectures.", "ru": "Фокусируйся на системных правках, а не на лекциях после боя.", "context": "culture" }
+    ],
+    "quiz": {
+      "promptEn": "'Monday-morning quarterbacking' critiques decisions ___.",
+      "promptRu": "Критика в духе Monday-morning quarterbacking происходит ___.",
+      "options": ["after the outcome is already known", "before requirements are drafted", "during code compilation", "in encrypted logs"],
+      "answerIndex": 0,
+      "explanationEn": "It relies on hindsight bias.",
+      "explanationRu": "Задним числом, когда исход уже известен."
+    }
+  },
+  {
+    "id": "c1-slang-vibe-coding",
+    "level": "C1",
+    "category": "workplace",
+    "register": "slang",
+    "term": "vibe coding",
+    "ipa": "/vaɪb ˈkəʊ.dɪŋ/",
+    "meaningEn": "building software iteratively by prompting and steering rather than hand-typing every line",
+    "meaningRu": "итеративная разработка через промпты и правку по результату",
+    "nuanceEn": "Current dev slang; shines for prototypes, needs guardrails for prod.",
+    "nuanceRu": "Актуальный сленг разработки: отлично для прототипов, требует контроля в проде.",
+    "examples": [
+      { "en": "Vibe coding got the interactive demo up in one evening.", "ru": "Сборка через промпты подняла интерактивное демо за вечер.", "context": "prototyping" },
+      { "en": "Pair vibe coding with strict types and smoke tests.", "ru": "Совмещай быструю генерацию со строгими типами и смоук-тестами.", "context": "engineering" },
+      { "en": "Vibe coding accelerates exploration; code review protects invariants.", "ru": "Быстрый поиск ускоряет идеи, а ревью бережёт инварианты.", "context": "workflow" }
+    ],
+    "quiz": {
+      "promptEn": "Where is 'vibe coding' strongest in practice?",
+      "promptRu": "Где vibe coding сильнее всего на практике?",
+      "options": ["rapid prototyping and iteration", "writing kernel drivers", "replacing QA forever", "skipping backups"],
+      "answerIndex": 0,
+      "explanationEn": "It speeds early exploration but still needs verification.",
+      "explanationRu": "В быстром прототипировании и проверке гипотез."
+    }
+  },
+  {
+    "id": "c1-slang-cargo-cult",
+    "level": "C1",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "cargo-cult",
+    "ipa": "/ˈkɑː.ɡəʊ kʌlt/",
+    "meaningEn": "copy rituals or architectures superficially without understanding why they work",
+    "meaningRu": "слепо копировать чужие практики и архитектуру без понимания сути",
+    "nuanceEn": "Classic engineering/org critique.",
+    "nuanceRu": "Классическая оценка слепого подражания в IT и процессах.",
+    "examples": [
+      { "en": "Do not cargo-cult microservices for a three-person team.", "ru": "Не копируй микросервисы вслепую для команды из трёх человек.", "context": "architecture" },
+      { "en": "Cargo-culting rituals adds ceremony without clarity.", "ru": "Слепое копирование ритуалов даёт церемонии, но не ясность.", "context": "agile" },
+      { "en": "Adapt patterns to your actual scale and constraints.", "ru": "Адаптируй паттерны под свой масштаб и ограничения.", "context": "strategy" }
+    ],
+    "quiz": {
+      "promptEn": "'Cargo-culting' a process means ___.",
+      "promptRu": "Cargo-culting процесса означает ___.",
+      "options": ["imitating form without understanding cause", "automating backups", "benchmarking SQL", "writing unit tests"],
+      "answerIndex": 0,
+      "explanationEn": "It mocks ritualistic mimicry of external playbooks.",
+      "explanationRu": "Копирование формы без понимания механизма."
+    }
+  },
+  {
+    "id": "c1-slang-slop",
+    "level": "C1",
+    "category": "internet",
+    "register": "slang",
+    "term": "AI slop",
+    "ipa": "/eɪ aɪ slɒp/",
+    "meaningEn": "low-effort, generic machine-generated text or media flooding feeds",
+    "meaningRu": "потоковый безликий ИИ-мусор в лентах и поиске",
+    "nuanceEn": "Sharp contemporary critique of uncurated automation.",
+    "nuanceRu": "Острая современная оценка непроверенной автогенерации.",
+    "examples": [
+      { "en": "Curated human examples stand out against AI slop.", "ru": "Живые выверенные примеры выделяются на фоне ИИ-потока.", "context": "content" },
+      { "en": "Publish fewer pieces so the feed never feels like slop.", "ru": "Публикуй реже, чтобы лента не скатывалась в поток мусора.", "context": "editorial" },
+      { "en": "Search quality suffers when SEO farms flood results with slop.", "ru": "Качество поиска падает, когда выдачу заливают автотекстами.", "context": "web" }
+    ],
+    "quiz": {
+      "promptEn": "What defines 'AI slop'?",
+      "promptRu": "Что определяет AI slop?",
+      "options": ["generic, unedited mass-generated output", "hand-verified benchmarks", "encrypted archives", "minimalist UI tokens"],
+      "answerIndex": 0,
+      "explanationEn": "It criticizes low-signal synthetic volume.",
+      "explanationRu": "Массовая, невычитанная генерация с низким смыслом."
+    }
+  },
+  {
+    "id": "c1-slang-nerd-cred",
+    "level": "C1",
+    "category": "social",
+    "register": "colloquial",
+    "term": "street cred",
+    "ipa": "/striːt kred/",
+    "meaningEn": "authentic credibility earned through lived experience rather than titles",
+    "meaningRu": "реальный авторитет за счёт практики, а не регалий",
+    "nuanceEn": "Works well in creator, music, and engineering circles.",
+    "nuanceRu": "Уместно в разговорах об авторах, музыке и инженерии.",
+    "examples": [
+      { "en": "Shipping open-source tools buys real street cred.", "ru": "Релизы опенсорс-утилит дают настоящий авторитет.", "context": "engineering" },
+      { "en": "Slide decks rarely confer street cred on their own.", "ru": "Слайды сами по себе редко создают вес в сообществе.", "context": "events" },
+      { "en": "Honest postmortems build more cred than PR spin.", "ru": "Честные разборы сбоев ценятся выше пиара.", "context": "culture" }
+    ],
+    "quiz": {
+      "promptEn": "'Street cred' is primarily earned via ___.",
+      "promptRu": "Street cred зарабатывается в первую очередь через ___.",
+      "options": ["proven real-world track record", "job titles alone", "ad spend", "countdown timers"],
+      "answerIndex": 0,
+      "explanationEn": "Credibility comes from demonstrated competence.",
+      "explanationRu": "Подтверждённый опыт и реальные результаты."
+    }
+  },
+  {
+    "id": "c1-slang-hand-off",
+    "level": "C1",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "throw it over the wall",
+    "ipa": "/θrəʊ ɪt ˈəʊ.vər ðə wɔːl/",
+    "meaningEn": "hand off unfinished work to another team without context or ownership",
+    "meaningRu": "перекинуть задачу другому отделу без контекста и ответственности",
+    "nuanceEn": "Classic siloed-org critique.",
+    "nuanceRu": "Классическая критика разрозненных команд.",
+    "examples": [
+      { "en": "Designers and devs should collaborate, not throw specs over the wall.", "ru": "Дизайнерам и разрабам стоит идти рядом, а не перекидывать макеты через забор.", "context": "product" },
+      { "en": "Throwing tickets over the wall inflates QA cycle time.", "ru": "Сброс задач без контекста раздувает время QA.", "context": "process" },
+      { "en": "Shared acceptance criteria stop over-the-wall handoffs.", "ru": "Общие критерии приёмки лечат такие передачи.", "context": "agile" }
+    ],
+    "quiz": {
+      "promptEn": "'Throwing work over the wall' usually causes ___.",
+      "promptRu": "Передача «через забор» обычно вызывает ___.",
+      "options": ["context loss and rework", "faster onboarding", "lower cloud bills", "zero regressions"],
+      "answerIndex": 0,
+      "explanationEn": "Siloed handoffs drop shared context.",
+      "explanationRu": "Потерю контекста и лишние переделки."
+    }
+  },
+  {
+    "id": "c1-slang-bark-up-wrong-tree",
+    "level": "C1",
+    "category": "argumentation",
+    "register": "colloquial",
+    "term": "red herring",
+    "ipa": "/red ˈher.ɪŋ/",
+    "meaningEn": "an irrelevant distraction introduced to derail the real issue",
+    "meaningRu": "ложный след, отвлекающий манёвр в споре или расследовании",
+    "nuanceEn": "Common in both logic debates and incident debugging.",
+    "nuanceRu": "Работает и в аргументации, и при разборе инцидентов.",
+    "examples": [
+      { "en": "CSS specificity was a red herring; the real bug was stale state.", "ru": "Специфичность CSS оказалась ложным следом — баг был в устаревшем стейте.", "context": "debugging" },
+      { "en": "Do not let pricing debates become a red herring for churn.", "ru": "Не давай спору о ценах увести разговор от причин оттока.", "context": "analytics" },
+      { "en": "Spot red herrings early in incident war rooms.", "ru": "Отсекай ложные гипотезы на старте разбора сбоя.", "context": "ops" }
+    ],
+    "quiz": {
+      "promptEn": "A 'red herring' during debugging is a clue that ___.",
+      "promptRu": "Red herring при отладке — это зацепка, которая ___.",
+      "options": ["distracts from the true root cause", "confirms unit tests", "expires automatically", "compresses logs"],
+      "answerIndex": 0,
+      "explanationEn": "It diverts attention away from the actual problem.",
+      "explanationRu": "Уводит от настоящей первопричины."
+    }
+  },
+  {
+    "id": "c1-slang-put-lipstick-on-pig",
+    "level": "C1",
+    "category": "evaluation",
+    "register": "colloquial",
+    "term": "lipstick on a pig",
+    "ipa": "/ˈlɪp.stɪk ɒn ə pɪɡ/",
+    "meaningEn": "superficial cosmetic polish applied to a fundamentally flawed system",
+    "meaningRu": "косметический наведённый лоск поверх дырявой основы",
+    "nuanceEn": "Blunt, memorable critique of UI-only fixes.",
+    "nuanceRu": "Жёсткая и точная оценка починки «только по фасаду».",
+    "examples": [
+      { "en": "A dark-mode theme is lipstick on a pig if checkout still fails.", "ru": "Тёмная тема не спасёт, если оплата по-прежнему падает.", "context": "product" },
+      { "en": "Fix the data model before attempting another UI polish.", "ru": "Сначала почини модель данных, потом наводи красоту.", "context": "engineering" },
+      { "en": "Users notice broken workflows beneath flashy gradients.", "ru": "Пользователи видят кривые сценарии даже за яркими градиентами.", "context": "ux" }
+    ],
+    "quiz": {
+      "promptEn": "'Lipstick on a pig' criticizes ___.",
+      "promptRu": "Фраза «lipstick on a pig» критикует ___.",
+      "options": ["surface polish masking core flaws", "minimalist icons", "database indexing", "clear documentation"],
+      "answerIndex": 0,
+      "explanationEn": "Cosmetics cannot fix broken fundamentals.",
+      "explanationRu": "Внешний лоск, не решающий системных проблем."
+    }
+  },
+  {
+    "id": "c1-slang-sacred-cow",
+    "level": "C1",
+    "category": "workplace",
+    "register": "colloquial",
+    "term": "sacred cow",
+    "ipa": "/ˌseɪ.krɪd ˈkaʊ/",
+    "meaningEn": "an assumption, metric, or habit treated as untouchable",
+    "meaningRu": "священная корова, догма, которую нельзя ставить под сомнение",
+    "nuanceEn": "Great for strategic audits and legacy reviews.",
+    "nuanceRu": "Уместно при аудите процессов и пересмотре старых правил.",
+    "examples": [
+      { "en": "Every quarterly review should challenge at least one sacred cow.", "ru": "Каждый квартальный разбор стоит подвергать сомнению хотя бы одну догму.", "context": "strategy" },
+      { "en": "Legacy billing rules are often sacred cows in enterprise.", "ru": "Старые правила биллинга часто остаются неприкасаемыми.", "context": "product" },
+      { "en": "Questioning sacred cows requires data, not theater.", "ru": "Пересмотр догм требует данных, а не театральности.", "context": "leadership" }
+    ],
+    "quiz": {
+      "promptEn": "Challenging a 'sacred cow' means ___.",
+      "promptRu": "Поставить под сомнение «sacred cow» значит ___.",
+      "options": ["questioning an untouchable assumption", "archiving git tags", "lowering TLS versions", "hiding error logs"],
+      "answerIndex": 0,
+      "explanationEn": "Sacred cows are unexamined institutional habits.",
+      "explanationRu": "Проверить привычное правило, которое считалось незыблемым."
+    }
+  },
+  {
+    "id": "c1-slang-bellwether",
+    "level": "C1",
+    "category": "evaluation",
+    "register": "colloquial",
+    "term": "bellwether",
+    "ipa": "/ˈbelˌweð.ər/",
+    "meaningEn": "an early indicator or trendsetter that predicts broader shifts",
+    "meaningRu": "маркер тренда, ранний индикатор будущих изменений",
+    "nuanceEn": "Elevated C1 vocabulary used naturally in markets and tech.",
+    "nuanceRu": "Сильное слово уровня C1 для аналитики, рынка и продукта.",
+    "examples": [
+      { "en": "Developer docs are often a bellwether for API maturity.", "ru": "Документация часто служит индикатором зрелости API.", "context": "dx" },
+      { "en": "Indie tools can act as a bellwether for UX expectations.", "ru": "Независимые продукты нередко задают планку ожиданий по UX.", "context": "design" },
+      { "en": "Watch activation cohorts as a bellwether of onboarding fit.", "ru": "Смотри на когорты активации как на ранний сигнал онбординга.", "context": "analytics" }
+    ],
+    "quiz": {
+      "promptEn": "A 'bellwether' primarily serves as ___.",
+      "promptRu": "Bellwether в первую очередь работает как ___.",
+      "options": ["an early trend indicator", "a backup server", "a legal disclaimer", "a refund policy"],
+      "answerIndex": 0,
+      "explanationEn": "It signals broader shifts ahead of consensus.",
+      "explanationRu": "Ранний сигнал более широких перемен."
+    }
+  },
+  {
+    "id": "c1-slang-zeitgeist",
+    "level": "C1",
+    "category": "culture",
+    "register": "colloquial",
+    "term": "zeitgeist",
+    "ipa": "/ˈtsaɪt.ɡaɪst/",
+    "meaningEn": "the defining mood, sensibility, or spirit of a given era",
+    "meaningRu": "дух времени, доминирующий настрой эпохи",
+    "nuanceEn": "Loanword used routinely in essays, branding, and criticism.",
+    "nuanceRu": "Заимствование, привычное для эссе, брендинга и критики.",
+    "examples": [
+      { "en": "Pocket-sized calm tools fit the current tech zeitgeist.", "ru": "Лаконичные и спокойные инструменты хорошо попадают в дух времени.", "context": "product" },
+      { "en": "Memes capture the internet zeitgeist faster than reports.", "ru": "Мемы схватывают настрой сети быстрее аналитических отчётов.", "context": "culture" },
+      { "en": "Chasing the zeitgeist works best when paired with core utility.", "ru": "Попадать в тренд имеет смысл поверх реальной пользы.", "context": "marketing" }
+    ],
+    "quiz": {
+      "promptEn": "'Zeitgeist' refers to ___.",
+      "promptRu": "Zeitgeist означает ___.",
+      "options": ["the prevailing spirit of an era", "a database schema", "a tax deduction", "a keyboard layout"],
+      "answerIndex": 0,
+      "explanationEn": "It names the collective mood of a period.",
+      "explanationRu": "Характерный настрой и запросы текущего времени."
+    }
+  },
+  {
+    "id": "c1-slang-bamboozle",
+    "level": "C1",
+    "category": "communication",
+    "register": "colloquial",
+    "term": "bamboozle",
+    "ipa": "/bæmˈbuː.zəl/",
+    "meaningEn": "confuse, hoodwink, or outsmart with elaborate jargon",
+    "meaningRu": "одурачить, заморочить голову сложным жаргоном",
+    "nuanceEn": "Playful, slightly theatrical verb.",
+    "nuanceRu": "Игривый, чуть театральный глагол.",
+    "examples": [
+      { "en": "Do not bamboozle stakeholders with acronyms to hide a delay.", "ru": "Не морочь стейкхолдерам голову акронимами, чтобы скрыть задержку.", "context": "comms" },
+      { "en": "The pricing table bamboozled half the trial users.", "ru": "Тарифная таблица сбила с толку половину пользователей триала.", "context": "ux" },
+      { "en": "Plain language beats clever bamboozlement.", "ru": "Простой язык надёжнее красивого запутывания.", "context": "writing" }
+    ],
+    "quiz": {
+      "promptEn": "To 'bamboozle' someone means to ___.",
+      "promptRu": "Bamboozle кого-то означает ___.",
+      "options": ["confuse or trick them", "promote them", "refund them", "verify their email"],
+      "answerIndex": 0,
+      "explanationEn": "Bamboozle means deceiving or bewildering.",
+      "explanationRu": "Запутать или ввести в заблуждение."
+    }
+  }
+]
