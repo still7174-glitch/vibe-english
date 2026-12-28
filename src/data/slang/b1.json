@@ -490,6 +490,12 @@
       { "en": "A single reply ratioed the original thread.", "ru": "Один ответ набрал больше реакций, чем весь исходный тред.", "context": "online" },
       { "en": "That hot take is asking for a ratio.", "ru": "Этот спорный пост сам напрашивается на жёсткие ответы.", "context": "media" }
     ],
-    "quiz": {
-      "promptEn": "Getting 'ratioed' online usually indicates ___.",
-      "promptRu
+   "quiz": {
+        "promptEn": "Getting 'ratioed' online usually indicates ___.",
+        "promptRu": "Получить ratio в сети обычно означает ___.",
+        "options": ["strong public pushback", "a verified badge", "a deleted account", "paid promotion"],
+        "answerIndex": 0,
+        "explanationEn": "A ratio means replies outpace endorsements.",
+        "explanationRu": "Ratio — массовое несогласие в ответах."
+      }
+    ]
