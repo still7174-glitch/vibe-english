@@ -1,0 +1,22 @@
+import a1 from './a1.json';
+
+const IDIOMS_BY_LEVEL = {
+  A1: Array.isArray(a1) ? a1 : [],
+  A2: [],
+  B1: [],
+  B2: [],
+  C1: [],
+};
+
+export function getIdiomsByLevel(level = 'A1') {
+  const key = String(level || 'A1').toUpperCase();
+  return IDIOMS_BY_LEVEL[key] || IDIOMS_BY_LEVEL.A1;
+}
+
+export function getAllIdioms() {
+  return Object.entries(IDIOMS_BY_LEVEL).flatMap(([level, items]) =>
+    items.map((item) => ({ ...item, level: item.level || level }))
+  );
+}
+
+export default IDIOMS_BY_LEVEL;
