@@ -1,0 +1,927 @@
+[
+  {
+    "id": "b2-read-between-the-lines",
+    "level": "B2",
+    "category": "communication",
+    "register": "neutral",
+    "idiom": "read between the lines",
+    "ipa": "/riːd bɪˈtwiːn ðə laɪnz/",
+    "meaningEn": "understand the implied or hidden meaning rather than just the literal words",
+    "meaningRu": "читать между строк, улавливать скрытый смысл",
+    "nuanceEn": "Common in emails, negotiations, feedback, and media analysis.",
+    "nuanceRu": "Часто в письмах, переговорах, фидбэке и разборе новостей.",
+    "examples": [
+      {
+        "en": "If you read between the lines of his reply, he is not thrilled about the budget.",
+        "ru": "Если почитать между строк его ответ, он не в восторге от бюджета.",
+        "context": "workplace"
+      },
+      {
+        "en": "You have to read between the lines during product interviews.",
+        "ru": "На продуктовых интервью приходится улавливать подтекст.",
+        "context": "career"
+      },
+      {
+        "en": "The statement sounded polite, though reading between the lines it was a warning.",
+        "ru": "Заявление звучало вежливо, но между строк читалось предупреждение.",
+        "context": "media"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'read between the lines' mean?",
+      "promptRu": "Что означает фраза read between the lines?",
+      "options": ["spot an unstated message", "skim a document quickly", "translate word for word", "correct spelling errors"],
+      "answerIndex": 0,
+      "explanationEn": "Reading between the lines means noticing subtext beyond the literal words.",
+      "explanationRu": "Read between the lines — заметить подтекст за буквальными словами."
+    }
+  },
+  {
+    "id": "b2-take-with-a-grain-of-salt",
+    "level": "B2",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "take with a grain of salt",
+    "ipa": "/teɪk wɪð ə ɡreɪn əv sɒlt/",
+    "meaningEn": "be skeptical and not accept a claim completely at face value",
+    "meaningRu": "относиться скептически, делить на двое",
+    "nuanceEn": "Used for benchmarks, marketing hype, rumors, and bold forecasts.",
+    "nuanceRu": "Уместно для бенчмарков, маркетинга, слухов и смелых прогнозов.",
+    "examples": [
+      {
+        "en": "Take vendor speed claims with a grain of salt until you test them.",
+        "ru": "Дели заявления вендоров о скорости на двое, пока сам не проверишь.",
+        "context": "tech"
+      },
+      {
+        "en": "I would take that rumor with a grain of salt.",
+        "ru": "Я бы относился к этому слуху со скепсисом.",
+        "context": "conversation"
+      },
+      {
+        "en": "Early survey numbers are worth taking with a grain of salt.",
+        "ru": "Ранние данные опросов стоит воспринимать с оговорками.",
+        "context": "research"
+      }
+    ],
+    "quiz": {
+      "promptEn": "When should you take a review with a grain of salt?",
+      "promptRu": "Когда стоит отнестись к отзыву скептически?",
+      "options": ["when it may be biased or exaggerated", "when it cites raw logs", "when it is legally binding", "when it matches your receipt"],
+      "answerIndex": 0,
+      "explanationEn": "Taking something with a grain of salt means maintaining healthy skepticism.",
+      "explanationRu": "Take with a grain of salt — сохранять здоровый скепсис."
+    }
+  },
+  {
+    "id": "b2-back-to-square-one",
+    "level": "B2",
+    "category": "workplace",
+    "register": "informal",
+    "idiom": "back to square one",
+    "ipa": "/bæk tə skweər wʌn/",
+    "meaningEn": "forced to start a plan or task over from the very beginning",
+    "meaningRu": "вернуться к исходной точке, начинать с нуля",
+    "nuanceEn": "Common after a rejected draft, failed migration, or lost progress.",
+    "nuanceRu": "Часто после отклонённого драфта, срыва миграции или потери прогресса.",
+    "examples": [
+      {
+        "en": "The client changed scope, so we are back to square one.",
+        "ru": "Клиент поменял скоуп, так что мы снова на старте.",
+        "context": "projects"
+      },
+      {
+        "en": "When the file corrupted, it felt like square one.",
+        "ru": "Когда файл повредился, пришлось начинать почти с нуля.",
+        "context": "tech"
+      },
+      {
+        "en": "If this prototype fails, we go back to square one.",
+        "ru": "Если прототип не сработает, вернёмся к исходной точке.",
+        "context": "design"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which idiom means 'restart from the beginning after a setback'?",
+      "promptRu": "Какая идиома означает «начать с нуля после неудачи»?",
+      "options": ["back to square one", "in the loop", "by the book", "on a roll"],
+      "answerIndex": 0,
+      "explanationEn": "Square one refers to the starting position of a process.",
+      "explanationRu": "Back to square one — вернуться к самому началу."
+    }
+  },
+  {
+    "id": "b2-by-the-book",
+    "level": "B2",
+    "category": "workplace",
+    "register": "neutral",
+    "idiom": "by the book",
+    "ipa": "/baɪ ðə bʊk/",
+    "meaningEn": "strictly following official rules, procedures, or guidelines",
+    "meaningRu": "строго по правилам, по регламенту",
+    "nuanceEn": "Can sound reassuring in compliance or slightly rigid in creative work.",
+    "nuanceRu": "В комплаенсе звучит как плюс, в творчестве может означать излишнюю жёсткость.",
+    "examples": [
+      {
+        "en": "Security audits here are done strictly by the book.",
+        "ru": "Аудиты безопасности здесь проходят строго по регламенту.",
+        "context": "compliance"
+      },
+      {
+        "en": "He plays everything by the book and rarely improvises.",
+        "ru": "Он делает всё строго по инструкции и почти не импровизирует.",
+        "context": "workplace"
+      },
+      {
+        "en": "Let us handle the refund by the book to avoid disputes.",
+        "ru": "Оформим возврат по правилам, чтобы избежать споров.",
+        "context": "support"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does doing a task 'by the book' emphasize?",
+      "promptRu": "Что подчёркивает выполнение задачи by the book?",
+      "options": ["strict adherence to rules", "creative shortcuts", "verbal guesswork", "skipping documentation"],
+      "answerIndex": 0,
+      "explanationEn": "By the book means adhering to established rules or manuals.",
+      "explanationRu": "By the book — строго следовать правилам и инструкциям."
+    }
+  },
+  {
+    "id": "b2-in-the-loop",
+    "level": "B2",
+    "category": "communication",
+    "register": "informal",
+    "idiom": "in the loop",
+    "ipa": "/ɪn ðə luːp/",
+    "meaningEn": "kept informed and included in ongoing discussions",
+    "meaningRu": "в курсе дела, в цепочке обсуждений",
+    "nuanceEn": "Opposite is 'out of the loop'; standard in cross-team updates.",
+    "nuanceRu": "Антоним — out of the loop; стандартно для командных апдейтов.",
+    "examples": [
+      {
+        "en": "Please keep QA in the loop on any hotfix branches.",
+        "ru": "Держи QA в курсе всех веток с хотфиксами.",
+        "context": "engineering"
+      },
+      {
+        "en": "I was out of the loop while traveling last week.",
+        "ru": "На прошлой неделе в поездке я выпал из контекста.",
+        "context": "remote work"
+      },
+      {
+        "en": "CC legal so they stay in the loop.",
+        "ru": "Добавь юристов в копию, чтобы они оставались в курсе.",
+        "context": "email"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If a designer is 'out of the loop', what is missing?",
+      "promptRu": "Если дизайнер out of the loop, чего ему не хватает?",
+      "options": ["timely updates and context", "design software", "a laptop charger", "vacation days"],
+      "answerIndex": 0,
+      "explanationEn": "Being out of the loop means not receiving current information.",
+      "explanationRu": "Out of the loop — не получать актуальных апдейтов."
+    }
+  },
+  {
+    "id": "b2-on-a-roll",
+    "level": "B2",
+    "category": "growth",
+    "register": "informal",
+    "idiom": "on a roll",
+    "ipa": "/ɒn ə rəʊl/",
+    "meaningEn": "experiencing a streak of success or strong momentum",
+    "meaningRu": "поймать кураж, идти серией удач",
+    "nuanceEn": "Great for shipping streaks, exams, sports, or language practice.",
+    "nuanceRu": "Отлично для серий релизов, экзаменов, спорта и практики языка.",
+    "examples": [
+      {
+        "en": "We closed three deals this week — the team is on a roll.",
+        "ru": "Мы закрыли три сделки за неделю — команда на кураже.",
+        "context": "sales"
+      },
+      {
+        "en": "Do not stop now; you are on a roll with your flashcards.",
+        "ru": "Не останавливайся, ты отлично разогнался с карточками.",
+        "context": "study"
+      },
+      {
+        "en": "She was on a roll until the server went down.",
+        "ru": "У неё всё шло как по маслу, пока не упал сервер.",
+        "context": "tech"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase describes a winning streak?",
+      "promptRu": "Какая фраза описывает полосу успехов?",
+      "options": ["on a roll", "under wraps", "at a crossroads", "off the record"],
+      "answerIndex": 0,
+      "explanationEn": "On a roll means having repeated successes in a row.",
+      "explanationRu": "On a roll — идти полосой успехов."
+    }
+  },
+  {
+    "id": "b2-under-wraps",
+    "level": "B2",
+    "category": "business",
+    "register": "informal",
+    "idiom": "under wraps",
+    "ipa": "/ˌʌn.dər ˈræps/",
+    "meaningEn": "kept secret or not yet publicly announced",
+    "meaningRu": "в секрете, пока не предано огласке",
+    "nuanceEn": "Common for unannounced launches, pricing tests, and hires.",
+    "nuanceRu": "Часто для неанонсированных запусков, тестов цен и найма.",
+    "examples": [
+      {
+        "en": "Details of the v2 pricing model are still under wraps.",
+        "ru": "Детали тарифов v2 пока держат в секрете.",
+        "context": "product"
+      },
+      {
+        "en": "They kept the acquisition under wraps until Monday.",
+        "ru": "Сделку не афишировали до понедельника.",
+        "context": "business"
+      },
+      {
+        "en": "The new feature is under wraps for beta testers.",
+        "ru": "Новая фича пока закрыта и доступна только бета-тестерам.",
+        "context": "tech"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If a launch is 'under wraps', how is it treated?",
+      "promptRu": "Как обстоят дела с запуском, если он under wraps?",
+      "options": ["kept confidential for now", "streamed on live TV", "open-sourced publicly", "cancelled permanently"],
+      "answerIndex": 0,
+      "explanationEn": "Under wraps means concealed or undisclosed prior to release.",
+      "explanationRu": "Under wraps — пока не раскрыто публично."
+    }
+  },
+  {
+    "id": "b2-off-the-record",
+    "level": "B2",
+    "category": "communication",
+    "register": "neutral",
+    "idiom": "off the record",
+    "ipa": "/ˌɒf ðə ˈrek.ərd/",
+    "meaningEn": "spoken privately and not meant to be quoted or published",
+    "meaningRu": "не для печати, неофициально",
+    "nuanceEn": "Frequent in journalism, interviews, and candid executive chats.",
+    "nuanceRu": "Часто в журналистике, интервью и неформальных разговорах с руководством.",
+    "examples": [
+      {
+        "en": "Off the record, the rollout took twice as long as planned.",
+        "ru": "Не для записи: выкатка заняла вдвое больше времени, чем планировали.",
+        "context": "interviews"
+      },
+      {
+        "en": "She shared a few off-the-record tips after the talk.",
+        "ru": "После выступления она дала пару неофициальных советов.",
+        "context": "events"
+      },
+      {
+        "en": "Let us keep this comment off the record.",
+        "ru": "Давай оставим этот комментарий неофициальным.",
+        "context": "media"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What is the opposite of 'off the record'?",
+      "promptRu": "Что является антонимом к off the record?",
+      "options": ["on the record", "at face value", "in hindsight", "out of hand"],
+      "answerIndex": 0,
+      "explanationEn": "On the record means officially attributable and quotable.",
+      "explanationRu": "On the record — официально, под запись."
+    }
+  },
+  {
+    "id": "b2-at-face-value",
+    "level": "B2",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "at face value",
+    "ipa": "/ət feɪs ˈvæl.juː/",
+    "meaningEn": "accepting something exactly as it appears without deeper checks",
+    "meaningRu": "за чистую монету, буквально по внешнему виду",
+    "nuanceEn": "Useful in negotiations, PR, analytics, and critical reading.",
+    "nuanceRu": "Полезно в переговорах, PR, аналитике и критическом чтении.",
+    "examples": [
+      {
+        "en": "Do not take vanity metrics at face value.",
+        "ru": "Не принимай метрики тщеславия за чистую монету.",
+        "context": "analytics"
+      },
+      {
+        "en": "We accepted his apology at face value.",
+        "ru": "Мы приняли его извинения без задних мыслей.",
+        "context": "relationships"
+      },
+      {
+        "en": "Contracts should never be read purely at face value.",
+        "ru": "Контракты нельзя оценивать исключительно поверхностно.",
+        "context": "legal"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'accepting a promise at face value' mean?",
+      "promptRu": "Что значит принять обещание at face value?",
+      "options": ["believing it as stated without questioning", "rejecting it in writing", "negotiating a discount", "delaying the deadline"],
+      "answerIndex": 0,
+      "explanationEn": "At face value means according to outward appearance alone.",
+      "explanationRu": "At face value — буквально, без дополнительной проверки."
+    }
+  },
+  {
+    "id": "b2-in-hindsight",
+    "level": "B2",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "in hindsight",
+    "ipa": "/ɪn ˈhaɪnd.saɪt/",
+    "meaningEn": "looking back after events have happened and knowing more now",
+    "meaningRu": "задним числом, оглядываясь назад",
+    "nuanceEn": "Common in postmortems, retrospectives, and personal reflection.",
+    "nuanceRu": "Часто в постмортемах, ретроспективах и личной рефлексии.",
+    "examples": [
+      {
+        "en": "In hindsight, we should have written integration tests earlier.",
+        "ru": "Оглядываясь назад, интеграционные тесты стоило написать раньше.",
+        "context": "postmortem"
+      },
+      {
+        "en": "In hindsight, that pricing hike was too steep.",
+        "ru": "Задним числом понятно, что повышение цен было слишком резким.",
+        "context": "business"
+      },
+      {
+        "en": "Everything looks obvious in hindsight.",
+        "ru": "Задним умом всё кажется очевидным.",
+        "context": "reflection"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase fits a postmortem reflection after a launch?",
+      "promptRu": "Какая фраза подходит для разбора полётов после запуска?",
+      "options": ["in hindsight", "on the fly", "in full swing", "at odds"],
+      "answerIndex": 0,
+      "explanationEn": "In hindsight means understanding something only after it occurred.",
+      "explanationRu": "In hindsight — оценивая ситуацию постфактум."
+    }
+  },
+  {
+    "id": "b2-on-the-fly",
+    "level": "B2",
+    "category": "workplace",
+    "register": "informal",
+    "idiom": "on the fly",
+    "ipa": "/ɒn ðə flaɪ/",
+    "meaningEn": "improvising or adjusting while something is already in progress",
+    "meaningRu": "на лету, на ходу без предварительного плана",
+    "nuanceEn": "Popular in engineering, live events, and agile troubleshooting.",
+    "nuanceRu": "Популярно в разработке, прямых эфирах и быстром устранении сбоев.",
+    "examples": [
+      {
+        "en": "We had to adjust the routing rules on the fly.",
+        "ru": "Нам пришлось править правила маршрутизации на лету.",
+        "context": "engineering"
+      },
+      {
+        "en": "Good presenters can reframe an answer on the fly.",
+        "ru": "Хорошие спикеры умеют перестраивать ответ на ходу.",
+        "context": "speaking"
+      },
+      {
+        "en": "I translated the slides on the fly during the call.",
+        "ru": "Я переводил слайды прямо по ходу звонка.",
+        "context": "meetings"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If you fix a layout bug 'on the fly', how do you do it?",
+      "promptRu": "Если ты правишь баг вёрстки on the fly, как ты это делаешь?",
+      "options": ["quickly while working without prior planning", "after a three-week committee vote", "by rewriting the OS", "only on weekends"],
+      "answerIndex": 0,
+      "explanationEn": "On the fly means spontaneously while moving or operating.",
+      "explanationRu": "On the fly — быстро и по ходу дела."
+    }
+  },
+  {
+    "id": "b2-at-odds",
+    "level": "B2",
+    "category": "conflicts",
+    "register": "neutral",
+    "idiom": "at odds",
+    "ipa": "/ət ɒdz/",
+    "meaningEn": "in disagreement or conflicting with each other",
+    "meaningRu": "в противоречии, в разногласиях",
+    "nuanceEn": "Used for people, teams, data points, or stated values.",
+    "nuanceRu": "Применяется к людям, командам, метрикам или заявлениям.",
+    "examples": [
+      {
+        "en": "Design and engineering were at odds over the animation budget.",
+        "ru": "Дизайн и разработка разошлись во мнениях насчёт анимаций.",
+        "context": "workplace"
+      },
+      {
+        "en": "The logs seem at odds with the user report.",
+        "ru": "Логи будто противоречат отчёту пользователя.",
+        "context": "debugging"
+      },
+      {
+        "en": "His actions are at odds with his promises.",
+        "ru": "Его действия расходятся с обещаниями.",
+        "context": "communication"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If two reports are 'at odds', they ___.",
+      "promptRu": "Если два отчёта at odds, они ___.",
+      "options": ["contradict each other", "share identical totals", "are written in Latin", "were merged yesterday"],
+      "answerIndex": 0,
+      "explanationEn": "At odds means in conflict or disagreement.",
+      "explanationRu": "At odds — в конфликте или противоречии."
+    }
+  },
+  {
+    "id": "b2-draw-the-line",
+    "level": "B2",
+    "category": "decisions",
+    "register": "neutral",
+    "idiom": "draw the line",
+    "ipa": "/drɔː ðə laɪn/",
+    "meaningEn": "set a firm limit on what you are willing to accept or do",
+    "meaningRu": "провести черту, обозначить жёсткий предел",
+    "nuanceEn": "Essential for boundaries, scope creep, pricing, and ethics.",
+    "nuanceRu": "Важно для личных границ, разрастания скоупа, цен и этики.",
+    "examples": [
+      {
+        "en": "I am happy to help, but I draw the line at unpaid overtime.",
+        "ru": "Я рад помочь, но провожу черту на неоплачиваемых переработках.",
+        "context": "boundaries"
+      },
+      {
+        "en": "We need to draw the line between MVP and nice-to-haves.",
+        "ru": "Нужно чётко разделить MVP и второстепенные хотелки.",
+        "context": "product"
+      },
+      {
+        "en": "Parents often struggle with where to draw the line on screen time.",
+        "ru": "Родителям часто сложно определить границу экранного времени.",
+        "context": "family"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'draw the line' mean in negotiations?",
+      "promptRu": "Что значит draw the line на переговорах?",
+      "options": ["establish a non-negotiable limit", "sign every clause blindly", "erase the agenda", "double the discount"],
+      "answerIndex": 0,
+      "explanationEn": "Drawing the line means setting a boundary you will not cross.",
+      "explanationRu": "Draw the line — задать границу, за которую не заходишь."
+    }
+  },
+  {
+    "id": "b2-steer-clear-of",
+    "level": "B2",
+    "category": "decisions",
+    "register": "neutral",
+    "idiom": "steer clear of",
+    "ipa": "/stɪər klɪər əv/",
+    "meaningEn": "deliberately avoid a person, topic, trap, or risk",
+    "meaningRu": "держаться подальше от, сознательно избегать",
+    "nuanceEn": "Stronger and more intentional than just 'miss'.",
+    "nuanceRu": "Сильнее и осознаннее, чем просто «избежать случайно».",
+    "examples": [
+      {
+        "en": "Steer clear of deprecated APIs in new modules.",
+        "ru": "Обходи стороной устаревшие API в новых модулях.",
+        "context": "engineering"
+      },
+      {
+        "en": "Most travelers steer clear of that district after midnight.",
+        "ru": "Большинство путешественников обходят этот район после полуночи.",
+        "context": "travel"
+      },
+      {
+        "en": "I try to steer clear of office gossip.",
+        "ru": "Стараюсь держаться подальше от офисных сплетен.",
+        "context": "workplace"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'deliberately avoid'?",
+      "promptRu": "Какая фраза означает «сознательно избегать»?",
+      "options": ["steer clear of", "lean into", "bank on", "spell out"],
+      "answerIndex": 0,
+      "explanationEn": "Steer clear of means staying well away from something.",
+      "explanationRu": "Steer clear of — держаться подальше."
+    }
+  },
+  {
+    "id": "b2-lean-into",
+    "level": "B2",
+    "category": "growth",
+    "register": "informal",
+    "idiom": "lean into",
+    "ipa": "/liːn ˈɪn.tuː/",
+    "meaningEn": "actively embrace a strength, trend, or challenge",
+    "meaningRu": "сделать ставку на, активно развивать сильную сторону",
+    "nuanceEn": "Very common in product strategy, branding, and coaching.",
+    "nuanceRu": "Очень часто в продуктовой стратегии, брендинге и коучинге.",
+    "examples": [
+      {
+        "en": "Users love the fast search, so let us lean into that.",
+        "ru": "Пользователям нравится быстрый поиск — давай сделаем на него ставку.",
+        "context": "product"
+      },
+      {
+        "en": "Instead of hiding her accent, she leaned into clear pacing.",
+        "ru": "Вместо того чтобы прятать акцент, она сделала ставку на чёткий темп.",
+        "context": "speaking"
+      },
+      {
+        "en": "Good teams lean into honest retrospectives.",
+        "ru": "Сильные команды открыто идут в честные ретроспективы.",
+        "context": "culture"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If a brand 'leans into' minimalism, what does it do?",
+      "promptRu": "Если бренд leans into минимализм, что он делает?",
+      "options": ["emphasizes and commits to that style", "abandons its logo", "copies competitors verbatim", "hides its pricing"],
+      "answerIndex": 0,
+      "explanationEn": "Leaning into something means committing to it wholeheartedly.",
+      "explanationRu": "Lean into — осознанно усиливать и развивать направление."
+    }
+  },
+  {
+    "id": "b2-bank-on",
+    "level": "B2",
+    "category": "planning",
+    "register": "informal",
+    "idiom": "bank on",
+    "ipa": "/bæŋk ɒn/",
+    "meaningEn": "rely on or expect something to happen",
+    "meaningRu": "рассчитывать на, делать ставку на",
+    "nuanceEn": "Often used in warnings ('do not bank on quick approvals').",
+    "nuanceRu": "Часто в предупреждениях («не рассчитывай на быстрые согласования»).",
+    "examples": [
+      {
+        "en": "Do not bank on getting a seat during rush hour.",
+        "ru": "Не рассчитывай на свободное место в час пик.",
+        "context": "commute"
+      },
+      {
+        "en": "We banked on steady organic traffic this quarter.",
+        "ru": "Мы делали ставку на стабильный органический трафик в квартале.",
+        "context": "marketing"
+      },
+      {
+        "en": "You can bank on her showing up prepared.",
+        "ru": "Можешь быть уверен: она придёт подготовленной.",
+        "context": "teamwork"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'bank on' mean in planning?",
+      "promptRu": "Что означает bank on при планировании?",
+      "options": ["count on or expect", "audit retroactively", "cancel prematurely", "archive permanently"],
+      "answerIndex": 0,
+      "explanationEn": "Bank on means basing plans on an expected outcome.",
+      "explanationRu": "Bank on — закладывать в расчёт, рассчитывать."
+    }
+  },
+  {
+    "id": "b2-spell-out",
+    "level": "B2",
+    "category": "communication",
+    "register": "neutral",
+    "idiom": "spell out",
+    "ipa": "/spel aʊt/",
+    "meaningEn": "explain something in complete, explicit detail",
+    "meaningRu": "разжевать, прописать предельно чётко",
+    "nuanceEn": "Great for contracts, acceptance criteria, and onboarding docs.",
+    "nuanceRu": "Отлично для договоров, критериев приёмки и онбординга.",
+    "examples": [
+      {
+        "en": "Spell out the edge cases in the acceptance criteria.",
+        "ru": "Пропиши граничные случаи прямо в критериях приёмки.",
+        "context": "product"
+      },
+      {
+        "en": "The email spelled out exact cancellation terms.",
+        "ru": "В письме чётко расписали условия отмены.",
+        "context": "legal"
+      },
+      {
+        "en": "Do I need to spell it out for you?",
+        "ru": "Мне нужно объяснить это совсем уж буквально?",
+        "context": "conversation"
+      }
+    ],
+    "quiz": {
+      "promptEn": "When you 'spell out' a requirement, you ___.",
+      "promptRu": "Когда ты spell out требование, ты ___.",
+      "options": ["state it clearly with no ambiguity", "hint at it vaguely", "hide it in a footnote", "remove it from the spec"],
+      "answerIndex": 0,
+      "explanationEn": "Spell out means making expectations unmistakably clear.",
+      "explanationRu": "Spell out — изложить максимально чётко и без двусмысленностей."
+    }
+  },
+  {
+    "id": "b2-iron-out",
+    "level": "B2",
+    "category": "workplace",
+    "register": "neutral",
+    "idiom": "iron out",
+    "ipa": "/ˈaɪ.ərn aʊt/",
+    "meaningEn": "resolve remaining minor problems or disagreements",
+    "meaningRu": "сгладить шероховатости, дошлифовать детали",
+    "nuanceEn": "Typical right before a release, contract signing, or launch.",
+    "nuanceRu": "Типично перед релизом, подписанием договора или запуском.",
+    "examples": [
+      {
+        "en": "We still need to iron out a few edge cases before beta.",
+        "ru": "Нам ещё нужно убрать пару шероховатостей до беты.",
+        "context": "engineering"
+      },
+      {
+        "en": "Let us hop on a quick call to iron out the terms.",
+        "ru": "Давай созвонимся на пару минут и утрясём условия.",
+        "context": "negotiations"
+      },
+      {
+        "en": "Most onboarding bugs were ironed out last week.",
+        "ru": "Большинство багов онбординга вычистили на прошлой неделе.",
+        "context": "support"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'smooth out final kinks'?",
+      "promptRu": "Какая фраза означает «убрать последние шероховатости»?",
+      "options": ["iron out", "write off", "hold off", "call out"],
+      "answerIndex": 0,
+      "explanationEn": "Iron out means resolving lingering minor issues.",
+      "explanationRu": "Iron out — доработать и утрясти мелкие проблемы."
+    }
+  },
+  {
+    "id": "b2-write-off",
+    "level": "B2",
+    "category": "business",
+    "register": "neutral",
+    "idiom": "write off",
+    "ipa": "/raɪt ɒf/",
+    "meaningEn": "accept a loss or dismiss someone/something as hopeless",
+    "meaningRu": "списать в убыток, поставить крест на чём-то",
+    "nuanceEn": "Used in finance/accounting and also figuratively for ideas or people.",
+    "nuanceRu": "Используется в финансах и переносно для идей или проектов.",
+    "examples": [
+      {
+        "en": "We wrote off the failed pilot as a learning expense.",
+        "ru": "Мы списали провальный пилот как стоимость обучения.",
+        "context": "business"
+      },
+      {
+        "en": "Do not write off that market just because growth slowed.",
+        "ru": "Не ставь крест на этом рынке только из-за замедления роста.",
+        "context": "strategy"
+      },
+      {
+        "en": "The damaged hardware was written off.",
+        "ru": "Повреждённое оборудование списали.",
+        "context": "finance"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does it mean to 'write off' a project?",
+      "promptRu": "Что значит write off проект?",
+      "options": ["treat it as a lost cause or sunk cost", "fund it for another decade", "double its marketing team", "publish it as open source"],
+      "answerIndex": 0,
+      "explanationEn": "Write off means accepting a loss or ceasing to expect value from it.",
+      "explanationRu": "Write off — списать как убыток или бесперспективный вариант."
+    }
+  },
+  {
+    "id": "b2-hold-off",
+    "level": "B2",
+    "category": "planning",
+    "register": "neutral",
+    "idiom": "hold off",
+    "ipa": "/həʊld ɒf/",
+    "meaningEn": "delay taking action until a better time or more information",
+    "meaningRu": "притормозить, повременить с решением",
+    "nuanceEn": "Common for migrations, hiring freezes, and feature rollouts.",
+    "nuanceRu": "Часто для миграций, пауз в найме и выкатки фич.",
+    "examples": [
+      {
+        "en": "Let us hold off on upgrading React until the sprint ends.",
+        "ru": "Давай повременим с обновлением React до конца спринта.",
+        "context": "engineering"
+      },
+      {
+        "en": "They held off on sending the invoice pending confirmation.",
+        "ru": "Счёт решили пока не выставлять до подтверждения.",
+        "context": "finance"
+      },
+      {
+        "en": "Hold off on booking flights until visas clear.",
+        "ru": "Не бери билеты, пока не одобрят визы.",
+        "context": "travel"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If a team 'holds off' on a release, they ___.",
+      "promptRu": "Если команда holds off с релизом, она ___.",
+      "options": ["wait before shipping", "ship twice as fast", "delete the staging DB", "hire an agency"],
+      "answerIndex": 0,
+      "explanationEn": "Hold off means delaying an action temporarily.",
+      "explanationRu": "Hold off — повременить, отложить старт."
+    }
+  },
+  {
+    "id": "b2-call-out",
+    "level": "B2",
+    "category": "communication",
+    "register": "informal",
+    "idiom": "call out",
+    "ipa": "/kɔːl aʊt/",
+    "meaningEn": "publicly point out a mistake, contradiction, or unfair behavior",
+    "meaningRu": "указать на ошибку, вывести на чистую воду",
+    "nuanceEn": "Frequent in code reviews, debates, and social media threads.",
+    "nuanceRu": "Часто в код-ревью, спорах и тредах.",
+    "examples": [
+      {
+        "en": "Thanks for calling out that hardcoded token in the PR.",
+        "ru": "Спасибо, что заметил захардкоженный токен в PR.",
+        "context": "engineering"
+      },
+      {
+        "en": "Journalists called out the misleading chart.",
+        "ru": "Журналисты указали на манипулятивный график.",
+        "context": "media"
+      },
+      {
+        "en": "He called out the double standard during the meeting.",
+        "ru": "Он прямо указал на двойные стандарты на встрече.",
+        "context": "workplace"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does it mean to 'call out' a flaw?",
+      "promptRu": "Что значит call out недочёт?",
+      "options": ["openly identify and challenge it", "praise it in a keynote", "ignore it silently", "hide it in tests"],
+      "answerIndex": 0,
+      "explanationEn": "Call out means drawing attention to a fault or inconsistency.",
+      "explanationRu": "Call out — открыто указать на проблему или несоответствие."
+    }
+  },
+  {
+    "id": "b2-get-to-the-bottom-of",
+    "level": "B2",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "get to the bottom of",
+    "ipa": "/ɡet tə ðə ˈbɒt.əm əv/",
+    "meaningEn": "discover the true root cause of a problem or mystery",
+    "meaningRu": "докопаться до сути, найти первопричину",
+    "nuanceEn": "Stronger than 'check'; fits incident investigations and research.",
+    "nuanceRu": "Сильнее, чем просто «проверить»; подходит для разборов инцидентов.",
+    "examples": [
+      {
+        "en": "We are digging into traces to get to the bottom of the latency spike.",
+        "ru": "Мы изучаем трейсы, чтобы докопаться до причины скачка задержек.",
+        "context": "engineering"
+      },
+      {
+        "en": "The audit aimed to get to the bottom of missing invoices.",
+        "ru": "Аудит должен был выявить причину пропавших счетов.",
+        "context": "finance"
+      },
+      {
+        "en": "I want to get to the bottom of why churn jumped.",
+        "ru": "Хочу понять истинную причину скачка оттока.",
+        "context": "analytics"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'find the root cause'?",
+      "promptRu": "Какая фраза означает «найти первопричину»?",
+      "options": ["get to the bottom of", "gloss over", "jump on the bandwagon", "play it by ear"],
+      "answerIndex": 0,
+      "explanationEn": "Get to the bottom of something means uncovering its underlying cause.",
+      "explanationRu": "Get to the bottom of — докопаться до корня проблемы."
+    }
+  },
+  {
+    "id": "b2-gloss-over",
+    "level": "B2",
+    "category": "communication",
+    "register": "neutral",
+    "idiom": "gloss over",
+    "ipa": "/ɡlɒs ˈəʊ.vər/",
+    "meaningEn": "treat a flaw or sensitive issue briefly to hide its importance",
+    "meaningRu": "замять, пробежаться поверхностно, замолчать проблему",
+    "nuanceEn": "Common in critiques of decks, reports, and postmortems.",
+    "nuanceRu": "Часто при разборе презентаций, отчётов и постмортемов.",
+    "examples": [
+      {
+        "en": "The deck glossed over the migration risks.",
+        "ru": "В презентации поверхностно обошли риски миграции.",
+        "context": "presentations"
+      },
+      {
+        "en": "Do not gloss over security findings in the summary.",
+        "ru": "Не замалчивай находки по безопасности в итоговом отчёте.",
+        "context": "security"
+      },
+      {
+        "en": "He glossed over his role in the delay.",
+        "ru": "Он сгладил своё участие в задержке.",
+        "context": "workplace"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If a report 'glosses over' a deficit, it ___.",
+      "promptRu": "Если отчёт glosses over дефицит, он ___.",
+      "options": ["minimizes or skips over it", "audits every transaction", "explains it in graphs", "celebrates a surplus"],
+      "answerIndex": 0,
+      "explanationEn": "Gloss over means brushing past uncomfortable details.",
+      "explanationRu": "Gloss over — затушевать или проскочить неудобные детали."
+    }
+  },
+  {
+    "id": "b2-play-it-by-ear",
+    "level": "B2",
+    "category": "planning",
+    "register": "informal",
+    "idiom": "play it by ear",
+    "ipa": "/pleɪ ɪt baɪ ɪər/",
+    "meaningEn": "decide how to handle a situation as it unfolds without a fixed plan",
+    "meaningRu": "действовать по ситуации, смотреть по ходу дела",
+    "nuanceEn": "Casual and flexible; great for trips, hangouts, and workshops.",
+    "nuanceRu": "Гибкая разговорная фраза для поездок, встреч и воркшопов.",
+    "examples": [
+      {
+        "en": "No need to book dinner yet — let us play it by ear.",
+        "ru": "Ужин пока можно не бронировать — решим по ситуации.",
+        "context": "travel"
+      },
+      {
+        "en": "We have a loose agenda and will play the Q&A by ear.",
+        "ru": "У нас свободная повестка, сессию вопросов поведём по ходу дела.",
+        "context": "events"
+      },
+      {
+        "en": "I played the negotiation by ear once I saw their constraints.",
+        "ru": "На переговорах я действовал по обстоятельствам, увидев их ограничения.",
+        "context": "business"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'play it by ear' suggest?",
+      "promptRu": "Что подразумевает фраза play it by ear?",
+      "options": ["stay flexible and adapt later", "follow a strict script", "cancel the trip", "send a calendar invite"],
+      "answerIndex": 0,
+      "explanationEn": "Play it by ear means improvising based on real-time conditions.",
+      "explanationRu": "Play it by ear — подстраиваться по ходу дела."
+    }
+  },
+  {
+    "id": "b2-jump-on-the-bandwagon",
+    "level": "B2",
+    "category": "trends",
+    "register": "informal",
+    "idiom": "jump on the bandwagon",
+    "ipa": "/dʒʌmp ɒn ðə ˈbænd.wæɡ.ən/",
+    "meaningEn": "join a popular trend or movement mainly because it is fashionable",
+    "meaningRu": "вскочить в хайп-трейн, присоединиться к модному тренду",
+    "nuanceEn": "Usually carries mild irony in tech, marketing, and culture.",
+    "nuanceRu": "Обычно с лёгкой иронией в технологиях, маркетинге и культуре.",
+    "examples": [
+      {
+        "en": "Every landing page jumped on the AI bandwagon overnight.",
+        "ru": "Каждый лендинг за ночь вскочил в поезд хайпа вокруг ИИ.",
+        "context": "marketing"
+      },
+      {
+        "en": "We waited to see if the framework matured instead of jumping on the bandwagon.",
+        "ru": "Мы не стали гнаться за модой и подождали, пока фреймворк созреет.",
+        "context": "tech"
+      },
+      {
+        "en": "Late adopters often jump on the bandwagon after hype peaks.",
+        "ru": "Опоздавшие часто подключаются к тренду уже на пике шума.",
+        "context": "business"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What motivates someone who 'jumps on the bandwagon'?",
+      "promptRu": "Что движет человеком, который jumps on the bandwagon?",
+      "options": ["popularity and current trends", "deep historical research", "strict legal mandates", "personal isolation"],
+      "answerIndex": 0,
+      "explanationEn": "Jumping on the bandwagon means adopting something because others are.",
+      "explanationRu": "Jump on the bandwagon — следовать массовому тренду."
+    }
+  }
+]
