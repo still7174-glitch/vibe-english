@@ -1,0 +1,742 @@
+[
+  {
+    "id": "c1-in-the-crosshairs",
+    "level": "C1",
+    "category": "conflict",
+    "register": "informal",
+    "idiom": "in the crosshairs",
+    "ipa": "/ɪn ðə ˈkrɒs.heərz/",
+    "meaningEn": "the main target of criticism, scrutiny, or enforcement",
+    "meaningRu": "под прицелом, главный объект критики или проверок",
+    "nuanceEn": "Common in journalism, policy debates, and executive commentary.",
+    "nuanceRu": "Часто в журналистике, регуляторных спорах и аналитике.",
+    "examples": [
+      {
+        "en": "Data brokers are squarely in the crosshairs of new privacy rules.",
+        "ru": "Агрегаторы данных оказались под прицелом новых правил приватности.",
+        "context": "policy"
+      },
+      {
+        "en": "After the outage, the release pipeline was in the crosshairs.",
+        "ru": "После сбоя главным объектом разбора стал пайплайн релизов.",
+        "context": "engineering"
+      },
+      {
+        "en": "No single team should feel in the crosshairs during a postmortem.",
+        "ru": "На постмортеме ни одна команда не должна чувствовать себя мишенью.",
+        "context": "culture"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If a company is 'in the crosshairs', what is happening?",
+      "promptRu": "Если компания in the crosshairs, что происходит?",
+      "options": ["it faces intense scrutiny or criticism", "it quietly exits the market", "it wins an industry award", "it merges with a rival"],
+      "answerIndex": 0,
+      "explanationEn": "In the crosshairs refers to being singled out for pressure or examination.",
+      "explanationRu": "In the crosshairs — в фокусе жёсткой критики или проверки."
+    }
+  },
+  {
+    "id": "c1-slippery-slope",
+    "level": "C1",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "slippery slope",
+    "ipa": "/ˌslɪp.ər.i ˈsləʊp/",
+    "meaningEn": "a course of action likely to lead to increasingly undesirable consequences",
+    "meaningRu": "скользкая дорожка, цепная реакция к худшему",
+    "nuanceEn": "Frequent in ethics, legal arguments, and product governance.",
+    "nuanceRu": "Часто в этике, юридических спорах и правилах продукта.",
+    "examples": [
+      {
+        "en": "Hardcoding one exception is a slippery slope toward unmaintainable config.",
+        "ru": "Зашить одно исключение в код — скользкая дорожка к не поддерживаемым конфигам.",
+        "context": "engineering"
+      },
+      {
+        "en": "Opponents warned that the bill would create a slippery slope.",
+        "ru": "Оппоненты предупреждали, что закон запустит нежелательную цепочку последствий.",
+        "context": "politics"
+      },
+      {
+        "en": "Turning off every alert can be a slippery slope to blind spots.",
+        "ru": "Отключение всех алертов легко приводит к слепым зонам.",
+        "context": "operations"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Why do people warn against a 'slippery slope'?",
+      "promptRu": "Почему люди предостерегают от slippery slope?",
+      "options": ["a small compromise can trigger worse outcomes", "the terrain requires winter tires", "prices will drop overnight", "meetings will end early"],
+      "answerIndex": 0,
+      "explanationEn": "A slippery slope describes an escalating chain of unwanted effects.",
+      "explanationRu": "Slippery slope — шаг, за которым тянется череда нежелательных последствий."
+    }
+  },
+  {
+    "id": "c1-cut-no-ice",
+    "level": "C1",
+    "category": "argumentation",
+    "register": "informal",
+    "idiom": "cut no ice",
+    "ipa": "/kʌt nəʊ aɪs/",
+    "meaningEn": "fail to convince, impress, or carry weight",
+    "meaningRu": "не производить впечатления, не убеждать",
+    "nuanceEn": "Almost always used in negatives ('cuts no ice with regulators').",
+    "nuanceRu": "Почти всегда в отрицании («не убеждает регуляторов / клиентов»).",
+    "examples": [
+      {
+        "en": "Excuses about timezone differences cut no ice with enterprise buyers.",
+        "ru": "Оправдания про часовые пояса не убеждают корпоративных клиентов.",
+        "context": "sales"
+      },
+      {
+        "en": "That rationale cuts no ice in a peer-reviewed audit.",
+        "ru": "Такое обоснование не проходит при независимом аудите.",
+        "context": "compliance"
+      },
+      {
+        "en": "Charm alone cuts no ice when latency spikes.",
+        "ru": "Одно обаяние не спасает, когда растут задержки.",
+        "context": "product"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If an argument 'cuts no ice', how is it received?",
+      "promptRu": "Как воспринимается аргумент, который cuts no ice?",
+      "options": ["it fails to persuade or matter", "it settles the dispute immediately", "it lowers interest rates", "it speeds up compilation"],
+      "answerIndex": 0,
+      "explanationEn": "Cutting no ice means having no persuasive force.",
+      "explanationRu": "Cut no ice — не иметь убедительной силы."
+    }
+  },
+  {
+    "id": "c1-moot-point",
+    "level": "C1",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "moot point",
+    "ipa": "/muːt pɔɪnt/",
+    "meaningEn": "a question with no practical relevance now (or open to debate in US usage)",
+    "meaningRu": "вопрос, утративший практический смысл (в США также спорный)",
+    "nuanceEn": "Note the regional nuance: UK mostly 'irrelevant now'; US often 'debatable'.",
+    "nuanceRu": "Учитывай разницу: в UK чаще «уже неактуально», в US — «предмет спора».",
+    "examples": [
+      {
+        "en": "Whether to support IE11 is largely a moot point today.",
+        "ru": "Вопрос поддержки IE11 сегодня во многом утратил актуальность.",
+        "context": "web"
+      },
+      {
+        "en": "Once the contract expired, the clause became moot.",
+        "ru": "После истечения контракта пункт потерял практическую силу.",
+        "context": "legal"
+      },
+      {
+        "en": " debating the old spec is moot now that v2 shipped.",
+        "ru": "Спорить о старой спеке бессмысленно, раз уже вышла v2.",
+        "context": "product"
+      }
+    ],
+    "quiz": {
+      "promptEn": "In typical British usage, when is a point 'moot'?",
+      "promptRu": "В типичном британском употреблении вопрос moot, когда он ___?",
+      "options": ["no longer relevant to decide", "mandatory to vote on", "confidential by law", "proven mathematically"],
+      "answerIndex": 0,
+      "explanationEn": "In British English, a moot point is academic or no longer consequential.",
+      "explanationRu": "Moot point (UK) — вопрос, не имеющий практических последствий."
+    }
+  },
+  {
+    "id": "c1-pyrrhic-victory",
+    "level": "C1",
+    "category": "strategy",
+    "register": "formal",
+    "idiom": "pyrrhic victory",
+    "ipa": "/ˌpɪr.ɪk ˈvɪk.tər.i/",
+    "meaningEn": "a win achieved at such a high cost that it feels like defeat",
+    "meaningRu": "пиррова победа, успех слишком дорогой ценой",
+    "nuanceEn": "Elevated register; strong in strategy, negotiations, and history.",
+    "nuanceRu": "Высокий/книжный регистр; уместно в стратегии, переговорах и аналитике.",
+    "examples": [
+      {
+        "en": "Winning the bidding war at 3x valuation felt like a Pyrrhic victory.",
+        "ru": "Победа в торгах при оценке в 3x оказалась пирровой победой.",
+        "context": "finance"
+      },
+      {
+        "en": "Forcing the launch on Friday was a Pyrrhic victory after burnout.",
+        "ru": "Продавить релиз в пятницу ценой выгорания — сомнительный трофей.",
+        "context": "leadership"
+      },
+      {
+        "en": "They won the lawsuit, yet lost every partner in the process.",
+        "ru": "Они выиграли иск, но растеряли всех партнёров.",
+        "context": "legal"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What defines a 'Pyrrhic victory'?",
+      "promptRu": "Что характеризует пиррову победу?",
+      "options": ["success outweighed by devastating costs", "an effortless landslide", "a tie after overtime", "a planned withdrawal"],
+      "answerIndex": 0,
+      "explanationEn": "A Pyrrhic victory leaves the winner severely depleted.",
+      "explanationRu": "Pyrrhic victory — победа, которая обходится слишком дорого."
+    }
+  },
+  {
+    "id": "c1-red-herring",
+    "level": "C1",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "red herring",
+    "ipa": "/ˌred ˈher.ɪŋ/",
+    "meaningEn": "a distraction or irrelevant detail that diverts attention from the real issue",
+    "meaningRu": "ложный след, отвлекающий манёвр",
+    "nuanceEn": "Common in debugging, debates, mystery writing, and rhetoric.",
+    "nuanceRu": "Часто в дебаге, спорах, риторике и разборе аргументов.",
+    "examples": [
+      {
+        "en": "The warning in the build log was a red herring; the real bug was in auth.",
+        "ru": "Предупреждение в логе сборки оказалось ложным следом — баг был в авторизации.",
+        "context": "engineering"
+      },
+      {
+        "en": "Do not let pricing debates act as a red herring from core UX.",
+        "ru": "Не давай спорам о ценах увести фокус от базового UX.",
+        "context": "product"
+      },
+      {
+        "en": "That statistic is a red herring in this context.",
+        "ru": "Эта статистика в данном контексте ни о чём не говорит.",
+        "context": "analysis"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What is the role of a 'red herring' in a troubleshooting thread?",
+      "promptRu": "Какую роль играет red herring в треде разбора ошибки?",
+      "options": ["it misleads investigators away from the root cause", "it patches the memory leak", "it documents the API schema", "it benchmarks cold starts"],
+      "answerIndex": 0,
+      "explanationEn": "A red herring distracts from the actual problem.",
+      "explanationRu": "Red herring — деталь, уводящая от настоящей причины."
+    }
+  },
+  {
+    "id": "c1-silver-bullet",
+    "level": "C1",
+    "category": "strategy",
+    "register": "neutral",
+    "idiom": "silver bullet",
+    "ipa": "/ˌsɪl.vər ˈbʊl.ɪt/",
+    "meaningEn": "a deceptively simple, magical solution to a complex problem",
+    "meaningRu": "серебряная пуля, универсальное волшебное средство",
+    "nuanceEn": "Frequently negated ('there is no silver bullet') in tech and management.",
+    "nuanceRu": "Часто в отрицании («волшебной таблетки не бывает») в tech и менеджменте.",
+    "examples": [
+      {
+        "en": "Caching helps, but it is no silver bullet for N+1 queries.",
+        "ru": "Кэширование помогает, но от N+1 запросов одной магией не спасёт.",
+        "context": "engineering"
+      },
+      {
+        "en": "Hiring more engineers is rarely a silver bullet for delivery delays.",
+        "ru": "Найм новых инженеров редко решает задержки поставок сам по себе.",
+        "context": "management"
+      },
+      {
+        "en": "Teams often chase a silver bullet instead of fixing fundamentals.",
+        "ru": "Команды часто ищут чудо-инструмент вместо чистки базы.",
+        "context": "strategy"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Saying 'there is no silver bullet' implies that ___.",
+      "promptRu": "Фраза «there is no silver bullet» означает, что ___.",
+      "options": ["one quick fix will not solve everything", "silver hardware is required", "the problem is already solved", "testing is optional"],
+      "answerIndex": 0,
+      "explanationEn": "No silver bullet means complex problems require layered work.",
+      "explanationRu": "No silver bullet — одного универсального решения недостаточно."
+    }
+  },
+  {
+    "id": "c1-moving-goalposts",
+    "level": "C1",
+    "category": "workplace",
+    "register": "informal",
+    "idiom": "moving the goalposts",
+    "ipa": "/ˈmuː.vɪŋ ðə ˈɡəʊl.pəʊsts/",
+    "meaningEn": "unfairly changing rules or success criteria after work has started",
+    "meaningRu": "менять правила игры на ходу, сдвигать критерии успеха",
+    "nuanceEn": "Common in scope negotiations, reviews, and procurement.",
+    "nuanceRu": "Часто в переговорах по скоупу, ревью и тендерах.",
+    "examples": [
+      {
+        "en": "Once we hit the target, they moved the goalposts on bonus eligibility.",
+        "ru": "Как только мы достигли цели, критерии бонуса сдвинули.",
+        "context": "compensation"
+      },
+      {
+        "en": "Constant moving goalposts make estimation impossible.",
+        "ru": "Постоянная смена критериев делает оценку невозможной.",
+        "context": "projects"
+      },
+      {
+        "en": "Lock the rubric before grading so nobody moves the goalposts.",
+        "ru": "Зафиксируйте критерии до проверки, чтобы их не меняли на ходу.",
+        "context": "education"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What is frustrating about 'moving the goalposts'?",
+      "promptRu": "Чем раздражает moving the goalposts?",
+      "options": ["the standard for success shifts unfairly mid-way", "the stadium lights turn off", "the budget is doubled", "the team gets extra PTO"],
+      "answerIndex": 0,
+      "explanationEn": "Moving the goalposts alters requirements after commitments are made.",
+      "explanationRu": "Moving the goalposts — менять требования уже по ходу дела."
+    }
+  },
+  {
+    "id": "c1-double-edged-sword",
+    "level": "C1",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "double-edged sword",
+    "ipa": "/ˌdʌb.əl.edʒd ˈsɔːd/",
+    "meaningEn": "something that has both strong advantages and serious drawbacks",
+    "meaningRu": "палка о двух концах, инструмент с обоюдным риском",
+    "nuanceEn": "Used for automation, transparency, leverage, and AI assistants.",
+    "nuanceRu": "Применяется к автоматизации, прозрачности, левериджу и ИИ.",
+    "examples": [
+      {
+        "en": "Instant rollbacks are a double-edged sword if they mask bad migrations.",
+        "ru": "Мгновенные откаты — палка о двух концах, если маскируют плохие миграции.",
+        "context": "operations"
+      },
+      {
+        "en": "Radical openness can be a double-edged sword in early teams.",
+        "ru": "Радикальная открытость на старте команды может работать в обе стороны.",
+        "context": "culture"
+      },
+      {
+        "en": "High leverage is a double-edged sword when errors compound.",
+        "ru": "Высокий рычаг опасен тем, что ошибки множатся быстрее.",
+        "context": "strategy"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which description fits a 'double-edged sword'?",
+      "promptRu": "Какое описание подходит под double-edged sword?",
+      "options": ["it cuts both ways with benefits and risks", "it is strictly decorative", "it works only once a year", "it guarantees zero trade-offs"],
+      "answerIndex": 0,
+      "explanationEn": "A double-edged sword carries upside and downside simultaneously.",
+      "explanationRu": "Double-edged sword — даёт и плюсы, и соразмерные риски."
+    }
+  },
+  {
+    "id": "c1-elephant-in-the-room",
+    "level": "C1",
+    "category": "communication",
+    "register": "neutral",
+    "idiom": "elephant in the room",
+    "ipa": "/ˈel.ɪ.fənt ɪn ðə ruːm/",
+    "meaningEn": "an obvious, major problem that everyone avoids mentioning",
+    "meaningRu": "слон в комнате, очевидная проблема, которую все замалчивают",
+    "nuanceEn": "Great for leadership syncs, retros, and candid feedback.",
+    "nuanceRu": "Отлично для синк-встреч, ретроспектив и честного фидбэка.",
+    "examples": [
+      {
+        "en": "Let us address the elephant in the room: our runway is shrinking.",
+        "ru": "Давайте обсудим слона в комнате: наш ранвей сокращается.",
+        "context": "leadership"
+      },
+      {
+        "en": "Technical debt was the elephant in the room during planning.",
+        "ru": "Техдолг был главной невысказанной проблемой на планировании.",
+        "context": "engineering"
+      },
+      {
+        "en": "Nobody mentioned the pricing gap until the Q&A.",
+        "ru": "О разрыве в ценах молчали до сессии вопросов и ответов.",
+        "context": "meetings"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What is the 'elephant in the room'?",
+      "promptRu": "Что такое elephant in the room?",
+      "options": ["an obvious taboo issue people ignore", "a mascot in the lobby", "a minor typo in docs", "an approved budget line"],
+      "answerIndex": 0,
+      "explanationEn": "The elephant in the room is a glaring problem left unspoken.",
+      "explanationRu": "Elephant in the room — очевидная острая тема, которую обходят."
+    }
+  },
+  {
+    "id": "c1-tip-of-the-iceberg",
+    "level": "C1",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "tip of the iceberg",
+    "ipa": "/tɪp əv ðə ˈaɪs.bɜːɡ/",
+    "meaningEn": "a small visible part of a much larger underlying problem or system",
+    "meaningRu": "верхушка айсберга, лишь малая часть проблемы",
+    "nuanceEn": "Very frequent in bug reports, audits, and scope discovery.",
+    "nuanceRu": "Очень часто в баг-репортах, аудитах и оценке скоупа.",
+    "examples": [
+      {
+        "en": "That UI glitch is only the tip of the iceberg.",
+        "ru": "Этот сбой в интерфейсе — лишь верхушка айсберга.",
+        "context": "qa"
+      },
+      {
+        "en": "Reported incidents capture just the tip of the iceberg.",
+        "ru": "Зарегистрированные инциденты отражают лишь малую долю картины.",
+        "context": "analytics"
+      },
+      {
+        "en": "Localization is the tip of the iceberg for global expansion.",
+        "ru": "Локализация — только верхушка айсберга при выходе на новые рынки.",
+        "context": "product"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If a bug is 'the tip of the iceberg', what does that suggest?",
+      "promptRu": "Если баг — это tip of the iceberg, что это значит?",
+      "options": ["deeper systemic issues likely remain", "no other code is affected", "the fix takes ten seconds", "users never noticed it"],
+      "answerIndex": 0,
+      "explanationEn": "The visible symptom hides a larger set of underlying causes.",
+      "explanationRu": "Tip of the iceberg — за видимым симптомом скрывается гораздо больше."
+    }
+  },
+  {
+    "id": "c1-carte-blanche",
+    "level": "C1",
+    "category": "authority",
+    "register": "formal",
+    "idiom": "carte blanche",
+    "ipa": "/ˌkɑːt ˈblɒ̃ʃ/",
+    "meaningEn": "complete freedom or authority to act as you see fit",
+    "meaningRu": "карт-бланш, полная свобода действий",
+    "nuanceEn": "Borrowed from French; common in executive mandates and creative briefs.",
+    "nuanceRu": "Заимствование из французского; часто в мандатах и креативных брифах.",
+    "examples": [
+      {
+        "en": "The founders gave the lead designer carte blanche on the new layout.",
+        "ru": "Фаундеры дали ведущему дизайнеру карт-бланш на новый лэйаут.",
+        "context": "design"
+      },
+      {
+        "en": "A consulting mandate rarely includes carte blanche over budgets.",
+        "ru": "Консалтинговый мандат редко даёт полную свободу по бюджету.",
+        "context": "business"
+      },
+      {
+        "en": "She had carte blanche to restructure the onboarding flow.",
+        "ru": "У неё был карт-бланш на пересборку онбординга.",
+        "context": "product"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Having 'carte blanche' means having ___.",
+      "promptRu": "Иметь carte blanche означает иметь ___.",
+      "options": ["unrestricted authority to decide", "a strict line-by-line script", "a temporary suspension", "shared veto power only"],
+      "answerIndex": 0,
+      "explanationEn": "Carte blanche grants full discretion.",
+      "explanationRu": "Carte blanche — право действовать по собственному усмотрению."
+    }
+  },
+  {
+    "id": "c1-status-quo",
+    "level": "C1",
+    "category": "strategy",
+    "register": "neutral",
+    "idiom": "status quo",
+    "ipa": "/ˌsteɪ.təs ˈkwəʊ/",
+    "meaningEn": "the existing state of affairs without major change",
+    "meaningRu": "статус-кво, текущее положение дел",
+    "nuanceEn": "Standard in product strategy, economics, and change management.",
+    "nuanceRu": "Стандартно для стратегии, экономики и управления изменениями.",
+    "examples": [
+      {
+        "en": "Migrating off legacy spreadsheets challenges the status quo.",
+        "ru": "Уход от старых таблиц ломает привычный статус-кво.",
+        "context": "operations"
+      },
+      {
+        "en": "Inertia often keeps teams defending the status quo.",
+        "ru": "Инерция часто заставляет команды защищать текущее положение.",
+        "context": "culture"
+      },
+      {
+        "en": "The Q3 roadmap preserves the status quo on core billing.",
+        "ru": "Роадмап на Q3 оставляет биллинг без изменений.",
+        "context": "product"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'maintaining the status quo' mean?",
+      "promptRu": "Что значит сохранять status quo?",
+      "options": ["keeping current arrangements as they are", "rebuilding from scratch", "publishing quarterly earnings", "reducing headcount by half"],
+      "answerIndex": 0,
+      "explanationEn": "Status quo refers to the prevailing situation.",
+      "explanationRu": "Status quo — сохранение существующего порядка вещей."
+    }
+  },
+  {
+    "id": "c1-quid-pro-quo",
+    "level": "C1",
+    "category": "negotiation",
+    "register": "formal",
+    "idiom": "quid pro quo",
+    "ipa": "/ˌkwɪd prəʊ ˈkwəʊ/",
+    "meaningEn": "a mutual exchange where one thing is given in return for another",
+    "meaningRu": "услуга за услугу, встречное условие",
+    "nuanceEn": "Common in legal, diplomatic, and commercial negotiations.",
+    "nuanceRu": "Часто в юридических, дипломатических и коммерческих переговорах.",
+    "examples": [
+      {
+        "en": "They offered a discount as a quid pro quo for an annual commitment.",
+        "ru": "Они дали скидку в обмен на годовое обязательство.",
+        "context": "sales"
+      },
+      {
+        "en": "Any quid pro quo in partnerships should be documented clearly.",
+        "ru": "Любые встречные условия в партнёрстве нужно фиксировать явно.",
+        "context": "legal"
+      },
+      {
+        "en": "The favor came with an unspoken quid pro quo.",
+        "ru": "Услуга подразумевала негласное ответное обязательство.",
+        "context": "politics"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase best captures 'something for something' in a deal?",
+      "promptRu": "Какая фраза лучше всего передаёт принцип «ты мне — я тебе» в сделке?",
+      "options": ["quid pro quo", "fait accompli", "status quo", "ad hoc"],
+      "answerIndex": 0,
+      "explanationEn": "Quid pro quo denotes a reciprocal exchange.",
+      "explanationRu": "Quid pro quo — взаимный обмен или встречная уступка."
+    }
+  },
+  {
+    "id": "c1-ad-hoc",
+    "level": "C1",
+    "category": "workplace",
+    "register": "neutral",
+    "idiom": "ad hoc",
+    "ipa": "/ˌæd ˈhɒk/",
+    "meaningEn": "created or done for a specific immediate purpose rather than planned broadly",
+    "meaningRu": "точечный, ситуативный, собранный под конкретную задачу",
+    "nuanceEn": "Very common in engineering, ops, and committee work.",
+    "nuanceRu": "Очень часто в инженерии, операционке и рабочих группах.",
+    "examples": [
+      {
+        "en": "Replace those ad hoc scripts with a scheduled pipeline.",
+        "ru": "Замени эти разовые скрипты на регулярный пайплайн.",
+        "context": "engineering"
+      },
+      {
+        "en": "We formed an ad hoc working group to review the incident.",
+        "ru": "Мы собрали временную рабочую группу для разбора инцидента.",
+        "context": "operations"
+      },
+      {
+        "en": "Ad hoc QA is fine for prototypes, not production.",
+        "ru": "Ситуативное QA подходит для прототипов, но не для прода.",
+        "context": "quality"
+      }
+    ],
+    "quiz": {
+      "promptEn": "An 'ad hoc' solution is best described as ___.",
+      "promptRu": "Решение ad hoc лучше всего описать как ___?",
+      "options": ["improvised for a specific case", "standardized across all regions", "legally binding for ten years", "automatically deprecated"],
+      "answerIndex": 0,
+      "explanationEn": "Ad hoc means tailored on the spot to a particular need.",
+      "explanationRu": "Ad hoc — собранное под конкретный случай без общего стандарта."
+    }
+  },
+  {
+    "id": "c1-fait-accompli",
+    "level": "C1",
+    "category": "strategy",
+    "register": "formal",
+    "idiom": "fait accompli",
+    "ipa": "/ˌfeɪt əˈkɒm.pliː/",
+    "meaningEn": "an irreversible action presented after it is already done",
+    "meaningRu": "свершившийся факт, поставление перед фактом",
+    "nuanceEn": "Carries a strategic or slightly sharp edge in governance and diplomacy.",
+    "nuanceRu": "Имеет оттенок жёсткого тактического хода в управлении и переговорах.",
+    "examples": [
+      {
+        "en": "Publishing the pricing change on Friday presented the board with a fait accompli.",
+        "ru": "Публикация новых цен в пятницу поставила совет директоров перед фактом.",
+        "context": "governance"
+      },
+      {
+        "en": "Teams resent being handed a fait accompli on architecture.",
+        "ru": "Командам не нравится, когда архитектурные решения спускают постфактум.",
+        "context": "engineering"
+      },
+      {
+        "en": "The treaty was largely a fait accompli.",
+        "ru": "Договор был во многом оформлением уже свершившегося факта.",
+        "context": "history"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What makes a decision a 'fait accompli'?",
+      "promptRu": "Что делает решение fait accompli?",
+      "options": ["it is already completed before others can object", "it requires unanimous vote first", "it is drafted in pencil", "it expires in 24 hours"],
+      "answerIndex": 0,
+      "explanationEn": "A fait accompli leaves little room to reverse the outcome.",
+      "explanationRu": "Fait accompli — решение, которое уже состоялось и трудно отменить."
+    }
+  },
+  {
+    "id": "c1-fall-by-the-wayside",
+    "level": "C1",
+    "category": "habits",
+    "register": "neutral",
+    "idiom": "fall by the wayside",
+    "ipa": "/fɔːl baɪ ðə ˈweɪ.saɪd/",
+    "meaningEn": "be abandoned or forgotten as priorities shift",
+    "meaningRu": "сойти на нет, отвалиться по дороге, быть заброшенным",
+    "nuanceEn": "Common for side projects, New Year resolutions, and secondary specs.",
+    "nuanceRu": "Часто для сайд-проектов, обещаний и второстепенных фич.",
+    "examples": [
+      {
+        "en": "Accessibility checks often fall by the wayside under tight deadlines.",
+        "ru": "Проверки доступности часто отваливаются при жёстких дедлайнах.",
+        "context": "product"
+      },
+      {
+        "en": "Several stretch goals fell by the wayside in Q2.",
+        "ru": "Несколько амбициозных целей в Q2 сошли на нет.",
+        "context": "planning"
+      },
+      {
+        "en": "Good habits fall by the wayside without reminders.",
+        "ru": "Хорошие привычки быстро забываются без напоминаний.",
+        "context": "study"
+      }
+    ],
+    "quiz": {
+      "promptEn": "If a feature 'falls by the wayside', what happens to it?",
+      "promptRu": "Что происходит с фичей, если она falls by the wayside?",
+      "options": ["it gets dropped or neglected", "it becomes the flagship product", "it doubles revenue", "it ships ahead of schedule"],
+      "answerIndex": 0,
+      "explanationEn": "Falling by the wayside means losing support and fading out.",
+      "explanationRu": "Fall by the wayside — быть заброшенным в ходе работы."
+    }
+  },
+  {
+    "id": "c1-raise-the-bar",
+    "level": "C1",
+    "category": "growth",
+    "register": "neutral",
+    "idiom": "raise the bar",
+    "ipa": "/reɪz ðə bɑːr/",
+    "meaningEn": "increase expectations or quality standards",
+    "meaningRu": "поднять планку, ужесточить стандарты качества",
+    "nuanceEn": "Used positively for craft, hiring, and UX polish.",
+    "nuanceRu": "Обычно в позитивном ключе для качества, найма и полировки UX.",
+    "examples": [
+      {
+        "en": "The new mobile layout really raised the bar for the app.",
+        "ru": "Новый мобильный лэйаут заметно поднял планку для приложения.",
+        "context": "design"
+      },
+      {
+        "en": "Automated tests raised the bar for pull requests.",
+        "ru": "Автотесты повысили требования к пул-реквестам.",
+        "context": "engineering"
+      },
+      {
+        "en": "Competitors raised the bar on onboarding speed.",
+        "ru": "Конкуренты подняли планку по скорости онбординга.",
+        "context": "market"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does it mean to 'raise the bar'?",
+      "promptRu": "Что значит raise the bar?",
+      "options": ["set higher standards of quality", "lower prices to zero", "shorten meeting agendas", "disable error logs"],
+      "answerIndex": 0,
+      "explanationEn": "Raising the bar means demanding better performance.",
+      "explanationRu": "Raise the bar — поднять уровень требований и качества."
+    }
+  },
+  {
+    "id": "c1-throw-a-spanner-in-the-works",
+    "level": "C1",
+    "category": "operations",
+    "register": "informal",
+    "idiom": "throw a spanner in the works",
+    "ipa": "/θrəʊ ə ˈspæn.ər ɪn ðə wɜːks/",
+    "meaningEn": "disrupt a plan or process unexpectedly (US: wrench)",
+    "meaningRu": "вставить палки в колёса, сорвать отлаженный ход дел",
+    "nuanceEn": "UK uses 'spanner'; US uses 'monkey wrench' / 'wrench in the works'.",
+    "nuanceRu": "В UK — spanner, в US — wrench / monkey wrench.",
+    "examples": [
+      {
+        "en": "A sudden API rate-limit change threw a spanner in the works.",
+        "ru": "Внезапная смена лимитов API спутала все карты.",
+        "context": "engineering"
+      },
+      {
+        "en": "Weather delays threw a spanner in our filming schedule.",
+        "ru": "Задержки из-за погоды сорвали график съёмок.",
+        "context": "production"
+      },
+      {
+        "en": "Last-minute legal edits can throw a spanner in the works.",
+        "ru": "Правки юристов в последний момент способны всё затормозить.",
+        "context": "legal"
+      }
+    ],
+    "quiz": {
+      "promptEn": "Which phrase means 'derail an ongoing plan'?",
+      "promptRu": "Какая фраза означает «нарушить ход уже запущенного плана»?",
+      "options": ["throw a spanner in the works", "stay the course", "connect the dots", "break even"],
+      "answerIndex": 0,
+      "explanationEn": "Throwing a spanner in the works introduces a disruptive obstacle.",
+      "explanationRu": "Throw a spanner in the works — внести сбой в планы."
+    }
+  },
+  {
+    "id": "c1-connect-the-dots",
+    "level": "C1",
+    "category": "analysis",
+    "register": "neutral",
+    "idiom": "connect the dots",
+    "ipa": "/kəˈnekt ðə dɒts/",
+    "meaningEn": "see the relationship between separate clues, facts, or trends",
+    "meaningRu": "сложить пазл, увидеть связь между разрозненными фактами",
+    "nuanceEn": "Great for analytics, product discovery, and incident timelines.",
+    "nuanceRu": "Отлично для аналитики, ресёрча и таймлайнов инцидентов.",
+    "examples": [
+      {
+        "en": "Once you connect the dots between churn and onboarding, the fix is clear.",
+        "ru": "Стоит связать отток с онбордингом — и решение становится очевидным.",
+        "context": "analytics"
+      },
+      {
+        "en": "Good PMs connect the dots across support tickets.",
+        "ru": "Сильные продакты видят закономерности в тикетах поддержки.",
+        "context": "product"
+      },
+      {
+        "en": "It took two interviews to connect the dots.",
+        "ru": "Потребовалось два интервью, чтобы сложить картину.",
+        "context": "research"
+      }
+    ],
+    "quiz": {
+      "promptEn": "What does 'connect the dots' mean?",
+      "promptRu": "Что означает connect the dots?",
+      "options": ["recognize patterns across separate facts", "draw a pie chart", "delete duplicate rows", "send a calendar link"],
+      "answerIndex": 0,
+      "explanationEn": "Connecting the dots means synthesizing disparate signals into insight.",
+      "explanationRu": "Connect the dots — увидеть общую картину из отдельных фактов."
+    }
+  }
+]
