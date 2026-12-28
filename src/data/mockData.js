@@ -22,7 +22,6 @@ export const EXERCISE_ITEMS = [
 export const KNOW_MORE_ITEMS = [
   { id: 'lexis', labelRu: 'Лексика', labelEn: 'Lexis', icon: 'tag' },
   { id: 'grammar', labelRu: 'Грамматика', labelEn: 'Grammar', icon: 'aa' },
-  { id: 'syntax', labelRu: 'Синтаксис', labelEn: 'Syntax', icon: 'tree' },
   { id: 'idioms', labelRu: 'Идиомы', labelEn: 'Idioms', icon: 'spark' },
   { id: 'slang', labelRu: 'Сленг', labelEn: 'Slang', icon: 'chat' },
 ];
@@ -217,35 +216,30 @@ export const KNOW_MORE_BY_LEVEL = {
   A1: {
     lexis: [{ en: 'have breakfast', ru: 'завтракать' }, { en: 'on time', ru: 'вовремя' }],
     grammar: [{ en: 'am / is / are', ru: 'формы глагола to be' }, { en: 'do / does', ru: 'вопросы в Present Simple' }],
-    syntax: [{ en: 'Subject + Verb + Object', ru: 'базовый прямой порядок слов' }],
     idioms: [{ en: 'piece of cake', ru: 'проще простого' }],
     slang: [{ en: 'cool', ru: 'круто, норм' }],
   },
   A2: {
     lexis: [{ en: 'get ready', ru: 'собираться' }, { en: 'make a mistake', ru: 'допустить ошибку' }],
     grammar: [{ en: 'Past Simple vs Present Perfect', ru: 'факт в прошлом vs результат сейчас' }],
-    syntax: [{ en: 'because / so', ru: 'причина и следствие' }],
     idioms: [{ en: 'hang out', ru: 'тусоваться, проводить время' }],
     slang: [{ en: 'my bad', ru: 'мой косяк' }],
   },
   B1: {
     lexis: [{ en: 'take notes', ru: 'делать заметки' }, { en: 'keep in mind', ru: 'иметь в виду' }],
     grammar: [{ en: 'I agree (без am)', ru: 'глагол действия, не связка' }, { en: 'used to + V1', ru: 'прошлая привычка' }],
-    syntax: [{ en: 'Indirect questions', ru: 'Can you tell me where it is?' }],
     idioms: [{ en: 'on the same page', ru: 'на одной волне' }],
     slang: [{ en: 'low-key', ru: 'слегка, без лишнего шума' }],
   },
   B2: {
     lexis: [{ en: 'raise a concern', ru: 'обозначить опасение' }, { en: 'take ownership', ru: 'взять ответственность' }],
     grammar: [{ en: 'used to vs be used to', ru: 'прошлое vs привычка сейчас' }, { en: 'unless', ru: 'если не (без второго отрицания)' }],
-    syntax: [{ en: 'Fronted contrast', ru: 'What matters most is consistency.' }],
     idioms: [{ en: 'bite the bullet', ru: 'стиснуть зубы и сделать' }],
     slang: [{ en: 'no-brainer', ru: 'очевидное решение' }],
   },
   C1: {
     lexis: [{ en: 'viable workaround', ru: 'рабочий обходной путь' }, { en: 'diminishing returns', ru: 'убывающая отдача' }],
     grammar: [{ en: 'Inversion after negative adverbs', ru: 'Rarely do we see...' }],
-    syntax: [{ en: 'Participle clauses', ru: 'Having tested the build, we shipped it.' }],
     idioms: [{ en: 'cut both ways', ru: 'иметь обратную сторону' }],
     slang: [{ en: 'ship it', ru: 'выкатываем в прод' }],
   },
