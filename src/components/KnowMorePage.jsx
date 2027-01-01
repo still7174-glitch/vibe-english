@@ -1,6 +1,7 @@
-import { FUNCTIONAL_STYLES, KNOW_MORE_BY_LEVEL } from '../data/mockData';
+import { KNOW_MORE_BY_LEVEL } from '../data/mockData';
 import IdiomsSection from './IdiomsSection';
 import SlangSection from './SlangSection';
+import StylesSection from './StylesSection';
 
 export default function KnowMorePage({ level, sectionKey, defaultStyle, uiLang, onSaveToVocab }) {
   const isEn = uiLang === 'en';
@@ -27,23 +28,12 @@ export default function KnowMorePage({ level, sectionKey, defaultStyle, uiLang, 
 
   if (sectionKey === 'styles') {
     return (
-      <div className="ve-surface rounded-2xl border p-5 space-y-3">
-        <h2 className="text-lg font-semibold">{isEn ? 'Functional Styles' : 'Функциональные стили речи'}</h2>
-        <div className="grid gap-3 sm:grid-cols-2">
-          {FUNCTIONAL_STYLES.map((style) => (
-            <div
-              key={style.id}
-              className={`rounded-xl border p-4 space-y-1.5 ${
-                style.id === defaultStyle ? 've-pill-active' : 've-card'
-              }`}
-            >
-              <div className="font-semibold">{isEn ? style.titleEn : style.titleRu}</div>
-              <div className="ve-muted text-xs">{isEn ? style.descEn : style.descRu}</div>
-              <div className="ve-surface rounded-lg border p-2.5 text-xs">{style.example}</div>
-            </div>
-          ))}
-        </div>
-      </div>
+      <StylesSection
+        level={level}
+        defaultStyle={defaultStyle}
+        uiLang={uiLang}
+        onSaveToVocab={onSaveToVocab}
+      />
     );
   }
 
