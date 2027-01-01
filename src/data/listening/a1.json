@@ -10,7 +10,8 @@
       "audioUrl": "/audio/listening/a1/julie-friend.mp3",
       "focusRu": "Возраст, семья, страны и национальности",
       "chunks": ["years old", "daughters", "not from"],
-      "transcriptNoteRu": "Подставь сюда текст из расшифровки клипа (скрыт до нажатия «Показать текст»).",
+      "transcript": "Julie introduces herself as being from America and talks about her friend Cecilia from Argentina. Both are 45 and are mothers; Cecilia has daughters Ingrid and Astrid, while Julie has a daughter named Lila.",
+      "translation": "Джули рассказывает, что она из Америки, а её подруга Сесилия — из Аргентины. Обеим по 45 лет и обе мамы: у Сесилии дочери Ингрид и Астрид, а у Джули — дочь Лайла.",
       "mcq": [
         {
           "id": "jf-m1",
@@ -60,7 +61,8 @@
       "audioUrl": "/audio/listening/a1/elizabeth-winter-exercise.mp3",
       "focusRu": "Частотность, спорт, предлоги места и противопоставления",
       "chunks": ["by myself", "twice a week", "lift weights"],
-      "transcriptNoteRu": "Подставь расшифровку записи про зимние тренировки.",
+      "transcript": "Elizabeth explains how she stays active in winter without a gym membership: walking her dog, lifting weights at home, riding her bike, and running with a friend twice a week.",
+      "translation": "Элизабет рассказывает о зимних тренировках без абонемента в зал: прогулки с собакой, силовые дома, велосипед и пробежки с другом дважды в неделю.",
       "mcq": [
         {
           "id": "ee-m1",
@@ -110,7 +112,8 @@
       "audioUrl": "/audio/listening/a1/elizabeth-zoo.mp3",
       "focusRu": "Отрицания, животные, сравнение «есть / нет»",
       "chunks": ["another town", "farm animals", "does not have"],
-      "transcriptNoteRu": "Подставь расшифровку записи про зоопарк.",
+      "transcript": "Elizabeth says her small town has no zoo, so she visits a small zoo in another town with giraffes, birds, and zebras—but no elephants, lions, or tigers—where visitors can feed farm animals.",
+      "translation": "Элизабет говорит, что в её городке нет зоопарка, поэтому она ездит в соседний — небольшой, с жирафами, птицами и зебрами (без слонов, львов и тигров), где можно покормить животных с фермы.",
       "mcq": [
         {
           "id": "ez-m1",
@@ -160,7 +163,8 @@
       "audioUrl": "/audio/listening/a1/syuzan-yard.mp3",
       "focusRu": "Быт, уход за участком, животные, Present Simple",
       "chunks": ["take care of", "in front of", "a lot of"],
-      "transcriptNoteRu": "Подставь расшифровку записи про двор.",
+      "transcript": "Syuzan describes her family's big yard in a village with trees, flowers, vegetables, fruit, pigs, and chickens, but no dog. Her grandfather cares for the yard, while she walks, relaxes, and reads there.",
+      "translation": "Сюзан описывает большой деревенский двор с деревьями, цветами, овощами, фруктами, свиньями и курами (собаки нет). За двором ухаживает дедушка, а она гуляет, отдыхает и читает.",
       "mcq": [
         {
           "id": "sy-m1",
