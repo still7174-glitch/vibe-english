@@ -4,16 +4,276 @@
   "titleRu": "Академический",
   "levels": {
     "core": {
-      "summaryRu": "Скоро здесь появятся задания и паттерны академического стиля (базовый уровень).",
-      "summaryEn": "Academic register patterns and tasks (core level) coming soon.",
-      "patterns": [],
-      "tasks": []
+      "summaryRu": "Объективность, безличность, отказ от разговорных сокращений, базовая аргументация и точные связки.",
+      "summaryEn": "Objectivity, impersonality, avoiding contractions/slang, core argumentation, and exact transitions.",
+      "patterns": [
+        {
+          "id": "acad-core-p1",
+          "goalRu": "Обозначить цель исследования или раздела без 'I think'",
+          "goalEn": "State a study or section aim objectively",
+          "modelEn": "This section examines the relationship between sleep duration and recall.",
+          "modelRu": "В этом разделе рассматривается связь между продолжительностью сна и запоминанием.",
+          "notesRu": "В отличие от casual/general, фокус на объекте и действии, а не на эмоциях автора."
+        },
+        {
+          "id": "acad-core-p2",
+          "goalRu": "Ввести контраст между двумя точками зрения",
+          "goalEn": "Introduce a contrast between two viewpoints",
+          "modelEn": "While earlier studies emphasized speed, recent work prioritizes accuracy.",
+          "modelRu": "Тогда как ранние работы делали акцент на скорости, современные исследования ставят во главу угла точность.",
+          "notesRu": "В деловом стиле чаще звучит короче (but / instead); в академическом — while / whereas."
+        },
+        {
+          "id": "acad-core-p3",
+          "goalRu": "Ослабить категоричность утверждения",
+          "goalEn": "Soften a claim with standard hedging",
+          "modelEn": "The findings suggest that early exposure may improve pronunciation.",
+          "modelRu": "Результаты позволяют предположить, что раннее погружение может улучшать произношение.",
+          "notesRu": "Глаголы suggest / indicate / tend to защищают тезис от критики."
+        },
+        {
+          "id": "acad-core-p4",
+          "goalRu": "Сослаться на данные или таблицу",
+          "goalEn": "Reference a figure or table cleanly",
+          "modelEn": "As shown in Table 2, error rates declined across all cohorts.",
+          "modelRu": "Как показано в таблице 2, уровень ошибок снизился во всех группах.",
+          "notesRu": "Без разговорного 'as you can see here'."
+        },
+        {
+          "id": "acad-core-p5",
+          "goalRu": "Сформулировать ограничение выборки",
+          "goalEn": "State a basic sample limitation",
+          "modelEn": "However, the sample was limited to university students.",
+          "modelRu": "Однако выборка ограничивалась студентами вузов.",
+          "notesRu": "Честная рамка ограничений повышает доверие к выводу."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "acad-core-t1",
+          "type": "register_pick",
+          "promptRu": "Какая формулировка уместна во введении научной статьи?",
+          "promptEn": "Which sentence fits an academic introduction?",
+          "options": [
+            "Previous research has largely focused on monolingual speakers.",
+            "Old papers were kinda obsessed with monolinguals, tbh.",
+            "Let's circle back on monolinguals to unlock Q3 value."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Первый вариант нейтрален и точен; второй — сленг/аббревиатуры, третий — корпоративный жаргон."
+        },
+        {
+          "id": "acad-core-t2",
+          "type": "register_pick",
+          "promptRu": "Как лучше заменить разговорное 'a lot of' в эссе?",
+          "promptEn": "How should you replace 'a lot of' in an essay?",
+          "options": [
+            "a substantial number of / considerable",
+            "tons and tons of",
+            "a whole bunch of"
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Substantial / considerable подходят для академического текста; tons / bunch — разговорные."
+        },
+        {
+          "id": "acad-core-t3",
+          "type": "rewrite",
+          "promptRu": "Перепиши разговорный тезис в академический без потери смысла",
+          "promptEn": "Rewrite the casual claim into academic prose",
+          "sourceEn": "Kids don't really remember stuff if they're super tired.",
+          "targetEn": "Fatigue appears to impair information retention in children.",
+          "keyShiftsRu": ["kids → children", "stuff → information retention", "super tired → fatigue", "добавлен глагол appears to"]
+        },
+        {
+          "id": "acad-core-t4",
+          "type": "rewrite",
+          "promptRu": "Убери личную эмоциональность и сокращения",
+          "promptEn": "Remove personal emotion and contractions",
+          "sourceEn": "I can't believe how wrong that old theory was.",
+          "targetEn": "Earlier assumptions have since been revised in light of new evidence.",
+          "keyShiftsRu": ["убраны I и оценочное disbelief", "опора на новые данные"]
+        },
+        {
+          "id": "acad-core-t5",
+          "type": "spot_mismatch",
+          "promptRu": "Какой фрагмент нарушает академический регистр?",
+          "promptEn": "Which segment breaks the academic register?",
+          "contextEn": "The experiment yielded consistent results, which is pretty wild.",
+          "options": ["The experiment", "yielded consistent results", "which is", "pretty wild"],
+          "answerIndex": 3,
+          "explanationRu": "Pretty wild — разговорная эмоция, несовместимая с отчётом об эксперименте."
+        },
+        {
+          "id": "acad-core-t6",
+          "type": "spot_mismatch",
+          "promptRu": "Что выбивается из структуры вывода в обзоре литературы?",
+          "promptEn": "Which part feels out of place in a literature review summary?",
+          "contextEn": "Three mechanisms emerge from the corpus; no cap, this matters.",
+          "options": ["Three mechanisms", "emerge from the corpus", "no cap", "this matters"],
+          "answerIndex": 2,
+          "explanationRu": "No cap — молодёжный сленг; в академическом тексте значение подкрепляется аргументацией."
+        },
+        {
+          "id": "acad-core-t7",
+          "type": "hedging_gap",
+          "promptRu": "Вставь академический глагол-смягчитель",
+          "promptEn": "Choose an academic hedging verb",
+          "sentenceEn": "The correlation ___ a shared underlying factor rather than direct causation.",
+          "options": ["points to", "proves 100%", "roasts", "pings"],
+          "answerIndex": 0,
+          "explanationRu": "Корреляция сама по себе не доказывает причинность; points to / suggests — точная рамка."
+        },
+        {
+          "id": "acad-core-t8",
+          "type": "hedging_gap",
+          "promptRu": "Подбери связку для уточнения условия",
+          "promptEn": "Select a precise conditional/scope phrase",
+          "sentenceEn": "These results hold ___ the participants received prior training.",
+          "options": ["provided that", "even though lol", "per my last", "anyways"],
+          "answerIndex": 0,
+          "explanationRu": "Provided that чётко задаёт условие применимости."
+        },
+        {
+          "id": "acad-core-t9",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «The authors completely failed to understand reality.» в рецензии?",
+          "promptEn": "How does 'The authors completely failed to understand reality.' read in a peer review?",
+          "options": ["Polemical / unprofessional", "Standard scholarly critique", "Neutral summary", "Concise business memo"],
+          "answerIndex": 0,
+          "explanationRu": "В рецензии критикуют аргументацию и методологию, а не переходят к уничижительным ярлыкам."
+        },
+        {
+          "id": "acad-core-t10",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «While promising, the dataset remains too small to generalize.»?",
+          "promptEn": "How does 'While promising, the dataset remains too small to generalize.' read?",
+          "options": ["Balanced and scholarly", "Overly casual", "Aggressive", "Promotional"],
+          "answerIndex": 0,
+          "explanationRu": "Признаёт сильную сторону и сразу обозначает границу применимости."
+        }
+      ]
     },
     "advanced": {
-      "summaryRu": "Скоро здесь появятся задания и паттерны академического стиля (продвинутый уровень).",
-      "summaryEn": "Academic register patterns and tasks (advanced level) coming soon.",
-      "patterns": [],
-      "tasks": []
+      "summaryRu": "Номинализация, синтез противоречий, тонкая атрибуция позиций, критика методологии и плотность аргументации.",
+      "summaryEn": "Nominalization, synthesizing contradictions, nuanced stance attribution, methodological critique, and density.",
+      "patterns": [
+        {
+          "id": "acad-adv-p1",
+          "goalRu": "Противопоставить декларацию и фактические данные",
+          "goalEn": "Contrast stated claims with empirical evidence",
+          "modelEn": "Although policy documents emphasize equity, implementation data reveal persistent disparities.",
+          "modelRu": "Хотя программные документы подчёркивают равенство, данные о реализации выявляют сохраняющееся неравенство.",
+          "notesRu": "Сильный контраст через номинализацию (implementation data, persistent disparities)."
+        },
+        {
+          "id": "acad-adv-p2",
+          "goalRu": "Показать эволюцию дебатов без пересказа каждого автора",
+          "goalEn": "Synthesize a debate trajectory concisely",
+          "modelEn": "Scholarship has shifted from deterministic models toward probabilistic frameworks.",
+          "modelRu": "Научный дискурс сместился от детерминированных моделей к вероятностным рамкам.",
+          "notesRu": "Отличает продвинутый обзор от простого перечисления «X said..., Y said...»."
+        },
+        {
+          "id": "acad-adv-p3",
+          "goalRu": "Указать на скрытое допущение в чужом аргументе",
+          "goalEn": "Surface an unstated assumption in a counterargument",
+          "modelEn": "This argument presupposes uniform access to infrastructure across regions.",
+          "modelRu": "Этот аргумент исходит из допущения о равномерном доступе к инфраструктуре во всех регионах.",
+          "notesRu": "Presupposes / hinges on — точный инструмент разбора логики."
+        },
+        {
+          "id": "acad-adv-p4",
+          "goalRu": "Ограничить масштаб вывода в заключении",
+          "goalEn": "Calibrate scope in a conclusion",
+          "modelEn": "Taken together, these findings warrant cautious optimism rather than sweeping reform.",
+          "modelRu": "В совокупности эти результаты дают повод для осторожного сдержанного оптимизма, а не для радикальных реформ.",
+          "notesRu": "Warrant + существительное — плотная академическая коллокация."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "acad-adv-t1",
+          "type": "register_pick",
+          "promptRu": "Какой вариант лучше всего передаёт научную оговорку о причинно-следственной связи?",
+          "promptEn": "Which phrasing best captures causal caution in an abstract?",
+          "options": [
+            "The observed association is consistent with, though not proof of, a causal mechanism.",
+            "This proves beyond a shadow of a doubt that X causes Y.",
+            "X basically makes Y happen every single time."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Точно разделяет наблюдаемую связь и доказательство механизма."
+        },
+        {
+          "id": "acad-adv-t2",
+          "type": "register_pick",
+          "promptRu": "Как корректно ввести спорную гипотезу, не принимая её на веру?",
+          "promptEn": "How do you introduce a contested claim without endorsing it?",
+          "options": [
+            "Proponents contend that decentralized governance lowers coordination costs.",
+            "Everyone knows decentralized governance is cheaper.",
+            "Decentralized governance is the winning play."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Атрибуция к proponents + contend сохраняет дистанцию исследователя."
+        },
+        {
+          "id": "acad-adv-t3",
+          "type": "rewrite",
+          "promptRu": "Сожми многословную фразу за счёт номинализации",
+          "promptEn": "Condense the clause using nominalization",
+          "sourceEn": "Because the researchers measured the variables inconsistently, it was hard to compare the outcomes.",
+          "targetEn": "Inconsistent variable measurement hindered cross-study comparability.",
+          "keyShiftsRu": ["свёрнуто придаточное причины", "comparability вместо compare the outcomes", "hindered вместо hard to"]
+        },
+        {
+          "id": "acad-adv-t4",
+          "type": "rewrite",
+          "promptRu": "Переведи критику метода в конструктивное замечание рецензента",
+          "promptEn": "Reframe a harsh critique into constructive reviewer feedback",
+          "sourceEn": "Their control group is totally useless and ruins the whole paper.",
+          "targetEn": "The absence of an active baseline limits causal attribution; adding a matched control would strengthen the claim.",
+          "keyShiftsRu": ["убран эмоциональный ярлык", "указан конкретный пробел и способ исправления"]
+        },
+        {
+          "id": "acad-adv-t5",
+          "type": "spot_mismatch",
+          "promptRu": "Какой элемент нарушает академическую строгость в обсуждении результатов?",
+          "promptEn": "Which element breaks academic rigor in a discussion section?",
+          "contextEn": "Notwithstanding the small N, the divergence merits replication — a huge W for the lab.",
+          "options": ["Notwithstanding the small N", "the divergence merits replication", "a huge W for the lab"],
+          "answerIndex": 2,
+          "explanationRu": "Победный сленг ('huge W') несовместим с оценкой воспроизводимости."
+        },
+        {
+          "id": "acad-adv-t6",
+          "type": "hedging_gap",
+          "promptRu": "Подбери конструкцию для уступки перед контраргументом",
+          "promptEn": "Select a concessive framing before a rebuttal",
+          "sentenceEn": "___, alternative explanations cannot be ruled out given the observational design.",
+          "options": ["Granted", "No doubt", "Bottom line", "FYI"],
+          "answerIndex": 0,
+          "explanationRu": "Granted признаёт довод оппонента и сразу вводит ограничение."
+        },
+        {
+          "id": "acad-adv-t7",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «Further research is needed.» в конце статьи без конкретики?",
+          "promptEn": "How does a standalone 'Further research is needed.' read at the end of a paper?",
+          "options": ["Generic / under-specified", "Cutting-edge and precise", "Warmly conversational", "Legally binding"],
+          "answerIndex": 0,
+          "explanationRu": "В сильных текстах уточняют, какие именно вопросы и каким методом стоит проверить."
+        },
+        {
+          "id": "acad-adv-t8",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «Crucially, this effect attenuates once socioeconomic status is controlled for.»?",
+          "promptEn": "How does 'Crucially, this effect attenuates once socioeconomic status is controlled for.' read?",
+          "options": ["Analytical and calibrated", "Defamatory", "Casual small talk", "Sales copy"],
+          "answerIndex": 0,
+          "explanationRu": "Чётко выделяет главный методологический сдвиг."
+        }
+      ]
     }
   }
 }
