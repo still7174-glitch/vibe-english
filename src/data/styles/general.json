@@ -1,12 +1,49 @@
-
 {
   "style": "general",
   "titleEn": "General",
   "titleRu": "Общий",
   "levels": {
     "core": {
-      "summaryRu": "Нейтральные бытовые формулировки, просьбы, уточнения и простые перефразирования.",
-      "summaryEn": "Neutral everyday phrasing, polite requests, clarifications, and clean rewrites.",
+      "summaryRu": "Базовый нейтральный английский: вежливые просьбы, уточнения, смена планов, бытовые оговорки и частая лексика.",
+      "summaryEn": "Core neutral English: polite requests, clarifications, plan shifts, everyday hedges, and high-frequency lexis.",
+      "vocab": [
+        {
+          "term": "clarify",
+          "translationRu": "уточнить, прояснить",
+          "noteRu": "Нейтральный глагол для просьбы о деталях",
+          "exampleEn": "Could you clarify what time we're meeting?"
+        },
+        {
+          "term": "in my experience",
+          "translationRu": "по моему опыту",
+          "noteRu": "Мягкая рамка личного наблюдения",
+          "exampleEn": "In my experience, mornings are quieter here."
+        },
+        {
+          "term": "head start",
+          "translationRu": "фора, преимущество по времени",
+          "noteRu": "Часто в бытовых и учебных планах",
+          "exampleEn": "Let's start early to get a head start."
+        },
+        {
+          "term": "either way",
+          "translationRu": "в любом случае",
+          "noteRu": "Снимает давление при выборе варианта",
+          "exampleEn": "Either way works for me."
+        },
+        {
+          "term": "make sense",
+          "translationRu": "быть логичным / понятным",
+          "noteRu": "Базовый маркер согласия и проверки понимания",
+          "exampleEn": "Does that plan make sense to you?"
+        },
+        {
+          "term": "turn out",
+          "translationRu": "оказаться, сложиться",
+          "noteRu": "Фразовый глагол для итогов ситуаций",
+          "exampleEn": "The trip turned out much better than expected."
+        }
+      ],
       "patterns": [
         {
           "id": "gen-core-p1",
@@ -14,14 +51,31 @@
           "goalEn": "Ask for clarification politely",
           "modelEn": "Could you clarify what you mean by that?",
           "modelRu": "Не могли бы вы уточнить, что вы имеете в виду?",
-          "notesRu": "Нейтральный универсальный каркас для переписки и разговора."
+          "notesRu": "Правило: в нейтральном регистре лучше использовать косвенные вопросы (Could you... / Do you mean...), а не рубленое What? От casual отличается меньшей фамильярностью, от business — отсутствием привязки к KPI/срокам."
         },
         {
           "id": "gen-core-p2",
           "goalRu": "Сказать, что план меняется",
           "goalEn": "Say that a plan is changing",
           "modelEn": "Our plans changed a bit, so let's meet tomorrow instead.",
-          "modelRu": "Наши планы немного изменились, давай встретимся завтра."
+          "modelRu": "Наши планы немного изменились, давай встретимся завтра.",
+          "notesRu": "Правило: сначала короткий факт, затем конкретное предложение взамен. Не смешивайте с канцеляритом (reschedule/amendment) в быту."
+        },
+        {
+          "id": "gen-core-p3",
+          "goalRu": "Проверить, правильно ли вы поняли собеседника",
+          "goalEn": "Confirm understanding without sounding patronizing",
+          "modelEn": "So just to make sure I've got this right, you're leaving on Friday?",
+          "modelRu": "Чтобы точно убедиться, что я правильно понял: ты уезжаешь в пятницу?",
+          "notesRu": "Правило: пересказ своими словами снижает риск недопонимания в мессенджерах и на звонках."
+        },
+        {
+          "id": "gen-core-p4",
+          "goalRu": "Дать нейтральную оценку без крайностей",
+          "goalEn": "Give a balanced everyday evaluation",
+          "modelEn": "It's decent overall, though the price is a bit high.",
+          "modelRu": "В целом неплохо, хотя цена немного завышена.",
+          "notesRu": "Правило: связка decent + though/but даёт честный отзыв без сленга (mid/trash) и без сухости."
         }
       ],
       "tasks": [
@@ -75,19 +129,69 @@
           "options": ["Dismissive / cold", "Warm and helpful", "Academic", "Neutral confirmation"],
           "answerIndex": 0,
           "explanationRu": "Короткие рубленые фразы в чате часто читаются как раздражение."
+        },
+        {
+          "id": "gen-core-t6",
+          "type": "rewrite",
+          "promptRu": "Переформулируй прямой отказ в нейтральный ответ",
+          "promptEn": "Turn a blunt refusal into a neutral reply",
+          "sourceEn": "No, I'm not going to explain that again.",
+          "targetEn": "I covered the main steps earlier, so let's focus on the remaining question.",
+          "keyShiftsRu": ["убрана грубость", "фокус переведён на следующий шаг"]
         }
       ]
     },
     "advanced": {
-      "summaryRu": "Тонкие оттенки вежливости, непрямые отказы, переключение фокуса и баланс краткости.",
-      "summaryEn": "Nuanced politeness, indirect declines, topic shifts, and concise framing.",
+      "summaryRu": "Тонкие оттенки вежливости, непрямые отказы, управление фокусом, перефразирование упрёков и точные оговорки.",
+      "summaryEn": "Nuanced politeness, indirect declines, topic control, reframing complaints, and precise caveats.",
+      "vocab": [
+        {
+          "term": "with the exception of",
+          "translationRu": "за исключением",
+          "noteRu": "Точная граница правила без канцелярского пафоса",
+          "exampleEn": "Everyone arrived on time, with the exception of two commuters."
+        },
+        {
+          "term": "drawback",
+          "translationRu": "недостаток, минус",
+          "noteRu": "Нейтральнее и взрослее чем 'bad thing'",
+          "exampleEn": "The main drawback is the commute."
+        },
+        {
+          "term": "take into account",
+          "translationRu": "учитывать, принимать во внимание",
+          "noteRu": "Универсальный коллокационный оборот",
+          "exampleEn": "We need to take weather into account."
+        },
+        {
+          "term": "give someone a heads-up",
+          "translationRu": "заранее предупредить",
+          "noteRu": "Живой, но всё ещё универсальный оборот",
+          "exampleEn": "I wanted to give you a heads-up about the noise."
+        },
+        {
+          "term": "nuance",
+          "translationRu": "нюанс, тонкость",
+          "noteRu": "Ключевое слово при обсуждении оттенков смысла",
+          "exampleEn": "There's a subtle nuance in how they phrased it."
+        }
+      ],
       "patterns": [
         {
           "id": "gen-adv-p1",
           "goalRu": "Мягко отказаться от лишнего обязательства",
           "goalEn": "Decline an extra commitment gracefully",
           "modelEn": "I'd love to help, though I don't think I can give it proper attention right now.",
-          "modelRu": "С радостью бы помог, но боюсь, сейчас не смогу уделить этому должного внимания."
+          "modelRu": "С радостью бы помог, но боюсь, сейчас не смогу уделить этому должного внимания.",
+          "notesRu": "Правило: формула «позитивный мотив + честный лимит ресурса» защищает границы без оправданий."
+        },
+        {
+          "id": "gen-adv-p2",
+          "goalRu": "Снять напряжение после неловкой формулировки",
+          "goalEn": "Repair an awkward phrasing smoothly",
+          "modelEn": "That came out harsher than I meant — what I'm trying to say is...",
+          "modelRu": "Это прозвучало резче, чем я хотел — на самом деле я имею в виду...",
+          "notesRu": "Правило: быстрое самокорректирование в диалоге работает лучше длинных извинений."
         }
       ],
       "tasks": [
@@ -122,6 +226,15 @@
           "options": ["with the exception of", "no cap", "henceforth", "lol"],
           "answerIndex": 0,
           "explanationRu": "With the exception of точно обозначает исключения без лишнего пафоса."
+        },
+        {
+          "id": "gen-adv-t4",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «Just to be clear, I never agreed to that.»?",
+          "promptEn": "How does 'Just to be clear, I never agreed to that.' read?",
+          "options": ["Firm boundary / corrective", "Warm and casual", "Academic hedge", "Playful"],
+          "answerIndex": 0,
+          "explanationRu": "Чётко фиксирует несогласие без перехода на личности."
         }
       ]
     }
