@@ -4,16 +4,276 @@
   "titleRu": "Деловой",
   "levels": {
     "core": {
-      "summaryRu": "Скоро здесь появятся задания и паттерны делового стиля (базовый уровень).",
-      "summaryEn": "Business register patterns and tasks (core level) coming soon.",
-      "patterns": [],
-      "tasks": []
+      "summaryRu": "Рабочая переписка, статусы, вежливые просьбы, фиксация договорённостей и перенос сроков без потери доверия.",
+      "summaryEn": "Work emails, status updates, polite requests, confirming next steps, and rescheduling without friction.",
+      "patterns": [
+        {
+          "id": "biz-core-p1",
+          "goalRu": "Зафиксировать итоги встречи и ответственных",
+          "goalEn": "Summarize meeting action items clearly",
+          "modelEn": "To recap: Anna will share the deck by Thursday, and I'll confirm pricing.",
+          "modelRu": "Подводя итог: Анна пришлёт презентацию к четвергу, а я подтвержу цены.",
+          "notesRu": "В деловой переписке важнее конкретный владелец задачи и дедлайн, чем длинные вступления."
+        },
+        {
+          "id": "biz-core-p2",
+          "goalRu": "Вежливо попросить уточнить срок или приоритет",
+          "goalEn": "Ask for deadline or priority clarification",
+          "modelEn": "Could you let me know which item takes priority so I can plan accordingly?",
+          "modelRu": "Подскажите, пожалуйста, какой пункт в приоритете, чтобы я мог спланировать работу.",
+          "notesRu": "Снимает конфликт загрузки и переводит вопрос в плоскость ресурсов."
+        },
+        {
+          "id": "biz-core-p3",
+          "goalRu": "Предупредить о задержке заранее",
+          "goalEn": "Flag a delay proactively",
+          "modelEn": "Quick heads-up: the report will slip to tomorrow morning due to vendor data.",
+          "modelRu": "Небольшое предупреждение: отчёт сдвинется на завтрашнее утро из-за данных поставщика.",
+          "notesRu": "В отличие от academic, здесь допустим короткий маркер причины без тяжеловесного пассива."
+        },
+        {
+          "id": "biz-core-p4",
+          "goalRu": "Мягко напомнить о письме без давления",
+          "goalEn": "Follow up politely without sounding pushy",
+          "modelEn": "Bumping this to the top of your inbox in case it got buried.",
+          "modelRu": "Поднимаю письмо наверх, на случай если оно затерялось.",
+          "notesRu": "Хорошо работает для знакомых коллег; для внешних клиентов лучше более нейтральный вариант."
+        },
+        {
+          "id": "biz-core-p5",
+          "goalRu": "Подтвердить получение и следующий шаг",
+          "goalEn": "Acknowledge receipt and state next step",
+          "modelEn": "Thanks — received. I'll review the terms and reply by EOD.",
+          "modelRu": "Спасибо, получил. Изучу условия и отвечу до конца рабочего дня.",
+          "notesRu": "EOD (end of day) — стандартный деловой ориентир."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "biz-core-t1",
+          "type": "register_pick",
+          "promptRu": "Какая фраза лучше всего подойдёт для письма клиенту с просьбой о созвоне?",
+          "promptEn": "Which line fits a client email requesting a call?",
+          "options": [
+            "Would Tuesday at 15:00 CET work for a brief walkthrough?",
+            "Hop on a call whenever, no biggie.",
+            "Herewith a demand for telephonic alignment."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Конкретное время + формат + вежливость; второй вариант слишком панибратский, третий — канцелярит."
+        },
+        {
+          "id": "biz-core-t2",
+          "type": "register_pick",
+          "promptRu": "Как корректно обозначить, что вложение не прикрепилось?",
+          "promptEn": "How do you politely note a missing attachment?",
+          "options": [
+            "Apologies — attaching the revised PDF now.",
+            "Oops, forgot the file lol.",
+            "Failure to attach remains under investigation."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Короткое извинение и действие без самобичевания."
+        },
+        {
+          "id": "biz-core-t3",
+          "type": "rewrite",
+          "promptRu": "Перепиши резкое требование в рабочий запрос",
+          "promptEn": "Turn a blunt demand into a constructive work request",
+          "sourceEn": "Send me the numbers right now, you're late.",
+          "targetEn": "Could you share the updated figures by 16:00 so we can finalize the deck?",
+          "keyShiftsRu": ["убран упрёк", "добавлен чёткий дедлайн", "обозначена цель"]
+        },
+        {
+          "id": "biz-core-t4",
+          "type": "rewrite",
+          "promptRu": "Сделай ответ о недоступности более деловым и полезным",
+          "promptEn": "Make an unavailability reply more professional and helpful",
+          "sourceEn": "I'm out, ask someone else.",
+          "targetEn": "I'm out of office until Monday; for urgent items, please contact Maya.",
+          "keyShiftsRu": ["указан срок отсутствия", "дан контакт замещения"]
+        },
+        {
+          "id": "biz-core-t5",
+          "type": "spot_mismatch",
+          "promptRu": "Какой фрагмент выбивается из делового апдейта стейкхолдерам?",
+          "promptEn": "Which phrase breaks a stakeholder status update?",
+          "contextEn": "Migration is on track for Friday; QA is totally cooked though.",
+          "options": ["Migration is on track", "for Friday", "QA is totally cooked"],
+          "answerIndex": 2,
+          "explanationRu": "Totally cooked — сленг; в отчёте лучше написать 'QA is blocked' или 'facing delays'."
+        },
+        {
+          "id": "biz-core-t6",
+          "type": "spot_mismatch",
+          "promptRu": "Что лишнее в вежливом отказе от предложения?",
+          "promptEn": "What feels out of place in a polite commercial decline?",
+          "contextEn": "Thank you for the proposal; unfortunately, it's not a fit right now, fam.",
+          "options": ["Thank you for the proposal", "not a fit right now", "fam"],
+          "answerIndex": 2,
+          "explanationRu": "Обращение 'fam' ломает деловую дистанцию."
+        },
+        {
+          "id": "biz-core-t7",
+          "type": "hedging_gap",
+          "promptRu": "Вставь мягкую оговорку перед оценкой риска",
+          "promptEn": "Pick a measured qualifier before a risk note",
+          "sentenceEn": "___, launching before legal sign-off carries compliance risk.",
+          "options": ["From a risk standpoint", "No cap", "In my diary", "Whatever"],
+          "answerIndex": 0,
+          "explanationRu": "Привязывает вывод к конкретной функции/критерию."
+        },
+        {
+          "id": "biz-core-t8",
+          "type": "hedging_gap",
+          "promptRu": "Выбери связку для уточнения условий",
+          "promptEn": "Choose a phrasing to state a condition",
+          "sentenceEn": "We can hold this rate ___ the contract is signed by Friday.",
+          "options": ["provided", "low-key", "henceforth", "lol"],
+          "answerIndex": 0,
+          "explanationRu": "Чётко фиксирует условие сохранения цены."
+        },
+        {
+          "id": "biz-core-t9",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «Per my last email, the deadline is Tuesday.»?",
+          "promptEn": "How does 'Per my last email, the deadline is Tuesday.' read?",
+          "options": ["Defensive / passive-aggressive", "Warm and collaborative", "Academic", "Neutral onboarding"],
+          "answerIndex": 0,
+          "explanationRu": "Классический сигнал раздражения; если нужно напомнить, лучше сослаться на контекст мягче."
+        },
+        {
+          "id": "biz-core-t10",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «Happy to adjust once we confirm the scope impact.»?",
+          "promptEn": "How does 'Happy to adjust once we confirm the scope impact.' read?",
+          "options": ["Constructive and boundaried", "Submissive", "Hostile", "Off-topic"],
+          "answerIndex": 0,
+          "explanationRu": "Показывает готовность к сотрудничеству и защищает рамки проекта."
+        }
+      ]
     },
     "advanced": {
-      "summaryRu": "Скоро здесь появятся задания и паттерны делового стиля (продвинутый уровень).",
-      "summaryEn": "Business register patterns and tasks (advanced level) coming soon.",
-      "patterns": [],
-      "tasks": []
+      "summaryRu": "Переговоры, эскалация без драмы, управление ожиданиями, формулировка компромиссов и executive-краткость.",
+      "summaryEn": "Negotiation, calm escalation, expectation management, framing trade-offs, and executive brevity.",
+      "patterns": [
+        {
+          "id": "biz-adv-p1",
+          "goalRu": "Обозначить компромисс «скорость vs объём»",
+          "goalEn": "Frame a speed-versus-scope trade-off",
+          "modelEn": "We can hit the Q2 date if we deferSSO to phase two; otherwise, expect a three-week slip.",
+          "modelRu": "Мы уложимся в Q2, если перенесём SSO во вторую фазу; иначе задержка составит около трёх недель.",
+          "notesRu": "Переводит спор из «нет, не успеем» в управляемый выбор вариантов."
+        },
+        {
+          "id": "biz-adv-p2",
+          "goalRu": "Вежливо отклонить правку вне скоупа",
+          "goalEn": "Push back on out-of-scope requests diplomatically",
+          "modelEn": "That sits outside the current SOW, so I've logged it as a change request for approval.",
+          "modelRu": "Это выходит за рамки текущего договора, поэтому я зафиксировал задачу как запрос на изменение для согласования.",
+          "notesRu": "Опирается на документ и процесс, а не на личный отказ."
+        },
+        {
+          "id": "biz-adv-p3",
+          "goalRu": "Эскалировать риск руководству без паники",
+          "goalEn": "Escalate a blocker with recommended options",
+          "modelEn": "Flagging an amber risk on onboarding; Option A protects margin, Option B protects timeline.",
+          "modelRu": "Отмечаю жёлтый риск по онбордингу: вариант А сохраняет маржу, вариант Б — сроки.",
+          "notesRu": "Executive-формат: статус, влияние, два готовых решения."
+        },
+        {
+          "id": "biz-adv-p4",
+          "goalRu": "Закрыть сложный созвон с сохранением партнёрства",
+          "goalEn": "Close a tough negotiation constructively",
+          "modelEn": "We're not quite aligned on pricing yet, so let's pause here and revisit after legal review.",
+          "modelRu": "Мы пока не сошлись по цене, поэтому давайте сделаем паузу и вернёмся после проверки юристами.",
+          "notesRu": "Сохраняет лицо обеим сторонам и фиксирует точку возврата."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "biz-adv-t1",
+          "type": "register_pick",
+          "promptRu": "Как лучше сформулировать отказ от скидки в переговорах с ключевым клиентом?",
+          "promptEn": "How do you decline a discount in enterprise negotiations?",
+          "options": [
+            "We can't discount unit price, though we can add onboarding hours at no extra cost.",
+            "No way, our prices are what they are.",
+            "Maybe ask finance, they're annoying anyway."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Защищает цену и предлагает ценность вместо прямой уступки."
+        },
+        {
+          "id": "biz-adv-t2",
+          "type": "register_pick",
+          "promptRu": "Какой вариант лучше всего подходит для executive-summary в начале письма?",
+          "promptEn": "Which opening works best as an executive summary?",
+          "options": [
+            "Bottom line: churn fell 1.4 pts, driven by the new activation flow.",
+            "So a lot happened this month and I wanted to tell a story.",
+            "Pursuant to Section 4, see attached ledger."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Метрика, причина и краткость — стандарт для верхнего уровня."
+        },
+        {
+          "id": "biz-adv-t3",
+          "type": "rewrite",
+          "promptRu": "Перепиши претензию подрядчику в рычаг для пересмотра условий",
+          "promptEn": "Turn a vendor complaint into leverage for contract terms",
+          "sourceEn": "Your support is terrible and we're canceling.",
+          "targetEn": "Given recurring SLA misses last quarter, we'll need service credits and clearer escalation before renewing.",
+          "keyShiftsRu": ["факт SLA вместо эмоций", "конкретное условие продления"]
+        },
+        {
+          "id": "biz-adv-t4",
+          "type": "rewrite",
+          "promptRu": "Сожми длинное оправдание в чёткий статус для совета/руководства",
+          "promptEn": "Condense a defensive explanation into a crisp leadership update",
+          "sourceEn": "I know everyone is upset, we tried really hard, it's just complicated.",
+          "targetEn": "Root cause is identified; mitigation rolls out at 18:00, and we'll publish a post-mortem tomorrow.",
+          "keyShiftsRu": ["фокус на причине и шагах восстановления", "срок разбора полётов"]
+        },
+        {
+          "id": "biz-adv-t5",
+          "type": "spot_mismatch",
+          "promptRu": "Какой кусок подрывает доверие в коммерческом предложении?",
+          "promptEn": "Which segment undermines credibility in a commercial proposal?",
+          "contextEn": "Projected ROI is 2.4x based on cohort data; trust me bro.",
+          "options": ["Projected ROI is 2.4x", "based on cohort data", "trust me bro"],
+          "answerIndex": 2,
+          "explanationRu": "Мемный дисклеймер обесценивает расчёты даже при хороших цифрах."
+        },
+        {
+          "id": "biz-adv-t6",
+          "type": "hedging_gap",
+          "promptRu": "Выбери формулировку для условного обязательства",
+          "promptEn": "Select a phrasing for a conditional commitment",
+          "sentenceEn": "___ final security approval, we're ready to start migration on Monday.",
+          "options": ["Subject to", "Kind of", "No cap", "In hindsight"],
+          "answerIndex": 0,
+          "explanationRu": "Subject to — стандартная деловая оговорка зависимости от согласования."
+        },
+        {
+          "id": "biz-adv-t7",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «Let's circle back once the dust settles.» на встрече с клиентом?",
+          "promptEn": "How does 'Let's circle back once the dust settles.' read with a client?",
+          "options": ["A bit evasive / idiomatic", "Crystal clear and contract-ready", "Academic", "Hostile"],
+          "answerIndex": 0,
+          "explanationRu": "Идиома понятна не всем и может звучать как уход от конкретных сроков."
+        },
+        {
+          "id": "biz-adv-t8",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «We appreciate the candor; let's align on next steps by Friday.»?",
+          "promptEn": "How does 'We appreciate the candor; let's align on next steps by Friday.' read?",
+          "options": ["Composed and decisive", "Dismissive", "Overly casual", "Unclear"],
+          "answerIndex": 0,
+          "explanationRu": "Принимает жёсткий фидбек без обороны и задаёт рамку решения."
+        }
+      ]
     }
   }
 }
