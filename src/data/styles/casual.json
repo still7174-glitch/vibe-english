@@ -1,0 +1,258 @@
+{
+  "style": "casual",
+  "titleEn": "Casual",
+  "titleRu": "Разговорный",
+  "levels": {
+    "core": {
+      "summaryRu": "Переписки с друзьями, голосовые, лёгкие отказы, бытовые договорённости и естественные разговорные связки.",
+      "summaryEn": "Chats with friends, voice notes, soft declines, everyday plans, and natural spoken markers.",
+      "patterns": [
+        {
+          "id": "cas-core-p1",
+          "goalRu": "Предложить перенести встречу без официоза",
+          "goalEn": "Suggest moving plans informally",
+          "modelEn": "Hey, can we push tonight's hangout to tomorrow? I'm wiped.",
+          "modelRu": "Слушай, может перенесём сегодняшнюю встречу на завтра? Я в хлам уставший.",
+          "notesRu": "Push back / push to + wiped — живой разговорный каркас вместо formal reschedule."
+        },
+        {
+          "id": "cas-core-p2",
+          "goalRu": "Быстро подтвердить план в чате",
+          "goalEn": "Confirm a plan quickly in chat",
+          "modelEn": "Sounds good! See you around seven.",
+          "modelRu": "Отлично, договорились! Увидимся около семи."
+        },
+        {
+          "id": "cas-core-p3",
+          "goalRu": "Сказать, что ещё не дочитал / не посмотрел",
+          "goalEn": "Admit you haven't finished something yet",
+          "modelEn": "I'm only halfway through it, so no spoilers please.",
+          "modelRu": "Я пока только на середине, так что без спойлеров, плиз."
+        },
+        {
+          "id": "cas-core-p4",
+          "goalRu": "Попросить повторить мысль проще",
+          "goalEn": "Ask someone to put it more simply",
+          "modelEn": "Wait, run that by me again — I missed the middle.",
+          "modelRu": "Погоди, повтори ещё раз — я пропустил середину."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "cas-core-t1",
+          "type": "register_pick",
+          "promptRu": "Как естественно ответить другу в мессенджере, если опаздываешь на 10 минут?",
+          "promptEn": "What is the most natural text to a friend if you're 10 minutes late?",
+          "options": [
+            "Running about 10 mins behind, heading over now.",
+            "I regret to inform you of a ten-minute delay in my arrival.",
+            "Delayed ETA confirmed; awaiting revised instructions."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Running behind — стандарт для живой речи; второй и третий варианты звучат неестественно для чата с другом."
+        },
+        {
+          "id": "cas-core-t2",
+          "type": "register_pick",
+          "promptRu": "Какая фраза лучше подойдёт для голосового про фильм?",
+          "promptEn": "Which line fits a casual voice note about a movie?",
+          "options": [
+            "It started slow, then got super fun in the second half.",
+            "The narrative exhibited suboptimal pacing prior to Act II.",
+            "Herewith my assessment of the motion picture."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Короткие оценки + простые прилагательные держат живой темп."
+        },
+        {
+          "id": "cas-core-t3",
+          "type": "rewrite",
+          "promptRu": "Перепиши фразу в живой разговорный стиль для друга",
+          "promptEn": "Rewrite this into natural casual speech for a friend",
+          "sourceEn": "I am unable to attend the gathering this evening.",
+          "targetEn": "Can't make it tonight, sorry — have a good one!",
+          "keyShiftsRu": ["unable to attend → can't make it", "убрана канцелярщина", "добавлено тёплое прощание"]
+        },
+        {
+          "id": "cas-core-t4",
+          "type": "rewrite",
+          "promptRu": "Сделай просьбу о помощи более расслабленной",
+          "promptEn": "Make this request for help sound more relaxed",
+          "sourceEn": "Would you be so kind as to proofread my message?",
+          "targetEn": "Got a sec to eyeball my message before I send it?",
+          "keyShiftsRu": ["формальный оборот → got a sec", "proofread → eyeball (в шутливом/дружеском ключе)"]
+        },
+        {
+          "id": "cas-core-t5",
+          "type": "spot_mismatch",
+          "promptRu": "Какой фрагмент ломает дружескую переписку?",
+          "promptEn": "Which phrase breaks a friendly casual chat?",
+          "contextEn": "Grabbing coffee downstairs, want anything? Please advise by return.",
+          "options": ["Grabbing coffee", "downstairs", "want anything", "Please advise by return"],
+          "answerIndex": 3,
+          "explanationRu": "Please advise by return — сухой деловой штамп, в чате с другом он звучит как троллинг."
+        },
+        {
+          "id": "cas-core-t6",
+          "type": "spot_mismatch",
+          "promptRu": "Что выбивается из разговорного ответа на приглашение?",
+          "promptEn": "Which part feels out of place in a casual reply?",
+          "contextEn": "Totally down for pizza, notwithstanding my prior commitments.",
+          "options": ["Totally down", "for pizza", "notwithstanding", "prior commitments"],
+          "answerIndex": 2,
+          "explanationRu": "Notwithstanding в бытовом чате почти не используется; проще but / though."
+        },
+        {
+          "id": "cas-core-t7",
+          "type": "hedging_gap",
+          "promptRu": "Вставь разговорный смягчитель перед советом другу",
+          "promptEn": "Pick a casual softener before giving advice to a friend",
+          "sentenceEn": "___, I'd skip that place on a Friday night.",
+          "options": ["Honestly", "Hereby", "In conclusion", "Aforementioned"],
+          "answerIndex": 0,
+          "explanationRu": "Honestly / Low-key / Not gonna lie — частые рамки честного совета в разговоре."
+        },
+        {
+          "id": "cas-core-t8",
+          "type": "hedging_gap",
+          "promptRu": "Подбери лёгкую оговорку для переписки",
+          "promptEn": "Choose a light qualifier for a chat message",
+          "sentenceEn": "It's ___ a bit pricey, though the portion is huge.",
+          "options": ["kind of", "nonetheless", "ergo", "pursuant"],
+          "answerIndex": 0,
+          "explanationRu": "Kind of / kinda смягчает оценку без потери смысла."
+        },
+        {
+          "id": "cas-core-t9",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «K.» в ответ на длинное сообщение друга?",
+          "promptEn": "How does 'K.' read in reply to a friend's long text?",
+          "options": ["Dry / annoyed", "Warm and enthusiastic", "Formal academic", "Playful teasing"],
+          "answerIndex": 0,
+          "explanationRu": "Точка после K часто считывается как холод или обида."
+        },
+        {
+          "id": "cas-core-t10",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «No worries at all, happens to everyone!»?",
+          "promptEn": "How does 'No worries at all, happens to everyone!' read?",
+          "options": ["Warm and reassuring", "Passive-aggressive", "Overly bureaucratic", "Hostile"],
+          "answerIndex": 0,
+          "explanationRu": "Снимает неловкость и поддерживает дружеский тон."
+        }
+      ]
+    },
+    "advanced": {
+      "summaryRu": "Ирония, подколки без грубости, непрямые отговорки, ритм устной речи и контроль дистанции.",
+      "summaryEn": "Irony, affectionate teasing, indirect brush-offs, spoken cadence, and managing closeness.",
+      "patterns": [
+        {
+          "id": "cas-adv-p1",
+          "goalRu": "Отшутиться от завышенных ожиданий",
+          "goalEn": "Deflect inflated expectations playfully",
+          "modelEn": "Let's not set the bar on the floor, okay? I said I'd try.",
+          "modelRu": "Не надо задирать планку в космос, ладно? Я сказал, что попробую.",
+          "notesRu": "Ирония работает за счёт контекста и интонации — в переписке с незнакомцами рискованна."
+        },
+        {
+          "id": "cas-adv-p2",
+          "goalRu": "Вежливо закрыть тему, когда уже всё сказано",
+          "goalEn": "Close a thread naturally once the point is made",
+          "modelEn": "Fair enough — I'll stop preaching to the choir.",
+          "modelRu": "Ладно, убедил — не буду агитировать своих."
+        },
+        {
+          "id": "cas-adv-p3",
+          "goalRu": "Признать косяк с самоиронией, не обесценивая его",
+          "goalEn": "Own a slip-up with self-deprecation without minimizing impact",
+          "modelEn": "Yeah, that one's squarely on me. Drinks are on me next time.",
+          "modelRu": "Да, тут целиком мой косяк. С меня напитки в следующий раз."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "cas-adv-t1",
+          "type": "register_pick",
+          "promptRu": "Как мягко подколоть друга за вечное опоздание в общем чате?",
+          "promptEn": "How do you lightly tease a chronic latecomer in a group chat?",
+          "options": [
+            "Bold of you to treat '7 sharp' as a suggestion.",
+            "Your punctuality metrics remain unacceptable.",
+            "Please submit a root-cause analysis for tardiness."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Формула 'Bold of you to...' — типичный продвинутый разговорный приём для иронии."
+        },
+        {
+          "id": "cas-adv-t2",
+          "type": "register_pick",
+          "promptRu": "Какой вариант лучше передаёт «не хочу спорить, но остаюсь при своём»?",
+          "promptEn": "Which phrasing signals agreeing to disagree smoothly?",
+          "options": [
+            "Agree to disagree — we'll see how it plays out.",
+            "You're factually wrong and I'm done.",
+            "Let us suspend hostilities indefinitely."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Сохраняет отношения и переводит спор в проверку временем."
+        },
+        {
+          "id": "cas-adv-t3",
+          "type": "rewrite",
+          "promptRu": "Перепиши сухой отказ в живую отговорку для знакомого",
+          "promptEn": "Turn a stiff decline into a natural casual brush-off",
+          "sourceEn": "I decline your invitation due to schedule constraints.",
+          "targetEn": "Think I'm gonna sit this one out — my week is completely stacked.",
+          "keyShiftsRu": ["sit this one out", "stacked вместо schedule constraints", "сохранён мягкий тон"]
+        },
+        {
+          "id": "cas-adv-t4",
+          "type": "rewrite",
+          "promptRu": "Сделай комплимент менее пафосным и более живым",
+          "promptEn": "Make this praise sound less stiff and more conversational",
+          "sourceEn": "Your execution of this task was remarkably commendable.",
+          "targetEn": "Okay, you really nailed that — looks effortless.",
+          "keyShiftsRu": ["убран канцелярский комплимент", "nail it + effortless"]
+        },
+        {
+          "id": "cas-adv-t5",
+          "type": "spot_mismatch",
+          "promptRu": "Какой кусок ломает ироничный разговорный стиль?",
+          "promptEn": "Which segment breaks an ironic casual register?",
+          "contextEn": "Oh great, another 'quick sync' that could've been a memo, per my previous.",
+          "options": ["Oh great", "another 'quick sync'", "could've been a memo", "per my previous"],
+          "answerIndex": 3,
+          "explanationRu": "Фраза из офисных разборок меняет регистр с шутки на пассивную агрессию."
+        },
+        {
+          "id": "cas-adv-t6",
+          "type": "hedging_gap",
+          "promptRu": "Выбери связку для осторожного перехвата инициативы",
+          "promptEn": "Pick a phrasing to gently steer the conversation back",
+          "sentenceEn": "___, before we overthink it, what's the simplest move?",
+          "options": ["Not to derail you", "In accordance herewith", "Henceforth", "Be advised"],
+          "answerIndex": 0,
+          "explanationRu": "Not to derail you признаёт чужую нить и аккуратно задаёт вектор."
+        },
+        {
+          "id": "cas-adv-t7",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «Sure, if you say so.» в ответ на идею?",
+          "promptEn": "How does 'Sure, if you say so.' read in reply to an idea?",
+          "options": ["Skeptical / unconvinced", "Enthusiastically supportive", "Neutral acknowledgement", "Formal"],
+          "answerIndex": 0,
+          "explanationRu": "Хвост 'if you say so' почти всегда сигнализирует скепсис."
+        },
+        {
+          "id": "cas-adv-t8",
+          "type": "tone_audit",
+          "promptRu": "Как звучит «Love that for you, genuinely!»?",
+          "promptEn": "How does 'Love that for you, genuinely!' read?",
+          "options": ["Warmly supportive (with a hint of meme cadence)", "Cold rejection", "Academic hedge", "Legal disclaimer"],
+          "answerIndex": 0,
+          "explanationRu": "Слово 'genuinely' специально снимает сомнение, не звучит ли фраза саркастично."
+        }
+      ]
+    }
+  }
+}
