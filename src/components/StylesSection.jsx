@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from 'react';
 import { STYLE_LIST, getStylePack } from '../data/styles';
 
@@ -104,6 +103,54 @@ export default function StylesSection({ level = 'B2', defaultStyle = 'general', 
           </button>
         </div>
       </div>
+
+      {Array.isArray(pack.vocab) && pack.vocab.length > 0 && (
+        <div className="ve-surface rounded-2xl border p-4 sm:p-5 space-y-3">
+          <div className="flex items-center justify-between gap-2">
+            <h3 className="text-sm font-semibold">
+              {isEn ? 'High-Frequency Lexis' : 'Частые слова этого уровня'}
+            </h3>
+            <span className="ve-muted text-xs">{pack.vocab.length}</span>
+          </div>
+          <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+            {pack.vocab.map((item) => (
+              <div key={item.term} className="ve-card rounded-xl border p-3 space-y-1.5 text-xs">
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <div className="font-semibold text-sm">{item.term}</div>
+                    <div className="ve-muted">{item.translationRu}</div>
+                  </div>
+                  {onSaveToVocab && (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        onSaveToVocab({
+                          word: item.term,
+                          translation: item.translationRu,
+                          example: item.exampleEn || '',
+                          level,
+                        })
+                      }
+                      className="ve-btn-ghost shrink-0 rounded-lg border px-2 py-1 text-[11px]"
+                    >
+                      + {level}
+                    </button>
+                  )}
+                </div>
+                {item.noteRu && <div className="ve-accent-text text-[11px]">{item.noteRu}</div>}
+                {item.exampleEn && (
+                  <div
+                    className="ve-muted italic border-t pt-1.5"
+                    style={{ borderColor: 'var(--border-hairline)' }}
+                  >
+                    {item.exampleEn}
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
 
       {pack.patterns.length > 0 && (
         <div className="ve-surface rounded-2xl border p-4 sm:p-5 space-y-3">
