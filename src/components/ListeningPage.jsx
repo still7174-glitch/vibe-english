@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import listeningPacks from '../data/listening.json';
 import { SHADOWING_CLIPS_BY_LEVEL } from '../data/mockData';
 
 const TFNS_OPTIONS = [
@@ -7,6 +6,24 @@ const TFNS_OPTIONS = [
   { value: 'false', ru: 'False (Неверно)', en: 'False' },
   { value: 'not_stated', ru: 'Not stated (Не сказано)', en: 'Not stated' },
 ];
+
+const packModules = import.meta.glob('../data/listening*.json', { eager: true });
+
+const LISTENING_PACKS = Object.values(packModules).reduce((acc, mod) => {
+  const data = mod?.default || mod;
+  if (!data || typeof data !== 'object') return acc;
+  for (const [lvl, pack] of Object.entries(data)) {
+    const incomingClips = Array.isArray(pack?.clips)
+      ? pack.clips
+      : Array.isArray(pack)
+        ? pack
+        : [];
+    if (incomingClips.length === 0) continue;
+    const existing = acc[lvl]?.clips || [];
+    acc[lvl] = { clips: [...existing, ...incomingClips] };
+  }
+  return acc;
+}, {});
 
 function normalizeAnswer(val) {
   return String(val || '')
@@ -48,7 +65,7 @@ export default function ListeningPage({
   const audioRef = useRef(null);
 
   const clips = useMemo(() => {
-    const pack = listeningPacks?.[level];
+    const pack = LISTENING_PACKS?.[level];
     if (Array.isArray(pack?.clips) && pack.clips.length > 0) {
       return pack.clips;
     }
@@ -88,7 +105,8 @@ export default function ListeningPage({
       if (list.length > 0) {
         setVoiceUri((prev) => {
           if (prev && list.some((v) => v.voiceURI === prev)) return prev;
-          const preferred = list.find((v) => /natural|google|aria|samantha/i.test(v.name)) || list[0];
+          const preferred =
+            list.find((v) => /natural|google|aria|samantha/i.test(v.name)) || list[0];
           return preferred.voiceURI;
         });
       }
@@ -449,9 +467,7 @@ export default function ListeningPage({
             {/* 2. True / False / Not Stated */}
             {Array.isArray(clip.tfns) && clip.tfns.length > 0 && (
               <div className="ve-card rounded-xl border p-4 space-y-3">
-                <h3 className="text-sm font-semibold">
-                  2. True / False / Not Stated
-                </h3>
+                <h3 className="text-sm font-semibold">2. True / False / Not Stated</h3>
                 <div className="space-y-3">
                   {clip.tfns.map((q) => {
                     const key = `${clip.id}:${q.id}`;
