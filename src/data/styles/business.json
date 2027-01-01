@@ -4,8 +4,70 @@
   "titleRu": "Деловой",
   "levels": {
     "core": {
-      "summaryRu": "Рабочая переписка, статусы, вежливые просьбы, фиксация договорённостей и перенос сроков без потери доверия.",
-      "summaryEn": "Work emails, status updates, polite requests, confirming next steps, and rescheduling without friction.",
+      "summaryRu": "Рабочая переписка, статусы, вежливые просьбы, фиксация договорённостей, перенос сроков и базовая лексика встреч.",
+      "summaryEn": "Work emails, status updates, polite requests, confirming next steps, rescheduling, and core meeting lexis.",
+      "vocab": [
+        {
+          "term": "deadline",
+          "translationRu": "крайний срок, дедлайн",
+          "noteRu": "Базовый ориентир в проектах и письмах",
+          "exampleEn": "Can we move the deadline to Friday afternoon?"
+        },
+        {
+          "term": "reschedule",
+          "translationRu": "перенести встречу / срок",
+          "noteRu": "Стандартный глагол для календаря и переписок",
+          "exampleEn": "We need to reschedule the client call."
+        },
+        {
+          "term": "follow up",
+          "translationRu": "вернуться с уточнением, напомнить",
+          "noteRu": "Фразовый глагол для писем после созвона",
+          "exampleEn": "I'll follow up with the pricing sheet."
+        },
+        {
+          "term": "stakeholder",
+          "translationRu": "заинтересованная сторона, участник процесса",
+          "noteRu": "Ключевое слово в апдейтах по проектам",
+          "exampleEn": "Key stakeholders approved the scope."
+        },
+        {
+          "term": "in advance",
+          "translationRu": "заранее",
+          "noteRu": "Важно при предупреждении о задержках",
+          "exampleEn": "Please flag any blockers in advance."
+        },
+        {
+          "term": "agenda",
+          "translationRu": "повестка встречи",
+          "noteRu": "Задаёт рамку обсуждения до созвона",
+          "exampleEn": "Let's stick to the agenda for today."
+        },
+        {
+          "term": "approve",
+          "translationRu": "согласовать, утвердить",
+          "noteRu": "Фиксирует решение без двусмысленности",
+          "exampleEn": "Finance still needs to approve the budget."
+        },
+        {
+          "term": "update",
+          "translationRu": "статус, сводка новостей",
+          "noteRu": "Универсально для чатов и отчётов",
+          "exampleEn": "Share a quick update before stand-up."
+        },
+        {
+          "term": "available",
+          "translationRu": "свободен (по времени / ресурсам)",
+          "noteRu": "Базовый маркер для назначения слотов",
+          "exampleEn": "Are you available for a ten-minute sync?"
+        },
+        {
+          "term": "confirm",
+          "translationRu": "подтвердить",
+          "noteRu": "Закрывает договорённости в переписке",
+          "exampleEn": "Please confirm receipt of the invoice."
+        }
+      ],
       "patterns": [
         {
           "id": "biz-core-p1",
@@ -13,7 +75,7 @@
           "goalEn": "Summarize meeting action items clearly",
           "modelEn": "To recap: Anna will share the deck by Thursday, and I'll confirm pricing.",
           "modelRu": "Подводя итог: Анна пришлёт презентацию к четвергу, а я подтвержу цены.",
-          "notesRu": "В деловой переписке важнее конкретный владелец задачи и дедлайн, чем длинные вступления."
+          "notesRu": "Правило (в духе Business Partner): в деловой коммуникации после встречи важны три вещи — владелец задачи, действие и срок. Без этого договорённости распадаются."
         },
         {
           "id": "biz-core-p2",
@@ -21,7 +83,7 @@
           "goalEn": "Ask for deadline or priority clarification",
           "modelEn": "Could you let me know which item takes priority so I can plan accordingly?",
           "modelRu": "Подскажите, пожалуйста, какой пункт в приоритете, чтобы я мог спланировать работу.",
-          "notesRu": "Снимает конфликт загрузки и переводит вопрос в плоскость ресурсов."
+          "notesRu": "Правило: вместо спора о загрузке задайте вопрос о приоритетах — это переводит разговор в управление ресурсами."
         },
         {
           "id": "biz-core-p3",
@@ -29,7 +91,7 @@
           "goalEn": "Flag a delay proactively",
           "modelEn": "Quick heads-up: the report will slip to tomorrow morning due to vendor data.",
           "modelRu": "Небольшое предупреждение: отчёт сдвинется на завтрашнее утро из-за данных поставщика.",
-          "notesRu": "В отличие от academic, здесь допустим короткий маркер причины без тяжеловесного пассива."
+          "notesRu": "Правило: в отличие от academic (где доминирует пассив), в рабочем чате лучше короткий сигнал + причина + новый срок."
         },
         {
           "id": "biz-core-p4",
@@ -37,7 +99,7 @@
           "goalEn": "Follow up politely without sounding pushy",
           "modelEn": "Bumping this to the top of your inbox in case it got buried.",
           "modelRu": "Поднимаю письмо наверх, на случай если оно затерялось.",
-          "notesRu": "Хорошо работает для знакомых коллег; для внешних клиентов лучше более нейтральный вариант."
+          "notesRu": "Правило: с коллегами работает лёгкий тон; с внешними клиентами лучше нейтральное 'Just checking in on...'."
         },
         {
           "id": "biz-core-p5",
@@ -45,7 +107,7 @@
           "goalEn": "Acknowledge receipt and state next step",
           "modelEn": "Thanks — received. I'll review the terms and reply by EOD.",
           "modelRu": "Спасибо, получил. Изучу условия и отвечу до конца рабочего дня.",
-          "notesRu": "EOD (end of day) — стандартный деловой ориентир."
+          "notesRu": "Правило: EOD (end of day) задаёт понятную границу ожидания, чтобы не было лишних писем-уточнений."
         }
       ],
       "tasks": [
@@ -121,7 +183,7 @@
           "sentenceEn": "___, launching before legal sign-off carries compliance risk.",
           "options": ["From a risk standpoint", "No cap", "In my diary", "Whatever"],
           "answerIndex": 0,
-          "explanationRu": "Привязывает вывод к конкретной функции/критерию."
+          "explanationRu": "Привязывает вывод к конкретной функции или критерию."
         },
         {
           "id": "biz-core-t8",
@@ -150,20 +212,91 @@
           "options": ["Constructive and boundaried", "Submissive", "Hostile", "Off-topic"],
           "answerIndex": 0,
           "explanationRu": "Показывает готовность к сотрудничеству и защищает рамки проекта."
+        },
+        {
+          "id": "biz-core-t11",
+          "type": "rewrite",
+          "promptRu": "Переформулируй расплывчатое приглашение в понятный слот",
+          "promptEn": "Turn a vague invite into a clear meeting request",
+          "sourceEn": "Let's talk about Q2 stuff sometime.",
+          "targetEn": "Could we set up a 20-minute call this week to align on Q2 priorities?",
+          "keyShiftsRu": ["stuff → priorities", "добавлены длительность и цель"]
         }
       ]
     },
     "advanced": {
       "summaryRu": "Переговоры, эскалация без драмы, управление ожиданиями, формулировка компромиссов и executive-краткость.",
       "summaryEn": "Negotiation, calm escalation, expectation management, framing trade-offs, and executive brevity.",
+      "vocab": [
+        {
+          "term": "trade-off",
+          "translationRu": "компромисс, плата за выбор",
+          "noteRu": "Ключевое слово при обсуждении сроков и объёма",
+          "exampleEn": "Every scope expansion has a trade-off."
+        },
+        {
+          "term": "scope creep",
+          "translationRu": "неконтролируемый рост объёма работ",
+          "noteRu": "Помогает защищать границы проекта",
+          "exampleEn": "We need a change request to prevent scope creep."
+        },
+        {
+          "term": "leverage",
+          "translationRu": "рычаг влияния, преимущество",
+          "noteRu": "Часто в переговорах и закупках",
+          "exampleEn": "Multi-year volume gives us leverage on pricing."
+        },
+        {
+          "term": "align",
+          "translationRu": "синхронизировать позиции, договориться",
+          "noteRu": "Рабочий глагол для выравнивания ожиданий",
+          "exampleEn": "Let's align with Legal before sending terms."
+        },
+        {
+          "term": "escalate",
+          "translationRu": "вынести на уровень выше, эскалировать",
+          "noteRu": "Про блокеры и критические риски",
+          "exampleEn": "Escalate the outage if it lasts past 14:00."
+        },
+        {
+          "term": "mitigate",
+          "translationRu": "смягчить, снизить (риск)",
+          "noteRu": "Сильный глагол для планов действий",
+          "exampleEn": "Phased rollout mitigates launch risk."
+        },
+        {
+          "term": "bottleneck",
+          "translationRu": "узкое место, ограничение пропускной способности",
+          "noteRu": "Помогает точно назвать причину задержки",
+          "exampleEn": "Manual QA is our main bottleneck."
+        },
+        {
+          "term": "bottom line",
+          "translationRu": "суть, главный итог",
+          "noteRu": "Открывает executive-summary",
+          "exampleEn": "Bottom line: margins stay above 35%."
+        },
+        {
+          "term": "subject to",
+          "translationRu": "при условии, в зависимости от",
+          "noteRu": "Точная деловая и контрактная оговорка",
+          "exampleEn": "Pricing is subject to annual review."
+        },
+        {
+          "term": "viable",
+          "translationRu": "жизнеспособный, реализуемый",
+          "noteRu": "Оценка предложений и вариантов решения",
+          "exampleEn": "Option B is the only viable path this quarter."
+        }
+      ],
       "patterns": [
         {
           "id": "biz-adv-p1",
           "goalRu": "Обозначить компромисс «скорость vs объём»",
           "goalEn": "Frame a speed-versus-scope trade-off",
-          "modelEn": "We can hit the Q2 date if we deferSSO to phase two; otherwise, expect a three-week slip.",
+          "modelEn": "We can hit the Q2 date if we defer SSO to phase two; otherwise, expect a three-week slip.",
           "modelRu": "Мы уложимся в Q2, если перенесём SSO во вторую фазу; иначе задержка составит около трёх недель.",
-          "notesRu": "Переводит спор из «нет, не успеем» в управляемый выбор вариантов."
+          "notesRu": "Правило: переводит спор из «нет, не успеем» в управляемый выбор вариантов с прозрачной ценой каждого решения."
         },
         {
           "id": "biz-adv-p2",
@@ -171,7 +304,7 @@
           "goalEn": "Push back on out-of-scope requests diplomatically",
           "modelEn": "That sits outside the current SOW, so I've logged it as a change request for approval.",
           "modelRu": "Это выходит за рамки текущего договора, поэтому я зафиксировал задачу как запрос на изменение для согласования.",
-          "notesRu": "Опирается на документ и процесс, а не на личный отказ."
+          "notesRu": "Правило: опирайтесь на документ и процесс, а не на личный отказ — это сохраняет партнёрство."
         },
         {
           "id": "biz-adv-p3",
@@ -179,7 +312,7 @@
           "goalEn": "Escalate a blocker with recommended options",
           "modelEn": "Flagging an amber risk on onboarding; Option A protects margin, Option B protects timeline.",
           "modelRu": "Отмечаю жёлтый риск по онбордингу: вариант А сохраняет маржу, вариант Б — сроки.",
-          "notesRu": "Executive-формат: статус, влияние, два готовых решения."
+          "notesRu": "Правило: executive-формат — статус, влияние и 2 готовых решения, а не просто жалоба."
         },
         {
           "id": "biz-adv-p4",
@@ -187,7 +320,7 @@
           "goalEn": "Close a tough negotiation constructively",
           "modelEn": "We're not quite aligned on pricing yet, so let's pause here and revisit after legal review.",
           "modelRu": "Мы пока не сошлись по цене, поэтому давайте сделаем паузу и вернёмся после проверки юристами.",
-          "notesRu": "Сохраняет лицо обеим сторонам и фиксирует точку возврата."
+          "notesRu": "Правило: фиксирует точку возврата и не заставляет стороны идти на импульсивные уступки."
         }
       ],
       "tasks": [
@@ -229,7 +362,7 @@
         {
           "id": "biz-adv-t4",
           "type": "rewrite",
-          "promptRu": "Сожми длинное оправдание в чёткий статус для совета/руководства",
+          "promptRu": "Сожми длинное оправдание в чёткий статус для руководства",
           "promptEn": "Condense a defensive explanation into a crisp leadership update",
           "sourceEn": "I know everyone is upset, we tried really hard, it's just complicated.",
           "targetEn": "Root cause is identified; mitigation rolls out at 18:00, and we'll publish a post-mortem tomorrow.",
@@ -272,6 +405,15 @@
           "options": ["Composed and decisive", "Dismissive", "Overly casual", "Unclear"],
           "answerIndex": 0,
           "explanationRu": "Принимает жёсткий фидбек без обороны и задаёт рамку решения."
+        },
+        {
+          "id": "biz-adv-t9",
+          "type": "rewrite",
+          "promptRu": "Переформулируй жёсткое «мы не будем это делать» в управляемый отказ",
+          "promptEn": "Reframe a flat refusal into a governed decline",
+          "sourceEn": "We refuse to support custom exports for this tier.",
+          "targetEn": "Custom exports aren't included in this tier; we can scope them as a dedicated add-on.",
+          "keyShiftsRu": ["убрана конфронтация", "предложен коммерческий путь"]
         }
       ]
     }
