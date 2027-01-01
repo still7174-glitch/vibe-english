@@ -4,8 +4,46 @@
   "titleRu": "Разговорный",
   "levels": {
     "core": {
-      "summaryRu": "Переписки с друзьями, голосовые, лёгкие отказы, бытовые договорённости и естественные разговорные связки.",
-      "summaryEn": "Chats with friends, voice notes, soft declines, everyday plans, and natural spoken markers.",
+      "summaryRu": "Живая речь в чатах и голосовых: сокращения, маркеры внимания, лёгкие отказы, бытовые оценки и частая лексика.",
+      "summaryEn": "Everyday chats and voice notes: contractions, discourse markers, soft declines, casual ratings, and core lexis.",
+      "vocab": [
+        {
+          "term": "wiped",
+          "translationRu": "вымотанный, без сил",
+          "noteRu": "Разговорный синоним exhausted",
+          "exampleEn": "I'm completely wiped after that shift."
+        },
+        {
+          "term": "heads-up",
+          "translationRu": "предупреждение, наводка",
+          "noteRu": "Часто в переписках и голосовых",
+          "exampleEn": "Quick heads-up — the line is closed."
+        },
+        {
+          "term": "kind of / kinda",
+          "translationRu": "вроде как, немного",
+          "noteRu": "Смягчает оценку в устной речи",
+          "exampleEn": "It's kinda loud in here."
+        },
+        {
+          "term": "no worries",
+          "translationRu": "без проблем, не парься",
+          "noteRu": "Снимает неловкость быстрее 'it is fine'",
+          "exampleEn": "No worries if you're running late."
+        },
+        {
+          "term": "down for",
+          "translationRu": "за, готов поддержать план",
+          "noteRu": "Типичный ответ на предложение встретиться",
+          "exampleEn": "I'm down for tacos tonight."
+        },
+        {
+          "term": "run that by me",
+          "translationRu": "повтори / объясни ещё раз",
+          "noteRu": "Живая просьба пересказать мысль",
+          "exampleEn": "Wait, run that by me again."
+        }
+      ],
       "patterns": [
         {
           "id": "cas-core-p1",
@@ -13,28 +51,31 @@
           "goalEn": "Suggest moving plans informally",
           "modelEn": "Hey, can we push tonight's hangout to tomorrow? I'm wiped.",
           "modelRu": "Слушай, может перенесём сегодняшнюю встречу на завтра? Я в хлам уставший.",
-          "notesRu": "Push back / push to + wiped — живой разговорный каркас вместо formal reschedule."
+          "notesRu": "Правило: в разговорном английском нормально резать вводные части и использовать глаголы движения (push/move). В деловом письме это прозвучит слишком небрежно."
         },
         {
           "id": "cas-core-p2",
           "goalRu": "Быстро подтвердить план в чате",
           "goalEn": "Confirm a plan quickly in chat",
           "modelEn": "Sounds good! See you around seven.",
-          "modelRu": "Отлично, договорились! Увидимся около семи."
+          "modelRu": "Отлично, договорились! Увидимся около семи.",
+          "notesRu": "Правило: эллипсис (подлежащее опускается) — норма для мессенджеров и друзей."
         },
         {
           "id": "cas-core-p3",
           "goalRu": "Сказать, что ещё не дочитал / не посмотрел",
           "goalEn": "Admit you haven't finished something yet",
           "modelEn": "I'm only halfway through it, so no spoilers please.",
-          "modelRu": "Я пока только на середине, так что без спойлеров, плиз."
+          "modelRu": "Я пока только на середине, так что без спойлеров, плиз.",
+          "notesRu": "Правило: короткая рамка контекста + просьба без длинных извинений."
         },
         {
           "id": "cas-core-p4",
           "goalRu": "Попросить повторить мысль проще",
           "goalEn": "Ask someone to put it more simply",
           "modelEn": "Wait, run that by me again — I missed the middle.",
-          "modelRu": "Погоди, повтори ещё раз — я пропустил середину."
+          "modelRu": "Погоди, повтори ещё раз — я пропустил середину.",
+          "notesRu": "Правило: маркеры внимания (Wait, Hang on) сигнализируют, что вы не поняли детали, а не спорите."
         }
       ],
       "tasks": [
@@ -143,8 +184,40 @@
       ]
     },
     "advanced": {
-      "summaryRu": "Ирония, подколки без грубости, непрямые отговорки, ритм устной речи и контроль дистанции.",
-      "summaryEn": "Irony, affectionate teasing, indirect brush-offs, spoken cadence, and managing closeness.",
+      "summaryRu": "Ирония, подколки без грубости, непрямые отговорки, ритм устной речи, контроль дистанции и лексика оттенков.",
+      "summaryEn": "Irony, affectionate teasing, indirect brush-offs, spoken cadence, managing closeness, and nuance lexis.",
+      "vocab": [
+        {
+          "term": "sit this one out",
+          "translationRu": "пропустить этот раз",
+          "noteRu": "Мягкий отказ от мероприятия или спора",
+          "exampleEn": "I think I'm gonna sit this one out."
+        },
+        {
+          "term": "preach to the choir",
+          "translationRu": "агитировать своих / ломиться в открытую дверь",
+          "noteRu": "Идиома для закрытия очевидного спора",
+          "exampleEn": "You're preaching to the choir on that."
+        },
+        {
+          "term": "on me",
+          "translationRu": "за мой счёт / моя ответственность",
+          "noteRu": "Работает и про оплату, и про косяк",
+          "exampleEn": "That one's on me."
+        },
+        {
+          "term": "derail",
+          "translationRu": "сбить с темы, увести в сторону",
+          "noteRu": "Удобно для вежливого возврата к сути",
+          "exampleEn": "Not to derail the chat, but did we book tickets?"
+        },
+        {
+          "term": "genuinely",
+          "translationRu": "искренне, без сарказма",
+          "noteRu": "Снимает ироничное прочтение комплимента",
+          "exampleEn": "Love that for you, genuinely."
+        }
+      ],
       "patterns": [
         {
           "id": "cas-adv-p1",
@@ -152,21 +225,23 @@
           "goalEn": "Deflect inflated expectations playfully",
           "modelEn": "Let's not set the bar on the floor, okay? I said I'd try.",
           "modelRu": "Не надо задирать планку в космос, ладно? Я сказал, что попробую.",
-          "notesRu": "Ирония работает за счёт контекста и интонации — в переписке с незнакомцами рискованна."
+          "notesRu": "Правило: ирония держится на общем контексте и интонации — с малознакомыми людьми легко получить обратный эффект."
         },
         {
           "id": "cas-adv-p2",
           "goalRu": "Вежливо закрыть тему, когда уже всё сказано",
           "goalEn": "Close a thread naturally once the point is made",
           "modelEn": "Fair enough — I'll stop preaching to the choir.",
-          "modelRu": "Ладно, убедил — не буду агитировать своих."
+          "modelRu": "Ладно, убедил — не буду агитировать своих.",
+          "notesRu": "Правило: идиома снижает накал и фиксирует завершение ветки."
         },
         {
           "id": "cas-adv-p3",
           "goalRu": "Признать косяк с самоиронией, не обесценивая его",
           "goalEn": "Own a slip-up with self-deprecation without minimizing impact",
           "modelEn": "Yeah, that one's squarely on me. Drinks are on me next time.",
-          "modelRu": "Да, тут целиком мой косяк. С меня напитки в следующий раз."
+          "modelRu": "Да, тут целиком мой косяк. С меня напитки в следующий раз.",
+          "notesRu": "Правило: юмор допустим только после прямого признания ответственности."
         }
       ],
       "tasks": [
