@@ -1,1 +1,129 @@
 
+{
+  "style": "general",
+  "titleEn": "General",
+  "titleRu": "Общий",
+  "levels": {
+    "core": {
+      "summaryRu": "Нейтральные бытовые формулировки, просьбы, уточнения и простые перефразирования.",
+      "summaryEn": "Neutral everyday phrasing, polite requests, clarifications, and clean rewrites.",
+      "patterns": [
+        {
+          "id": "gen-core-p1",
+          "goalRu": "Попросить уточнить детали без давления",
+          "goalEn": "Ask for clarification politely",
+          "modelEn": "Could you clarify what you mean by that?",
+          "modelRu": "Не могли бы вы уточнить, что вы имеете в виду?",
+          "notesRu": "Нейтральный универсальный каркас для переписки и разговора."
+        },
+        {
+          "id": "gen-core-p2",
+          "goalRu": "Сказать, что план меняется",
+          "goalEn": "Say that a plan is changing",
+          "modelEn": "Our plans changed a bit, so let's meet tomorrow instead.",
+          "modelRu": "Наши планы немного изменились, давай встретимся завтра."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "gen-core-t1",
+          "type": "register_pick",
+          "promptRu": "Какая фраза лучше всего подходит для нейтрального ответа знакомому?",
+          "promptEn": "Which option best fits a neutral reply to an acquaintance?",
+          "options": [
+            "Thanks for letting me know. I'll check my schedule and get back to you.",
+            "Yo, bet, hit me up whenever.",
+            "Pursuant to your prior correspondence, a response is forthcoming."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Первый вариант нейтральный и вежливый; второй — сленг, третий — канцелярит."
+        },
+        {
+          "id": "gen-core-t2",
+          "type": "rewrite",
+          "promptRu": "Сделай фразу более нейтральной и естественной",
+          "promptEn": "Make this sentence more neutral and natural",
+          "sourceEn": "I don't understand you at all.",
+          "targetEn": "Sorry, I didn't quite catch that — could you say it another way?",
+          "keyShiftsRu": ["убрана резкость", "добавлен вежливый запрос на пересказ"]
+        },
+        {
+          "id": "gen-core-t3",
+          "type": "spot_mismatch",
+          "promptRu": "Что выбивается из нейтрального общего тона?",
+          "promptEn": "Which part breaks a neutral general tone?",
+          "contextEn": "The train is delayed by ten minutes, which is totally unhinged.",
+          "options": ["The train is delayed", "by ten minutes", "totally unhinged", "which is"],
+          "answerIndex": 2,
+          "explanationRu": "Totally unhinged — слишком эмоциональный интернет-сленг для бытового факта."
+        },
+        {
+          "id": "gen-core-t4",
+          "type": "hedging_gap",
+          "promptRu": "Подбери мягкое уточнение перед оценкой",
+          "promptEn": "Choose a soft qualifier before a comment",
+          "sentenceEn": "___, this route takes longer during rush hour.",
+          "options": ["In my experience", "Obviously dummy", "Zero chance", "Period"],
+          "answerIndex": 0,
+          "explanationRu": "In my experience задаёт спокойную рамку личного наблюдения."
+        },
+        {
+          "id": "gen-core-t5",
+          "type": "tone_audit",
+          "promptRu": "Как звучит сообщение: «Fine. Do whatever.»?",
+          "promptEn": "How does 'Fine. Do whatever.' read?",
+          "options": ["Dismissive / cold", "Warm and helpful", "Academic", "Neutral confirmation"],
+          "answerIndex": 0,
+          "explanationRu": "Короткие рубленые фразы в чате часто читаются как раздражение."
+        }
+      ]
+    },
+    "advanced": {
+      "summaryRu": "Тонкие оттенки вежливости, непрямые отказы, переключение фокуса и баланс краткости.",
+      "summaryEn": "Nuanced politeness, indirect declines, topic shifts, and concise framing.",
+      "patterns": [
+        {
+          "id": "gen-adv-p1",
+          "goalRu": "Мягко отказаться от лишнего обязательства",
+          "goalEn": "Decline an extra commitment gracefully",
+          "modelEn": "I'd love to help, though I don't think I can give it proper attention right now.",
+          "modelRu": "С радостью бы помог, но боюсь, сейчас не смогу уделить этому должного внимания."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "gen-adv-t1",
+          "type": "register_pick",
+          "promptRu": "Как лучше сменить тему, не обрывая собеседника грубо?",
+          "promptEn": "What is the smoothest way to shift topics?",
+          "options": [
+            "Before we move on, is there anything else we should lock in?",
+            "Stop talking about that and listen.",
+            "Anyway, irrelevant."
+          ],
+          "answerIndex": 0,
+          "explanationRu": "Фиксирует итог текущего шага и плавно переводит разговор дальше."
+        },
+        {
+          "id": "gen-adv-t2",
+          "type": "rewrite",
+          "promptRu": "Перепиши упрёк в конструктивный вывод",
+          "promptEn": "Reframe the complaint into a constructive takeaway",
+          "sourceEn": "You always wait until the last minute to tell me.",
+          "targetEn": "It helps a lot if we flag changes a day earlier whenever possible.",
+          "keyShiftsRu": ["убран 'always'", "фокус на удобный процесс вместо обвинения"]
+        },
+        {
+          "id": "gen-adv-t3",
+          "type": "hedging_gap",
+          "promptRu": "Вставь связку для оговорки",
+          "promptEn": "Pick the best caveat phrase",
+          "sentenceEn": "That works for most people, ___ a few edge cases.",
+          "options": ["with the exception of", "no cap", "henceforth", "lol"],
+          "answerIndex": 0,
+          "explanationRu": "With the exception of точно обозначает исключения без лишнего пафоса."
+        }
+      ]
+    }
+  }
+}
