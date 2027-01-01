@@ -1,13 +1,15 @@
 import a1Pack from './a1.json';
+import a2Pack from './a2.json';
 
 const rawPacks = {
   A1: a1Pack,
+  A2: a2Pack,
 };
 
 function normalizePack(pack) {
   if (!pack) return { clips: [] };
   if (Array.isArray(pack)) return { clips: pack };
-  if (Array.isArray(pack.clips)) return { clips: pack.clips };
+  if (Array.isArray(pack.clips)) return { clips: pack };
   return { clips: [] };
 }
 
@@ -16,7 +18,8 @@ export const LISTENING_PACKS_BY_LEVEL = Object.fromEntries(
 );
 
 export function getListeningClips(level = 'A1') {
-  return LISTENING_PACKS_BY_LEVEL[level]?.clips || [];
+  const normalized = String(level || 'A1').trim().toUpperCase();
+  return LISTENING_PACKS_BY_LEVEL[normalized]?.clips || [];
 }
 
 export default LISTENING_PACKS_BY_LEVEL;
