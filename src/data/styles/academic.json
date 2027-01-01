@@ -4,8 +4,70 @@
   "titleRu": "Академический",
   "levels": {
     "core": {
-      "summaryRu": "Объективность, безличность, отказ от разговорных сокращений, базовая аргументация и точные связки.",
-      "summaryEn": "Objectivity, impersonality, avoiding contractions/slang, core argumentation, and exact transitions.",
+      "summaryRu": "Объективность, безличность, отказ от сокращений, базовая аргументация (IELTS/TOEFL) и точные связки.",
+      "summaryEn": "Objectivity, impersonality, avoiding contractions/slang, core argumentation (IELTS/TOEFL), and exact transitions.",
+      "vocab": [
+        {
+          "term": "findings",
+          "translationRu": "результаты исследования, данные",
+          "noteRu": "Базовое существительное для отчётов и эссе",
+          "exampleEn": "The findings support the initial hypothesis."
+        },
+        {
+          "term": "evidence",
+          "translationRu": "свидетельства, доказательная база",
+          "noteRu": "Неисчисляемое (без 'evidences')",
+          "exampleEn": "Limited evidence exists for long-term effects."
+        },
+        {
+          "term": "suggest",
+          "translationRu": "позволять предположить, указывать",
+          "noteRu": "Стандартный глагол мягкого хеджирования",
+          "exampleEn": "Data suggest a modest decline in errors."
+        },
+        {
+          "term": "whereas",
+          "translationRu": "тогда как, в отличие от",
+          "noteRu": "Чёткий контраст между двумя группами/тезисами",
+          "exampleEn": "Urban schools expanded, whereas rural enrollment fell."
+        },
+        {
+          "term": "factor",
+          "translationRu": "фактор, переменная",
+          "noteRu": "Нейтральная опора для анализа причин",
+          "exampleEn": "Cost remains a decisive factor."
+        },
+        {
+          "term": "limitation",
+          "translationRu": "ограничение (исследования / метода)",
+          "noteRu": "Обязательный элемент честного вывода",
+          "exampleEn": "A key limitation is the small sample size."
+        },
+        {
+          "term": "significant",
+          "translationRu": "значимый, существенный",
+          "noteRu": "В науке часто в связке с statistically",
+          "exampleEn": "The difference was statistically significant."
+        },
+        {
+          "term": "account for",
+          "translationRu": "объяснять, составлять (долю)",
+          "noteRu": "Часто в описании графиков Task 1",
+          "exampleEn": "Renewables accounted for 28% of output."
+        },
+        {
+          "term": "consequently",
+          "translationRu": "вследствие этого, поэтому",
+          "noteRu": "Более строгая замена 'so' в эссе",
+          "exampleEn": "Funding dropped; consequently, trials paused."
+        },
+        {
+          "term": "examine",
+          "translationRu": "изучать, анализировать",
+          "noteRu": "Точнее и строже чем 'look at'",
+          "exampleEn": "This paper examines two policy models."
+        }
+      ],
       "patterns": [
         {
           "id": "acad-core-p1",
@@ -13,7 +75,7 @@
           "goalEn": "State a study or section aim objectively",
           "modelEn": "This section examines the relationship between sleep duration and recall.",
           "modelRu": "В этом разделе рассматривается связь между продолжительностью сна и запоминанием.",
-          "notesRu": "В отличие от casual/general, фокус на объекте и действии, а не на эмоциях автора."
+          "notesRu": "Правило (IELTS/TOEFL Writing): в академическом тексте фокус на объекте и действии, а не на личных эмоциях автора."
         },
         {
           "id": "acad-core-p2",
@@ -21,7 +83,7 @@
           "goalEn": "Introduce a contrast between two viewpoints",
           "modelEn": "While earlier studies emphasized speed, recent work prioritizes accuracy.",
           "modelRu": "Тогда как ранние работы делали акцент на скорости, современные исследования ставят во главу угла точность.",
-          "notesRu": "В деловом стиле чаще звучит короче (but / instead); в академическом — while / whereas."
+          "notesRu": "Правило: в деловом стиле чаще короче (but / instead); в академическом — while / whereas внутри одного сложного предложения."
         },
         {
           "id": "acad-core-p3",
@@ -29,7 +91,7 @@
           "goalEn": "Soften a claim with standard hedging",
           "modelEn": "The findings suggest that early exposure may improve pronunciation.",
           "modelRu": "Результаты позволяют предположить, что раннее погружение может улучшать произношение.",
-          "notesRu": "Глаголы suggest / indicate / tend to защищают тезис от критики."
+          "notesRu": "Правило: комбинация suggest + may защищает тезис от контрпримеров лучше, чем абсолютное proves."
         },
         {
           "id": "acad-core-p4",
@@ -37,7 +99,7 @@
           "goalEn": "Reference a figure or table cleanly",
           "modelEn": "As shown in Table 2, error rates declined across all cohorts.",
           "modelRu": "Как показано в таблице 2, уровень ошибок снизился во всех группах.",
-          "notesRu": "Без разговорного 'as you can see here'."
+          "notesRu": "Правило: избегайте разговорного 'as you can see here' — опирайтесь на номер таблицы или графика."
         },
         {
           "id": "acad-core-p5",
@@ -45,7 +107,7 @@
           "goalEn": "State a basic sample limitation",
           "modelEn": "However, the sample was limited to university students.",
           "modelRu": "Однако выборка ограничивалась студентами вузов.",
-          "notesRu": "Честная рамка ограничений повышает доверие к выводу."
+          "notesRu": "Правило: честная рамка границ повышает доверие к выводу и снижает балл за неточность обобщений."
         }
       ],
       "tasks": [
@@ -150,12 +212,83 @@
           "options": ["Balanced and scholarly", "Overly casual", "Aggressive", "Promotional"],
           "answerIndex": 0,
           "explanationRu": "Признаёт сильную сторону и сразу обозначает границу применимости."
+        },
+        {
+          "id": "acad-core-t11",
+          "type": "rewrite",
+          "promptRu": "Перепиши разговорный переход в эссе IELTS Task 2",
+          "promptEn": "Rewrite a casual transition for IELTS Task 2",
+          "sourceEn": "Also, people forget how much money it costs.",
+          "targetEn": "Furthermore, implementation costs are frequently overlooked.",
+          "keyShiftsRu": ["also → furthermore", "пассивный оборот вместо people forget"]
         }
       ]
     },
     "advanced": {
       "summaryRu": "Номинализация, синтез противоречий, тонкая атрибуция позиций, критика методологии и плотность аргументации.",
       "summaryEn": "Nominalization, synthesizing contradictions, nuanced stance attribution, methodological critique, and density.",
+      "vocab": [
+        {
+          "term": "corroborate",
+          "translationRu": "подтверждать (независимыми данными)",
+          "noteRu": "Сильнее и точнее чем 'back up'",
+          "exampleEn": "Subsequent trials corroborated the initial report."
+        },
+        {
+          "term": "presuppose",
+          "translationRu": "предполагать в качестве допущения",
+          "noteRu": "Удобно для разбора чужой логики",
+          "exampleEn": "The model presupposes stable demand."
+        },
+        {
+          "term": "attenuate",
+          "translationRu": "ослабевать, смягчаться (о влиянии)",
+          "noteRu": "Часто в статистике и обсуждении результатов",
+          "exampleEn": "The effect attenuates after controlling for income."
+        },
+        {
+          "term": "conflate",
+          "translationRu": "смешивать (разные понятия в одно)",
+          "noteRu": "Точная критика логической ошибки",
+          "exampleEn": "Early commentary conflated correlation with causation."
+        },
+        {
+          "term": "warrant",
+          "translationRu": "оправдывать, давать основание",
+          "noteRu": "В связке с caution / scrutiny / further study",
+          "exampleEn": "The anomaly warrants closer scrutiny."
+        },
+        {
+          "term": "notwithstanding",
+          "translationRu": "несмотря на",
+          "noteRu": "Формальный маркер уступки в тексте",
+          "exampleEn": "Notwithstanding attrition, retention stayed high."
+        },
+        {
+          "term": "divergence",
+          "translationRu": "расхождение (результатов, мнений)",
+          "noteRu": "Помогает описать противоречие в литературе",
+          "exampleEn": "A sharp divergence emerged between cohorts."
+        },
+        {
+          "term": "tenable",
+          "translationRu": "состоятельный, выдерживающий критику",
+          "noteRu": "Оценка гипотезы или позиции",
+          "exampleEn": "That claim is no longer tenable."
+        },
+        {
+          "term": "caveat",
+          "translationRu": "оговорка, предупреждение",
+          "noteRu": "Фиксирует условие применения вывода",
+          "exampleEn": "This conclusion comes with an important caveat."
+        },
+        {
+          "term": "paradigm",
+          "translationRu": "парадигма, теоретическая модель",
+          "noteRu": "Для обзоров развития дисциплины",
+          "exampleEn": "The study challenges the prevailing paradigm."
+        }
+      ],
       "patterns": [
         {
           "id": "acad-adv-p1",
@@ -163,7 +296,7 @@
           "goalEn": "Contrast stated claims with empirical evidence",
           "modelEn": "Although policy documents emphasize equity, implementation data reveal persistent disparities.",
           "modelRu": "Хотя программные документы подчёркивают равенство, данные о реализации выявляют сохраняющееся неравенство.",
-          "notesRu": "Сильный контраст через номинализацию (implementation data, persistent disparities)."
+          "notesRu": "Правило: сильный контраст строится через номинализацию (implementation data, persistent disparities), а не через оценочные прилагательные."
         },
         {
           "id": "acad-adv-p2",
@@ -171,7 +304,7 @@
           "goalEn": "Synthesize a debate trajectory concisely",
           "modelEn": "Scholarship has shifted from deterministic models toward probabilistic frameworks.",
           "modelRu": "Научный дискурс сместился от детерминированных моделей к вероятностным рамкам.",
-          "notesRu": "Отличает продвинутый обзор от простого перечисления «X said..., Y said...»."
+          "notesRu": "Правило: отличает сильный обзор литературы (Band 8–9 / graduate level) от простого перечисления 'X said..., Y said...'."
         },
         {
           "id": "acad-adv-p3",
@@ -179,15 +312,15 @@
           "goalEn": "Surface an unstated assumption in a counterargument",
           "modelEn": "This argument presupposes uniform access to infrastructure across regions.",
           "modelRu": "Этот аргумент исходит из допущения о равномерном доступе к инфраструктуре во всех регионах.",
-          "notesRu": "Presupposes / hinges on — точный инструмент разбора логики."
+          "notesRu": "Правило: presupposes / hinges on бьёт по посылке аргумента, а не по тону автора."
         },
         {
           "id": "acad-adv-p4",
           "goalRu": "Ограничить масштаб вывода в заключении",
           "goalEn": "Calibrate scope in a conclusion",
           "modelEn": "Taken together, these findings warrant cautious optimism rather than sweeping reform.",
-          "modelRu": "В совокупности эти результаты дают повод для осторожного сдержанного оптимизма, а не для радикальных реформ.",
-          "notesRu": "Warrant + существительное — плотная академическая коллокация."
+          "modelRu": "В совокупности эти результаты дают повод для сдержанного оптимизма, а не для радикальных реформ.",
+          "notesRu": "Правило: сопоставление 'cautious optimism' и 'sweeping reform' показывает зрелую оценку масштаба эффекта."
         }
       ],
       "tasks": [
@@ -272,6 +405,15 @@
           "options": ["Analytical and calibrated", "Defamatory", "Casual small talk", "Sales copy"],
           "answerIndex": 0,
           "explanationRu": "Чётко выделяет главный методологический сдвиг."
+        },
+        {
+          "id": "acad-adv-t9",
+          "type": "rewrite",
+          "promptRu": "Укажи на смешение понятий более точно",
+          "promptEn": "State a conceptual conflation more rigorously",
+          "sourceEn": "People mix up correlation and cause all the time here.",
+          "targetEn": "The discussion conflates statistical association with causal inference.",
+          "keyShiftsRu": ["mix up → conflates", "correlation/cause → association/causal inference"]
         }
       ]
     }
