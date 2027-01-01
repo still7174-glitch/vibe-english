@@ -11,7 +11,7 @@
       "focusRu": "Возраст, семья, страны и национальности",
       "focusEn": "Age, family, countries, and nationalities",
       "chunks": ["years old", "daughters", "not from"],
-      "transcript": "Julie introduces herself as being from America and talks about her friend Cecilia from Argentina. Both are 45 and are mothers; Cecilia has daughters Ingrid and Astrid, while Julie has a daughter named Lila.",
+      "transcript": "Hello, my name is Julie. I am from America. The question is, who is your friend?\n\nMy friend is Cecilia. Cecilia is my friend. Cecilia is 45 years old. I'm 45 years old. Cecilia is a mom. I am a mom. Ingrid and Astrid are Cecilia's daughters. Lila is my daughter. Cecilia is Argentine. She is from Argentina. I am from America. I am not from Argentina.\n\nMy question for you is, who is your friend?",
       "translationRu": "Джули рассказывает, что она из Америки, а её подруга Сесилия — из Аргентины. Обеим по 45 лет и обе мамы: у Сесилии дочери Ингрид и Астрид, а у Джули — дочь Лайла.",
       "mcq": [
         {
@@ -41,7 +41,7 @@
           "statementEn": "Both women are the same age.",
           "statementRu": "Обе женщины одного возраста.",
           "answer": "true",
-          "explanationEn": "The audio states that both women are the same age.",
+          "explanationEn": "The audio states that both women are 45 years old.",
           "explanationRu": "В аудио указан одинаковый возраст обеих."
         },
         {
@@ -74,7 +74,7 @@
       "focusRu": "Частотность, спорт, предлоги места и противопоставления",
       "focusEn": "Frequency, sports, prepositions of place, and contrasts",
       "chunks": ["by myself", "twice a week", "lift weights"],
-      "transcript": "Elizabeth explains how she stays active in winter without a gym membership: walking her dog, lifting weights at home, riding her bike, and running with a friend twice a week.",
+      "transcript": "Hello, my name is Elizabeth. I am from America. And my question is, do you exercise in winter?\n\nYes, I exercise in winter. I like to walk my dog. I walk my dog to the park. I walk two hours a day. I do not belong to a gym. I like to exercise by myself. I lift weights at my house. I ride my bike. It is cold outside, but I like to exercise inside. I run outside. I run with my friend on the street. I run twice a week. I like to race, so I need to practice. Yes, I like to exercise in winter. It is not as hot as summer.\n\nMy question for you is, do you exercise in winter?",
       "translationRu": "Элизабет рассказывает о зимних тренировках без абонемента в зал: прогулки с собакой, силовые дома, велосипед и пробежки с другом дважды в неделю.",
       "mcq": [
         {
@@ -104,7 +104,7 @@
           "statementEn": "The speaker runs alone.",
           "statementRu": "Спикер бегает в одиночестве.",
           "answer": "false",
-          "explanationEn": "She goes for runs with a friend.",
+          "explanationEn": "She runs with her friend on the street.",
           "explanationRu": "Для пробежек она выходит с другом."
         },
         {
@@ -137,7 +137,7 @@
       "focusRu": "Отрицания, животные, сравнение «есть / нет»",
       "focusEn": "Negatives, animals, and having vs. not having",
       "chunks": ["another town", "farm animals", "does not have"],
-      "transcript": "Elizabeth says her small town has no zoo, so she visits a small zoo in another town with giraffes, birds, and zebras—but no elephants, lions, or tigers—where visitors can feed farm animals.",
+      "transcript": "Hello, my name is Elizabeth. I am from America, and my question is, do you have a zoo in your town?\n\nI do not have a zoo in my town. My town is small. It has many animals. It has raccoons, it has squirrels, it has dogs and cats, it has ducks, but it does not have a zoo. I visit the zoo in a another town. It is a nice zoo. It is a small zoo. It does not have elephants, but it has giraffes. It has big birds, it has zebras. It does not have tigers, it does not have lions. But I love to visit the zoo. I can feed the farm animals there.\n\nMy question for you is, do you have a zoo in your town?",
       "translationRu": "Элизабет говорит, что в её городке нет зоопарка, поэтому она ездит в соседний — небольшой, с жирафами, птицами и зебрами (без слонов, львов и тигров), где можно покормить животных с фермы.",
       "mcq": [
         {
@@ -147,7 +147,7 @@
           "optionsEn": ["In her home town", "In another town", "On school grounds"],
           "optionsRu": ["В её родном городке", "В другом городе", "На территории школы"],
           "answerIndex": 1,
-          "explanationEn": "Her town has no zoo, so she goes to a neighboring town.",
+          "explanationEn": "Her town has no zoo, so she goes to a zoo in another town.",
           "explanationRu": "В её городе зоопарка нет, поэтому она ездит в соседний."
         },
         {
@@ -167,7 +167,7 @@
           "statementEn": "The zoo she visits has lions and tigers.",
           "statementRu": "В посещаемом зоопарке есть львы и тигры.",
           "answer": "false",
-          "explanationEn": "The speaker explicitly lists that neither is there.",
+          "explanationEn": "The speaker explicitly says it does not have tigers or lions.",
           "explanationRu": "Спикер прямо перечисляет, что ни тех, ни других там нет."
         },
         {
@@ -200,7 +200,7 @@
       "focusRu": "Быт, уход за участком, животные, Present Simple",
       "focusEn": "Daily life, yard care, animals, Present Simple",
       "chunks": ["take care of", "in front of", "a lot of"],
-      "transcript": "Syuzan describes her family's big yard in a village with trees, flowers, vegetables, fruit, pigs, and chickens, but no dog. Her grandfather cares for the yard, while she walks, relaxes, and reads there.",
+      "transcript": "Hello, my name is Syuzan. I am from Armenia. My question is, do you have a big yard?\n\nI live in a village. We have a big yard in front of our house. There are a lot of trees and flowers there. We grow vegetables and fruits. I don't take care of our yard. My grandfather takes care of it. We also have animals there. My grandfather keeps many pigs and chickens. We don't have a dog. I usually walk in our yard. I relax there. I read books there. I love it.\n\nAnd you, do you have a big yard?",
       "translationRu": "Сюзан описывает большой деревенский двор с деревьями, цветами, овощами, фруктами, свиньями и курами (собаки нет). За двором ухаживает дедушка, а она гуляет, отдыхает и читает.",
       "mcq": [
         {
