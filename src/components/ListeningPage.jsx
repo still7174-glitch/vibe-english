@@ -26,8 +26,10 @@ function buildFallbackClips(level) {
     origin: '',
     audioUrl: '',
     focusRu: 'Shadowing / базовая фраза',
+    focusEn: 'Shadowing / basic phrase',
     chunks: [],
     transcript: item.phrase,
+    translationRu: item.translation,
     translation: item.translation,
     mcq: [],
     tfns: [],
@@ -61,6 +63,7 @@ export default function ListeningPage({
   const [isPlaying, setIsPlaying] = useState(false);
   const [audioError, setAudioError] = useState('');
   const [showText, setShowText] = useState(false);
+  const [showRu, setShowRu] = useState(false);
 
   const [mcqAnswers, setMcqAnswers] = useState({});
   const [tfnsAnswers, setTfnsAnswers] = useState({});
@@ -73,6 +76,7 @@ export default function ListeningPage({
   useEffect(() => {
     setActiveIndex(0);
     setShowText(false);
+    setShowRu(false);
     setAudioError('');
     setIsPlaying(false);
     if (audioRef.current) {
@@ -200,6 +204,9 @@ export default function ListeningPage({
     (clip?.mcq?.length || 0) + (clip?.tfns?.length || 0) + (clip?.gaps?.length || 0);
   const totalCorrect = mcqScore + tfnsScore + gapScore;
 
+  const translationRu = clip?.translationRu || clip?.translation || '';
+  const focusLabel = showRu ? clip?.focusRu || clip?.focusEn : clip?.focusEn || clip?.focusRu;
+
   return (
     <div className="space-y-4">
       <div className="ve-hero flex flex-col gap-3 rounded-2xl border p-4 sm:flex-row sm:items-center sm:justify-between">
@@ -262,6 +269,15 @@ export default function ListeningPage({
             )}
             <button
               type="button"
+              onClick={() => setShowRu((s) => !s)}
+              className={`rounded-full border px-3 py-1 text-xs transition ${
+                showRu ? 've-pill-active' : 've-pill'
+              }`}
+            >
+              {showRu ? 'Hide RU' : 'Show RU'}
+            </button>
+            <button
+              type="button"
               onClick={() => setShowText((s) => !s)}
               className="ve-pill-active rounded-full border px-3 py-1 text-xs"
             >
@@ -285,7 +301,7 @@ export default function ListeningPage({
                   isActive ? 've-pill-active' : 've-card hover:opacity-85'
                 }`}
               >
-                {idx + 1}. {isEn ? item.titleEn : item.titleRu}
+                {idx + 1}. {showRu ? item.titleRu || item.titleEn : item.titleEn || item.titleRu}
                 {isDone ? ' ✓' : ''}
               </button>
             );
@@ -298,10 +314,10 @@ export default function ListeningPage({
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <div className="text-sm font-semibold">
-                    {isEn ? clip.titleEn : clip.titleRu}
+                    {showRu ? clip.titleRu || clip.titleEn : clip.titleEn || clip.titleRu}
                   </div>
                   <div className="ve-muted text-xs">
-                    {[clip.speaker, clip.origin, clip.focusRu].filter(Boolean).join(' · ')}
+                    {[clip.speaker, clip.origin, focusLabel].filter(Boolean).join(' · ')}
                   </div>
                 </div>
                 <div className="flex flex-wrap gap-2">
@@ -371,7 +387,7 @@ export default function ListeningPage({
                       onClick={() =>
                         onSaveToVocab?.({
                           word: chunk,
-                          translation: clip.translation || '',
+                          translation: translationRu,
                           example: clip.transcript || '',
                           level,
                         })
@@ -392,7 +408,9 @@ export default function ListeningPage({
                   <div className="font-medium leading-relaxed">
                     {clip.transcript || clip.transcriptNoteRu}
                   </div>
-                  {clip.translation && <div className="ve-muted">{clip.translation}</div>}
+                  {showRu && translationRu && (
+                    <div className="ve-muted">{translationRu}</div>
+                  )}
                 </div>
               )}
             </div>
@@ -416,11 +434,22 @@ export default function ListeningPage({
                     const key = `${clip.id}:${q.id}`;
                     const chosen = mcqAnswers[key];
                     const answered = chosen !== undefined;
+                    const optionsEn = q.optionsEn || q.options || [];
+                    const optionsRu = q.optionsRu || [];
+                    const questionText = showRu
+                      ? q.questionRu || q.questionEn
+                      : q.questionEn || q.questionRu;
+                    const explanationText = showRu
+                      ? q.explanationRu || q.explanationEn
+                      : q.explanationEn || q.explanationRu;
+
                     return (
                       <div key={q.id} className="space-y-1.5 text-xs">
-                        <div className="font-medium">{q.questionRu || q.questionEn}</div>
+                        <div className="font-medium">{questionText}</div>
                         <div className="grid gap-1.5 sm:grid-cols-3">
-                          {(q.options || []).map((opt, idx) => {
+                          {optionsEn.map((optEn, idx) => {
+                            const optRu = optionsRu[idx];
+                            const label = showRu && optRu ? `${optEn} · ${optRu}` : optEn;
                             const isRight = answered && idx === q.answerIndex;
                             const isWrong = chosen === idx && idx !== q.answerIndex;
                             let cls = 've-surface hover:opacity-90';
@@ -428,18 +457,18 @@ export default function ListeningPage({
                             else if (isWrong) cls = 'border-rose-500 bg-rose-500/10';
                             return (
                               <button
-                                key={opt}
+                                key={`${q.id}-${idx}`}
                                 type="button"
                                 onClick={() => setMcqAnswers((p) => ({ ...p, [key]: idx }))}
                                 className={`rounded-lg border px-3 py-2 text-left transition ${cls}`}
                               >
-                                {opt}
+                                {label}
                               </button>
                             );
                           })}
                         </div>
-                        {answered && q.explanationRu && (
-                          <div className="ve-muted">{q.explanationRu}</div>
+                        {answered && explanationText && (
+                          <div className="ve-muted">{explanationText}</div>
                         )}
                       </div>
                     );
@@ -457,9 +486,16 @@ export default function ListeningPage({
                     const key = `${clip.id}:${q.id}`;
                     const chosen = tfnsAnswers[key];
                     const answered = chosen !== undefined;
+                    const statementText = showRu
+                      ? q.statementRu || q.statementEn
+                      : q.statementEn || q.statementRu;
+                    const explanationText = showRu
+                      ? q.explanationRu || q.explanationEn
+                      : q.explanationEn || q.explanationRu;
+
                     return (
                       <div key={q.id} className="space-y-1.5 text-xs">
-                        <div className="font-medium">{q.statementRu || q.statementEn}</div>
+                        <div className="font-medium">{statementText}</div>
                         <div className="flex flex-wrap gap-2">
                           {TFNS_OPTIONS.map((opt) => {
                             const isRight = answered && opt.value === q.answer;
@@ -474,13 +510,13 @@ export default function ListeningPage({
                                 onClick={() => setTfnsAnswers((p) => ({ ...p, [key]: opt.value }))}
                                 className={`rounded-lg border px-3 py-1.5 transition ${cls}`}
                               >
-                                {isEn ? opt.en : opt.ru}
+                                {showRu ? opt.ru : opt.en}
                               </button>
                             );
                           })}
                         </div>
-                        {answered && q.explanationRu && (
-                          <div className="ve-muted">{q.explanationRu}</div>
+                        {answered && explanationText && (
+                          <div className="ve-muted">{explanationText}</div>
                         )}
                       </div>
                     );
@@ -503,6 +539,7 @@ export default function ListeningPage({
                     const isOk =
                       Array.isArray(g.accepted) &&
                       g.accepted.some((a) => normalizeAnswer(a) === normalizeAnswer(draft));
+                    const hintText = showRu ? g.hintRu || g.hintEn : g.hintEn || g.hintRu;
 
                     return (
                       <div key={g.id} className="space-y-2 text-xs">
@@ -520,7 +557,7 @@ export default function ListeningPage({
                           />
                           <span>{g.after}</span>
                         </div>
-                        {g.hintRu && <div className="ve-muted">{g.hintRu}</div>}
+                        {hintText && <div className="ve-muted">{hintText}</div>}
                         <div className="flex flex-wrap items-center gap-2">
                           <button
                             type="button"
