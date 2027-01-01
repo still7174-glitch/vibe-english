@@ -1,0 +1,19 @@
+{
+  "style": "business",
+  "titleEn": "Business",
+  "titleRu": "Деловой",
+  "levels": {
+    "core": {
+      "summaryRu": "Скоро здесь появятся задания и паттерны делового стиля (базовый уровень).",
+      "summaryEn": "Business register patterns and tasks (core level) coming soon.",
+      "patterns": [],
+      "tasks": []
+    },
+    "advanced": {
+      "summaryRu": "Скоро здесь появятся задания и паттерны делового стиля (продвинутый уровень).",
+      "summaryEn": "Business register patterns and tasks (advanced level) coming soon.",
+      "patterns": [],
+      "tasks": []
+    }
+  }
+}
