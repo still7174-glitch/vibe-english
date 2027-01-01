@@ -6,7 +6,7 @@ const rawPacks = { A1: a1Pack, A2: a2Pack };
 function normalizePack(pack) {
   if (!pack) return { clips: [] };
   if (Array.isArray(pack)) return { clips: pack };
-  if (Array.isArray(pack.clips)) return { clips: pack };
+  if (Array.isArray(pack.clips)) return { clips: pack.clips };
   return { clips: [] };
 }
 
