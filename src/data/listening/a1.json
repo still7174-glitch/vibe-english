@@ -1,0 +1,205 @@
+{
+  "level": "A1",
+  "clips": [
+    {
+      "id": "a1-julie-friend",
+      "titleRu": "Подруга из Аргентины",
+      "titleEn": "Who Is Your Friend?",
+      "speaker": "Julie",
+      "origin": "America",
+      "audioUrl": "/audio/listening/a1/julie-friend.mp3",
+      "focusRu": "Возраст, семья, страны и национальности",
+      "chunks": ["years old", "daughters", "not from"],
+      "transcriptNoteRu": "Подставь сюда текст из расшифровки клипа (скрыт до нажатия «Показать текст»).",
+      "mcq": [
+        {
+          "id": "jf-m1",
+          "questionRu": "Откуда родом подруга рассказчицы?",
+          "options": ["Из Аргентины", "Из Канады", "Из США"],
+          "answerIndex": 0,
+          "explanationRu": "В записи прямо называется страна подруги — Аргентина."
+        },
+        {
+          "id": "jf-m2",
+          "questionRu": "Как зовут дочь самой Джули?",
+          "options": ["Ингрид", "Астрид", "Лайла"],
+          "answerIndex": 2,
+          "explanationRu": "Ингрид и Астрид относятся к семье подруги, а у Джули своя дочь."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "jf-t1",
+          "statementRu": "Обе женщины одного возраста.",
+          "answer": "true",
+          "explanationRu": "В аудио указан одинаковый возраст обеих."
+        },
+        {
+          "id": "jf-t2",
+          "statementRu": "У подруги трое детей.",
+          "answer": "not_stated",
+          "explanationRu": "Упоминаются только две дочери; про третью ничего не говорится."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "jf-g1",
+          "before": "Ingrid and Astrid are Cecilia's ",
+          "after": ".",
+          "accepted": ["daughters"],
+          "hintRu": "1 слово во множественном числе: дочери"
+        }
+      ]
+    },
+    {
+      "id": "a1-elizabeth-exercise",
+      "titleRu": "Тренировки зимой",
+      "titleEn": "Exercise in Winter",
+      "speaker": "Elizabeth",
+      "origin": "America",
+      "audioUrl": "/audio/listening/a1/elizabeth-winter-exercise.mp3",
+      "focusRu": "Частотность, спорт, предлоги места и противопоставления",
+      "chunks": ["by myself", "twice a week", "lift weights"],
+      "transcriptNoteRu": "Подставь расшифровку записи про зимние тренировки.",
+      "mcq": [
+        {
+          "id": "ee-m1",
+          "questionRu": "Где спикер обычно занимается?",
+          "options": ["В фитнес-клубе по абонементу", "Дома, в парке и на улице", "Только в крытом бассейне"],
+          "answerIndex": 1,
+          "explanationRu": "Она подчёркивает, что не состоит в зале, а гуляет с собакой, тренируется дома и бегает."
+        },
+        {
+          "id": "ee-m2",
+          "questionRu": "Как часто она выходит на пробежку?",
+          "options": ["Каждый день", "Дважды в неделю", "Раз в месяц"],
+          "answerIndex": 1,
+          "explanationRu": "В рассказе фигурирует регулярность два раза в неделю."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "ee-t1",
+          "statementRu": "Спикер бегает в одиночестве.",
+          "answer": "false",
+          "explanationRu": "Для пробежек она выходит с другом."
+        },
+        {
+          "id": "ee-t2",
+          "statementRu": "Она участвует в марафонах по выходным.",
+          "answer": "not_stated",
+          "explanationRu": "Упоминается любовь к забегам и тренировкам, но про марафоны по выходным нет данных."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "ee-g1",
+          "before": "I run ",
+          "after": " a week.",
+          "accepted": ["twice"],
+          "hintRu": "1 слово: дважды"
+        }
+      ]
+    },
+    {
+      "id": "a1-elizabeth-zoo",
+      "titleRu": "Зоопарк рядом с городом",
+      "titleEn": "Zoo in Your Town",
+      "speaker": "Elizabeth",
+      "origin": "America",
+      "audioUrl": "/audio/listening/a1/elizabeth-zoo.mp3",
+      "focusRu": "Отрицания, животные, сравнение «есть / нет»",
+      "chunks": ["another town", "farm animals", "does not have"],
+      "transcriptNoteRu": "Подставь расшифровку записи про зоопарк.",
+      "mcq": [
+        {
+          "id": "ez-m1",
+          "questionRu": "Где находится зоопарк, который посещает спикер?",
+          "options": ["В её родном городке", "В другом городе", "На территории школы"],
+          "answerIndex": 1,
+          "explanationRu": "В её городе зоопарка нет, поэтому она ездит в соседний."
+        },
+        {
+          "id": "ez-m2",
+          "questionRu": "Что разрешено делать с животными в этом зоопарке?",
+          "options": ["Кормить домашних/фермерских животных", "Кататься на слонах", "Заходить в вольер к хищникам"],
+          "answerIndex": 0,
+          "explanationRu": "В конце упоминается возможность покормить животных с фермы."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "ez-t1",
+          "statementRu": "В посещаемом зоопарке есть львы и тигры.",
+          "answer": "false",
+          "explanationRu": "Спикер прямо перечисляет, что ни тех, ни других там нет."
+        },
+        {
+          "id": "ez-t2",
+          "statementRu": "Билет в зоопарк стоит дешевле, чем в прошлом году.",
+          "answer": "not_stated",
+          "explanationRu": "Цена билетов в записи не обсуждается."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "ez-g1",
+          "before": "I can feed the ",
+          "after": " animals there.",
+          "accepted": ["farm"],
+          "hintRu": "1 слово: фермерские"
+        }
+      ]
+    },
+    {
+      "id": "a1-syuzan-yard",
+      "titleRu": "Большой двор в деревне",
+      "titleEn": "Big Yard",
+      "speaker": "Syuzan",
+      "origin": "Armenia",
+      "audioUrl": "/audio/listening/a1/syuzan-yard.mp3",
+      "focusRu": "Быт, уход за участком, животные, Present Simple",
+      "chunks": ["take care of", "in front of", "a lot of"],
+      "transcriptNoteRu": "Подставь расшифровку записи про двор.",
+      "mcq": [
+        {
+          "id": "sy-m1",
+          "questionRu": "Кто ухаживает за двором и участком?",
+          "options": ["Сама Сюзан", "Её дедушка", "Соседи по улице"],
+          "answerIndex": 1,
+          "explanationRu": "Она отмечает, что сама за двором не ухаживает — этим занимается дедушка."
+        },
+        {
+          "id": "sy-m2",
+          "questionRu": "Чем Сюзан обычно занимается во дворе?",
+          "options": ["Гуляет, отдыхает и читает", "Ремонтирует машину", "Стрижёт газон"],
+          "answerIndex": 0,
+          "explanationRu": "В тексте перечислены прогулки, отдых и чтение книг."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "sy-t1",
+          "statementRu": "У семьи есть собака.",
+          "answer": "false",
+          "explanationRu": "Спикер прямо говорит, что собаки у них нет."
+        },
+        {
+          "id": "sy-t2",
+          "statementRu": "Дедушка продаёт урожай на рынке по средам.",
+          "answer": "not_stated",
+          "explanationRu": "Про выращивание овощей и фруктов сказано, но про торговлю по средам — нет."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "sy-g1",
+          "before": "My grandfather ",
+          "after": " care of it.",
+          "accepted": ["takes"],
+          "hintRu": "1 слово (3-е лицо ед. ч.)"
+        }
+      ]
+    }
+  ]
+}
