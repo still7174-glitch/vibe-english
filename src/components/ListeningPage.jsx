@@ -47,16 +47,17 @@ export default function ListeningPage({
   onSaveToVocab,
 }) {
   const isEn = uiLang === 'en';
+  const normalizedLevel = String(level || 'A1').trim().toUpperCase();
+  const isEnglishFirst = normalizedLevel === 'A1' || normalizedLevel === 'A2';
   const audioRef = useRef(null);
 
   const clips = useMemo(() => {
-    const normalizedLevel = String(level || 'A1').trim().toUpperCase();
     const loaded = getListeningClips(normalizedLevel);
     if (Array.isArray(loaded) && loaded.length > 0) {
       return loaded;
     }
     return buildFallbackClips(normalizedLevel);
-  }, [level]);
+  }, [normalizedLevel]);
 
   const [activeIndex, setActiveIndex] = useState(0);
   const [rate, setRate] = useState(1);
@@ -83,7 +84,7 @@ export default function ListeningPage({
       audioRef.current.pause();
       audioRef.current.currentTime = 0;
     }
-  }, [level]);
+  }, [normalizedLevel]);
 
   useEffect(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
@@ -205,7 +206,8 @@ export default function ListeningPage({
   const totalCorrect = mcqScore + tfnsScore + gapScore;
 
   const translationRu = clip?.translationRu || clip?.translation || '';
-  const focusLabel = showRu ? clip?.focusRu || clip?.focusEn : clip?.focusEn || clip?.focusRu;
+  const focusEn = clip?.focusEn || clip?.focusRu || '';
+  const focusRu = clip?.focusRu || '';
 
   return (
     <div className="space-y-4">
@@ -236,7 +238,7 @@ export default function ListeningPage({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="text-lg font-semibold">
-              {isEn ? 'Listening' : 'Аудирование'} · {level}
+              {isEn ? 'Listening' : 'Аудирование'} · {normalizedLevel}
             </h2>
             <p className="ve-muted text-xs">
               {isEn
@@ -292,6 +294,11 @@ export default function ListeningPage({
           {clips.map((item, idx) => {
             const isActive = idx === activeIndex;
             const isDone = completedClips.includes(item.id);
+            const tabTitle = isEnglishFirst
+              ? item.titleEn || item.titleRu
+              : showRu
+                ? item.titleRu || item.titleEn
+                : item.titleEn || item.titleRu;
             return (
               <button
                 key={item.id}
@@ -301,7 +308,7 @@ export default function ListeningPage({
                   isActive ? 've-pill-active' : 've-card hover:opacity-85'
                 }`}
               >
-                {idx + 1}. {showRu ? item.titleRu || item.titleEn : item.titleEn || item.titleRu}
+                {idx + 1}. {tabTitle}
                 {isDone ? ' ✓' : ''}
               </button>
             );
@@ -314,11 +321,16 @@ export default function ListeningPage({
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <div className="text-sm font-semibold">
-                    {showRu ? clip.titleRu || clip.titleEn : clip.titleEn || clip.titleRu}
+                    {clip.titleEn || clip.titleRu}
                   </div>
                   <div className="ve-muted text-xs">
-                    {[clip.speaker, clip.origin, focusLabel].filter(Boolean).join(' · ')}
+                    {[clip.speaker, clip.origin, isEnglishFirst ? focusEn : focusRu || focusEn]
+                      .filter(Boolean)
+                      .join(' · ')}
                   </div>
+                  {isEnglishFirst && showRu && focusRu && (
+                    <div className="ve-muted text-[11px]">{focusRu}</div>
+                  )}
                 </div>
                 <div className="flex flex-wrap gap-2">
                   <button
@@ -389,7 +401,7 @@ export default function ListeningPage({
                           word: chunk,
                           translation: translationRu,
                           example: clip.transcript || '',
-                          level,
+                          level: normalizedLevel,
                         })
                       }
                       className="ve-pill rounded-full border px-2.5 py-0.5 text-[11px]"
@@ -402,14 +414,19 @@ export default function ListeningPage({
 
               {showText && (
                 <div
-                  className="ve-surface rounded-lg border p-3 space-y-1.5 text-xs"
+                  className="ve-surface rounded-lg border p-3 space-y-2 text-xs"
                   style={{ borderColor: 'var(--border-hairline)' }}
                 >
-                  <div className="font-medium leading-relaxed">
+                  <div className="font-medium leading-relaxed whitespace-pre-line">
                     {clip.transcript || clip.transcriptNoteRu}
                   </div>
                   {showRu && translationRu && (
-                    <div className="ve-muted">{translationRu}</div>
+                    <div
+                      className="ve-muted border-t pt-2 leading-relaxed whitespace-pre-line"
+                      style={{ borderColor: 'var(--border-hairline)' }}
+                    >
+                      {translationRu}
+                    </div>
                   )}
                 </div>
               )}
@@ -436,20 +453,24 @@ export default function ListeningPage({
                     const answered = chosen !== undefined;
                     const optionsEn = q.optionsEn || q.options || [];
                     const optionsRu = q.optionsRu || [];
-                    const questionText = showRu
-                      ? q.questionRu || q.questionEn
-                      : q.questionEn || q.questionRu;
-                    const explanationText = showRu
-                      ? q.explanationRu || q.explanationEn
-                      : q.explanationEn || q.explanationRu;
+                    const questionEn = q.questionEn || q.questionRu || '';
+                    const questionRu = q.questionRu || '';
+                    const explanationEn = q.explanationEn || q.explanationRu || '';
+                    const explanationRu = q.explanationRu || '';
 
                     return (
                       <div key={q.id} className="space-y-1.5 text-xs">
-                        <div className="font-medium">{questionText}</div>
+                        <div className="space-y-0.5">
+                          <div className="font-medium">
+                            {isEnglishFirst ? questionEn : showRu ? questionRu || questionEn : questionEn}
+                          </div>
+                          {isEnglishFirst && showRu && questionRu && (
+                            <div className="ve-muted text-[11px]">{questionRu}</div>
+                          )}
+                        </div>
                         <div className="grid gap-1.5 sm:grid-cols-3">
                           {optionsEn.map((optEn, idx) => {
                             const optRu = optionsRu[idx];
-                            const label = showRu && optRu ? `${optEn} · ${optRu}` : optEn;
                             const isRight = answered && idx === q.answerIndex;
                             const isWrong = chosen === idx && idx !== q.answerIndex;
                             let cls = 've-surface hover:opacity-90';
@@ -462,13 +483,23 @@ export default function ListeningPage({
                                 onClick={() => setMcqAnswers((p) => ({ ...p, [key]: idx }))}
                                 className={`rounded-lg border px-3 py-2 text-left transition ${cls}`}
                               >
-                                {label}
+                                <div>{optEn}</div>
+                                {showRu && optRu && (
+                                  <div className="ve-muted text-[11px] mt-0.5">{optRu}</div>
+                                )}
                               </button>
                             );
                           })}
                         </div>
-                        {answered && explanationText && (
-                          <div className="ve-muted">{explanationText}</div>
+                        {answered && (explanationEn || explanationRu) && (
+                          <div className="space-y-0.5">
+                            <div className="ve-muted">
+                              {isEnglishFirst ? explanationEn : showRu ? explanationRu || explanationEn : explanationEn}
+                            </div>
+                            {isEnglishFirst && showRu && explanationRu && (
+                              <div className="ve-muted text-[11px]">{explanationRu}</div>
+                            )}
+                          </div>
                         )}
                       </div>
                     );
@@ -486,16 +517,21 @@ export default function ListeningPage({
                     const key = `${clip.id}:${q.id}`;
                     const chosen = tfnsAnswers[key];
                     const answered = chosen !== undefined;
-                    const statementText = showRu
-                      ? q.statementRu || q.statementEn
-                      : q.statementEn || q.statementRu;
-                    const explanationText = showRu
-                      ? q.explanationRu || q.explanationEn
-                      : q.explanationEn || q.explanationRu;
+                    const statementEn = q.statementEn || q.statementRu || '';
+                    const statementRu = q.statementRu || '';
+                    const explanationEn = q.explanationEn || q.explanationRu || '';
+                    const explanationRu = q.explanationRu || '';
 
                     return (
                       <div key={q.id} className="space-y-1.5 text-xs">
-                        <div className="font-medium">{statementText}</div>
+                        <div className="space-y-0.5">
+                          <div className="font-medium">
+                            {isEnglishFirst ? statementEn : showRu ? statementRu || statementEn : statementEn}
+                          </div>
+                          {isEnglishFirst && showRu && statementRu && (
+                            <div className="ve-muted text-[11px]">{statementRu}</div>
+                          )}
+                        </div>
                         <div className="flex flex-wrap gap-2">
                           {TFNS_OPTIONS.map((opt) => {
                             const isRight = answered && opt.value === q.answer;
@@ -510,13 +546,20 @@ export default function ListeningPage({
                                 onClick={() => setTfnsAnswers((p) => ({ ...p, [key]: opt.value }))}
                                 className={`rounded-lg border px-3 py-1.5 transition ${cls}`}
                               >
-                                {showRu ? opt.ru : opt.en}
+                                {isEnglishFirst ? opt.en : showRu ? opt.ru : opt.en}
                               </button>
                             );
                           })}
                         </div>
-                        {answered && explanationText && (
-                          <div className="ve-muted">{explanationText}</div>
+                        {answered && (explanationEn || explanationRu) && (
+                          <div className="space-y-0.5">
+                            <div className="ve-muted">
+                              {isEnglishFirst ? explanationEn : showRu ? explanationRu || explanationEn : explanationEn}
+                            </div>
+                            {isEnglishFirst && showRu && explanationRu && (
+                              <div className="ve-muted text-[11px]">{explanationRu}</div>
+                            )}
+                          </div>
                         )}
                       </div>
                     );
@@ -539,7 +582,8 @@ export default function ListeningPage({
                     const isOk =
                       Array.isArray(g.accepted) &&
                       g.accepted.some((a) => normalizeAnswer(a) === normalizeAnswer(draft));
-                    const hintText = showRu ? g.hintRu || g.hintEn : g.hintEn || g.hintRu;
+                    const hintEn = g.hintEn || g.hintRu || '';
+                    const hintRu = g.hintRu || '';
 
                     return (
                       <div key={g.id} className="space-y-2 text-xs">
@@ -557,7 +601,16 @@ export default function ListeningPage({
                           />
                           <span>{g.after}</span>
                         </div>
-                        {hintText && <div className="ve-muted">{hintText}</div>}
+                        {(hintEn || hintRu) && (
+                          <div className="space-y-0.5">
+                            <div className="ve-muted">
+                              {isEnglishFirst ? hintEn : showRu ? hintRu || hintEn : hintEn}
+                            </div>
+                            {isEnglishFirst && showRu && hintRu && (
+                              <div className="ve-muted text-[11px]">{hintRu}</div>
+                            )}
+                          </div>
+                        )}
                         <div className="flex flex-wrap items-center gap-2">
                           <button
                             type="button"
