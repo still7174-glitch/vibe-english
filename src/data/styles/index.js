@@ -30,6 +30,7 @@ export function getStylePack(style = 'general', level = 'core') {
     ...(pack.levels?.[levelKey] || {
       summaryRu: '',
       summaryEn: '',
+      vocab: [],
       patterns: [],
       tasks: [],
     }),
