@@ -1,1 +1,258 @@
 
+{
+  "level": "A2",
+  "clips": [
+    {
+      "id": "a2-hazal-pets",
+      "titleEn": "Do You Have Any Pets?",
+      "titleRu": "Есть ли у тебя питомцы?",
+      "speaker": "Hazal",
+      "origin": "Turkey",
+      "audioUrl": "/audio/listening/a2/hazal-pets.mp3",
+      "focusEn": "Pets, daily routines, and likes",
+      "focusRu": "Питомцы, распорядок дня и предпочтения",
+      "chunks": ["four years old", "plays with her toys", "every morning"],
+      "transcript": "Hazal from Turkey talks about her four-year-old cat Lily, Lily's morning and evening routines, her favorite toy, and wanting a dog in the future.",
+      "translationRu": "Хазал из Турции рассказывает о своей четырёхлетней кошке Лили, её утренних и вечерних привычках, любимой игрушке и желании завести собаку.",
+      "mcq": [
+        {
+          "id": "hp-m1",
+          "questionEn": "What pet does Hazal have right now?",
+          "questionRu": "Какой питомец сейчас есть у Хазал?",
+          "optionsEn": ["A cat named Lily", "A dog named Lily", "Two cats and a dog"],
+          "optionsRu": ["Кошка по имени Лили", "Собака по имени Лили", "Две кошки и собака"],
+          "answerIndex": 0,
+          "explanationEn": "She has a cat named Lily and does not have a dog yet.",
+          "explanationRu": "У неё есть кошка Лили, а собаки пока нет."
+        },
+        {
+          "id": "hp-m2",
+          "questionEn": "When does Lily play with her toys?",
+          "questionRu": "Когда Лили играет со своими игрушками?",
+          "optionsEn": ["In the mornings", "In the evenings", "Only on weekends"],
+          "optionsRu": ["По утрам", "По вечерам", "Только по выходным"],
+          "answerIndex": 1,
+          "explanationEn": "Lily sleeps in the mornings and plays with her toys in the evenings.",
+          "explanationRu": "Утром Лили спит, а вечером играет с игрушками."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "hp-t1",
+          "statementEn": "Hazal gives Lily food every morning.",
+          "statementRu": "Хазал кормит Лили каждое утро.",
+          "answer": "true",
+          "explanationEn": "She states that she gives Lily food every morning.",
+          "explanationRu": "В записи прямо сказано про кормление каждое утро."
+        },
+        {
+          "id": "hp-t2",
+          "statementEn": "Hazal already owns a dog.",
+          "statementRu": "У Хазал уже есть собака.",
+          "answer": "false",
+          "explanationEn": "She says she wants a dog, but does not have one yet.",
+          "explanationRu": "Она говорит, что хочет собаку, но её пока нет."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "hp-g1",
+          "before": "Her favorite toy is a ",
+          "after": ".",
+          "accepted": ["ball"],
+          "hintEn": "1 word: round toy",
+          "hintRu": "1 слово: мяч"
+        }
+      ]
+    },
+    {
+      "id": "a2-nerry-schedule",
+      "titleEn": "What Is on Your Schedule Today?",
+      "titleRu": "Что у тебя сегодня в расписании?",
+      "speaker": "Nerry",
+      "origin": "Belize",
+      "audioUrl": "/audio/listening/a2/nerry-schedule.mp3",
+      "focusEn": "Daily schedule, vacation, and Present Simple",
+      "focusRu": "Расписание дня, отпуск и Present Simple",
+      "chunks": ["on my schedule", "cleaned my house", "going to the gym"],
+      "transcript": "Nerry from Belize explains that she is on vacation and has a light day: cleaning the house in the morning, doing computer work, and going to the gym afterward.",
+      "translationRu": "Нерри из Белиза рассказывает, что она в отпуске и день лёгкий: утром уборка, работа за компьютером, а затем поход в зал.",
+      "mcq": [
+        {
+          "id": "ns-m1",
+          "questionEn": "What did Nerry do this morning?",
+          "questionRu": "Что Нерри сделала сегодня утром?",
+          "optionsEn": ["Cleaned her house", "Went to the beach", "Cooked dinner for guests"],
+          "optionsRu": ["Убралась дома", "Сходила на пляж", "Приготовила ужин для гостей"],
+          "answerIndex": 0,
+          "explanationEn": "She says she cleaned her house this morning.",
+          "explanationRu": "Она говорит, что утром убралась дома."
+        },
+        {
+          "id": "ns-m2",
+          "questionEn": "Where will she go after finishing her computer work?",
+          "questionRu": "Куда она пойдёт после работы за компьютером?",
+          "optionsEn": ["To the supermarket", "To the gym", "To the office"],
+          "optionsRu": ["В супермаркет", "В тренажёрный зал", "В офис"],
+          "answerIndex": 1,
+          "explanationEn": "After finishing computer work, she will go to the gym.",
+          "explanationRu": "После работы за компьютером она пойдёт в зал."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "ns-t1",
+          "statementEn": "Nerry is on holiday vacation.",
+          "statementRu": "Нерри сейчас в отпуске.",
+          "answer": "true",
+          "explanationEn": "She mentions she is still on her holiday vacation.",
+          "explanationRu": "Она отмечает, что всё ещё в отпуске."
+        },
+        {
+          "id": "ns-t2",
+          "statementEn": "Nerry hates going to the gym.",
+          "statementRu": "Нерри ненавидит ходить в зал.",
+          "answer": "false",
+          "explanationEn": "She says she likes going to the gym and it makes her happy.",
+          "explanationRu": "Она говорит, что ей нравится зал и он делает её счастливой."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "ns-g1",
+          "before": "I cleaned my ",
+          "after": " this morning.",
+          "accepted": ["house"],
+          "hintEn": "1 word: where you live",
+          "hintRu": "1 слово: дом"
+        }
+      ]
+    },
+    {
+      "id": "a2-jill-weekend",
+      "titleEn": "Weekend Trip",
+      "titleRu": "Поездка на выходных",
+      "speaker": "Jill",
+      "origin": "Australia",
+      "audioUrl": "/audio/listening/a2/jill-weekend.mp3",
+      "focusEn": "Past Simple, travel, food, and weather",
+      "focusRu": "Past Simple, поездки, еда и погода",
+      "chunks": ["took a boat", "lots of walks", "really good weather"],
+      "transcript": "Jill from Australia recounts a weekend trip with her mother: a boat ride, forest hikes, seafood, a massage shop, coffee, and unexpectedly pleasant autumn weather.",
+      "translationRu": "Джилл из Австралии вспоминает поездку на выходных с мамой: прогулка на лодке, походы в лес, морепродукты, массаж, кофе и неожиданно хорошая осенняя погода.",
+      "mcq": [
+        {
+          "id": "jw-m1",
+          "questionEn": "Who went on the trip with Jill?",
+          "questionRu": "Кто поехал в поездку вместе с Джилл?",
+          "optionsEn": ["Her mother", "Her classmate", "Her cousin"],
+          "optionsRu": ["Её мама", "Одноклассница", "Кузина"],
+          "answerIndex": 0,
+          "explanationEn": "Jill says she took her mom on a trip.",
+          "explanationRu": "Джилл говорит, что взяла в поездку маму."
+        },
+        {
+          "id": "jw-m2",
+          "questionEn": "How was the weather during their weekend?",
+          "questionRu": "Какой была погода на выходных?",
+          "optionsEn": ["Very rainy all day", "Surprisingly good", "Snowy and freezing"],
+          "optionsRu": ["Весь день лил дождь", "Удивительно хорошей", "Снежной и морозной"],
+          "answerIndex": 1,
+          "explanationEn": "She was not expecting it, but they had really good weather.",
+          "explanationRu": "Она не ожидала, но погода была очень хорошей."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "jw-t1",
+          "statementEn": "They drank coffee during the trip.",
+          "statementRu": "Во время поездки они пили кофе.",
+          "answer": "true",
+          "explanationEn": "She mentions drinking lots of good coffee.",
+          "explanationRu": "Она упоминает, что они пили много хорошего кофе."
+        },
+        {
+          "id": "jw-t2",
+          "statementEn": "They flew to the island by helicopter.",
+          "statementRu": "На остров они прилетели на вертолёте.",
+          "answer": "false",
+          "explanationEn": "They took a boat down to the island.",
+          "explanationRu": "Они плыли на остров на лодке."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "jw-g1",
+          "before": "We took a ",
+          "after": " down to the island.",
+          "accepted": ["boat"],
+          "hintEn": "1 word: water transport",
+          "hintRu": "1 слово: лодка"
+        }
+      ]
+    },
+    {
+      "id": "a2-elise-week",
+      "titleEn": "Days of the Week",
+      "titleRu": "Дни недели",
+      "speaker": "Elise",
+      "origin": "Unknown",
+      "audioUrl": "/audio/listening/a2/elise-week.mp3",
+      "focusEn": "Days of the week, hobbies, and adverbs of frequency",
+      "focusRu": "Дни недели, занятия и наречия частотности",
+      "chunks": ["buy all the groceries", "yoga class", "board games"],
+      "transcript": "Elise describes her weekly routine from Monday to Sunday: grocery shopping, yoga, teaching English, cleaning, a Spanish class with Mr. Sanchez, family board games, coffee, and park or gym visits.",
+      "translationRu": "Элиз описывает своё расписание с понедельника по воскресенье: покупки продуктов, йога, преподавание английского, уборка, испанский с мисс Санчесом, настольные игры, кофе, парк или зал.",
+      "mcq": [
+        {
+          "id": "ew-m1",
+          "questionEn": "When does Elise buy groceries for the week?",
+          "questionRu": "Когда Элиз покупает продукты на неделю?",
+          "optionsEn": ["Monday morning", "Wednesday evening", "Sunday afternoon"],
+          "optionsRu": ["В понедельник утром", "В среду вечером", "В воскресенье днём"],
+          "answerIndex": 0,
+          "explanationEn": "On Monday morning she goes to the supermarket for weekly groceries.",
+          "explanationRu": "В понедельник утром она идёт в супермаркет за продуктами на неделю."
+        },
+        {
+          "id": "ew-m2",
+          "questionEn": "What class does she have on Thursday morning?",
+          "questionRu": "Какое занятие у неё в четверг утром?",
+          "optionsEn": ["Spanish class", "Swimming class", "Art class"],
+          "optionsRu": ["Испанский язык", "Плавание", "Рисование"],
+          "answerIndex": 0,
+          "explanationEn": "On Thursday morning she has a Spanish class with Mr. Sanchez.",
+          "explanationRu": "В четверг утром у неё занятие по испанскому."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "ew-t1",
+          "statementEn": "She sometimes plays board games with her family on Thursday evenings.",
+          "statementRu": "По четвергам вечером она часто играет с семьёй в настольные игры.",
+          "answer": "true",
+          "explanationEn": "She says they often play board games with her family on Thursday evening.",
+          "explanationRu": "Она говорит, что по четвергам вечером они часто играют в настольные игры."
+        },
+        {
+          "id": "ew-t2",
+          "statementEn": "She teaches English on Saturdays.",
+          "statementRu": "По субботам она преподаёт английский.",
+          "answer": "not_stated",
+          "explanationEn": "Teaching English is mentioned for Tuesday and Friday, not Saturday.",
+          "explanationRu": "Преподавание упоминается во вторник и пятницу, про субботу ничего не сказано."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "ew-g1",
+          "before": "On Tuesday morning, I go to ",
+          "after": " class.",
+          "accepted": ["yoga"],
+          "hintEn": "1 word: stretching & breathing",
+          "hintRu": "1 слово: йога"
+        }
+      ]
+    }
+  ]
+}
