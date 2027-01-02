@@ -1,8 +1,9 @@
 import a1Pack from './a1.json';
 import a2Pack from './a2.json';
 import b1Pack from './b1.json';
+import b2Pack from './b2.json';
 
-const rawPacks = { A1: a1Pack, A2: a2Pack, B1: b1Pack };
+const rawPacks = { A1: a1Pack, A2: a2Pack, B1: b1Pack, B2: b2Pack };
 
 function normalizePack(pack) {
   if (!pack) return { clips: [] };
