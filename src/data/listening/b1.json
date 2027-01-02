@@ -1,0 +1,320 @@
+{
+  "level": "B1",
+  "clips": [
+    {
+      "id": "b1-sarah-recycling",
+      "titleEn": "Is Trash Recycled in Your Country?",
+      "titleRu": "Сортируют ли мусор в твоей стране?",
+      "speaker": "Sarah",
+      "origin": "England",
+      "audioUrl": "/audio/listening/b1/sarah-recycling.mp3",
+      "focusEn": "Recycling habits, fines, and waste bins",
+      "focusRu": "Переработка, штрафы и баки для мусора",
+      "chunks": ["definitely do recycle", "be fined", "trash cans"],
+      "transcript": "Sarah from England explains that recycling is taken increasingly seriously in the UK, with fines for improper sorting, three main recyclable materials (plastic, glass, and cardboard), and color-coded bins collected and separated to help the environment.",
+      "translationRu": "Сара из Англии рассказывает, что к переработке отходов в Великобритании относятся всё серьёзнее, за неправильную сортировку возможны штрафы, основные фракции — пластик, стекло и картон, а цветные баки помогают разделять мусор.",
+      "mcq": [
+        {
+          "id": "sr-m1",
+          "questionEn": "Which three materials does Sarah mention as main recyclables?",
+          "questionRu": "Какие три материала Сара называет основными для переработки?",
+          "optionsEn": ["Plastic, glass, and cardboard", "Paper, metal, and wood", "Glass, batteries, and textiles"],
+          "optionsRu": ["Пластик, стекло и картон", "Бумага, металл и дерево", "Стекло, батарейки и ткани"],
+          "answerIndex": 0,
+          "explanationEn": "She names plastic, glass, and cardboard as the three main materials.",
+          "explanationRu": "В записи прямо названы пластик, стекло и картон."
+        },
+        {
+          "id": "sr-m2",
+          "questionEn": "Why are the trash cans different colors?",
+          "questionRu": "Зачем мусорные баки делают разных цветов?",
+          "optionsEn": ["To help people remember what goes where", "To match house facades", "To separate wet and dry weight"],
+          "optionsRu": ["Чтобы проще помнить, куда что класть", "Чтобы подходить под фасад дома", "Чтобы разделять вес отходов"],
+          "answerIndex": 0,
+          "explanationEn": "Different colors help people remember which type of trash belongs in each bin.",
+          "explanationRu": "Разные цвета помогают запомнить, какой мусор в какой бак бросать."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "sr-t1",
+          "statementEn": "Improper recycling in the UK can lead to a financial fine.",
+          "statementRu": "Неправильная сортировка в Великобритании может привести к штрафу.",
+          "answer": "true",
+          "explanationEn": "She notes that people can be fined quite a lot of money for not recycling properly.",
+          "explanationRu": "Спикер отмечает, что за неправильную сортировку можно получить крупный штраф."
+        },
+        {
+          "id": "sr-t2",
+          "statementEn": "England plans to stop collecting household recycling next year.",
+          "statementRu": "Со следующего года Англия планирует прекратить вывоз вторсырья.",
+          "answer": "false",
+          "explanationEn": "She states that recycling is collected, separated, and taken more seriously.",
+          "explanationRu": "Наоборот, переработка развивается и вывозится."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "sr-g1",
+          "before": "The main materials recycled are plastic, glass, and ",
+          "after": ".",
+          "accepted": ["cardboard"],
+          "hintEn": "1 word: thick paper material",
+          "hintRu": "1 слово: картон"
+        }
+      ]
+    },
+    {
+      "id": "b1-rocio-movie",
+      "titleEn": "What Is Your Favorite Movie?",
+      "titleRu": "Какой твой любимый фильм?",
+      "speaker": "Rocio",
+      "origin": "Colombia",
+      "audioUrl": "/audio/listening/b1/rocio-movie.mp3",
+      "focusEn": "Movies, holiday traditions, and preferences",
+      "focusRu": "Кино, праздничные традиции и вкусы",
+      "chunks": ["a little bit hard", "romantic comedy", "every December"],
+      "transcript": "Rocio from Colombia talks about her favorite holiday film, Love Actually, describing its interwoven storylines about different relationships and her tradition of watching it with her family every December.",
+      "translationRu": "Росио из Колумбии рассказывает о своём любимом рождественском фильме «Реальная любовь», его переплетённых сюжетах об отношениях и традиции смотреть его с семьёй каждый декабрь.",
+      "mcq": [
+        {
+          "id": "rm-m1",
+          "questionEn": "What film does Rocio highlight as a favorite?",
+          "questionRu": "Какой фильм Росио выделяет как любимый?",
+          "optionsEn": ["Love Actually", "Home Alone", "Notting Hill"],
+          "optionsRu": ["«Реальная любовь»", "«Один дома»", "«Ноттинг-Хилл»"],
+          "answerIndex": 0,
+          "explanationEn": "She names Love Actually as her favorite movie.",
+          "explanationRu": "Она называет «Реальную любовь»."
+        },
+        {
+          "id": "rm-m2",
+          "questionEn": "Who does she usually watch it with?",
+          "questionRu": "С кем она обычно его смотрит?",
+          "optionsEn": ["Her mom or family", "Only by herself", "Her coworkers"],
+          "optionsRu": ["С мамой или семьёй", "Только одна", "С коллегами"],
+          "answerIndex": 0,
+          "explanationEn": "She watches it with her mom or family for Christmas.",
+          "explanationRu": "Она смотрит его с мамой или семьёй на Рождество."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "rm-t1",
+          "statementEn": "Rocio watches Love Actually every December.",
+          "statementRu": "Росио смотрит «Реальную любовь» каждый декабрь.",
+          "answer": "true",
+          "explanationEn": "She says she watches it every December.",
+          "explanationRu": "В записи прямо сказано про каждый декабрь."
+        },
+        {
+          "id": "rm-t2",
+          "statementEn": "The film has only one continuous plot with no subplots.",
+          "statementRu": "У фильма одна линейная сюжетная линия без ответвлений.",
+          "answer": "false",
+          "explanationEn": "She describes it as having around ten separate stories about relationships.",
+          "explanationRu": "Она говорит о нескольких отдельных сюжетных линиях."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "rm-g1",
+          "before": "She watches the movie with her mom or ",
+          "after": " at Christmas.",
+          "accepted": ["family"],
+          "hintEn": "1 word: relatives",
+          "hintRu": "1 слово: семья"
+        }
+      ]
+    },
+    {
+      "id": "b1-rocio-sports",
+      "titleEn": "What Sports Do You Like to Play?",
+      "titleRu": "Какими видами спорта ты любишь заниматься?",
+      "speaker": "Rocio",
+      "origin": "Colombia",
+      "audioUrl": "/audio/listening/b1/rocio-sports.mp3",
+      "focusEn": "Past vs. present habits, gym, and fitness",
+      "focusRu": "Прошлые и текущие привычки, зал и фитнес",
+      "chunks": ["instead of hitting", "every single day", "functional training"],
+      "transcript": "Rocio from Colombia compares childhood games like kickball and beach volleyball with her current daily routine of lifting weights, CrossFit, and functional training at the gym.",
+      "translationRu": "Росио из Колумбии сравнивает детские игры вроде кикбола и пляжного волейбола с нынешними ежедневными тренировками в зале: силовыми, кроссфитом и функциональным тренингом.",
+      "mcq": [
+        {
+          "id": "rs-m1",
+          "questionEn": "What does Rocio do for exercise nowadays?",
+          "questionRu": "Чем Росио занимается сейчас для формы?",
+          "optionsEn": ["Gym workouts, lifting weights, and CrossFit", "Swimming laps only", "Marathon running"],
+          "optionsRu": ["Зал, силовые и кроссфит", "Только плавание", "Бег на марафон"],
+          "answerIndex": 0,
+          "explanationEn": "She goes to the gym daily for weights, CrossFit, and functional training.",
+          "explanationRu": "Она каждый день ходит в зал, делает силовые и кроссфит."
+        },
+        {
+          "id": "rs-m2",
+          "questionEn": "How does she describe kickball compared to baseball?",
+          "questionRu": "Как она описывает кикбол в сравнении с бейсболом?",
+          "optionsEn": ["Kicking the ball instead of hitting it", "Played on ice", "No bases involved"],
+          "optionsRu": ["Удар ногой вместо биты", "Игра на льду", "Без баз"],
+          "answerIndex": 0,
+          "explanationEn": "She notes it is like baseball, except players kick with their foot.",
+          "explanationRu": "Она объясняет, что мяч пинают ногой вместо удара битой."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "rs-t1",
+          "statementEn": "Rocio believes regular movement and exercise are great for health.",
+          "statementRu": "Росио считает, что регулярная активность полезна для здоровья.",
+          "answer": "true",
+          "explanationEn": "She calls exercise and moving the best thing you can do for your health.",
+          "explanationRu": "Она прямо называет движение и спорт лучшим вложением в здоровье."
+        },
+        {
+          "id": "rs-t2",
+          "statementEn": "She still plays kickball in a league every week.",
+          "statementRu": "Она до сих пор каждую неделю играет в кикбол в лиге.",
+          "answer": "false",
+          "explanationEn": "She says she no longer plays those sports right now and trains at the gym instead.",
+          "explanationRu": "Она говорит, что сейчас уже не играет в них, а тренируется в зале."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "rs-g1",
+          "before": "Right now she goes to the ",
+          "after": " every single day.",
+          "accepted": ["gym"],
+          "hintEn": "1 word: fitness club",
+          "hintRu": "1 слово: зал"
+        }
+      ]
+    },
+    {
+      "id": "b1-rocio-weddings",
+      "titleEn": "How Do You Feel About Expensive Weddings?",
+      "titleRu": "Как ты относишься к дорогим свадьбам?",
+      "speaker": "Rocio",
+      "origin": "Colombia",
+      "audioUrl": "/audio/listening/b1/rocio-weddings.mp3",
+      "focusEn": "Opinions, priorities, and travel vs. events",
+      "focusRu": "Мнения, приоритеты и путешествия вместо торжеств",
+      "chunks": ["not against that", "spend it on yourself", "last one day"],
+      "transcript": "Rocio from Colombia says she is not strictly against expensive weddings, but would personally rather spend that budget on a long trip, new food, and experiences with her partner.",
+      "translationRu": "Росио из Колумбии говорит, что не осуждает дорогие свадьбы в целом, но сама предпочла бы потратить этот бюджет на долгое путешествие, новую кухню и впечатления с партнёром.",
+      "mcq": [
+        {
+          "id": "rw-m1",
+          "questionEn": "What would Rocio prefer to spend a large budget on?",
+          "questionRu": "На что Росио предпочла бы потратить крупный бюджет?",
+          "optionsEn": ["A long trip and new experiences", "A designer venue only", "Buying real estate"],
+          "optionsRu": ["Долгое путешествие и впечатления", "Только дорогую площадку", "Покупку недвижимости"],
+          "answerIndex": 0,
+          "explanationEn": "She favors a long trip around Europe or the world with her partner.",
+          "explanationRu": "Она выбирает долгую поездку и новые впечатления с партнёром."
+        },
+        {
+          "id": "rw-m2",
+          "questionEn": "What contrast does she draw about duration?",
+          "questionRu": "Какой контраст по длительности она проводит?",
+          "optionsEn": ["A wedding lasts one day, a trip can last a month", "Both last a weekend", "A trip is shorter than a party"],
+          "optionsRu": ["Свадьба длится день, поездка — до месяца", "Оба варианта — на выходные", "Поездка короче вечеринки"],
+          "answerIndex": 0,
+          "explanationEn": "She contrasts a one-day wedding with a trip that can last a month.",
+          "explanationRu": "Она противопоставляет один день свадьбы поездке длиной в месяц."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "rw-t1",
+          "statementEn": "Rocio thinks traveling offers richer memories than a one-day celebration.",
+          "statementRu": "Росио считает, что путешествия дают больше впечатлений, чем один день праздника.",
+          "answer": "true",
+          "explanationEn": "She emphasizes visiting places, eating different food, and having experiences.",
+          "explanationRu": "Она подчёркивает ценность новых мест, еды и опыта."
+        },
+        {
+          "id": "rw-t2",
+          "statementEn": "Rocio refuses to attend any wedding that costs money.",
+          "statementRu": "Росио отказывается ходить на любые платные свадьбы.",
+          "answer": "not_stated",
+          "explanationEn": "She says she would not do an expensive wedding herself, not about attending others' weddings.",
+          "explanationRu": "Она говорит о своём выборе, а про отказ от чужих свадеб не сказано."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "rw-g1",
+          "before": "She would rather take a long ",
+          "after": " with her partner.",
+          "accepted": ["trip"],
+          "hintEn": "1 word: journey",
+          "hintRu": "1 слово: поездка"
+        }
+      ]
+    },
+    {
+      "id": "b1-nola-transport",
+      "titleEn": "How Often Do You Use Public Transport?",
+      "titleRu": "Как часто ты пользуешься общественным транспортом?",
+      "speaker": "Speaker",
+      "origin": "New Orleans",
+      "audioUrl": "/audio/listening/b1/nola-transport.mp3",
+      "focusEn": "Urban mobility, walking, and lifestyle changes",
+      "focusRu": "Городская мобильность, пешие прогулки и смена быта",
+      "chunks": ["pretty much never", "street car", "quite far away"],
+      "transcript": "A resident of New Orleans explains that public transit is limited there, so despite liking walking and trains, having a baby and long distances made owning a car necessary.",
+      "translationRu": "Житель Нового Орлеана объясняет, что общественный транспорт там ограничен, поэтому, несмотря на любовь к прогулкам и поездам, появление ребёнка и расстояния потребовали купить машину.",
+      "mcq": [
+        {
+          "id": "nt-m1",
+          "questionEn": "Why did the speaker buy a car in New Orleans?",
+          "questionRu": "Почему спикер купил машину в Новом Орлеане?",
+          "optionsEn": ["Limited transit, distances, and having a baby", "Disliking walking completely", "Work required a truck"],
+          "optionsRu": ["Ограниченный транспорт, расстояния и ребёнок", "Полное неприятие ходьбы", "Для работы нужен грузовик"],
+          "answerIndex": 0,
+          "explanationEn": "They mention limited public transport, far distances, and recently having a baby.",
+          "explanationRu": "Причины — ограниченный транспорт, расстояния и появление ребёнка."
+        },
+        {
+          "id": "nt-m2",
+          "questionEn": "What kind of transit do they enjoy in other cities?",
+          "questionRu": "Какой транспорт им нравится в других городах?",
+          "optionsEn": ["Trains and long-distance buses", "Ferries only", "Subways exclusively"],
+          "optionsRu": ["Поезда и междугородние автобусы", "Только паромы", "Только метро"],
+          "answerIndex": 0,
+          "explanationEn": "They mention loving trains and long-distance buses when traveling.",
+          "explanationRu": "В поездках спикер любит поезда и междугородние автобусы."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "nt-t1",
+          "statementEn": "The speaker prefers walking when destinations are close enough.",
+          "statementRu": "Спикер предпочитает ходить пешком, если место недалеко.",
+          "answer": "true",
+          "explanationEn": "They describe themselves as a walker who walks to nearby places.",
+          "explanationRu": "Спикер называет себя любителем пеших прогулок."
+        },
+        {
+          "id": "nt-t2",
+          "statementEn": "The speaker drove regularly in Japan last year.",
+          "statementRu": "В прошлом году спикер регулярно водил машину в Японии.",
+          "answer": "false",
+          "explanationEn": "They have not driven since being in Japan about ten years ago.",
+          "explanationRu": "Спикер не водил машину примерно со времени жизни в Японии лет десять назад."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "nt-g1",
+          "before": "In New Orleans, public transport is very ",
+          "after": ".",
+          "accepted": ["limited"],
+          "hintEn": "1 word: restricted in availability",
+          "hintRu": "1 слово: ограниченный"
+        }
+      ]
+    }
+  ]
+}
