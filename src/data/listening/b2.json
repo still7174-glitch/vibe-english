@@ -1,0 +1,450 @@
+{
+  "level": "B2",
+  "clips": [
+    {
+      "id": "b2-veronica-makeover",
+      "titleEn": "Have You Ever Had a Makeover?",
+      "titleRu": "Делал ли ты когда-нибудь преображение?",
+      "speaker": "Veronica",
+      "origin": "United States",
+      "audioUrl": "/audio/listening/b2/veronica-makeover.mp3",
+      "focusEn": "Personal change, self-image, and TV makeovers",
+      "focusRu": "Перемены в облике, самоощущение и шоу преображений",
+      "chunks": ["even though", "plenty of", "brand new"],
+      "transcript": "Hello, my name is Veronica, and I'm from the United States. And my question today is have you ever had a makeover? I have never had a makeover, but now that I'm answering this question, I feel like that would be a lot of fun. I've actually had this same hairstyle for several years now, so I think a makeover would actually be really cool. But even though I have not had a makeover, I've seen plenty of TV shows where they do makeovers on people, and I think it is fascinating, especially when you see a person who has made big changes in their life. For example, if someone lost a lot of weight and then suddenly they came in and gave them a makeover with a new hairstyle and perhaps new makeup and teach them how to wear brand new clothes now that their body is completely different. I love seeing the expression on the person's face after their makeover, because they're so happy, and the way that they feel on the inside matches how they look on the outside now, both absolutely beautiful. So even though I've never personally had a makeover, I think that they're really incredible.",
+      "translationRu": "Вероника из США размышляет о том, что ни разу не делала преображение, хотя годами носит одну причёску, и рассказывает о шоу преображений, где крупные перемены в жизни — например, похудение — сочетаются с новым образом и уверенностью.",
+      "mcq": [
+        {
+          "id": "vm-m1",
+          "questionEn": "Has Veronica ever had a makeover herself?",
+          "questionRu": "Делала ли Вероника преображение сама?",
+          "optionsEn": ["No, never", "Yes, twice", "Only for a stage play"],
+          "optionsRu": ["Нет, никогда", "Да, дважды", "Только для спектакля"],
+          "answerIndex": 0,
+          "explanationEn": "She states she has never personally had a makeover.",
+          "explanationRu": "Она прямо говорит, что сама никогда не проходила преображение."
+        },
+        {
+          "id": "vm-m2",
+          "questionEn": "What does Veronica enjoy most about makeover results?",
+          "questionRu": "Что больше всего радует Веронику в результатах преображения?",
+          "optionsEn": ["How inner feelings match outer appearance", "The cost of designer labels", "Strict TV judges"],
+          "optionsRu": ["Соответствие внутреннего состояния внешнему виду", "Стоимость брендов", "Жёсткое жюри"],
+          "answerIndex": 0,
+          "explanationEn": "She likes seeing how people feel inside match how they look outside.",
+          "explanationRu": "Ей нравится, когда внутреннее ощущение совпадает с внешностью."
+        },
+        {
+          "id": "vm-m3",
+          "questionEn": "Which life change does she use as an example?",
+          "questionRu": "Какое изменение в жизни она приводит в пример?",
+          "optionsEn": ["Losing a lot of weight", "Moving abroad", "Changing careers"],
+          "optionsRu": ["Сильное похудение", "Переезд за границу", "Смена профессии"],
+          "answerIndex": 0,
+          "explanationEn": "She mentions someone who lost a lot of weight and got a new look.",
+          "explanationRu": "Она приводит пример человека, который сильно похудел."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "vm-t1",
+          "statementEn": "Veronica thinks a makeover could be fun to try.",
+          "statementRu": "Вероника считает, что преображение могло бы быть интересным опытом.",
+          "answer": "true",
+          "explanationEn": "She says it would feel like a lot of fun and really cool.",
+          "explanationRu": "Она говорит, что это было бы весело и круто."
+        },
+        {
+          "id": "vm-t2",
+          "statementEn": "She changed her hairstyle three months ago.",
+          "statementRu": "Она сменила причёску три месяца назад.",
+          "answer": "false",
+          "explanationEn": "She says she has had the same hairstyle for several years.",
+          "explanationRu": "Она говорит, что носит одну причёску уже несколько лет."
+        },
+        {
+          "id": "vm-t3",
+          "statementEn": "She prefers documentary films over makeover TV shows.",
+          "statementRu": "Она предпочитает документальное кино шоу преображений.",
+          "answer": "not_stated",
+          "explanationEn": "She mentions watching plenty of makeover shows, not her film preferences.",
+          "explanationRu": "Про предпочтения в документальном кино ничего не сказано."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "vm-g1",
+          "before": "She has seen ",
+          "after": " TV shows about makeovers.",
+          "accepted": ["plenty of"],
+          "hintEn": "2 words: many / a lot of",
+          "hintRu": "2 слова: множество"
+        },
+        {
+          "id": "vm-g2",
+          "before": "Participants often learn to wear ",
+          "after": " clothes.",
+          "accepted": ["brand new"],
+          "hintEn": "2 words: completely new",
+          "hintRu": "2 слова: совершенно новый"
+        }
+      ]
+    },
+    {
+      "id": "b2-gian-languages",
+      "titleEn": "Tips for Learning a Language",
+      "titleRu": "Советы по изучению языков",
+      "speaker": "Gian",
+      "origin": "Brazil",
+      "audioUrl": "/audio/listening/b2/gian-languages.mp3",
+      "focusEn": "Multilingualism, immersion, and study strategies",
+      "focusRu": "Многоязычие, погружение в среду и стратегии учёбы",
+      "chunks": ["in contact", "at your disposal", "pay off"],
+      "transcript": "Hello, everyone. My name is Gian, and I'm from Brazil. And my question right now is what are some tips to learning a language? Well, I am fluent in three languages. Portuguese from Brazil, English, and Italian. Also, we speak advance level French and Spanish. And I know basics in Mandarin, Chinese and German as well. I would love to learn Russian and Arabic one day as well. So I love languages. I think languages are such a beautiful way to understand more of a culture, and also just expand your internal vocabulary and universe. My best tips will be, definitely be in contact with the language as much as possible. If you don't have the opportunity to travel to the country that speak that language, just do classes, lessons, try to talk to native people, watch films, games, and practice as much, either with classes or apps or anything you have at your disposal. And of course, the number one thing would be to just travel to a country, and immerse yourself there. Best, if no one speaks any language that you know. So you were forced to communicate in that language. It's scary at first, but I promise you, it will pay off. All right, guys. I'll see you guys next time. Bye-bye.",
+      "translationRu": "Джан из Бразилии рассказывает о своём языковом опыте и советует ежедневно контактировать с языком через занятия, медиа, приложения и носителей — а лучшим вариантом считает полное погружение за рубежом.",
+      "mcq": [
+        {
+          "id": "gl-m1",
+          "questionEn": "Which languages does Gian say he speaks fluently?",
+          "questionRu": "Какими языками Джан владеет свободно?",
+          "optionsEn": ["Portuguese, English, and Italian", "Russian, Arabic, and German", "Spanish, Mandarin, and French"],
+          "optionsRu": ["Португальский, английский и итальянский", "Русский, арабский и немецкий", "Испанский, мандаринский и французский"],
+          "answerIndex": 0,
+          "explanationEn": "He lists Portuguese, English, and Italian as his three fluent languages.",
+          "explanationRu": "Он называет португальский, английский и итальянский."
+        },
+        {
+          "id": "gl-m2",
+          "questionEn": "What does Gian call the number one tip for learning?",
+          "questionRu": "Что Джан называет главным советом для изучения языка?",
+          "optionsEn": ["Traveling to a country and immersing yourself", "Memorizing dictionaries only", "Avoiding conversation"],
+          "optionsRu": ["Поехать в страну и погрузиться в среду", "Учить только словари", "Избегать общения"],
+          "answerIndex": 0,
+          "explanationEn": "He emphasizes traveling and immersing yourself so you must communicate.",
+          "explanationRu": "Он выделяет поездку и погружение, где приходится общаться."
+        },
+        {
+          "id": "gl-m3",
+          "questionEn": "Which languages would he like to learn one day?",
+          "questionRu": "Какие языки он хотел бы выучить когда-нибудь?",
+          "optionsEn": ["Russian and Arabic", "Swedish and Korean", "Latin and Greek"],
+          "optionsRu": ["Русский и арабский", "Шведский и корейский", "Латынь и греческий"],
+          "answerIndex": 0,
+          "explanationEn": "He says he would love to learn Russian and Arabic one day.",
+          "explanationRu": "Он упоминает русский и арабский."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "gl-t1",
+          "statementEn": "Gian suggests using whatever learning tools are available if travel is impossible.",
+          "statementRu": "Джан советует использовать доступные инструменты, если поездка невозможна.",
+          "answer": "true",
+          "explanationEn": "He recommends classes, native speakers, films, games, and apps.",
+          "explanationRu": "Он советует занятия, носителей, фильмы, игры и приложения."
+        },
+        {
+          "id": "gl-t2",
+          "statementEn": "Gian says immersion feels comfortable from the very first day.",
+          "statementRu": "Джан говорит, что погружение с первого дня ощущается комфортно.",
+          "answer": "false",
+          "explanationEn": "He notes it is scary at first, though it pays off.",
+          "explanationRu": "Он говорит, что поначалу страшно, но потом это окупается."
+        },
+        {
+          "id": "gl-t3",
+          "statementEn": "Gian has passed a C2 exam in Mandarin.",
+          "statementRu": "Джан сдал экзамен C2 по мандаринскому языку.",
+          "answer": "not_stated",
+          "explanationEn": "He only mentions knowing basics in Mandarin, not exams.",
+          "explanationRu": "Про экзамены в записи ничего не сказано."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "gl-g1",
+          "before": "His top advice is to stay ",
+          "after": " with the language as much as possible.",
+          "accepted": ["in contact"],
+          "hintEn": "2 words: connected / exposed",
+          "hintRu": "2 слова: в контакте"
+        },
+        {
+          "id": "gl-g2",
+          "before": "Scary immersion at first will eventually ",
+          "after": ".",
+          "accepted": ["pay off"],
+          "hintEn": "2 words: bring results",
+          "hintRu": "2 слова: окупиться"
+        }
+      ]
+    },
+    {
+      "id": "b2-ummi-marriage",
+      "titleEn": "Is Marriage Becoming Outdated?",
+      "titleRu": "Устаревает ли институт брака?",
+      "speaker": "Ummi",
+      "origin": "Malaysia",
+      "audioUrl": "/audio/listening/b2/ummi-marriage.mp3",
+      "focusEn": "Traditions, social expectations, and personal choice",
+      "focusRu": "Традиции, ожидания общества и личный выбор",
+      "chunks": ["tend to", "up to the individual", "societal expectations"],
+      "transcript": "Hi everyone. My name is Ummi and I'm from Malaysia. So my question is, is marriage becoming outdated? This is a really a big question, because a lot of people, a lot of my friends, in my age, around my age, they are getting married a lot. And I don't think it's something that's becoming outdated. I think the only thing that's probably part of marriage process itself, like cultures and traditions, they are becoming a bit outdated itself, because in a lot of cultures marriage is something big and people just tend to imagine that it has to be something big, or something expensive, which is not true. It's up to the individual itself, they have the choice on how they want their wedding to be, so it doesn't have to follow certain guidelines or certain societal expectations to that. So yeah, marriage is not becoming outdated, the only thing that's becoming outdated in marriage itself is just the culture and tradition that's not rationally set up by the society.",
+      "translationRu": "Умми из Малайзии считает, что сам брак не устаревает, а вот жёсткие культурные ожидания и культ дорогих свадеб уступают место личному выбору.",
+      "mcq": [
+        {
+          "id": "um-m1",
+          "questionEn": "What is Ummi's main thesis about marriage?",
+          "questionRu": "Какой главный тезис Умми о браке?",
+          "optionsEn": ["Marriage is not outdated, though rigid norms are shifting", "Marriage has disappeared globally", "Only lavish weddings are valid"],
+          "optionsRu": ["Брак не устарел, но жёсткие нормы меняются", "Брак повсеместно исчез", "Имеют смысл только пышные свадьбы"],
+          "answerIndex": 0,
+          "explanationEn": "She states marriage is not outdated, only unexamined traditions.",
+          "explanationRu": "Она считает, что устаревают не сами отношения, а навязанные рамки."
+        },
+        {
+          "id": "um-m2",
+          "questionEn": "Who should decide how a wedding looks, according to Ummi?",
+          "questionRu": "Кто, по мнению Умми, должен решать, какой будет свадьба?",
+          "optionsEn": ["The individuals getting married", "Extended relatives only", "Local authorities"],
+          "optionsRu": ["Сами вступающие в брак", "Только дальние родственники", "Местные власти"],
+          "answerIndex": 0,
+          "explanationEn": "She says it is up to the individual to choose.",
+          "explanationRu": "Она говорит, что выбор за самим человеком."
+        },
+        {
+          "id": "um-m3",
+          "questionEn": "What misconception does she push back against?",
+          "questionRu": "Какое заблуждение она оспаривает?",
+          "optionsEn": ["That marriage must be huge or expensive", "That couples live in cities", "That guests bring gifts"],
+          "optionsRu": ["Что свадьба обязана быть огромной или дорогой", "Что пары живут в городах", "Что гости дарят подарки"],
+          "answerIndex": 0,
+          "explanationEn": "She rejects the idea that marriage has to be big or expensive.",
+          "explanationRu": "Она опровергает идею обязательной дороговизны."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "um-t1",
+          "statementEn": "Many of Ummi's peers are getting married.",
+          "statementRu": "Многие ровесники Умми вступают в брак.",
+          "answer": "true",
+          "explanationEn": "She mentions a lot of her friends around her age getting married.",
+          "explanationRu": "Она отмечает, что многие друзья её возраста женятся и выходят замуж."
+        },
+        {
+          "id": "um-t2",
+          "statementEn": "Ummi believes weddings must follow strict guidelines.",
+          "statementRu": "Умми считает, что свадьбы должны следовать строгим правилам.",
+          "answer": "false",
+          "explanationEn": "She says they do not have to follow certain guidelines or expectations.",
+          "explanationRu": "Она говорит, что жёстким правилам следовать не обязательно."
+        },
+        {
+          "id": "um-t3",
+          "statementEn": "She discusses prenuptial legal contracts in detail.",
+          "statementRu": "Она подробно разбирает брачные контракты.",
+          "answer": "not_stated",
+          "explanationEn": "Legal contracts are not mentioned in her answer.",
+          "explanationRu": "Про брачные контракты в записи нет ни слова."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "um-g1",
+          "before": "Wedding choices should be ",
+          "after": " the individual.",
+          "accepted": ["up to"],
+          "hintEn": "2 words: decided by",
+          "hintRu": "2 слова: зависеть от"
+        },
+        {
+          "id": "um-g2",
+          "before": "People often ",
+          "after": " imagine a wedding must be costly.",
+          "accepted": ["tend to"],
+          "hintEn": "2 words: usually / are inclined to",
+          "hintRu": "2 слова: склонны"
+        }
+      ]
+    },
+    {
+      "id": "b2-business-meetup",
+      "titleEn": "Being Part of a Business Community",
+      "titleRu": "Участие в бизнес-сообществе",
+      "speaker": "Business Owner",
+      "origin": "Community Meetup",
+      "audioUrl": "/audio/listening/b2/business-meetup.mp3",
+      "focusEn": "Networking, peer support, and entrepreneurship",
+      "focusRu": "Нетворкинг, взаимная поддержка и предпринимательство",
+      "chunks": ["get together", "going through", "to network"],
+      "transcript": "The question I'm answering today is are you part of a group or community? Now, the group that I'm part of is a business owners meetup group. So what happens at this group is that once a month, or sometimes once a fortnight, business owners get together, have a cup of coffee at a cafe and discuss the many aspects of owning a business. So whether it's sharing tools, sharing useful websites with each other, or even encouraging another business that might be going through a hard time, that other people also understand what they're going through. There's also an opportunity to celebrate some of the successes people have had in business and also to network and introduce services and products to each other in businesses. It's a fantastic group to be part of. And that's because I've always been in business, and I benefit a lot being in this business meetup group.",
+      "translationRu": "Предприниматель рассказывает о регулярных встречах владельцев бизнеса, где участники делятся инструментами, поддерживают друг друга в сложные периоды, отмечают успехи и обмениваются услугами.",
+      "mcq": [
+        {
+          "id": "bm-m1",
+          "questionEn": "How often do members of this group meet?",
+          "questionRu": "Как часто встречаются участники этой группы?",
+          "optionsEn": ["Once a month or sometimes every two weeks", "Every single hour", "Once every five years"],
+          "optionsRu": ["Раз в месяц или иногда раз в две недели", "Каждый час", "Раз в пять лет"],
+          "answerIndex": 0,
+          "explanationEn": "The speaker says once a month, or sometimes once a fortnight.",
+          "explanationRu": "Упоминается раз в месяц или иногда раз в две недели."
+        },
+        {
+          "id": "bm-m2",
+          "questionEn": "What practical activities happen at the meetups?",
+          "questionRu": "Какие практические вещи происходят на встречах?",
+          "optionsEn": ["Sharing tools, websites, support, and networking", "Auditing tax returns", "Hiring factory shifts"],
+          "optionsRu": ["Обмен инструментами, сайтами, поддержка и нетворкинг", "Аудит деклараций", "Набор смен на завод"],
+          "answerIndex": 0,
+          "explanationEn": "They share tools and useful websites, encourage peers, and network.",
+          "explanationRu": "Участники делятся инструментами, сайтами, поддерживают друг друга и налаживают связи."
+        },
+        {
+          "id": "bm-m3",
+          "questionEn": "Why does the speaker value the community personally?",
+          "questionRu": "Почему спикер лично ценит это сообщество?",
+          "optionsEn": ["It brings ongoing benefits from years in business", "Attendance is mandatory for rent", "It replaces all marketing"],
+          "optionsRu": ["Оно приносит пользу на фоне опыта в бизнесе", "Посещение обязательно по договору", "Оно заменяет весь маркетинг"],
+          "answerIndex": 0,
+          "explanationEn": "They say they have always been in business and benefit a lot from the group.",
+          "explanationRu": "Спикер отмечает, что давно в бизнесе и получает от группы большую пользу."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "bm-t1",
+          "statementEn": "Members also celebrate business successes together.",
+          "statementRu": "Участники также вместе отмечают успехи в бизнесе.",
+          "answer": "true",
+          "explanationEn": "The speaker mentions an opportunity to celebrate successes.",
+          "explanationRu": "В записи прямо сказано про празднование успехов."
+        },
+        {
+          "id": "bm-t2",
+          "statementEn": "The group forbids recommending services to one another.",
+          "statementRu": "В группе запрещено рекомендовать друг другу услуги.",
+          "answer": "false",
+          "explanationEn": "They introduce services and products to each other.",
+          "explanationRu": "Наоборот, они представляют друг другу услуги и продукты."
+        },
+        {
+          "id": "bm-t3",
+          "statementEn": "The meetup charges a fixed annual membership fee.",
+          "statementRu": "Участие во встречах требует фиксированного годового взноса.",
+          "answer": "not_stated",
+          "explanationEn": "Membership fees are not mentioned.",
+          "explanationRu": "Про членские взносы ничего не говорится."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "bm-g1",
+          "before": "Sometimes founders meet once a ",
+          "after": ".",
+          "accepted": ["fortnight"],
+          "hintEn": "1 word: two weeks",
+          "hintRu": "1 слово: две недели"
+        },
+        {
+          "id": "bm-g2",
+          "before": "Peers encourage a company going through a ",
+          "after": " time.",
+          "accepted": ["hard"],
+          "hintEn": "1 word: difficult",
+          "hintRu": "1 слово: трудный"
+        }
+      ]
+    },
+    {
+      "id": "b2-veronica-tattoos",
+      "titleEn": "Are Tattoos Frowned Upon in Your Community?",
+      "titleRu": "Осуждают ли татуировки в твоём сообществе?",
+      "speaker": "Veronica",
+      "origin": "United States",
+      "audioUrl": "/audio/listening/b2/veronica-tattoos.mp3",
+      "focusEn": "Changing stigma, workplace norms, and self-expression",
+      "focusRu": "Снижение стигмы, нормы на работе и самовыражение",
+      "chunks": ["frowned upon", "back in the day", "more accepting of"],
+      "transcript": "Hello, my name is Veronica, and I'm from the United States. My question today is, are tattoos frowned upon in your community? I don't believe that tattoos are frowned upon in my community. As a matter of fact, I believe that tattoos have become even more accepted as the years go by. Remember back in the day, it used to be that people with tattoos were looked at as maybe somebody that had been in jail or somebody who was in trouble, or maybe even the biker. You know, tattoos always had kind of a negative connotation, but now a lot of people have tattoos and they see it as something that is artistic. They treat their body like a canvas, and they're very proud of their tattoos. You see a lot of tattoos, especially within the creative community. People who have jobs that require creativity, but even people who work in regular jobs now. They used to make them wear long sleeves or cover up and now I believe a lot of companies and a lot of communities are more accepting of tattoos because they're starting to see that they're more common and they've become more acceptable.",
+      "translationRu": "Вероника из США объясняет, что татуировки всё чаще воспринимают как норму, а не стигму: от старых стереотипов общество переходит к художественному самовыражению как в творческих, так и в обычных компаниях.",
+      "mcq": [
+        {
+          "id": "vt-m1",
+          "questionEn": "How did people historically stereotype tattoos in Veronica's view?",
+          "questionRu": "Какие стереотипы о татуировках вспоминает Вероника?",
+          "optionsEn": ["Links to jail, trouble, or bikers", "Requirement for pilots", "Signs of nobility"],
+          "optionsRu": ["Ассоциации с тюрьмой, проблемами или байкерами", "Требование для пилотов", "Признак знатности"],
+          "answerIndex": 0,
+          "explanationEn": "She mentions jail, trouble, bikers, and negative connotations.",
+          "explanationRu": "Она упоминает тюрьму, неприятности и байкеров."
+        },
+        {
+          "id": "vt-m2",
+          "questionEn": "How do many people view tattoos today?",
+          "questionRu": "Как многие воспринимают татуировки сегодня?",
+          "optionsEn": ["As artistic self-expression on a canvas", "As strictly illegal", "As temporary stickers"],
+          "optionsRu": ["Как художественное самовыражение на теле как на холсте", "Как запрет", "Как временные наклейки"],
+          "answerIndex": 0,
+          "explanationEn": "She says people treat their body like a canvas and see tattoos as artistic.",
+          "explanationRu": "Она говорит о теле как о холсте и художественном выражении."
+        },
+        {
+          "id": "vt-m3",
+          "questionEn": "What has changed in workplaces?",
+          "questionRu": "Что изменилось на рабочих местах?",
+          "optionsEn": ["Companies are more accepting beyond creative roles", "Long sleeves are mandatory everywhere", "Tattoos are banned in offices"],
+          "optionsRu": ["Компании стали терпимее не только в креативе", "Везде обязательны длинные рукава", "В офисах ввели запрет"],
+          "answerIndex": 0,
+          "explanationEn": "Acceptance has spread from creative fields to regular jobs.",
+          "explanationRu": "Принятие распространилось с креативных сфер на обычные профессии."
+        }
+      ],
+      "tfns": [
+        {
+          "id": "vt-t1",
+          "statementEn": "Veronica believes tattoos are less stigmatized than in the past.",
+          "statementRu": "Вероника считает, что стигмы вокруг татуировок стало меньше.",
+          "answer": "true",
+          "explanationEn": "She says tattoos have become more accepted over the years.",
+          "explanationRu": "Она говорит, что с годами татуировки принимают всё охотнее."
+        },
+        {
+          "id": "vt-t2",
+          "statementEn": "Workers used to be asked to cover tattoos up more often.",
+          "statementRu": "Раньше сотрудников чаще просили прикрывать татуировки.",
+          "answer": "true",
+          "explanationEn": "She notes people used to wear long sleeves or cover them up.",
+          "explanationRu": "Она отмечает, что раньше их чаще просили закрывать."
+        },
+        {
+          "id": "vt-t3",
+          "statementEn": "Veronica has a full sleeve tattoo on her left arm.",
+          "statementRu": "У Вероники «рукав» на левой руке.",
+          "answer": "not_stated",
+          "explanationEn": "Her own tattoo status is not mentioned.",
+          "explanationRu": "О наличии собственных татуировок у неё не сказано."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "vt-g1",
+          "before": "Tattoos used to be ",
+          "after": " in many communities.",
+          "accepted": ["frowned upon"],
+          "hintEn": "2 words: disapproved of",
+          "hintRu": "2 слова: не одобрялись"
+        },
+        {
+          "id": "vt-g2",
+          "before": "Companies are becoming ",
+          "after": " tattoos.",
+          "accepted": ["more accepting of"],
+          "hintEn": "3 words: more tolerant toward",
+          "hintRu": "3 слова: терпимее к"
+        }
+      ]
+    }
+  ]
+}
