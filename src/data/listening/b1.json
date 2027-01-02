@@ -11,8 +11,8 @@
       "focusEn": "Recycling habits, fines, and waste bins",
       "focusRu": "Переработка, штрафы и баки для мусора",
       "chunks": ["definitely do recycle", "be fined", "trash cans"],
-      "transcript": "Sarah from England explains that recycling is taken increasingly seriously in the UK, with fines for improper sorting, three main recyclable materials (plastic, glass, and cardboard), and color-coded bins collected and separated to help the environment.",
-      "translationRu": "Сара из Англии рассказывает, что к переработке отходов в Великобритании относятся всё серьёзнее, за неправильную сортировку возможны штрафы, основные фракции — пластик, стекло и картон, а цветные баки помогают разделять мусор.",
+      "transcript": "Sarah introduces herself as being from England and asks whether people recycle trash in the listener's country. She confirms that recycling is definitely part of life in England, is becoming more serious, and can even lead to noticeable fines if residents sort improperly. She points out three main recyclable materials—plastic, glass, and cardboard—and explains that color-coded bins help people remember which container to use before collection and separation.",
+      "translationRu": "Сара представляется, говорит, что она из Англии, и спрашивает, сортируют ли мусор в стране слушателя. Она подтверждает, что переработка в Англии точно есть, к ней относятся всё серьёзнее, а за неправильную сортировку возможны заметные штрафы. В числе основных фракций она называет пластик, стекло и картон, а также отмечает, что цветные баки помогают не путать контейнеры до вывоза и разделения.",
       "mcq": [
         {
           "id": "sr-m1",
@@ -22,7 +22,7 @@
           "optionsRu": ["Пластик, стекло и картон", "Бумага, металл и дерево", "Стекло, батарейки и ткани"],
           "answerIndex": 0,
           "explanationEn": "She names plastic, glass, and cardboard as the three main materials.",
-          "explanationRu": "В записи прямо названы пластик, стекло и картон."
+          "explanationRu": "В записи названы пластик, стекло и картон."
         },
         {
           "id": "sr-m2",
@@ -50,7 +50,7 @@
           "statementRu": "Со следующего года Англия планирует прекратить вывоз вторсырья.",
           "answer": "false",
           "explanationEn": "She states that recycling is collected, separated, and taken more seriously.",
-          "explanationRu": "Наоборот, переработка развивается и вывозится."
+          "explanationRu": "Наоборот, переработка развивается и отходы вывозятся."
         }
       ],
       "gaps": [
@@ -74,8 +74,8 @@
       "focusEn": "Movies, holiday traditions, and preferences",
       "focusRu": "Кино, праздничные традиции и вкусы",
       "chunks": ["a little bit hard", "romantic comedy", "every December"],
-      "transcript": "Rocio from Colombia talks about her favorite holiday film, Love Actually, describing its interwoven storylines about different relationships and her tradition of watching it with her family every December.",
-      "translationRu": "Росио из Колумбии рассказывает о своём любимом рождественском фильме «Реальная любовь», его переплетённых сюжетах об отношениях и традиции смотреть его с семьёй каждый декабрь.",
+      "transcript": "Rocio from Colombia says that although she has many favorites and finds it hard to pick just one, Love Actually has long been at the top of her list. She describes it as a Christmas romantic comedy with about ten separate stories covering different relationships, and adds that she watches it every December with her mom or family.",
+      "translationRu": "Росио из Колумбии говорит, что, хотя у неё много любимых картин и выбрать одну сложно, «Реальная любовь» давно входит в число главных. Она описывает её как рождественскую романтическую комедию примерно с десятью отдельными историями об отношениях и добавляет, что смотрит фильм каждый декабрь с мамой или семьёй.",
       "mcq": [
         {
           "id": "rm-m1",
@@ -137,8 +137,8 @@
       "focusEn": "Past vs. present habits, gym, and fitness",
       "focusRu": "Прошлые и текущие привычки, зал и фитнес",
       "chunks": ["instead of hitting", "every single day", "functional training"],
-      "transcript": "Rocio from Colombia compares childhood games like kickball and beach volleyball with her current daily routine of lifting weights, CrossFit, and functional training at the gym.",
-      "translationRu": "Росио из Колумбии сравнивает детские игры вроде кикбола и пляжного волейбола с нынешними ежедневными тренировками в зале: силовыми, кроссфитом и функциональным тренингом.",
+      "transcript": "Rocio from Colombia recalls playing kickball for years when she was younger—explaining that it resembles baseball except players kick rather than hit—and also enjoying beach volleyball. Nowadays she no longer plays those sports, choosing instead to go to the gym every single day for lifting weights, CrossFit, and functional training.",
+      "translationRu": "Росио из Колумбии вспоминает, что в детстве годами играла в кикбол — по её словам, он похож на бейсбол, но мяч пинают ногой, а не отбивают — и любила пляжный волейбол. Сейчас она в них уже не играет и вместо этого каждый день ходит в зал на силовые, кроссфит и функциональный тренинг.",
       "mcq": [
         {
           "id": "rs-m1",
@@ -200,8 +200,8 @@
       "focusEn": "Opinions, priorities, and travel vs. events",
       "focusRu": "Мнения, приоритеты и путешествия вместо торжеств",
       "chunks": ["not against that", "spend it on yourself", "last one day"],
-      "transcript": "Rocio from Colombia says she is not strictly against expensive weddings, but would personally rather spend that budget on a long trip, new food, and experiences with her partner.",
-      "translationRu": "Росио из Колумбии говорит, что не осуждает дорогие свадьбы в целом, но сама предпочла бы потратить этот бюджет на долгое путешествие, новую кухню и впечатления с партнёром.",
+      "transcript": "Rocio from Colombia says she is not against expensive weddings in general, yet would definitely not choose one for herself. She argues that a big budget is better spent with a partner on a long trip around Europe or the world, contrasting a one-day wedding with a journey that can last a month and bring new food and experiences.",
+      "translationRu": "Росио из Колумбии говорит, что в целом не против дорогих свадеб, но сама бы такой вариант точно не выбрала. По её мнению, крупный бюджет лучше потратить вместе с партнёром на долгое путешествие по Европе или миру, противопоставляя один день свадьбы поездке длиной в месяц с новой едой и впечатлениями.",
       "mcq": [
         {
           "id": "rw-m1",
@@ -263,8 +263,8 @@
       "focusEn": "Urban mobility, walking, and lifestyle changes",
       "focusRu": "Городская мобильность, пешие прогулки и смена быта",
       "chunks": ["pretty much never", "street car", "quite far away"],
-      "transcript": "A resident of New Orleans explains that public transit is limited there, so despite liking walking and trains, having a baby and long distances made owning a car necessary.",
-      "translationRu": "Житель Нового Орлеана объясняет, что общественный транспорт там ограничен, поэтому, несмотря на любовь к прогулкам и поездам, появление ребёнка и расстояния потребовали купить машину.",
+      "transcript": "A speaker who recently moved to New Orleans explains that they rarely use public transit now because local options are limited, even though the city has a streetcar. Preferring to walk to nearby spots and enjoying trains and buses elsewhere, the speaker still had to buy and drive a car after having a baby because places are quite far apart.",
+      "translationRu": "Спикер, недавно переехавший в Новый Орлеан, объясняет, что почти не пользуется общественным транспортом из-за ограниченного выбора, хотя в городе есть трамвай. Предпочитая ходить пешком до близких мест и любя поезда с автобусами в других городах, он всё же купил машину после рождения ребёнка из-за больших расстояний.",
       "mcq": [
         {
           "id": "nt-m1",
